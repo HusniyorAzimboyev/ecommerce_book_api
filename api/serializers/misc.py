@@ -6,9 +6,25 @@ from django.shortcuts import get_object_or_404
 
 class BookSer(serializers.ModelSerializer):
     active_sale = serializers.SerializerMethodField()
+    has_pdf = serializers.SerializerMethodField()
     class Meta:
         model = Book
-        fields = ['id', 'title', 'author_name', 'genre_name', 'pages', 'description', 'price', 'stock', 'active_sale','cover','pdf']
+        fields = ['id', 'title', 'author', 'author_name', 'genre', 'genre_name', 'pages', 'description',
+                  'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf']
+        # The PDF file is only handed out through the login-protected download_pdf action.
+        extra_kwargs = {'pdf': {'write_only': True}}
+
+    def get_has_pdf(self, obj):
+        return bool(obj.pdf)
+
+    def to_representation(self, obj):
+        data = super().to_representation(obj)
+        # author_name/genre_name are often empty; fall back to the related objects.
+        if not data.get('author_name') and obj.author_id:
+            data['author_name'] = obj.author.name
+        if not data.get('genre_name') and obj.genre_id:
+            data['genre_name'] = obj.genre.name
+        return data
 
     def get_active_sale(self, obj):
         now = timezone.now()

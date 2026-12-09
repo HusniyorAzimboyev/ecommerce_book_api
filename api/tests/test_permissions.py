@@ -91,6 +91,20 @@ class PermissionTests(APITestCase):
         resp = self.client.patch(reverse("order-detail", args=[order.id]), {"is_paid": True}, format="json")
         self.assertEqual(resp.status_code, status.HTTP_403_FORBIDDEN)
 
+    # --- book serializer ---
+    def test_book_output_fills_names_and_hides_pdf_url(self):
+        data = self.client.get(reverse("book-detail", args=[self.book.id])).data["book"]
+        self.assertEqual(data["author_name"], "A")
+        self.assertEqual(data["genre_name"], "novel")
+        self.assertEqual(data["genre"], self.genre.id)
+        self.assertNotIn("pdf", data)
+        self.assertFalse(data["has_pdf"])
+
+    def test_book_ordering(self):
+        Book.objects.create(title="Cheap", price=1, pages=1, stock=1, description="d")
+        data = self.client.get(reverse("book-list") + "?ordering=price").data
+        self.assertEqual(data["results"][0]["title"], "Cheap")
+
     # --- auth ---
     def test_jwt_refresh(self):
         from rest_framework_simplejwt.tokens import RefreshToken
