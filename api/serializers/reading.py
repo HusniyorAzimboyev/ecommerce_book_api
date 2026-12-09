@@ -1,0 +1,47 @@
+from rest_framework import serializers
+
+from api.models import Book, LibraryEntry
+
+MAX_BOOKMARKS = 200
+
+
+class LibraryBookSer(serializers.ModelSerializer):
+    author_name = serializers.SerializerMethodField()
+    has_pdf = serializers.BooleanField(source="has_readable_pdf", read_only=True)
+
+    class Meta:
+        model = Book
+        fields = ["id", "title", "author_name", "cover", "pages", "has_pdf"]
+
+    def get_author_name(self, obj):
+        return obj.author_name or (obj.author.name if obj.author_id else "")
+
+
+class LibraryEntrySer(serializers.ModelSerializer):
+    book = LibraryBookSer(read_only=True)
+    progress = serializers.FloatField(read_only=True)
+
+    class Meta:
+        model = LibraryEntry
+        fields = ["book", "shelf", "page", "total_pages", "bookmarks", "progress",
+                  "added_at", "last_read_at", "finished_at"]
+        read_only_fields = ["added_at", "last_read_at", "finished_at"]
+
+    def validate_page(self, value):
+        return max(1, value)
+
+    def validate_bookmarks(self, value):
+        if not isinstance(value, list) or not all(isinstance(p, int) and p >= 1 for p in value):
+            raise serializers.ValidationError("Bookmarks must be a list of page numbers.")
+        pages = sorted(set(value))
+        if len(pages) > MAX_BOOKMARKS:
+            raise serializers.ValidationError(f"At most {MAX_BOOKMARKS} bookmarks.")
+        return pages
+
+
+class ReadingPingSer(serializers.Serializer):
+    book = serializers.PrimaryKeyRelatedField(queryset=Book.objects.all())
+    page = serializers.IntegerField(min_value=1)
+    total_pages = serializers.IntegerField(min_value=0, required=False, default=0)
+    # Seconds read since the last ping; the client pings at least once a minute.
+    seconds = serializers.IntegerField(min_value=0, required=False, default=0)
