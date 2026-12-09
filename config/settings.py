@@ -72,7 +72,6 @@ INSTALLED_APPS = [
     'rest_framework',
     'drf_yasg',
     'stripe',
-    'djoser',
     "dj_database_url",
 
     'api',
@@ -90,30 +89,47 @@ REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': [
         'rest_framework.authentication.BasicAuthentication',
         'rest_framework_simplejwt.authentication.JWTAuthentication',
-    ]
+    ],
+    # Only views that set throttle_scope are limited (the sign-in endpoints).
+    'DEFAULT_THROTTLE_CLASSES': ['rest_framework.throttling.ScopedRateThrottle'],
+    'DEFAULT_THROTTLE_RATES': {'auth': '20/min', 'auth_poll': '90/min'},
 }
 
-# Storefront logs in by SMS, so keep the session alive with refresh tokens
-# (POST /api/v1/auth/jwt/refresh/) instead of asking for a new code often.
+# Keep storefront sessions alive with refresh tokens (POST /api/v1/auth/jwt/refresh/).
 SIMPLE_JWT = {
     "ACCESS_TOKEN_LIFETIME": timedelta(minutes=30),
     "REFRESH_TOKEN_LIFETIME": timedelta(days=14),
 }
 
-EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
-EMAIL_HOST = 'smtp.gmail.com'
+# Verification and password-reset emails. Without SMTP credentials (local development)
+# they are printed to the console instead of sent.
+EMAIL_HOST = os.environ.get("EMAIL_HOST", "smtp.gmail.com")
 EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER")
 EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD")
-EMAIL_PORT = 587  #465
+EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "587"))
 EMAIL_USE_TLS = True
+EMAIL_TIMEOUT = 15
+EMAIL_BACKEND = os.environ.get("EMAIL_BACKEND") or (
+    'django.core.mail.backends.smtp.EmailBackend'
+    if EMAIL_HOST_USER and EMAIL_HOST_PASSWORD
+    else 'django.core.mail.backends.console.EmailBackend'
+)
+DEFAULT_FROM_EMAIL = os.environ.get("DEFAULT_FROM_EMAIL") or (
+    f"Book Journey <{EMAIL_HOST_USER}>" if EMAIL_HOST_USER else "Book Journey <noreply@localhost>"
+)
+PASSWORD_RESET_TIMEOUT = 60 * 60 * 24  # reset and verification links work for a day
+
+# Storefront address, used in links inside emails and bot messages.
+FRONTEND_URL = os.environ.get("FRONTEND_URL", "https://book.azimboyev.uz" if IS_PRODUCTION else "http://localhost:5173")
+
+# "Continue with Google": OAuth client id from Google Cloud (Credentials > OAuth client ID > Web).
+GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
 
 CELERY_BROKER_URL = os.environ.get("CELERY_BROKER_URL") # Redis
 
 STRIPE_PUBLISHABLE_KEY = os.environ.get("STRIPE_PUBLISHABLE_KEY")
 STRIPE_SECRET_KEY = os.environ.get("STRIPE_SECRET_KEY")
 
-SMS_KEY = os.environ.get("SMS_KEY")
-SMS_BASE_URL = os.getenv("SMS_BASE_URL")
 
 MIDDLEWARE = [
     "corsheaders.middleware.CorsMiddleware",
@@ -211,6 +227,12 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
+# Sign in with Telegram: the bot receives updates on /api/v1/auth/telegram/webhook/ and
+# Telegram proves it is the sender with this secret (any long random string).
+# Register the webhook with: python manage.py telegram_webhook
+TELEGRAM_WEBHOOK_SECRET = os.environ.get("TELEGRAM_WEBHOOK_SECRET", "")
+TELEGRAM_WEBHOOK_URL = os.environ.get("TELEGRAM_WEBHOOK_URL", "")
+TELEGRAM_BOT_USERNAME = os.environ.get("TELEGRAM_BOT_USERNAME", "")
 ADMIN_ID = os.environ.get("ADMIN_ID")
 
 # Internationalization
