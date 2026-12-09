@@ -5,7 +5,7 @@ from django.urls import reverse
 from rest_framework import status
 from rest_framework.test import APITestCase
 
-from api.models import Author, Book, Genre, Order, Review
+from api.models import Author, Book, Genre, Order, OrderItem, Review
 
 User = get_user_model()
 
@@ -13,7 +13,7 @@ User = get_user_model()
 class PermissionTests(APITestCase):
     def setUp(self):
         # Order creation queues a Telegram notification via Celery/Redis; stub it out.
-        patcher = patch("api.signals.send_tg_message.apply_async")
+        patcher = patch("api.notifications.send_order_message.apply_async")
         patcher.start()
         self.addCleanup(patcher.stop)
 
@@ -61,8 +61,9 @@ class PermissionTests(APITestCase):
 
     # --- orders ---
     def _order(self, user):
-        return Order.objects.create(user=user, customer="c", product=self.book,
-                                    quantity=1, phone_number="+998901112233")
+        order = Order.objects.create(user=user, customer="c", phone_number="+998901112233")
+        OrderItem.objects.create(order=order, product=self.book, title=self.book.title, quantity=1, unit_price=10)
+        return order
 
     def test_users_see_only_their_orders(self):
         mine, _theirs = self._order(self.alice), self._order(self.bob)
@@ -87,8 +88,8 @@ class PermissionTests(APITestCase):
 
     def test_order_survives_broken_broker(self):
         """If Redis is down the order still succeeds and stock is reduced."""
-        from api.signals import send_tg_message
-        send_tg_message.apply_async.side_effect = ConnectionError("redis down")
+        from api.notifications import send_order_message
+        send_order_message.apply_async.side_effect = ConnectionError("redis down")
         self.client.force_authenticate(self.alice)
         with self.captureOnCommitCallbacks(execute=True):
             resp = self.client.post(reverse("order-list"), {

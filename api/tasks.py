@@ -1,13 +1,24 @@
+import logging
+
 import requests
-from config.settings import TELEGRAM_BOT_TOKEN,ADMIN_ID
 from celery import shared_task
-from time import sleep
+from django.conf import settings
+
+log = logging.getLogger(__name__)
+
+
 @shared_task
-def send_tg_message(order_id, product_title, quantity, customer, phone_number,total_price):
-    token = TELEGRAM_BOT_TOKEN
-    method = "sendMessage"
-    message_text = f"New Order: {order_id}\nBook: {product_title}\nQuantity: {quantity}\nClient: {customer}\nTotal price: {total_price} $\nTel: {phone_number}"
-    response = requests.post(url=f"https://api.telegram.org/bot{token}/{method}",
-                  data={
-                      "chat_id":ADMIN_ID,"text":message_text
-                  }).json()
+def send_order_message(order_id):
+    from .models import Order
+    from .notifications import order_message
+
+    order = Order.objects.select_related("user").prefetch_related("items").filter(pk=order_id).first()
+    if not order:
+        return
+    res = requests.post(
+        f"https://api.telegram.org/bot{settings.TELEGRAM_BOT_TOKEN}/sendMessage",
+        json={"chat_id": settings.ADMIN_ID, "text": order_message(order), "parse_mode": "HTML"},
+        timeout=15,
+    )
+    if not res.ok:
+        log.warning("Telegram refused order %s message: %s", order_id, res.text[:300])

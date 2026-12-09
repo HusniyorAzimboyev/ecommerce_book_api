@@ -25,9 +25,13 @@ def get_active_sale(product_id):
         return sale if sale.start_time <= timezone.now() <=sale.end_time else False
     except ObjectDoesNotExist:
         return False
-def calculate_total_price(order):
-    total_price = order.product.price * order.quantity
-    active_sale_for_product = get_active_sale(product_id=order.product.id)
-    if active_sale_for_product:
-        total_price = total_price-((total_price / 100) * active_sale_for_product.discount_perc)
-    return total_price
+def unit_price(book):
+    """What one copy costs right now: the list price minus any running flash sale."""
+    from decimal import ROUND_HALF_UP, Decimal
+
+    now = timezone.now()
+    sale = Flashsale.objects.filter(book=book, start_time__lte=now, end_time__gte=now).order_by("-discount_perc").first()
+    price = Decimal(book.price)
+    if sale:
+        price = price * (100 - sale.discount_perc) / 100
+    return price.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
