@@ -2,6 +2,7 @@ from api.services import calculate_total_price
 from rest_framework.serializers import ModelSerializer,SerializerMethodField,ValidationError
 from api.models import Order,Book
 from django.core.exceptions import ObjectDoesNotExist
+from django.db import transaction
 class OrderSer(ModelSerializer):
     total_price = SerializerMethodField()
     def get_total_price(self,obj):
@@ -27,10 +28,13 @@ class OrderSer(ModelSerializer):
             raise ValidationError("Product doesn't exist!")
 
     def create(self, validated_data):
-        order = Order.objects.create(**validated_data)
-
-        product = order.product
-        product.stock -= order.quantity
-        product.save()
+        # Create the order and reduce stock together, so neither happens without the other.
+        with transaction.atomic():
+            product = Book.objects.select_for_update().get(pk=validated_data["product"].pk)
+            if validated_data["quantity"] > product.stock:
+                raise ValidationError({"quantity": "There is not enough items in stock!"})
+            order = Order.objects.create(**validated_data)
+            product.stock -= order.quantity
+            product.save(update_fields=["stock"])
         return order
 
