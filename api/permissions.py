@@ -1,24 +1,35 @@
 from rest_framework import permissions
 
-class IsOwner(permissions.BasePermission):
+
+class IsStaffOrReadOnly(permissions.BasePermission):
     """
-    Custom permission to work with orders only for owners of those orders
-    or just read it
+    Anyone (including anonymous visitors) can read; only staff can write.
+    Used for the public catalog: books, genres, authors, flash sales.
     """
 
     def has_permission(self, request, view):
-        return request.method in permissions.SAFE_METHODS
+        if request.method in permissions.SAFE_METHODS:
+            return True
+        return bool(request.user and request.user.is_staff)
+
+
+class IsOwnerOrReadOnly(permissions.BasePermission):
+    """
+    Anyone can read; authenticated users can create; only the owner
+    (or staff) can change or delete an object. The object needs a `user` field.
+    """
+
+    def has_permission(self, request, view):
+        if request.method in permissions.SAFE_METHODS:
+            return True
+        return bool(request.user and request.user.is_authenticated)
+
     def has_object_permission(self, request, view, obj):
         if request.method in permissions.SAFE_METHODS:
             return True
-        return request.user.is_authenticated and obj.owner == request.user
+        return request.user.is_staff or obj.user_id == request.user.id
 
-class IsStaff(permissions.BasePermission):
-    """
-    custom permission to allow staff members to do CRUD with object
-    """
 
-    def has_permission(self, request, view):
-        if request in permissions.SAFE_METHODS:
-            return True
-        return request.user and request.user.is_staff
+# Kept for backwards compatibility with existing imports.
+IsStaff = IsStaffOrReadOnly
+IsOwner = IsOwnerOrReadOnly

@@ -33,6 +33,12 @@ class ReviewSer(ModelSerializer):
     class Meta:
         model = Review
         fields = "__all__"
+        read_only_fields = ["user", "date"]
+
+    def validate_rating(self, value):
+        if not 1 <= value <= 5:
+            raise serializers.ValidationError("Rating must be between 1 and 5.")
+        return value
 
 class FlashSaleSer(ModelSerializer):
     class Meta:

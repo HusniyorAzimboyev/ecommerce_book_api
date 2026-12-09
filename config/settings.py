@@ -1,4 +1,5 @@
 import os
+from datetime import timedelta
 from pathlib import Path
 from dotenv import load_dotenv
 import dj_database_url
@@ -90,6 +91,13 @@ REST_FRAMEWORK = {
         'rest_framework.authentication.BasicAuthentication',
         'rest_framework_simplejwt.authentication.JWTAuthentication',
     ]
+}
+
+# Storefront logs in by SMS, so keep the session alive with refresh tokens
+# (POST /api/v1/auth/jwt/refresh/) instead of asking for a new code often.
+SIMPLE_JWT = {
+    "ACCESS_TOKEN_LIFETIME": timedelta(minutes=30),
+    "REFRESH_TOKEN_LIFETIME": timedelta(days=14),
 }
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
