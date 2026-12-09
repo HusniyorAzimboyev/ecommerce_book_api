@@ -3,6 +3,7 @@ from rest_framework.viewsets import ModelViewSet
 from api.models import Book,Flashsale
 from api.serializers import BookSer
 from rest_framework.permissions import IsAuthenticated
+from api.permissions import IsStaffOrReadOnly
 from rest_framework import filters
 from api.filters import ProductFilter
 from django_filters import rest_framework as django_filters
@@ -15,7 +16,13 @@ class CustomPagination(PageNumberPagination):
     page_size = 8
 
 class ProductViewSet(ModelViewSet):
-    permission_classes = [IsAuthenticated]
+    permission_classes = [IsStaffOrReadOnly]
+
+    def get_permissions(self):
+        # Browsing the catalog is public; downloading the PDF needs a login.
+        if self.action == "download_pdf":
+            return [IsAuthenticated()]
+        return super().get_permissions()
 
     pagination_class = CustomPagination
     queryset = Book.objects.all()

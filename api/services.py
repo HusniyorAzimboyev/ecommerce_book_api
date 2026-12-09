@@ -1,11 +1,13 @@
 from api.models import Book
-from rest_framework.decorators import api_view
+from rest_framework.decorators import api_view, permission_classes
+from rest_framework.permissions import IsAdminUser
 from rest_framework.response import Response
 from django.utils import timezone
 from api.models import Flashsale
 from django.core.exceptions import ObjectDoesNotExist
 
 @api_view(http_method_names=["post"])
+@permission_classes([IsAdminUser])
 def replanish_stock(request,book_id,amount):
     try:
         book = Book.objects.get(pk=book_id)

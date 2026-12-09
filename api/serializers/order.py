@@ -11,6 +11,8 @@ class OrderSer(ModelSerializer):
     class Meta:
         model = Order
         fields = ["id","customer","product","quantity","phone_number","created_at","status","is_paid","total_price"]
+        # Customers must not be able to mark their own order as paid/shipped.
+        read_only_fields = ["status","is_paid","created_at"]
 
     def validate_quantity(self,value):
         try:
