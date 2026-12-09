@@ -23,7 +23,7 @@ from drf_yasg.views import get_schema_view
 from rest_framework import permissions
 from drf_yasg.generators import OpenAPISchemaGenerator
 from django.conf import settings
-from django.conf.urls.static import static
+from django.views.static import serve
 
 
 def health_check(request):
@@ -68,7 +68,8 @@ if settings.IS_PRODUCTION:
         public=True,
         permission_classes=(permissions.AllowAny,),
         generator_class=JWTSchemaGenerator,
-        url='https://api.azimboyev.uz/api/v1'
+        # Origin only: drf-yasg ignores (and warns about) a path here; endpoints already include /api/v1.
+        url='https://api.azimboyev.uz'
     )
 
 
@@ -84,5 +85,13 @@ urlpatterns = [
     path('', schema_view.with_ui('swagger', cache_timeout=0), name='schema-swagger-ui'),
     path('redoc/', schema_view.with_ui('redoc', cache_timeout=0), name='schema-redoc'),
 ] 
-urlpatterns += static(settings.MEDIA_URL,
-                      document_root=settings.MEDIA_ROOT)
+# Uploaded files (book covers). `static()` only works with DEBUG=True, so serve them
+# explicitly; nginx proxies everything to Django. PDFs are excluded: they are only
+# handed out through the login-protected /api/v1/book/<id>/download_pdf/ endpoint.
+def media(request, path):
+    return serve(request, path, document_root=settings.MEDIA_ROOT)
+
+
+urlpatterns += [
+    re_path(r'^media/(?P<path>(?!books/pdfs/).+)$', media, name='media'),
+]
