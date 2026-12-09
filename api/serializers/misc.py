@@ -15,7 +15,7 @@ class BookSer(serializers.ModelSerializer):
         extra_kwargs = {'pdf': {'write_only': True}}
 
     def get_has_pdf(self, obj):
-        return bool(obj.pdf)
+        return obj.has_readable_pdf
 
     def to_representation(self, obj):
         data = super().to_representation(obj)

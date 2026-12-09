@@ -24,6 +24,11 @@ class Book(models.Model):
     price = models.SmallIntegerField(null=False,blank=False)
     stock = models.SmallIntegerField()
 
+    @property
+    def has_readable_pdf(self):
+        """True when the uploaded file is a PDF the online reader can open."""
+        return bool(self.pdf) and self.pdf.name.lower().endswith(".pdf")
+
     def increase_stock(self,quantity):
         self.stock+=quantity
         self.save()
