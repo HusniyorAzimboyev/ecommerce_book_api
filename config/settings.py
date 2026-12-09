@@ -3,9 +3,26 @@ from pathlib import Path
 from dotenv import load_dotenv
 import dj_database_url
 
+from django.core.exceptions import ImproperlyConfigured
+
 load_dotenv()
 
-ENVIRONMENT = os.getenv("ENVIRONMENT")
+
+def env_bool(name, default=False):
+    """Return a boolean from an environment variable."""
+    value = os.getenv(name)
+    if value is None:
+        return default
+    return value.strip().lower() in ("1", "true", "yes", "on")
+
+
+def env_list(name, default=""):
+    """Return a comma-separated environment variable as a list."""
+    return [item.strip() for item in os.getenv(name, default).split(",") if item.strip()]
+
+
+ENVIRONMENT = os.getenv("ENVIRONMENT", "development").strip().lower()
+IS_PRODUCTION = ENVIRONMENT in ("production", "product", "prod")
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -16,15 +33,30 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = os.environ.get("SECRET_KEY")
+if not SECRET_KEY:
+    if IS_PRODUCTION:
+        raise ImproperlyConfigured(
+            "The SECRET_KEY environment variable is required in production."
+        )
+    SECRET_KEY = "django-insecure-development-only-change-me"
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = env_bool("DEBUG", not IS_PRODUCTION)
 
-# ALLOWED_HOSTS = [ 'localhost', '127.0.0.1', "api.azimboyev.uz","https://5d384cfbcec7.ngrok-free.app"]
-ALLOWED_HOSTS = ["*"]
-CORS_ALLOW_ALL_ORIGINS = True
-CSRF_TRUSTED_ORIGINS = ["http://localhost:5500","https://api.azimboyev.uz","http://api.azimboyev.uz","http://localhost:8000"]
-# CSRF_TRUSTED_ORIGINS = ["https://api.azimboyev.uz",]
+ALLOWED_HOSTS = env_list(
+    "ALLOWED_HOSTS",
+    "localhost,127.0.0.1,api.azimboyev.uz",
+)
+
+CORS_ALLOW_ALL_ORIGINS = env_bool("CORS_ALLOW_ALL_ORIGINS", not IS_PRODUCTION)
+CORS_ALLOWED_ORIGINS = env_list(
+    "CORS_ALLOWED_ORIGINS",
+    "http://localhost:5500,http://localhost:8000,https://api.azimboyev.uz",
+)
+CSRF_TRUSTED_ORIGINS = env_list(
+    "CSRF_TRUSTED_ORIGINS",
+    "http://localhost:5500,http://localhost:8000,http://api.azimboyev.uz,https://api.azimboyev.uz",
+)
 
 # Application definition
 
@@ -85,16 +117,26 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-
-    "django.middleware.common.CommonMiddleware",
 ]
-if ENVIRONMENT=="product":
-    CORS_ALLOW_ALL_ORIGINS = True
 
-    SECURE_SSL_REDIRECT = True  # Redirect HTTP to HTTPS
+# Security hardening
+X_FRAME_OPTIONS = "DENY"
+SECURE_CONTENT_TYPE_NOSNIFF = True
+
+if IS_PRODUCTION:
     SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
-    SESSION_COOKIE_SECURE = True  # Secure cookies over HTTPS
-    CSRF_COOKIE_SECURE = True  # Secure CSRF cookie over HTTPS
+    # Enable once TLS is terminated in front of the app (reverse proxy / load balancer).
+    USE_HTTPS = env_bool("SECURE_SSL_REDIRECT", False)
+    SECURE_SSL_REDIRECT = USE_HTTPS
+    SECURE_REDIRECT_EXEMPT = [r"^health/$"]
+    SESSION_COOKIE_SECURE = USE_HTTPS
+    CSRF_COOKIE_SECURE = USE_HTTPS
+    SESSION_COOKIE_HTTPONLY = True
+    CSRF_COOKIE_HTTPONLY = True
+    if USE_HTTPS:
+        SECURE_HSTS_SECONDS = int(os.getenv("SECURE_HSTS_SECONDS", "31536000"))
+        SECURE_HSTS_INCLUDE_SUBDOMAINS = True
+        SECURE_HSTS_PRELOAD = True
 
 
 ROOT_URLCONF = 'config.urls'
@@ -132,9 +174,15 @@ DATABASES = {
     }
 }
 
-POSTGRES_LOCALLY = False
-if POSTGRES_LOCALLY==True or ENVIRONMENT=="product":
-    DATABASES["default"]=dj_database_url.parse(os.getenv("DATABASE_URL"))
+POSTGRES_LOCALLY = env_bool("POSTGRES_LOCALLY", False)
+DATABASE_URL = os.getenv("DATABASE_URL")
+if DATABASE_URL and (POSTGRES_LOCALLY or IS_PRODUCTION):
+    DATABASES["default"] = dj_database_url.parse(
+        DATABASE_URL,
+        conn_max_age=int(os.getenv("DB_CONN_MAX_AGE", "600")),
+        conn_health_checks=True,
+        ssl_require=env_bool("DB_SSL_REQUIRE", False),
+    )
 
 # Password validation
 # https://docs.djangoproject.com/en/5.1/ref/settings/#auth-password-validators
@@ -172,9 +220,17 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.1/howto/static-files/
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
 STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
-STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
+
+STORAGES = {
+    "default": {
+        "BACKEND": "django.core.files.storage.FileSystemStorage",
+    },
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+    },
+}
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.1/ref/settings/#default-auto-field
@@ -183,3 +239,32 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
+# Logging - send everything to stdout/stderr so Docker captures it.
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "formatters": {
+        "verbose": {
+            "format": "{levelname} {asctime} {module} {process:d} {thread:d} {message}",
+            "style": "{",
+        },
+    },
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+            "formatter": "verbose",
+        },
+    },
+    "root": {
+        "handlers": ["console"],
+        "level": os.getenv("LOG_LEVEL", "INFO"),
+    },
+    "loggers": {
+        "django": {
+            "handlers": ["console"],
+            "level": os.getenv("DJANGO_LOG_LEVEL", "INFO"),
+            "propagate": False,
+        },
+    },
+}

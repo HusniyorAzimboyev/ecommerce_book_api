@@ -1,27 +1,113 @@
-version: "3.9"
 services:
   web:
-    build: .
-    command: python manage.py runserver 0.0.0.0:8080
-    volumes:
-      - .:/usr/src/app
-    ports:
-      - "8080:8080"
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ecommerce_book_api:latest
+    restart: unless-stopped
+    command: >
+      gunicorn config.wsgi:application
+      --bind 0.0.0.0:8000
+      --workers ${GUNICORN_WORKERS:-3}
+      --timeout ${GUNICORN_TIMEOUT:-120}
+      --access-logfile -
+      --error-logfile -
     env_file:
       - .env
+    environment:
+      ENVIRONMENT: production
+      DEBUG: "False"
+      # Uses the bundled postgres service by default. To customize credentials,
+      # set DOCKER_DATABASE_URL (must match the POSTGRES_* values below).
+      # Point it at an external/managed database to skip the bundled db service.
+      DATABASE_URL: ${DOCKER_DATABASE_URL:-postgresql://app:app@db:5432/app}
+      CELERY_BROKER_URL: redis://redis:6379/0
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1,api.azimboyev.uz}
+      CORS_ALLOW_ALL_ORIGINS: ${CORS_ALLOW_ALL_ORIGINS:-False}
+      RUN_MIGRATIONS: "1"
+      COLLECT_STATIC: "1"
+    ports:
+      - "${WEB_PORT:-8000}:8000"
+    volumes:
+      - staticfiles:/app/staticfiles
+      - media:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health/').status==200 else 1)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
   celery:
     build:
       context: .
+      dockerfile: Dockerfile
+    image: ecommerce_book_api:latest
+    restart: unless-stopped
+    command: celery -A config worker --loglevel=info --concurrency=${CELERY_CONCURRENCY:-2}
     env_file:
       - .env
-    depends_on:
-      - redis
-    command: celery -A config worker --loglevel=info
+    environment:
+      ENVIRONMENT: production
+      DEBUG: "False"
+      DATABASE_URL: ${DOCKER_DATABASE_URL:-postgresql://app:app@db:5432/app}
+      CELERY_BROKER_URL: redis://redis:6379/0
+      RUN_MIGRATIONS: "0"
+      COLLECT_STATIC: "0"
     volumes:
-      - .:/app
+      - media:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      web:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "celery -A config inspect ping -t 5 || exit 1"]
+      interval: 60s
+      timeout: 15s
+      retries: 3
+      start_period: 60s
 
   redis:
-    image: redis:latest
-    ports:
-      - "6379:6379"
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    expose:
+      - "6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-app}
+      POSTGRES_DB: ${POSTGRES_DB:-app}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    expose:
+      - "5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-app} -d ${POSTGRES_DB:-app}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  staticfiles:
+  media:
+  redis_data:
+  postgres_data:

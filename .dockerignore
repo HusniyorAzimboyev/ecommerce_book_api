@@ -1,0 +1,52 @@
+# Git
+.git
+.gitignore
+.github
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+local_settings.py
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Tooling / editors
+.idea/
+.vscode/
+.vscode-test/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Misc
+data
+data.json
+data.yaml
+index.html
+Dockerfile
+docker-compose.yml
+README.md
+LICENSE

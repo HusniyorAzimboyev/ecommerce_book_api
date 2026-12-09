@@ -17,12 +17,19 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path, re_path
 from django.urls import include
+from django.http import JsonResponse
 from drf_yasg import openapi
 from drf_yasg.views import get_schema_view
 from rest_framework import permissions
 from drf_yasg.generators import OpenAPISchemaGenerator
 from django.conf import settings
 from django.conf.urls.static import static
+
+
+def health_check(request):
+    """Lightweight liveness probe used by Docker healthchecks."""
+    return JsonResponse({"status": "ok"})
+
 
 
 class JWTSchemaGenerator(OpenAPISchemaGenerator):
@@ -48,7 +55,7 @@ schema_view = get_schema_view(
     permission_classes=(permissions.AllowAny,),
     generator_class=JWTSchemaGenerator,
 )
-if settings.ENVIRONMENT=="product":
+if settings.IS_PRODUCTION:
     schema_view = get_schema_view(
         openapi.Info(
             title="E-Book shop API",
@@ -66,6 +73,7 @@ if settings.ENVIRONMENT=="product":
 
 
 urlpatterns = [
+    path('health/', health_check, name='health-check'),
     path('admin/', admin.site.urls),
     path("api/v1/ai/",include("aiagent.urls")),
     path("api/",include("api.urls")),
