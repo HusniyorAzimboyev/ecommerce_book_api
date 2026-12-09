@@ -13,7 +13,7 @@ User = get_user_model()
 class PermissionTests(APITestCase):
     def setUp(self):
         # Order creation queues a Telegram notification via Celery/Redis; stub it out.
-        patcher = patch("api.signals.send_tg_message.delay")
+        patcher = patch("api.signals.send_tg_message.apply_async")
         patcher.start()
         self.addCleanup(patcher.stop)
 
@@ -84,6 +84,19 @@ class PermissionTests(APITestCase):
         self.assertEqual(order.user, self.alice)
         self.assertFalse(order.is_paid)
         self.assertEqual(order.status, Order.PENDING)
+
+    def test_order_survives_broken_broker(self):
+        """If Redis is down the order still succeeds and stock is reduced."""
+        from api.signals import send_tg_message
+        send_tg_message.apply_async.side_effect = ConnectionError("redis down")
+        self.client.force_authenticate(self.alice)
+        with self.captureOnCommitCallbacks(execute=True):
+            resp = self.client.post(reverse("order-list"), {
+                "customer": "Alice", "product": self.book.id, "quantity": 3, "phone_number": "+998901112233",
+            }, format="json")
+        self.assertEqual(resp.status_code, status.HTTP_201_CREATED, resp.data)
+        self.book.refresh_from_db()
+        self.assertEqual(self.book.stock, 7)
 
     def test_customer_cannot_edit_order(self):
         order = self._order(self.alice)
