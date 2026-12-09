@@ -6,6 +6,7 @@ from . import signals
 from sms_auth.views import SMSAuthenticationViewSet
 from billing.views import CreateChargeView
 from api.views.product import ProductViewSet
+from rest_framework_simplejwt.views import TokenRefreshView
 
 
 
@@ -22,6 +23,7 @@ router.register(r"flashsale",FlashSaleViewSet,"flashsale")
 urlpatterns = [
     path("v1/",include(router.urls)),
     path('v1/auth/',include("djoser.urls")),
+    path('v1/auth/jwt/refresh/',TokenRefreshView.as_view(),name="jwt-refresh"),
     path('v1/admin/replanish_stock/<int:book_id>/<int:amount>/',replanish_stock,name="replanish_stock"),
     path('v1/billing/',CreateChargeView.as_view(),name="pay"),
     path('v1/sms_auth/send_sms/',SMSAuthenticationViewSet.as_view({"post":"send_sms"})),

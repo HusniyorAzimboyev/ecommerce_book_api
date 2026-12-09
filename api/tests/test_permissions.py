@@ -91,6 +91,14 @@ class PermissionTests(APITestCase):
         resp = self.client.patch(reverse("order-detail", args=[order.id]), {"is_paid": True}, format="json")
         self.assertEqual(resp.status_code, status.HTTP_403_FORBIDDEN)
 
+    # --- auth ---
+    def test_jwt_refresh(self):
+        from rest_framework_simplejwt.tokens import RefreshToken
+        refresh = RefreshToken.for_user(self.alice)
+        resp = self.client.post(reverse("jwt-refresh"), {"refresh": str(refresh)}, format="json")
+        self.assertEqual(resp.status_code, status.HTTP_200_OK)
+        self.assertIn("access", resp.data)
+
     # --- reviews ---
     def test_review_owner_rules(self):
         self.client.force_authenticate(self.alice)
