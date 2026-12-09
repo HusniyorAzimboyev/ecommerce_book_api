@@ -18,7 +18,7 @@ class OrderViewSet(viewsets.ModelViewSet):
         return [IsAuthenticated()]
 
     def get_queryset(self):
-        qs = Order.objects.select_related("product").order_by("-created_at")
+        qs = Order.objects.prefetch_related("items").order_by("-created_at")
         if self.request.user.is_staff:
             return qs
         return qs.filter(user=self.request.user)

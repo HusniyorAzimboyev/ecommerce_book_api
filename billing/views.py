@@ -19,9 +19,9 @@ class CreateChargeView(views.APIView):
             return Response({"error": "Order not found"}, status=status.HTTP_400_BAD_REQUEST)
 
         try:
-            total_amount = order.product.price * order.quantity
+            total_amount = order.total_price
             charge = stripe.Charge.create(
-                amount=int(total_amount)*100,
+                amount=int(round(total_amount * 100)),
                 currency="usd",
                 source=stripe_token,
             )

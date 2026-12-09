@@ -1,3 +1,5 @@
+from decimal import Decimal
+
 from django.conf import settings
 from django.db import models
 from .objects import Book
@@ -18,8 +20,6 @@ class Order(models.Model):
     user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
                              null=True, blank=True, related_name="orders")
     customer = models.CharField(max_length=100)
-    product = models.ForeignKey(Book, on_delete=models.CASCADE)
-    quantity = models.SmallIntegerField()
     phone_number = models.CharField(max_length=20,validators=[phone_regex])
     created_at = models.DateTimeField(auto_now_add=True)
     status = models.CharField(max_length=20,
@@ -45,5 +45,29 @@ class Order(models.Model):
             self.save()
 
         return "Invalid status"
+    @property
+    def total_price(self):
+        return sum((item.subtotal for item in self.items.all()), Decimal("0"))
+
     def __str__(self):
-        return f'product({self.product.id}) from {self.customer}'
+        return f"Order #{self.pk} from {self.customer}"
+
+
+class OrderItem(models.Model):
+    """One book in an order. Title and price are copied, so the order stays right if the book changes."""
+
+    order = models.ForeignKey(Order, on_delete=models.CASCADE, related_name="items")
+    product = models.ForeignKey(Book, on_delete=models.SET_NULL, null=True, blank=True, related_name="order_items")
+    title = models.CharField(max_length=255)
+    quantity = models.PositiveSmallIntegerField()
+    unit_price = models.DecimalField(max_digits=10, decimal_places=2, help_text="Price per copy, after any sale")
+
+    class Meta:
+        ordering = ["id"]
+
+    @property
+    def subtotal(self):
+        return self.unit_price * self.quantity
+
+    def __str__(self):
+        return f"{self.title} x{self.quantity}"
