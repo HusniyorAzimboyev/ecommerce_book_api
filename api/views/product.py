@@ -19,8 +19,8 @@ class ProductViewSet(ModelViewSet):
     permission_classes = [IsStaffOrReadOnly]
 
     def get_permissions(self):
-        # Browsing the catalog is public; downloading the PDF needs a login.
-        if self.action == "download_pdf":
+        # Browsing the catalog is public; reading or downloading the PDF needs a login.
+        if self.action in ("download_pdf", "read"):
             return [IsAuthenticated()]
         return super().get_permissions()
 
@@ -69,3 +69,18 @@ class ProductViewSet(ModelViewSet):
             return response
         except ObjectDoesNotExist:
             return Response({"error": "PDF file not found"}, status=404)
+
+    @action(detail=True, methods=["GET"])
+    def read(self, request, pk=None):
+        """Stream the book's PDF for the in-browser reader (inline, never cached)."""
+        book = self.get_object()
+        if not book.has_readable_pdf:
+            return Response({"error": "This book can't be read online."}, status=404)
+        try:
+            response = FileResponse(book.pdf.open("rb"), content_type="application/pdf")
+        except (FileNotFoundError, ObjectDoesNotExist):
+            return Response({"error": "PDF file not found"}, status=404)
+        response["Content-Disposition"] = "inline"
+        response["Cache-Control"] = "private, no-store"
+        response["X-Content-Type-Options"] = "nosniff"
+        return response
