@@ -39,6 +39,28 @@ class ReaderTests(APITestCase):
         self.assertIn("no-store", resp["Cache-Control"])
         self.assertEqual(b"".join(resp.streaming_content), PDF)
 
+    def test_serves_byte_ranges(self):
+        self.client.force_authenticate(self.user)
+        size = len(PDF)
+        for header, start, end in [("bytes=0-3", 0, 3), ("bytes=5-", 5, size - 1),
+                                   ("bytes=-4", size - 4, size - 1), ("bytes=2-9999", 2, size - 1)]:
+            resp = self.client.get(self.url, HTTP_RANGE=header)
+            self.assertEqual(resp.status_code, 206, header)
+            self.assertEqual(resp["Content-Range"], f"bytes {start}-{end}/{size}")
+            self.assertEqual(b"".join(resp.streaming_content), PDF[start:end + 1])
+            self.assertIn("no-store", resp["Cache-Control"])
+
+    def test_unsatisfiable_and_ignored_ranges(self):
+        self.client.force_authenticate(self.user)
+        self.assertEqual(self.client.get(self.url, HTTP_RANGE="bytes=9999-").status_code, 416)
+        for header in ("bytes=0-1,3-4", "pages=1", "bytes=5-2"):
+            resp = self.client.get(self.url, HTTP_RANGE=header)
+            self.assertEqual(resp.status_code, 200, header)
+            self.assertEqual(b"".join(resp.streaming_content), PDF)
+
+    def test_range_requires_login(self):
+        self.assertEqual(self.client.get(self.url, HTTP_RANGE="bytes=0-3").status_code, 401)
+
     def test_book_without_pdf(self):
         book = Book.objects.create(title="No file", price=5, pages=10, stock=1, description="d")
         self.client.force_authenticate(self.user)

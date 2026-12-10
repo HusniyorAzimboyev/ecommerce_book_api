@@ -4,6 +4,7 @@ from api.models import Book,Flashsale
 from api.serializers import BookSer
 from rest_framework.permissions import IsAuthenticated
 from api.permissions import IsStaffOrReadOnly
+from api.ranges import ranged_file_response
 from rest_framework import filters
 from api.filters import ProductFilter
 from django_filters import rest_framework as django_filters
@@ -77,7 +78,7 @@ class ProductViewSet(ModelViewSet):
         if not book.has_readable_pdf:
             return Response({"error": "This book can't be read online."}, status=404)
         try:
-            response = FileResponse(book.pdf.open("rb"), content_type="application/pdf")
+            response = ranged_file_response(request, book.pdf, "application/pdf")
         except (FileNotFoundError, ObjectDoesNotExist):
             return Response({"error": "PDF file not found"}, status=404)
         response["Content-Disposition"] = "inline"
