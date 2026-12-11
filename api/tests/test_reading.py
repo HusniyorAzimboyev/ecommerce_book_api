@@ -98,3 +98,10 @@ class StreakTests(APITestCase):
         self.assertEqual(streaks({d(1), d(2), d(3)}, t), (3, 3))
         self.assertEqual(streaks({d(2), d(3), d(5), d(6), d(7)}, t), (0, 3))
         self.assertEqual(streaks(set(), t), (0, 0))
+
+
+class UnauthorizedChallengeTests(APITestCase):
+    def test_401_does_not_trigger_browser_login_dialog(self):
+        r = self.client.get(reverse("library-list"))
+        self.assertEqual(r.status_code, 401)
+        self.assertTrue(r["WWW-Authenticate"].startswith("Bearer"))
