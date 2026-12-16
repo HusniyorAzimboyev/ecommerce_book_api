@@ -26,18 +26,25 @@ class ProductViewSet(ModelViewSet):
         return super().get_permissions()
 
     pagination_class = CustomPagination
-    queryset = Book.objects.select_related("author", "genre").order_by("-id")
+    queryset = Book.objects.select_related("genre").prefetch_related("book_authors__author").order_by("-id")
+
+    def get_queryset(self):
+        qs = super().get_queryset()
+        # Drafts are only visible to staff.
+        if not self.request.user.is_staff:
+            qs = qs.filter(is_published=True)
+        return qs
     serializer_class = BookSer
 
     filter_backends = (filters.SearchFilter,django_filters.DjangoFilterBackend,filters.OrderingFilter)
-    search_fields = ["title","description","author_name","author__name"]
+    search_fields = ["title","description","authors__name"]
     filterset_class = ProductFilter
     ordering_fields = ["price","id","title"]  # e.g. ?ordering=-price
 
     def retrieve(self, request, *args, **kwargs):
         instance = self.get_object()
         serializer = self.get_serializer(instance)
-        related_books = (Book.objects.select_related("author", "genre")
+        related_books = (self.get_queryset()
                          .filter(genre=instance.genre).exclude(id=instance.id)[:8])
 
         related_serializer = BookSer(related_books,many=True,context=self.get_serializer_context())

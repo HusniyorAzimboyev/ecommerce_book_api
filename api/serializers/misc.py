@@ -3,28 +3,82 @@ from api.models import *
 from rest_framework import serializers
 from django.utils import timezone
 from django.shortcuts import get_object_or_404
+from api.i18n import request_language
+
+class PersonSer(ModelSerializer):
+    """Short {id, name} form used inside a book."""
+    class Meta:
+        model = Author
+        fields = ["id", "name"]
+
 
 class BookSer(serializers.ModelSerializer):
     active_sale = serializers.SerializerMethodField()
     has_pdf = serializers.SerializerMethodField()
+    # Compatibility fields for the current frontend, now derived from the relations.
+    author = serializers.SerializerMethodField()
+    author_name = serializers.SerializerMethodField()
+    genre_name = serializers.SerializerMethodField()
+    authors = serializers.SerializerMethodField()
+    translators = serializers.SerializerMethodField()
+    # Writing: ids in display order (first one is shown first). rights_note and source_url
+    # are staff-only and never appear here.
+    author_ids = serializers.PrimaryKeyRelatedField(
+        queryset=Author.objects.all(), many=True, write_only=True, required=False,
+    )
+
     class Meta:
         model = Book
-        fields = ['id', 'title', 'author', 'author_name', 'genre', 'genre_name', 'pages', 'description',
-                  'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf']
+        fields = ['id', 'title', 'author', 'author_name', 'authors', 'translators', 'author_ids',
+                  'genre', 'genre_name', 'language', 'script', 'publisher', 'published_year',
+                  'pages', 'description', 'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf']
         # The PDF file is only handed out through the login-protected download_pdf action.
         extra_kwargs = {'pdf': {'write_only': True}}
 
     def get_has_pdf(self, obj):
         return obj.has_readable_pdf
 
-    def to_representation(self, obj):
-        data = super().to_representation(obj)
-        # author_name/genre_name are often empty; fall back to the related objects.
-        if not data.get('author_name') and obj.author_id:
-            data['author_name'] = obj.author.name
-        if not data.get('genre_name') and obj.genre_id:
-            data['genre_name'] = obj.genre.name
-        return data
+    def get_author(self, obj):
+        """Id of the first author (what the old single-author field held)."""
+        people = obj.people(BookAuthor.Role.AUTHOR)
+        return people[0].id if people else None
+
+    def get_author_name(self, obj):
+        return obj.author_names
+
+    def get_genre_name(self, obj):
+        if not obj.genre_id:
+            return ""
+        return obj.genre.localized_name(request_language(self.context.get("request")))
+
+    def get_authors(self, obj):
+        return PersonSer(obj.people(BookAuthor.Role.AUTHOR), many=True).data
+
+    def get_translators(self, obj):
+        return PersonSer(obj.people(BookAuthor.Role.TRANSLATOR), many=True).data
+
+    def _set_authors(self, book, author_ids):
+        """Replace the book's *authors* (translators are kept) and keep the given order."""
+        book.book_authors.filter(role=BookAuthor.Role.AUTHOR).delete()
+        seen = set()
+        for position, author in enumerate(author_ids):
+            if author.id in seen:
+                continue
+            seen.add(author.id)
+            BookAuthor.objects.create(book=book, author=author, role=BookAuthor.Role.AUTHOR, position=position)
+
+    def create(self, validated_data):
+        author_ids = validated_data.pop("author_ids", [])
+        book = super().create(validated_data)
+        self._set_authors(book, author_ids)
+        return book
+
+    def update(self, instance, validated_data):
+        author_ids = validated_data.pop("author_ids", None)
+        book = super().update(instance, validated_data)
+        if author_ids is not None:
+            self._set_authors(book, author_ids)
+        return book
 
     def get_active_sale(self, obj):
         now = timezone.now()
@@ -42,7 +96,14 @@ class BookSer(serializers.ModelSerializer):
 class GenreSer(ModelSerializer):
     class Meta:
         model = Genre
-        fields = "__all__"
+        fields = ["id", "name", "name_uz", "name_ru", "name_en", "slug"]
+        extra_kwargs = {"slug": {"required": False}}
+
+    def to_representation(self, obj):
+        data = super().to_representation(obj)
+        # `name` follows ?lang= / Accept-Language and defaults to English.
+        data["name"] = obj.localized_name(request_language(self.context.get("request")))
+        return data
 
 
 class ReviewSer(ModelSerializer):
@@ -65,4 +126,5 @@ class FlashSaleSer(ModelSerializer):
 class AuthorSer(ModelSerializer):
     class Meta:
         model = Author
-        fields = "__all__"
+        fields = ["id", "name", "slug", "birth_year", "death_year", "bio", "photo"]
+        extra_kwargs = {"slug": {"required": False}}

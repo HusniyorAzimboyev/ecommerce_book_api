@@ -14,7 +14,7 @@ class LibraryBookSer(serializers.ModelSerializer):
         fields = ["id", "title", "author_name", "cover", "pages", "has_pdf"]
 
     def get_author_name(self, obj):
-        return obj.author_name or (obj.author.name if obj.author_id else "")
+        return obj.author_names
 
 
 class LibraryEntrySer(serializers.ModelSerializer):

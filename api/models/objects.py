@@ -1,33 +1,108 @@
 from django.db import models
 
+from api.slugs import unique_slug
+
+
 class Author(models.Model):
     name = models.CharField(max_length=100)
-    age = models.SmallIntegerField()
+    slug = models.SlugField(unique=True, blank=True)  # filled from the name when left empty
+    birth_year = models.SmallIntegerField(null=True, blank=True)
+    death_year = models.SmallIntegerField(null=True, blank=True)
+    bio = models.TextField(blank=True)
+    photo = models.ImageField(upload_to='authors/photos/', null=True, blank=True)
+
+    def save(self, *args, **kwargs):
+        if not self.slug:
+            self.slug = unique_slug(Author, self.name, "author", exclude_pk=self.pk)
+        return super().save(*args, **kwargs)
 
     def __str__(self):
         return self.name
+
+
 class Genre(models.Model):
+    # `name` is the base (English) label. name_uz / name_ru are optional translations.
     name = models.CharField(max_length=100)
+    name_en = models.CharField(max_length=100, blank=True)
+    name_ru = models.CharField(max_length=100, blank=True)
+    name_uz = models.CharField(max_length=100, blank=True)
+    slug = models.SlugField(unique=True, blank=True)  # filled from the name when left empty
+
+    def save(self, *args, **kwargs):
+        if not self.name_en:
+            self.name_en = self.name
+        if not self.slug:
+            self.slug = unique_slug(Genre, self.name, "genre", exclude_pk=self.pk)
+        return super().save(*args, **kwargs)
+
+    def localized_name(self, lang="en"):
+        """Name in `lang` (uz / ru / en). Falls back to English, then to `name`."""
+        translated = getattr(self, f"name_{lang}", "") if lang in ("uz", "ru", "en") else ""
+        return translated or self.name_en or self.name
+
     def __str__(self):
         return self.name
+
 
 class Book(models.Model):
-    author = models.ForeignKey(Author,on_delete=models.CASCADE,null=True,blank=True)
-    author_name = models.CharField(max_length=120, null=True)
-    title = models.CharField(max_length=100)
-    genre = models.ForeignKey(Genre,on_delete=models.SET_NULL,null=True)
-    genre_name = models.CharField(max_length=120,null=True)
+    class Language(models.TextChoices):
+        UZBEK = "uz", "Uzbek"
+        RUSSIAN = "ru", "Russian"
+        ENGLISH = "en", "English"
+        OTHER = "other", "Other"
+
+    class Script(models.TextChoices):
+        LATIN = "latin", "Latin"
+        CYRILLIC = "cyrillic", "Cyrillic"
+
+    class Rights(models.TextChoices):
+        PUBLIC_DOMAIN = "public_domain", "Public domain"
+        LICENSED = "licensed", "Licensed"
+        PERMISSION = "permission", "Permission from the rights holder"
+        UNKNOWN = "unknown", "Unknown"
+
+    # DEPRECATED: author, author_name and genre_name only stay so the first deploy can be
+    # rolled back. The API no longer reads them (see BookSer). A later migration drops them.
+    author = models.ForeignKey(Author, on_delete=models.SET_NULL, null=True, blank=True,
+                               related_name="legacy_books")
+    author_name = models.CharField(max_length=120, null=True, blank=True)
+    genre_name = models.CharField(max_length=120, null=True, blank=True)
+
+    authors = models.ManyToManyField(Author, through="BookAuthor", related_name="books", blank=True)
+    genre = models.ForeignKey(Genre, on_delete=models.SET_NULL, null=True, blank=True)
+
+    title = models.CharField(max_length=200)
     cover = models.ImageField(upload_to='books/covers/', null=True, blank=True)
     pdf = models.FileField(upload_to='books/pdfs/', null=True, blank=True)
     pages = models.SmallIntegerField()
     description = models.TextField()
-    price = models.SmallIntegerField(null=False,blank=False)
-    stock = models.SmallIntegerField()
+
+    language = models.CharField(max_length=10, choices=Language.choices, default=Language.UZBEK)
+    script = models.CharField(max_length=10, choices=Script.choices, blank=True)
+    publisher = models.CharField(max_length=150, blank=True)
+    published_year = models.PositiveSmallIntegerField(null=True, blank=True)
+
+    rights = models.CharField(max_length=20, choices=Rights.choices, default=Rights.UNKNOWN)
+    rights_note = models.TextField(blank=True)  # staff only, never in the API
+    source_url = models.URLField(blank=True)    # staff only, never in the API
+    is_published = models.BooleanField(default=True)  # drafts are hidden from the public list
+
+    price = models.SmallIntegerField(default=0, blank=True)
+    stock = models.SmallIntegerField(default=0, blank=True)
 
     @property
     def has_readable_pdf(self):
         """True when the uploaded file is a PDF the online reader can open."""
         return bool(self.pdf) and self.pdf.name.lower().endswith(".pdf")
+
+    def people(self, role):
+        """Authors (or translators) in display order. Uses prefetched links when available."""
+        return [link.author for link in self.book_authors.all() if link.role == role]
+
+    @property
+    def author_names(self):
+        """'First, Second' - what the old author_name column used to hold."""
+        return ", ".join(a.name for a in self.people(BookAuthor.Role.AUTHOR))
 
     def increase_stock(self,quantity):
         self.stock+=quantity
@@ -39,3 +114,25 @@ class Book(models.Model):
         return f'Reduced to {self.stock}'
     def __str__(self):
         return f'{self.title}({self.stock})'
+
+
+class BookAuthor(models.Model):
+    """Links a book to an author (or translator). Deleting an author removes only the link."""
+
+    class Role(models.TextChoices):
+        AUTHOR = "author", "Author"
+        TRANSLATOR = "translator", "Translator"
+
+    book = models.ForeignKey(Book, on_delete=models.CASCADE, related_name="book_authors")
+    author = models.ForeignKey(Author, on_delete=models.CASCADE, related_name="book_links")
+    role = models.CharField(max_length=12, choices=Role.choices, default=Role.AUTHOR)
+    position = models.PositiveSmallIntegerField(default=0)  # 0 is shown first
+
+    class Meta:
+        ordering = ["position", "id"]
+        constraints = [
+            models.UniqueConstraint(fields=["book", "author", "role"], name="unique_book_author_role"),
+        ]
+
+    def __str__(self):
+        return f"{self.book_id}: {self.author} ({self.role})"

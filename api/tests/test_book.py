@@ -1,7 +1,7 @@
 from django.urls import reverse
 from rest_framework import status,test
 from django.contrib.auth import get_user_model
-from api.models import Book,Genre,Author,Review,Order
+from api.models import Book,BookAuthor,Genre,Author,Review,Order
 
 User = get_user_model()
 
@@ -10,13 +10,15 @@ class BookViewSetTestCase(test.APITestCase):
         self.staff_user = User.objects.create_user(phone_number="+998521245163",password="staffPass",is_staff=True)
         self.user = User.objects.create_user(phone_number="+998901234567",password="testPass")
 
-        self.author = Author.objects.create(name="alibek",age=17)
+        self.author = Author.objects.create(name="alibek")
 
         self.genre1 = Genre.objects.create(name="psychological")
         self.genre2 = Genre.objects.create(name="historical")
 
-        self.book1 = Book.objects.create(stock=30,title="Dark Psychology 101",genre=self.genre1,price=7,pages=451,author=self.author)
-        self.book2 = Book.objects.create(stock=30,title="Jangchi",genre=self.genre2,price=5,pages=546,author=self.author)
+        self.book1 = Book.objects.create(stock=30,title="Dark Psychology 101",genre=self.genre1,price=7,pages=451)
+        self.book2 = Book.objects.create(stock=30,title="Jangchi",genre=self.genre2,price=5,pages=546)
+        BookAuthor.objects.create(book=self.book1, author=self.author)
+        BookAuthor.objects.create(book=self.book2, author=self.author)
 
         Review.objects.create(user=self.user,book=self.book1,rating=5)
         Review.objects.create(user=self.user,book=self.book1,rating=4)
