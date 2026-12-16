@@ -268,6 +268,11 @@ class RenderTests(unittest.TestCase):
             self.assertEqual(m["pages"], result.info["pages"])
             self.assertIn("Edition used", m["rights_note"])
             self.assertEqual(len(m["sha256"]["pdf"]), 64)
+            text = json.loads((d / m["files"]["text"]).read_text(encoding="utf-8"))
+            self.assertEqual(text["version"], 1)
+            self.assertEqual(text["title"], m["title"])
+            self.assertTrue(text["chapters"] and all(c["html"] for c in text["chapters"]))
+            self.assertEqual(len(m["sha256"]["text"]), 64)
             self.assertIn("apostrophes_fixed", result.info)
 
     def test_painted_cover_is_built_from_the_art(self):
@@ -283,6 +288,21 @@ class RenderTests(unittest.TestCase):
             plain_src = demo_copy(Path(tmp) / "p")
             build.build(plain_src, plain, TODAY)
             self.assertNotEqual(cover.read_bytes(), (plain / "namuna-kitob" / "cover.png").read_bytes())
+
+    def test_art_with_its_own_text_gets_no_overlay(self):
+        from bookmaker import templates
+        with tempfile.TemporaryDirectory() as tmp:
+            src = demo_copy(Path(tmp), lambda s: s + "\n[cover]\noverlay = false\n")
+            book = meta.load(src)
+            self.assertFalse(book.cover_overlay)
+            page = templates.cover_html(book, "cover-art.png")
+            self.assertNotIn(book.title, page)
+            self.assertIn("cover-art.png", page)
+            self.assertIn(book.title, templates.cover_html(meta.load(demo_copy(Path(tmp) / "x")), "cover-art.png"))
+            make_png(src / "cover-art.png", 1200, 1800, rgb=(10, 120, 60))
+            result = build.build(src, Path(tmp) / "out", TODAY)
+            self.assertTrue(result.ok, result.errors)
+            self.assertEqual(render.png_size(Path(tmp) / "out" / "namuna-kitob" / "cover.png"), (1200, 1800))
 
     def test_a_blocked_book_produces_no_files(self):
         with tempfile.TemporaryDirectory() as tmp:

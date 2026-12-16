@@ -144,6 +144,12 @@ def art_cover_html(book: Book, art_name: str) -> str:
     """A painted cover: the art fills the page; shaded bands keep the title and author readable."""
     dark, _light, accent = GENRES.get(book.genre, GENRES["novel"])
     e = html.escape
+    if not book.cover_overlay:
+        # the picture already has the title and names painted in: just fit it to the cover
+        return (f'<!doctype html><html><head><meta charset="utf-8"><style>'
+                f'* {{ margin: 0; padding: 0; }} html, body {{ width: 1200px; height: 1800px; overflow: hidden; background: {dark}; }}'
+                f'div {{ width: 1200px; height: 1800px; background: url("{e(art_name)}") center / cover no-repeat; }}'
+                f'</style></head><body><div></div></body></html>')
     genre_names = GENRE_LABELS.get(book.language if book.language in GENRE_LABELS else "en", GENRE_LABELS["en"])
     label = genre_names.get(book.genre, "")
     year = f" · {book.year}" if book.year else ""

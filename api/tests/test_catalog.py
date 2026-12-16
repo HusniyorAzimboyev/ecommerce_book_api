@@ -313,7 +313,7 @@ class CatalogMigrationTests(TransactionTestCase):
     """Builds the old schema (0012), fills it with live-like rows, then migrates forward."""
 
     before = [("api", "0012_reading_library")]
-    after = [("api", "0016_copy_book_authors_and_genres")]
+    after = [("api", "0017_book_text")]  # the latest schema, because the checks use the real models
 
     def migrate(self, target):
         executor = MigrationExecutor(connection)
