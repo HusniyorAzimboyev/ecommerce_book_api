@@ -100,6 +100,7 @@ class Book:
     confirmation: str = ""
     credit: str = ""
     cover_art: str = ""
+    cover_overlay: bool = True   # False: the picture already carries the title and names
     permission_from: str = ""
     permission_date: str = ""
     # layout
@@ -175,6 +176,7 @@ def load(folder: Path) -> Book:
         permission_from=str(rights.get("permission_from", "")).strip(),
         permission_date=str(rights.get("permission_date", "")).strip(),
         cover_art=str(data.get("cover", {}).get("art", "")).strip(),
+        cover_overlay=bool(data.get("cover", {}).get("overlay", True)),
         text_file=layout.get("text_file", "text.md"),
         page=str(layout.get("page", "120x190")),
         font_size=float(layout.get("font_size", 11.5)),

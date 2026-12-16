@@ -37,9 +37,11 @@ python -m bookmaker fonts --out out                   # a picture of every Uzbek
 Without art, the cover is a plain coloured design. To get an illustrated cover, put a picture named `cover-art.png`
 (or `.jpg`, `.webp`; or name it with `[cover] art = "file.png"` in `book.toml`) in the book's folder. The tool lays the
 title, author, genre label and the Book Journey mark over it, with a dark shade at the top and bottom so the text stays
-readable. The picture should be 2:3 portrait and at least 1200x1800 (smaller is accepted down to 800x1200 with a
-warning; anything smaller is refused), with no text in it and a calm dark top third. `books/cover-prompts.md` has a
-prompt for each pilot book and the rules for making the pictures with an AI tool.
+readable. If the AI tool already painted the text into the picture, set `[cover] overlay = false` and the tool adds none.
+The picture should be 2:3 portrait and at least 1200x1800 (smaller is accepted down to 800x1200 with a warning;
+anything smaller is refused), with a calm dark top third and no real person's face. Check every letter of any text the AI
+painted (Uzbek `Oʻ`, `Gʻ` and `Choʻ` often go wrong); if it cannot be fixed, leave out `overlay = false` and use a
+picture with no text.
 
 ## book.toml
 
@@ -56,7 +58,7 @@ See `examples/demo-namuna/book.toml`. The parts that matter:
 | `credit` | Optional attribution line, printed on the last page and kept in the rights note (needed for Wikisource texts, which are CC BY-SA). |
 | `confirmation` | Required for amber authors (died 1956 to 1971): who confirmed it and when. |
 | `permission_from`, `permission_date` | Required for `permission` and `licensed` books. |
-| `[cover]` | Optional. `art` names the painted cover picture. Without it the tool looks for `cover-art.png`, `.jpg`, `.jpeg`, `.webp` in the folder. |
+| `[cover]` | Optional. `art` names the painted cover picture; without it the tool looks for `cover-art.png`, `.jpg`, `.jpeg`, `.webp` in the folder. `overlay = false` means the picture already has the title and names painted in, so the tool only fits it to 1200x1800 and adds no text. |
 | `[layout]` | `page` (mm, default `120x190`), `font_size` (pt, default 11.5), `justify`, `font_file`, `normalize_apostrophes`. |
 
 ### Rights tiers (computed from `died`)
