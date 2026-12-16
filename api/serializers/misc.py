@@ -15,6 +15,7 @@ class PersonSer(ModelSerializer):
 class BookSer(serializers.ModelSerializer):
     active_sale = serializers.SerializerMethodField()
     has_pdf = serializers.SerializerMethodField()
+    has_text = serializers.SerializerMethodField()
     # Compatibility fields for the current frontend, now derived from the relations.
     author = serializers.SerializerMethodField()
     author_name = serializers.SerializerMethodField()
@@ -31,12 +32,15 @@ class BookSer(serializers.ModelSerializer):
         model = Book
         fields = ['id', 'title', 'author', 'author_name', 'authors', 'translators', 'author_ids',
                   'genre', 'genre_name', 'language', 'script', 'publisher', 'published_year',
-                  'pages', 'description', 'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf']
+                  'pages', 'description', 'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf', 'has_text']
         # The PDF file is only handed out through the login-protected download_pdf action.
         extra_kwargs = {'pdf': {'write_only': True}}
 
     def get_has_pdf(self, obj):
         return obj.has_readable_pdf
+
+    def get_has_text(self, obj):
+        return obj.has_reader_text
 
     def get_author(self, obj):
         """Id of the first author (what the old single-author field held)."""

@@ -4,6 +4,7 @@ Turns a plain text file and a small metadata file into what the Book Journey lib
 
 - a **phone-friendly PDF** (small pages, selectable text, embedded fonts, page numbers, contents, a title page and a source page),
 - a **1200 × 1800 cover** in a colour per genre,
+- a **`<slug>.text.json`**: the same chapters as flowing text, which the online reader uses for font size and page turns (upload it in the admin as the book's "Reader text"),
 - a **`book.json`** with every field of the admin form, and a **`report.txt`**,
 - for a whole folder of books, a **`catalog.csv`**.
 

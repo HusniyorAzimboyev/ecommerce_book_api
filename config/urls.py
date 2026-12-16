@@ -86,12 +86,12 @@ urlpatterns = [
     path('redoc/', schema_view.with_ui('redoc', cache_timeout=0), name='schema-redoc'),
 ] 
 # Uploaded files (book covers). `static()` only works with DEBUG=True, so serve them
-# explicitly; nginx proxies everything to Django. PDFs are excluded: they are only
-# handed out through the login-protected /api/v1/book/<id>/download_pdf/ endpoint.
+# explicitly; nginx proxies everything to Django. PDFs and the reader text are excluded: they are
+# only handed out through the login-protected /api/v1/book/<id>/read/ and .../text/ endpoints.
 def media(request, path):
     return serve(request, path, document_root=settings.MEDIA_ROOT)
 
 
 urlpatterns += [
-    re_path(r'^media/(?P<path>(?!books/pdfs/).+)$', media, name='media'),
+    re_path(r'^media/(?P<path>(?!books/(?:pdfs|texts)/).+)$', media, name='media'),
 ]

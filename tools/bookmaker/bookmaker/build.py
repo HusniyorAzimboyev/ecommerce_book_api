@@ -119,7 +119,11 @@ def build(folder: Path, out_root: Path, today_year: int | None = None, skip_glyp
     if not info["fonts"]:
         result.warnings.append("could not read the embedded font names; check the PDF yourself")
 
-    manifest = manifest_for(book, result, pdf_path, cover_path, today_year)
+    text_path = out_dir / f"{book.slug}.text.json"
+    write_text_json(book, parsed.chapters, text_path)
+    result.info["text_bytes"] = text_path.stat().st_size
+
+    manifest = manifest_for(book, result, pdf_path, cover_path, today_year, text_path)
     (out_dir / "book.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     (out_dir / "report.txt").write_text(report_text(result), encoding="utf-8")
     return result
@@ -157,8 +161,33 @@ def _strip_tags(text: str) -> str:
     return _html.unescape(re.sub(r"<[^>]+>", "", text))
 
 
-def manifest_for(book: meta.Book, result: Result, pdf: Path, cover: Path, today_year: int | None = None) -> dict:
+TEXT_FORMAT_VERSION = 1
+
+
+def write_text_json(book: meta.Book, chapters, path: Path) -> None:
+    """The book as flowing text for the online reader (font size, line height, page turns).
+
+    Same chapters and the same safe HTML as the PDF: p, b, i, h2, h3, blockquote, and the
+    verse / scene-break / dialogue markup. The reader sanitises it again before showing it.
+    """
+    payload = {
+        "version": TEXT_FORMAT_VERSION,
+        "title": book.title,
+        "language": book.language,
+        "script": book.script,
+        "chapters": [{"id": c.id, "title": c.title, "html": c.html} for c in chapters],
+    }
+    path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def manifest_for(book: meta.Book, result: Result, pdf: Path, cover: Path, today_year: int | None = None,
+                 text: Path | None = None) -> dict:
     """Everything the admin form (or a future import command) needs, in the model's own names."""
+    files = {"pdf": pdf.name, "cover": cover.name}
+    sha = {"pdf": _sha(pdf), "cover": _sha(cover)}
+    size = {"pdf": pdf.stat().st_size, "cover": cover.stat().st_size}
+    if text is not None:
+        files["text"], sha["text"], size["text"] = text.name, _sha(text), text.stat().st_size
     return {
         "slug": book.slug,
         "title": book.title,
@@ -174,9 +203,9 @@ def manifest_for(book: meta.Book, result: Result, pdf: Path, cover: Path, today_
         "rights_note": meta.rights_summary(book, today_year),
         "source_url": book.source_url,
         "is_published": False,  # a person publishes it after the checklist
-        "files": {"pdf": pdf.name, "cover": cover.name},
-        "sha256": {"pdf": _sha(pdf), "cover": _sha(cover)},
-        "bytes": {"pdf": pdf.stat().st_size, "cover": cover.stat().st_size},
+        "files": files,
+        "sha256": sha,
+        "bytes": size,
         "built_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "tool_version": __version__,
     }
@@ -194,6 +223,8 @@ def report_text(result: Result) -> str:
             lines.append(f"{key}: {result.info[key]}")
     if "pdf_bytes" in result.info:
         lines.append(f"pdf size: {result.info['pdf_bytes'] / 1024:.0f} KB")
+        if "text_bytes" in result.info:
+            lines.append(f"reader text (.text.json): {result.info['text_bytes'] / 1024:.0f} KB")
         lines.append(f"cover: {result.info['cover_size'][0]}x{result.info['cover_size'][1]}"
                      + (f" (painted art: {result.info['cover_art']['file']}, "
                         f"{result.info['cover_art']['size'][0]}x{result.info['cover_art']['size'][1]})"

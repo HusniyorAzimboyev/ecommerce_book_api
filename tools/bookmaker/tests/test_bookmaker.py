@@ -268,6 +268,11 @@ class RenderTests(unittest.TestCase):
             self.assertEqual(m["pages"], result.info["pages"])
             self.assertIn("Edition used", m["rights_note"])
             self.assertEqual(len(m["sha256"]["pdf"]), 64)
+            text = json.loads((d / m["files"]["text"]).read_text(encoding="utf-8"))
+            self.assertEqual(text["version"], 1)
+            self.assertEqual(text["title"], m["title"])
+            self.assertTrue(text["chapters"] and all(c["html"] for c in text["chapters"]))
+            self.assertEqual(len(m["sha256"]["text"]), 64)
             self.assertIn("apostrophes_fixed", result.info)
 
     def test_painted_cover_is_built_from_the_art(self):

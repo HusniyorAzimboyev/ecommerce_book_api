@@ -30,7 +30,7 @@ class BookAuthorInline(admin.TabularInline):
 
 @admin.register(Book)
 class BookAdmin(admin.ModelAdmin):
-    list_display = ("title", "author_names", "genre", "language", "rights", "is_published", "has_file")
+    list_display = ("title", "author_names", "genre", "language", "rights", "is_published", "has_file", "has_text")
     list_filter = ("language", "genre", "rights", "is_published")
     search_fields = ("title", "authors__name")
     inlines = [BookAuthorInline]
@@ -48,6 +48,10 @@ class BookAdmin(admin.ModelAdmin):
     @admin.display(description="Readable PDF", boolean=True)
     def has_file(self, obj):
         return obj.has_readable_pdf
+
+    @admin.display(description="Reader text", boolean=True)
+    def has_text(self, obj):
+        return obj.has_reader_text
 
 
 class OrderItemInline(admin.TabularInline):

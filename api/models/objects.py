@@ -1,5 +1,6 @@
 from django.db import models
 
+from api.book_text import validate_book_text
 from api.slugs import unique_slug
 
 
@@ -74,7 +75,10 @@ class Book(models.Model):
     title = models.CharField(max_length=200)
     cover = models.ImageField(upload_to='books/covers/', null=True, blank=True)
     pdf = models.FileField(upload_to='books/pdfs/', null=True, blank=True)
-    pages = models.SmallIntegerField()
+    # The same book as flowing text (made by tools/bookmaker). Lets the online reader change
+    # font size and turn pages like an e-book. Login-protected like the PDF.
+    text = models.FileField(upload_to='books/texts/', null=True, blank=True, validators=[validate_book_text])
+    pages =models.SmallIntegerField()
     description = models.TextField()
 
     language = models.CharField(max_length=10, choices=Language.choices, default=Language.UZBEK)
@@ -94,6 +98,11 @@ class Book(models.Model):
     def has_readable_pdf(self):
         """True when the uploaded file is a PDF the online reader can open."""
         return bool(self.pdf) and self.pdf.name.lower().endswith(".pdf")
+
+    @property
+    def has_reader_text(self):
+        """True when flowing text was uploaded for the reader."""
+        return bool(self.text) and self.text.name.lower().endswith(".json")
 
     def people(self, role):
         """Authors (or translators) in display order. Uses prefetched links when available."""
