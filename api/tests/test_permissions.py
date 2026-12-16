@@ -5,7 +5,7 @@ from django.urls import reverse
 from rest_framework import status
 from rest_framework.test import APITestCase
 
-from api.models import Author, Book, Genre, Order, OrderItem, Review
+from api.models import Author, Book, BookAuthor, Genre, Order, OrderItem, Review
 
 User = get_user_model()
 
@@ -21,9 +21,10 @@ class PermissionTests(APITestCase):
         self.alice = User.objects.create_user(phone_number="+998900000002", password="x")
         self.bob = User.objects.create_user(phone_number="+998900000003", password="x")
         self.genre = Genre.objects.create(name="novel")
-        self.author = Author.objects.create(name="A", age=40)
-        self.book = Book.objects.create(title="B", genre=self.genre, author=self.author,
+        self.author = Author.objects.create(name="A")
+        self.book = Book.objects.create(title="B", genre=self.genre,
                                         price=10, pages=100, stock=10, description="d")
+        BookAuthor.objects.create(book=self.book, author=self.author)
 
     # --- public catalog ---
     def test_anonymous_can_browse_catalog(self):

@@ -42,7 +42,7 @@ class LibraryViewSet(mixins.ListModelMixin, viewsets.GenericViewSet):
     lookup_url_kwarg = "pk"
 
     def get_queryset(self):
-        qs = LibraryEntry.objects.filter(user=self.request.user).select_related("book", "book__author")
+        qs = LibraryEntry.objects.filter(user=self.request.user).select_related("book").prefetch_related("book__book_authors__author")
         shelf = self.request.query_params.get("shelf")
         if shelf:
             qs = qs.filter(shelf=shelf)
