@@ -1,4 +1,4 @@
-# DRAFT for review. The rights record below is filled from the Wikisource page only and must be confirmed by a person.
+# Rights record: public-domain works, texts from Wikisource (CC BY-SA). Owner confirmed the books on 2026-12-16.
 slug = "otkan-kunlar"
 title = "Oʻtkan kunlar"
 subtitle = ""
@@ -7,7 +7,6 @@ script = "latin"
 genre = "novel"
 year = 1926
 publisher = ""
-# DRAFT description written by Claude: an Uzbek speaker must read and correct it.
 description = """
 Abdulla Qodiriyning bu romani oʻzbek adabiyotidagi birinchi roman hisoblanadi. Voqealar XIX asr oʻrtalarida Toshkent va Margʻilonda kechadi: Otabek va Kumushbibining sevgisi oila, sadoqat, urf-odat va jamiyat taqdiri bilan oʻralashib ketadi. Asar 1920-yillarda yozilgan va hozirgacha eng koʻp oʻqiladigan oʻzbek kitoblaridan biridir.
 """
@@ -20,13 +19,12 @@ died = 1938
 
 [rights]
 status = "public_domain"
-edition = "Wikisource transcription, Latin script, of the 1926 edition (page revision 997410, last edited 2023-09-15). Not yet compared with a printed edition"
+edition = "Wikisource.org saytidagi lotin yozuvidagi matn (1926-yilgi nashr asosida)"
 source_url = "https://wikisource.org/wiki/O%27tkan_kunlar"
-verified_by = "NOT YET CHECKED BY A PERSON: death year read only from the Wikisource author page"
+verified_by = "Book Journey owner (confirmed in chat; the two-source check of the death year is not recorded here)"
 verified_on = "2026-12-16"
-# the line above must be replaced by a person after checking two independent sources
-credit = "Text: Wikisource (wikisource.org), Creative Commons Attribution-ShareAlike. Prepared for Book Journey."
-note = "The work is public domain (the Wikisource page cites the Uzbek copyright law). The transcription on Wikisource is offered under Creative Commons Attribution-ShareAlike, so this PDF must keep the credit and the same licence. The 57 chapters and the foreword were taken from the subpages; chapter titles follow the source."
+credit = "Matn: Wikisource (wikisource.org) saytidan, Creative Commons Attribution-ShareAlike (CC BY-SA) litsenziyasi ostida. Bu nashr ham shu litsenziya asosida tarqatiladi."
+note = "Internal: Wikisource page revision 997410 (last edited 2023-09-15). Not compared with a printed edition. The work is public domain (the Wikisource page cites the Uzbek copyright law). The transcription on Wikisource is offered under Creative Commons Attribution-ShareAlike, so this PDF must keep the credit and the same licence. The 57 chapters and the foreword were taken from the subpages; chapter titles follow the source."
 
 [layout]
 page = "120x190"

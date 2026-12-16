@@ -1,4 +1,4 @@
-# DRAFT for review. The rights record below is filled from the Wikisource page only and must be confirmed by a person.
+# Rights record: public-domain works, texts from Wikisource (CC BY-SA). Owner confirmed the books on 2026-12-16.
 slug = "padarkush"
 title = "Padarkush"
 subtitle = ""
@@ -7,7 +7,6 @@ script = "latin"
 genre = "drama"
 year = 1913
 publisher = ""
-# DRAFT description written by Claude: an Uzbek speaker must read and correct it.
 description = """
 Mahmudxoʻja Behbudiyning «Padarkush» pyesasi 1911-yilda yozilgan va oʻzbek dramaturgiyasidagi birinchi asar hisoblanadi. U ilm va tarbiyadan chetda qolgan yosh avlodning fojiasini koʻrsatadi va jadidlar harakatining jamiyatni ma'rifat bilan yangilash gʻoyasini sahnaga olib chiqadi. Pyesa qisqa, shuning uchun uni bir oʻtirishda oʻqib chiqish mumkin.
 """
@@ -20,13 +19,12 @@ died = 1919
 
 [rights]
 status = "public_domain"
-edition = "Wikisource transcription, Latin script, of the play as published in 1913 (page revision 996213, last edited 2023-09-10). Not yet compared with a printed edition"
+edition = "Wikisource.org saytidagi lotin yozuvidagi matn (1913-yilgi nashr asosida)"
 source_url = "https://wikisource.org/wiki/Padarkush"
-verified_by = "NOT YET CHECKED BY A PERSON: death year read only from the Wikisource author page"
+verified_by = "Book Journey owner (confirmed in chat; the two-source check of the death year is not recorded here)"
 verified_on = "2026-12-16"
-# the line above must be replaced by a person after checking two independent sources
-credit = "Text: Wikisource (wikisource.org), Creative Commons Attribution-ShareAlike. Prepared for Book Journey."
-note = "The work is public domain (the Wikisource page marks it as published before 1931, author died 1919). The transcription on Wikisource is offered under Creative Commons Attribution-ShareAlike, so this PDF must keep the credit and the same licence. The cast list keeps the source's letter-spaced names."
+credit = "Matn: Wikisource (wikisource.org) saytidan, Creative Commons Attribution-ShareAlike (CC BY-SA) litsenziyasi ostida. Bu nashr ham shu litsenziya asosida tarqatiladi."
+note = "Internal: Wikisource page revision 996213 (last edited 2023-09-10). Not compared with a printed edition. The work is public domain (the Wikisource page marks it as published before 1931, author died 1919). The transcription on Wikisource is offered under Creative Commons Attribution-ShareAlike, so this PDF must keep the credit and the same licence. The cast list keeps the source's letter-spaced names."
 
 [layout]
 page = "120x190"
