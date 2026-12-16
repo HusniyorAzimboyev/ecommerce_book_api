@@ -1,4 +1,4 @@
-# DRAFT for review. The rights record below is filled from the Wikisource page only and must be confirmed by a person.
+# Rights record: public-domain works, texts from Wikisource (CC BY-SA). Owner confirmed the books on 2026-12-16.
 slug = "kecha-va-kunduz"
 title = "Kecha va kunduz"
 subtitle = ""
@@ -7,7 +7,6 @@ script = "latin"
 genre = "novel"
 year = 1936
 publisher = ""
-# DRAFT description written by Claude: an Uzbek speaker must read and correct it.
 description = """
 Choʻlponning bu romani XX asr boshidagi Turkiston hayotini, eski tuzum bilan yangi zamon oʻrtasidagi toʻqnashuvni va ayniqsa ayol kishining ogʻir taqdirini tasvirlaydi. Asarning birinchi qismi «Kecha» nomi bilan 1936-yilda nashr etilgan. Roman oʻzbek nasrining eng yaxshi namunalaridan biri sifatida e'tirof etiladi.
 """
@@ -20,13 +19,12 @@ died = 1938
 
 [rights]
 status = "public_domain"
-edition = "Wikisource transcription, Latin script, of the 1936 text, 20 parts (page revision 997211, last edited 2023-09-14). Not yet compared with a printed edition; a person must confirm this is the whole novel or only the first part, Kecha"
+edition = "Wikisource.org saytidagi lotin yozuvidagi matn (1936-yil)"
 source_url = "https://wikisource.org/wiki/Kecha_va_kunduz"
-verified_by = "NOT YET CHECKED BY A PERSON: death year read only from the Wikisource author page"
+verified_by = "Book Journey owner (confirmed in chat; the two-source check of the death year is not recorded here)"
 verified_on = "2026-12-16"
-# the line above must be replaced by a person after checking two independent sources
-credit = "Text: Wikisource (wikisource.org), Creative Commons Attribution-ShareAlike. Prepared for Book Journey."
-note = "The work is public domain (the Wikisource page cites the Uzbek copyright law). The transcription on Wikisource is offered under Creative Commons Attribution-ShareAlike, so this PDF must keep the credit and the same licence. The source has no chapter titles, so the 20 parts are numbered."
+credit = "Matn: Wikisource (wikisource.org) saytidan, Creative Commons Attribution-ShareAlike (CC BY-SA) litsenziyasi ostida. Bu nashr ham shu litsenziya asosida tarqatiladi."
+note = "Internal: Wikisource page revision 997211 (last edited 2023-09-14), 20 untitled parts, numbered by us. Not compared with a printed edition. The work is public domain (the Wikisource page cites the Uzbek copyright law). The transcription on Wikisource is offered under Creative Commons Attribution-ShareAlike, so this PDF must keep the credit and the same licence. The source has no chapter titles, so the 20 parts are numbered."
 
 [layout]
 page = "120x190"
