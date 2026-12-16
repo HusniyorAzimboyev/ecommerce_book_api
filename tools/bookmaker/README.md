@@ -43,6 +43,7 @@ See `examples/demo-namuna/book.toml`. The parts that matter:
 | `year`, `publisher`, `description` | Description should be 200+ characters, written by us. |
 | `[[people]]` | `name`, `role` (`author` or `translator`), `born`, `died`. Every person needs `died` for a public-domain book. |
 | `[rights]` | `status` (`public_domain`, `permission`, `licensed`), `edition`, `source_url`, `verified_by`, `verified_on` are all required. |
+| `credit` | Optional attribution line, printed on the last page and kept in the rights note (needed for Wikisource texts, which are CC BY-SA). |
 | `confirmation` | Required for amber authors (died 1956 to 1971): who confirmed it and when. |
 | `permission_from`, `permission_date` | Required for `permission` and `licensed` books. |
 | `[layout]` | `page` (mm, default `120x190`), `font_size` (pt, default 11.5), `justify`, `font_file`, `normalize_apostrophes`. |

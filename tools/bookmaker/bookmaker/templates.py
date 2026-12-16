@@ -126,7 +126,8 @@ def book_html(book: Book, chapters: list[Chapter]) -> str:
         f'<section class="colophon"><h2>{e(lab["about"])}</h2>'
         f'<p><b>{e(book.title)}</b> — {e(book.author_line)}{f", {book.year}" if book.year else ""}.</p>'
         f'<p>{e(lab["edition"])}: {e(book.edition)}.</p>'
-        f'<p>{e(pd)}{e(lab["prepared"])}.</p>{source}</section>'
+        f'<p>{e(pd)}{e(lab["prepared"])}.</p>'
+        + (f'<p class="small">{e(book.credit)}</p>' if book.credit else "") + f'{source}</section>'
     )
     return (f'<!doctype html><html lang="{e(book.language if book.language != "other" else "en")}">'
             f'<head><meta charset="utf-8"><title>{e(book.title)}</title>'

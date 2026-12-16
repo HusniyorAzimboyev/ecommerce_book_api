@@ -97,6 +97,7 @@ class Book:
     verified_on: str = ""
     rights_note: str = ""
     confirmation: str = ""
+    credit: str = ""
     permission_from: str = ""
     permission_date: str = ""
     # layout
@@ -157,6 +158,7 @@ def load(folder: Path) -> Book:
         verified_on=str(rights.get("verified_on", "")).strip(),
         rights_note=" ".join(str(rights.get("note", "")).split()),
         confirmation=str(rights.get("confirmation", "")).strip(),
+        credit=" ".join(str(rights.get("credit", "")).split()),
         permission_from=str(rights.get("permission_from", "")).strip(),
         permission_date=str(rights.get("permission_date", "")).strip(),
         text_file=layout.get("text_file", "text.md"),
@@ -239,6 +241,8 @@ def rights_summary(book: Book, today_year: int | None = None) -> str:
         out.append(f"Confirmation: {book.confirmation}.")
     if book.permission_from:
         out.append(f"Permission from {book.permission_from} on {book.permission_date}.")
+    if book.credit:
+        out.append(f"Credit: {book.credit}.")
     if book.rights_note:
         out.append(book.rights_note)
     return " ".join(out)

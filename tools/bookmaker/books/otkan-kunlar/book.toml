@@ -1,0 +1,35 @@
+# DRAFT for review. The rights record below is filled from the Wikisource page only and must be confirmed by a person.
+slug = "otkan-kunlar"
+title = "Oʻtkan kunlar"
+subtitle = ""
+language = "uz"
+script = "latin"
+genre = "novel"
+year = 1926
+publisher = ""
+# DRAFT description written by Claude: an Uzbek speaker must read and correct it.
+description = """
+Abdulla Qodiriyning bu romani oʻzbek adabiyotidagi birinchi roman hisoblanadi. Voqealar XIX asr oʻrtalarida Toshkent va Margʻilonda kechadi: Otabek va Kumushbibining sevgisi oila, sadoqat, urf-odat va jamiyat taqdiri bilan oʻralashib ketadi. Asar 1920-yillarda yozilgan va hozirgacha eng koʻp oʻqiladigan oʻzbek kitoblaridan biridir.
+"""
+
+[[people]]
+name = "Abdulla Qodiriy"
+role = "author"
+born = 1894
+died = 1938
+
+[rights]
+status = "public_domain"
+edition = "Wikisource transcription, Latin script, of the 1926 edition (page revision 997410, last edited 2023-09-15). Not yet compared with a printed edition"
+source_url = "https://wikisource.org/wiki/O%27tkan_kunlar"
+verified_by = "NOT YET CHECKED BY A PERSON: death year read only from the Wikisource author page"
+verified_on = "2026-12-16"
+# the line above must be replaced by a person after checking two independent sources
+credit = "Text: Wikisource (wikisource.org), Creative Commons Attribution-ShareAlike. Prepared for Book Journey."
+note = "The work is public domain (the Wikisource page cites the Uzbek copyright law). The transcription on Wikisource is offered under Creative Commons Attribution-ShareAlike, so this PDF must keep the credit and the same licence. The 57 chapters and the foreword were taken from the subpages; chapter titles follow the source."
+
+[layout]
+page = "120x190"
+font_size = 11.5
+justify = false
+normalize_apostrophes = true
