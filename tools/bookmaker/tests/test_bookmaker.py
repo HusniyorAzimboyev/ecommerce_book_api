@@ -1,0 +1,217 @@
+"""Run from tools/bookmaker:  python -m unittest discover -s tests -t .
+
+The rendering tests need Edge, Chrome or Chromium and are skipped without one.
+"""
+import csv
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from bookmaker import build, markup, meta, render  # noqa: E402
+
+DEMO = ROOT / "examples" / "demo-namuna"
+TODAY = 2026
+
+try:
+    render.find_browser()
+    HAVE_BROWSER = True
+except render.BrowserNotFound:
+    HAVE_BROWSER = False
+
+
+def demo_copy(tmp: Path, toml_edit=None, text_edit=None) -> Path:
+    dst = tmp / "book"
+    shutil.copytree(DEMO, dst)
+    if toml_edit:
+        p = dst / "book.toml"
+        p.write_text(toml_edit(p.read_text(encoding="utf-8")), encoding="utf-8")
+    if text_edit:
+        p = dst / "text.md"
+        p.write_text(text_edit(p.read_text(encoding="utf-8")), encoding="utf-8")
+    return dst
+
+
+class TierTests(unittest.TestCase):
+    def test_boundaries_for_2026(self):
+        self.assertEqual(meta.green_until(TODAY), 1955)
+        self.assertEqual(meta.tier(1955, TODAY), "green")
+        self.assertEqual(meta.tier(1956, TODAY), "amber")
+        self.assertEqual(meta.tier(1971, TODAY), "amber")
+        self.assertEqual(meta.tier(1972, TODAY), "red")
+        self.assertEqual(meta.tier(None, TODAY), "red")
+
+    def test_the_boundary_moves_with_the_year(self):
+        self.assertEqual(meta.tier(1956, 2027), "green")
+
+    def test_known_authors(self):
+        for died, expected in ((1938, "green"), (1501, "green"), (1966, "amber"), (1968, "amber")):
+            self.assertEqual(meta.tier(died, TODAY), expected)
+
+
+class ValidateTests(unittest.TestCase):
+    def check(self, toml_edit=None):
+        with tempfile.TemporaryDirectory() as tmp:
+            book = meta.load(demo_copy(Path(tmp), toml_edit))
+            return meta.validate(book, TODAY)
+
+    def test_demo_is_valid(self):
+        errors, _ = self.check()
+        self.assertEqual(errors, [])
+
+    def test_amber_needs_a_confirmation(self):
+        errors, _ = self.check(lambda s: s.replace("died = 1900", "died = 1966"))
+        self.assertTrue(any("amber" in e for e in errors), errors)
+        errors, _ = self.check(lambda s: s.replace("died = 1900", "died = 1966")
+                               .replace('note = "Demo', 'confirmation = "Lawyer X, 2026-12-01"\nnote = "Demo'))
+        self.assertEqual(errors, [])
+
+    def test_red_cannot_be_public_domain(self):
+        errors, _ = self.check(lambda s: s.replace("died = 1900", "died = 2010"))
+        self.assertTrue(any("still protected" in e for e in errors), errors)
+
+    def test_unknown_death_year_is_an_error(self):
+        errors, _ = self.check(lambda s: s.replace("died = 1900\n", ""))
+        self.assertTrue(any("'died' is missing" in e for e in errors), errors)
+
+    def test_every_translator_is_checked_too(self):
+        extra = '\n[[people]]\nname = "T"\nrole = "translator"\ndied = 1990\n'
+        errors, _ = self.check(lambda s: s.replace("[rights]", extra + "\n[rights]", 1))
+        self.assertTrue(any("translator" in e for e in errors), errors)
+
+    def test_rights_evidence_is_required(self):
+        for key in ("edition", "source_url", "verified_by", "verified_on"):
+            errors, _ = self.check(lambda s, k=key: "\n".join(l for l in s.splitlines() if not l.startswith(k)))
+            self.assertTrue(any(f"rights.{key}" in e for e in errors), (key, errors))
+
+    def test_permission_books_need_who_and_when(self):
+        errors, _ = self.check(lambda s: s.replace('status = "public_domain"', 'status = "permission"'))
+        self.assertTrue(any("permission_from" in e for e in errors), errors)
+        errors, _ = self.check(lambda s: s.replace('status = "public_domain"',
+                                                   'status = "permission"\npermission_from = "Publisher X"\npermission_date = "2026-12-01"'))
+        self.assertEqual(errors, [])
+
+    def test_bad_genre_and_page_size(self):
+        errors, _ = self.check(lambda s: s.replace('genre = "stories"', 'genre = "nonsense"').replace("120x190", "big"))
+        self.assertTrue(any("genre" in e for e in errors))
+        self.assertTrue(any("layout.page" in e for e in errors))
+
+    def test_short_description_is_only_a_warning(self):
+        errors, warnings = self.check(lambda s: s.replace(s[s.index('description = """'):s.index('[[people]]')],
+                                                          'description = "Short."\n\n'))
+        self.assertEqual(errors, [])
+        self.assertTrue(any("description" in w for w in warnings))
+
+    def test_slug_from_title_and_cyrillic(self):
+        self.assertEqual(meta.slugify("Oʻtkan kunlar"), "otkan-kunlar")
+        self.assertEqual(meta.slugify("Ўткан кунлар"), "otkan-kunlar")
+
+    def test_rights_summary_mentions_the_evidence(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            book = meta.load(demo_copy(Path(tmp)))
+            text = meta.rights_summary(book, TODAY)
+        for part in ("public_domain", "Namuna Muallif", "1840-1900", "green", "Edition used", "Checked by Demo"):
+            self.assertIn(part, text)
+
+
+class MarkupTests(unittest.TestCase):
+    def test_chapters_paragraphs_and_inline(self):
+        parsed = markup.parse("# One\n\nline a\nline b\n\nsecond *it* and **bold**\n\n# Two\n\ntext")
+        self.assertEqual([c.title for c in parsed.chapters], ["One", "Two"])
+        self.assertIn("<p>line a line b</p>", parsed.chapters[0].html)
+        self.assertIn("<i>it</i>", parsed.chapters[0].html)
+        self.assertIn("<b>bold</b>", parsed.chapters[0].html)
+
+    def test_text_is_escaped(self):
+        parsed = markup.parse("# T\n\n<script>alert(1)</script> & more")
+        self.assertNotIn("<script>", parsed.chapters[0].html)
+        self.assertIn("&lt;script&gt;", parsed.chapters[0].html)
+
+    def test_verse_keeps_lines_and_stanzas(self):
+        parsed = markup.parse("# V\n\n~~~\na\n  b\n\nc\n~~~\n")
+        html = parsed.chapters[0].html
+        self.assertEqual(html.count('class="st"'), 2)
+        self.assertIn('class="l in">b<', html)
+
+    def test_play_lines_and_scene_break_and_quote(self):
+        parsed = markup.parse("# P\n\n@Boy: Salom!\n\n* * *\n\n> epigraph\n")
+        html = parsed.chapters[0].html
+        self.assertIn('<span class="who">Boy</span>', html)
+        self.assertIn('class="orn"', html)
+        self.assertIn("<blockquote>", html)
+
+    def test_comments_are_dropped_and_untitled_front_text_kept(self):
+        parsed = markup.parse("front text\n<!-- hidden -->\n\n# One\n\nx")
+        self.assertEqual(parsed.chapters[0].title, "")
+        self.assertNotIn("hidden", parsed.chapters[0].html)
+
+    def test_apostrophes(self):
+        self.assertEqual(markup.count_bad_apostrophes("O'zbek g‘oya o`rdak so'z yo'q"), 5)
+        fixed = markup.fix_apostrophes("O'zbek g‘oya She'r")
+        self.assertEqual(fixed, "Oʻzbek gʻoya She'r")  # the apostrophe in She'r is a different sign
+        self.assertEqual(markup.count_bad_apostrophes(fixed), 0)
+
+
+@unittest.skipUnless(HAVE_BROWSER, "no Edge/Chrome/Chromium found")
+class RenderTests(unittest.TestCase):
+    def test_glyph_check_finds_only_the_missing_letter(self):
+        bad = render.missing_glyphs("ʻ ғ қ ҳ ў Қ Ғ Ҳ Ў abc ͸", '"Georgia","Times New Roman",serif')
+        self.assertEqual(bad, ["͸"])
+
+    def test_build_demo(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "out"
+            result = build.build(DEMO, out, TODAY)
+            self.assertTrue(result.ok, result.errors)
+            d = out / "namuna-kitob"
+            self.assertGreaterEqual(result.info["pages"], 6)
+            self.assertEqual(render.png_size(d / "cover.png"), (1200, 1800))
+            pdf = (d / "namuna-kitob.pdf").read_bytes()
+            self.assertTrue(pdf.startswith(b"%PDF"))
+            info = render.pdf_info(d / "namuna-kitob.pdf")
+            self.assertTrue(info["fonts"])
+            m = json.loads((d / "book.json").read_text(encoding="utf-8"))
+            self.assertFalse(m["is_published"])
+            self.assertEqual((m["language"], m["script"], m["genre"], m["rights"]), ("uz", "latin", "stories", "public_domain"))
+            self.assertEqual(m["pages"], result.info["pages"])
+            self.assertIn("Edition used", m["rights_note"])
+            self.assertEqual(len(m["sha256"]["pdf"]), 64)
+            self.assertIn("apostrophes_fixed", result.info)
+
+    def test_a_blocked_book_produces_no_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = demo_copy(Path(tmp), lambda s: s.replace("died = 1900", "died = 1968"))
+            out = Path(tmp) / "out"
+            result = build.build(src, out, TODAY)
+            self.assertFalse(result.ok)
+            self.assertFalse((out / "namuna-kitob").exists())
+
+    def test_unprintable_letter_stops_the_build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = demo_copy(Path(tmp), text_edit=lambda s: s + "\n\nBelgi: ͸ shu.\n")
+            result = build.build(src, Path(tmp) / "out", TODAY)
+            self.assertFalse(result.ok)
+            self.assertTrue(any("U+0378" in e for e in result.errors), result.errors)
+
+    def test_build_all_writes_a_catalog(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "books"
+            shutil.copytree(DEMO, root / "a")
+            out = Path(tmp) / "out"
+            results = [build.build(root / "a", out, TODAY)]
+            path = build.write_catalog(results, out)
+            with path.open(encoding="utf-8-sig") as fh:
+                rows = list(csv.DictReader(fh))
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["slug"], "namuna-kitob")
+            self.assertEqual(rows[0]["authors"], "Namuna Muallif")
+            self.assertTrue(rows[0]["pdf"].endswith(".pdf"))
+
+
+if __name__ == "__main__":
+    unittest.main()

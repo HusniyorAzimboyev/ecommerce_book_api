@@ -1,0 +1,134 @@
+"""Layout with a headless Chromium browser (Edge, Chrome or Chromium).
+
+Why a browser: it lays out Uzbek (Latin and Cyrillic) text correctly, embeds the fonts
+it used, and keeps the text selectable. No Python packages are needed.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import shutil
+import struct
+import subprocess
+import tempfile
+from pathlib import Path
+
+
+class BrowserNotFound(RuntimeError):
+    pass
+
+
+_CANDIDATES = [
+    os.environ.get("BOOKMAKER_BROWSER", ""),
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+]
+_ON_PATH = ("microsoft-edge", "msedge", "google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "chrome")
+
+
+def find_browser() -> str:
+    for path in _CANDIDATES:
+        if path and Path(path).is_file():
+            return path
+    for name in _ON_PATH:
+        found = shutil.which(name)
+        if found:
+            return found
+    raise BrowserNotFound(
+        "No Chromium browser found. Install Edge or Chrome, or set BOOKMAKER_BROWSER to its full path."
+    )
+
+
+def _run(args: list[str], timeout: int = 180) -> subprocess.CompletedProcess:
+    # a throwaway profile, so a browser the user has open does not swallow the command
+    with tempfile.TemporaryDirectory(prefix="bookmaker-profile-") as profile:
+        cmd = [find_browser(), "--headless", "--disable-gpu", "--no-first-run", "--hide-scrollbars",
+               f"--user-data-dir={profile}", *args]
+        return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, encoding="utf-8", errors="replace")
+
+
+def _tail(proc: subprocess.CompletedProcess) -> str:
+    text = (proc.stderr or proc.stdout or "").strip().splitlines()
+    return " | ".join(text[-3:])[:400]
+
+
+def html_to_pdf(html_path: Path, pdf_path: Path) -> None:
+    pdf_path = Path(pdf_path).resolve()
+    pdf_path.parent.mkdir(parents=True, exist_ok=True)
+    if pdf_path.exists():
+        pdf_path.unlink()
+    proc = _run(["--no-pdf-header-footer", "--generate-pdf-document-outline",
+                 f"--print-to-pdf={pdf_path}", html_path.as_uri()])
+    if not pdf_path.exists() or pdf_path.stat().st_size == 0:
+        raise RuntimeError("The browser did not write a PDF. " + _tail(proc))
+
+
+def html_to_png(html_path: Path, png_path: Path, width: int, height: int) -> None:
+    png_path = Path(png_path).resolve()
+    png_path.parent.mkdir(parents=True, exist_ok=True)
+    if png_path.exists():
+        png_path.unlink()
+    proc = _run([f"--window-size={width},{height}", "--force-device-scale-factor=1",
+                 "--virtual-time-budget=3000", f"--screenshot={png_path}", html_path.as_uri()])
+    if not png_path.exists():
+        raise RuntimeError("The browser did not write a PNG. " + _tail(proc))
+
+
+def png_size(path: Path) -> tuple[int, int]:
+    head = path.read_bytes()[:24]
+    return struct.unpack(">II", head[16:24])
+
+
+def pdf_info(path: Path) -> dict:
+    """Page count and font names, read straight from the file (no PDF library)."""
+    data = path.read_bytes()
+    counts = [int(m) for m in re.findall(rb"/Type\s*/Pages\b[^>]*?/Count\s+(\d+)", data)]
+    counts += [int(m) for m in re.findall(rb"/Count\s+(\d+)[^>]*?/Type\s*/Pages\b", data)]
+    pages = max(counts) if counts else len(re.findall(rb"/Type\s*/Page[^s]", data))
+    fonts = sorted({m.decode("latin-1") for m in re.findall(rb"/BaseFont\s*/(?:[A-Z]{6}\+)?([A-Za-z0-9\-_,]+)", data)})
+    return {"pages": pages, "fonts": fonts, "bytes": len(data)}
+
+
+def missing_glyphs(chars: str, font_stack: str) -> list[str] | None:
+    """Characters of `chars` that no installed font can draw. None if the check could not run."""
+    wanted = sorted({c for c in chars if not c.isspace() and ord(c) > 32})
+    if not wanted:
+        return []
+    page = """<!doctype html><meta charset="utf-8"><body><pre id="out">pending</pre><script>
+const chars = %s, stack = %s;
+const c = document.createElement('canvas'); c.width = 96; c.height = 96;
+const g = c.getContext('2d', {willReadFrequently: true});
+function sig(ch) {
+  g.clearRect(0, 0, 96, 96); g.font = '64px ' + stack; g.textBaseline = 'top'; g.fillStyle = '#000';
+  g.fillText(ch, 8, 8);
+  const d = g.getImageData(0, 0, 96, 96).data; let h = 0, ink = 0;
+  for (let i = 3; i < d.length; i += 4) { if (d[i]) { ink++; h = (h * 31 + d[i] + i) >>> 0; } }
+  return [h, ink];
+}
+const tofu = [sig('\\uE000'), sig('\\uE001')];
+const bad = [];
+for (const ch of chars) {
+  const [h, ink] = sig(ch);
+  if (ink === 0 || tofu.some(t => t[0] === h && t[1] === ink)) bad.push(ch);
+}
+document.getElementById('out').textContent = 'RESULT:' + JSON.stringify(bad) + ':END';
+</script>""" % (json.dumps(wanted), json.dumps(font_stack))
+    with tempfile.TemporaryDirectory(prefix="bookmaker-glyphs-") as tmp:
+        path = Path(tmp) / "glyphs.html"
+        path.write_text(page, encoding="utf-8")
+        try:
+            proc = _run(["--virtual-time-budget=3000", "--dump-dom", path.as_uri()], timeout=90)
+        except (subprocess.TimeoutExpired, OSError):
+            return None
+    m = re.search(r"RESULT:(.*?):END", proc.stdout or "", re.DOTALL)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(1))
+    except ValueError:
+        return None
