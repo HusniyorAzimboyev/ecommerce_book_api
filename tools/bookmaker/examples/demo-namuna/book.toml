@@ -1,0 +1,37 @@
+# DEMO ONLY. The author is made up and the text was written for this demo.
+# It shows every feature of the tool. Never publish it.
+
+slug = "namuna-kitob"
+title = "Namuna kitob"
+subtitle = "Bookmaker uchun sinov matni"
+language = "uz"
+script = "latin"
+genre = "stories"
+year = 1890
+publisher = ""
+description = """
+Bu kitob haqiqiy asar emas: u Book Journey kitob tayyorlash vositasini sinash uchun yozilgan namuna.
+Unda oddiy abzatslar, she'r, sahna dialogi, epigraf va kirill harflaridagi parcha bor. Ularning
+hammasi telefon ekraniga mos kichik sahifada chiroyli chiqishi kerak.
+"""
+
+[[people]]
+name = "Namuna Muallif"
+role = "author"
+born = 1840
+died = 1900
+
+[rights]
+status = "public_domain"
+edition = "Demo matn, Book Journey uchun yozilgan; hech qanday nashrdan olinmagan"
+source_url = "https://example.org/demo"
+verified_by = "Demo"
+verified_on = "2026-12-16"
+note = "Demo only: fictional author, original text written for testing. Do not publish."
+
+[layout]
+page = "120x190"
+font_size = 11.5
+justify = false
+# the demo text uses plain apostrophes on purpose; the tool changes them to the Uzbek letter
+normalize_apostrophes = true
