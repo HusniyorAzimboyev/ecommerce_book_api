@@ -37,6 +37,93 @@ def demo_copy(tmp: Path, toml_edit=None, text_edit=None) -> Path:
     return dst
 
 
+def make_png(path: Path, width: int, height: int, rgb=(40, 90, 140)) -> Path:
+    """A plain single-colour PNG, written without any imaging library."""
+    import struct
+    import zlib
+
+    def chunk(kind: bytes, data: bytes) -> bytes:
+        body = kind + data
+        return struct.pack(">I", len(data)) + body + struct.pack(">I", zlib.crc32(body) & 0xFFFFFFFF)
+
+    row = b"\x00" + bytes(rgb) * width
+    raw = zlib.compress(row * height, 1)
+    path.write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0))
+                     + chunk(b"IDAT", raw) + chunk(b"IEND", b""))
+    return path
+
+
+class ImageSizeTests(unittest.TestCase):
+    def test_png(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(render.image_size(make_png(Path(tmp) / "a.png", 30, 20)), (30, 20))
+
+    def test_jpeg_header(self):
+        import struct
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "a.jpg"
+            app0 = b"\xff\xe0" + struct.pack(">H", 16) + b"JFIF\x00" + b"\x00" * 9
+            sof = b"\xff\xc0" + struct.pack(">HBHHB", 11, 8, 1800, 1200, 3) + b"\x00" * 6
+            p.write_bytes(b"\xff\xd8" + app0 + sof + b"\xff\xd9")
+            self.assertEqual(render.image_size(p), (1200, 1800))
+
+    def test_webp_lossy_and_lossless(self):
+        import struct
+        with tempfile.TemporaryDirectory() as tmp:
+            lossy = Path(tmp) / "a.webp"
+            lossy.write_bytes(b"RIFF" + b"\x00" * 4 + b"WEBPVP8 " + b"\x00" * 7 + b"\x9d\x01\x2a"
+                              + struct.pack("<HH", 1200, 1800))
+            self.assertEqual(render.image_size(lossy), (1200, 1800))
+            lossless = Path(tmp) / "b.webp"
+            bits = (1200 - 1) | ((1800 - 1) << 14)
+            lossless.write_bytes(b"RIFF" + b"\x00" * 4 + b"WEBPVP8L" + b"\x00" * 4 + b"\x2f"
+                                 + struct.pack("<I", bits) + b"\x00" * 4)
+            self.assertEqual(render.image_size(lossless), (1200, 1800))
+
+    def test_not_an_image(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "a.png"
+            p.write_bytes(b"hello")
+            self.assertIsNone(render.image_size(p))
+
+
+class CoverArtTests(unittest.TestCase):
+    def prepared(self, width, height, name="cover-art.png", toml_edit=None):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = demo_copy(Path(tmp), toml_edit)
+            make_png(src / name, width, height)
+            result, _ = build.prepare(src, TODAY)
+            return result
+
+    def test_no_art_is_fine(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            result, _ = build.prepare(demo_copy(Path(tmp)), TODAY)
+            self.assertNotIn("cover_art", result.info)
+            self.assertFalse(any("cover art" in m for m in result.errors + result.warnings))
+
+    def test_full_size_art_is_accepted_without_warning(self):
+        result = self.prepared(1200, 1800)
+        self.assertEqual(result.info["cover_art"]["size"], [1200, 1800])
+        self.assertFalse(any("cover art" in m for m in result.errors + result.warnings))
+
+    def test_common_ai_size_is_accepted_with_a_softness_warning(self):
+        result = self.prepared(1024, 1536)
+        self.assertFalse(any("cover art" in m for m in result.errors))
+        self.assertTrue(any("enlarged" in m for m in result.warnings), result.warnings)
+
+    def test_tiny_art_is_refused(self):
+        result = self.prepared(600, 900)
+        self.assertTrue(any("minimum is 800x1200" in m for m in result.errors), result.errors)
+
+    def test_wrong_shape_warns_about_cropping(self):
+        result = self.prepared(1800, 1800)
+        self.assertTrue(any("cropped" in m for m in result.warnings), result.warnings)
+
+    def test_named_art_that_is_missing_is_an_error(self):
+        result = self.prepared(1200, 1800, toml_edit=lambda s: s + '\n[cover]\nart = "nope.png"\n')
+        self.assertTrue(any("cover art not found" in m for m in result.errors), result.errors)
+
+
 class TierTests(unittest.TestCase):
     def test_boundaries_for_2026(self):
         self.assertEqual(meta.green_until(TODAY), 1955)
@@ -182,6 +269,20 @@ class RenderTests(unittest.TestCase):
             self.assertIn("Edition used", m["rights_note"])
             self.assertEqual(len(m["sha256"]["pdf"]), 64)
             self.assertIn("apostrophes_fixed", result.info)
+
+    def test_painted_cover_is_built_from_the_art(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = demo_copy(Path(tmp))
+            make_png(src / "cover-art.png", 1200, 1800, rgb=(250, 20, 20))
+            result = build.build(src, Path(tmp) / "out", TODAY)
+            self.assertTrue(result.ok, result.errors)
+            cover = Path(tmp) / "out" / "namuna-kitob" / "cover.png"
+            self.assertEqual(render.png_size(cover), (1200, 1800))
+            self.assertIn("painted art", (Path(tmp) / "out" / "namuna-kitob" / "report.txt").read_text(encoding="utf-8"))
+            plain = Path(tmp) / "plain"
+            plain_src = demo_copy(Path(tmp) / "p")
+            build.build(plain_src, plain, TODAY)
+            self.assertNotEqual(cover.read_bytes(), (plain / "namuna-kitob" / "cover.png").read_bytes())
 
     def test_a_blocked_book_produces_no_files(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -5,6 +5,7 @@ import csv
 import datetime as dt
 import hashlib
 import json
+import shutil
 import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -57,6 +58,13 @@ def prepare(folder: Path, today_year: int | None = None) -> tuple[Result, markup
     result.info["words"] = parsed.words
     if parsed.words and parsed.words < 300:
         result.warnings.append(f"only {parsed.words} words: is this the whole text?")
+    art = book.art_path
+    if book.cover_art and not (art and art.is_file()):
+        result.errors.append(f"cover art not found: {book.cover_art}")
+    elif art:
+        art_error = check_art(art, result)
+        if art_error:
+            result.errors.append(art_error)
     return result, parsed
 
 
@@ -87,10 +95,15 @@ def build(folder: Path, out_root: Path, today_year: int | None = None, skip_glyp
     html_text = templates.book_html(book, parsed.chapters)
     pdf_path, cover_path = out_dir / f"{book.slug}.pdf", out_dir / "cover.png"
 
+    art = book.art_path
+    art_name = "cover-art" + art.suffix.lower() if art else ""
+
     with tempfile.TemporaryDirectory(prefix="bookmaker-") as tmp:
         tmp_path = Path(tmp)
         (tmp_path / "book.html").write_text(html_text, encoding="utf-8")
-        (tmp_path / "cover.html").write_text(templates.cover_html(book), encoding="utf-8")
+        if art_name:
+            shutil.copyfile(art, tmp_path / art_name)
+        (tmp_path / "cover.html").write_text(templates.cover_html(book, art_name), encoding="utf-8")
         render.html_to_pdf(tmp_path / "book.html", pdf_path)
         render.html_to_png(tmp_path / "cover.html", cover_path, *COVER_SIZE)
 
@@ -110,6 +123,32 @@ def build(folder: Path, out_root: Path, today_year: int | None = None, skip_glyp
     (out_dir / "book.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     (out_dir / "report.txt").write_text(report_text(result), encoding="utf-8")
     return result
+
+
+MIN_ART = (800, 1200)   # below this the cover would look blurry on a phone
+GOOD_ART = COVER_SIZE
+
+
+def check_art(art: Path, result: Result) -> str:
+    """Record the art's size in `result`. Returns an error message, or '' if the art can be used."""
+    if art.suffix.lower() not in meta.ART_EXTENSIONS:
+        return f"cover art must be PNG, JPG or WebP, got {art.name}"
+    size = render.image_size(art)
+    if size is None:
+        return f"could not read the size of {art.name}: is it a real PNG, JPG or WebP?"
+    w, h = size
+    result.info["cover_art"] = {"file": art.name, "size": [w, h]}
+    if w < MIN_ART[0] or h < MIN_ART[1]:
+        return (f"cover art {art.name} is {w}x{h}; the minimum is {MIN_ART[0]}x{MIN_ART[1]} "
+                f"and {GOOD_ART[0]}x{GOOD_ART[1]} or more is expected. Upscale it or generate it larger")
+    if w < GOOD_ART[0] or h < GOOD_ART[1]:
+        result.warnings.append(
+            f"cover art is {w}x{h}, smaller than the {GOOD_ART[0]}x{GOOD_ART[1]} cover; it will be enlarged "
+            "and may look soft. Upscale it first if you can"
+        )
+    if abs(w / h - GOOD_ART[0] / GOOD_ART[1]) > 0.05:
+        result.warnings.append(f"cover art is {w}x{h}, not 2:3; the edges will be cropped to fit")
+    return ""
 
 
 def _strip_tags(text: str) -> str:
@@ -155,7 +194,10 @@ def report_text(result: Result) -> str:
             lines.append(f"{key}: {result.info[key]}")
     if "pdf_bytes" in result.info:
         lines.append(f"pdf size: {result.info['pdf_bytes'] / 1024:.0f} KB")
-        lines.append(f"cover: {result.info['cover_size'][0]}x{result.info['cover_size'][1]}")
+        lines.append(f"cover: {result.info['cover_size'][0]}x{result.info['cover_size'][1]}"
+                     + (f" (painted art: {result.info['cover_art']['file']}, "
+                        f"{result.info['cover_art']['size'][0]}x{result.info['cover_art']['size'][1]})"
+                        if "cover_art" in result.info else " (generated, no art)"))
         lines.append("fonts in the PDF: " + ", ".join(result.info["fonts"]))
     if "apostrophes_fixed" in result.info:
         lines.append(f"apostrophes changed to U+02BB: {result.info['apostrophes_fixed']}")

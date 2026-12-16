@@ -135,7 +135,60 @@ def book_html(book: Book, chapters: list[Chapter]) -> str:
             f'<body>{"".join(parts)}</body></html>')
 
 
-def cover_html(book: Book) -> str:
+def _rgba(hex_colour: str, alpha: float) -> str:
+    h = hex_colour.lstrip("#")
+    return f"rgba({int(h[0:2], 16)},{int(h[2:4], 16)},{int(h[4:6], 16)},{alpha})"
+
+
+def art_cover_html(book: Book, art_name: str) -> str:
+    """A painted cover: the art fills the page; shaded bands keep the title and author readable."""
+    dark, _light, accent = GENRES.get(book.genre, GENRES["novel"])
+    e = html.escape
+    genre_names = GENRE_LABELS.get(book.language if book.language in GENRE_LABELS else "en", GENRE_LABELS["en"])
+    label = genre_names.get(book.genre, "")
+    year = f" · {book.year}" if book.year else ""
+    face = _font_face(book)[0]
+    stack = font_stack(book)
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+{face}
+* {{ box-sizing: border-box; margin: 0; padding: 0; }}
+html, body {{ width: 1200px; height: 1800px; overflow: hidden; }}
+body {{ font-family: {stack}; background: {dark}; color: #fff; position: relative; }}
+.art {{ position: absolute; inset: 0; background: url("{e(art_name)}") center / cover no-repeat; }}
+.shade-top {{ position: absolute; left: 0; right: 0; top: 0; height: 900px;
+              background: linear-gradient(to bottom, {_rgba(dark, .94)} 0%, {_rgba(dark, .78)} 38%, {_rgba(dark, 0)} 100%); }}
+.shade-bottom {{ position: absolute; left: 0; right: 0; bottom: 0; height: 560px;
+                 background: linear-gradient(to top, {_rgba(dark, .96)} 0%, {_rgba(dark, .8)} 45%, {_rgba(dark, 0)} 100%); }}
+.top {{ position: absolute; top: 96px; left: 90px; right: 90px; text-align: center; font-size: 32px;
+        letter-spacing: .3em; text-transform: uppercase; color: {accent}; text-shadow: 0 2px 12px rgba(0,0,0,.6); }}
+.mid {{ position: absolute; top: 170px; left: 90px; right: 90px; height: 520px; display: flex;
+        align-items: center; justify-content: center; text-align: center; }}
+#title {{ font-weight: 700; line-height: 1.08; font-size: 168px; text-transform: uppercase; letter-spacing: .02em;
+          overflow-wrap: break-word; text-shadow: 0 4px 28px rgba(0,0,0,.7); }}
+.rule {{ position: absolute; bottom: 330px; left: 50%; width: 200px; margin-left: -100px; height: 4px; background: {accent}; }}
+.author {{ position: absolute; bottom: 170px; left: 90px; right: 90px; height: 130px; display: flex; align-items: center;
+           justify-content: center; text-align: center; font-size: 66px; line-height: 1.2; text-shadow: 0 3px 18px rgba(0,0,0,.7); }}
+.bottom {{ position: absolute; bottom: 80px; left: 90px; right: 90px; text-align: center; font-size: 28px;
+           letter-spacing: .26em; text-transform: uppercase; color: {accent}; opacity: .95; }}
+</style></head><body>
+<div class="art"></div><div class="shade-top"></div><div class="shade-bottom"></div>
+<div class="top">{e(label)}{e(year)}</div>
+<div class="mid"><div id="title">{e(book.title)}</div></div>
+<div class="rule"></div>
+<div class="author"><span>{e(book.author_line)}</span></div>
+<div class="bottom">Book Journey</div>
+<script>
+const t = document.getElementById('title'), box = t.parentElement;
+let size = 168; t.style.fontSize = size + 'px';
+while ((t.scrollHeight > box.clientHeight || t.scrollWidth > box.clientWidth) && size > 48) {{ size -= 4; t.style.fontSize = size + 'px'; }}
+const a = document.querySelector('.author'), s = a.firstElementChild; let s2 = 66;
+while ((s.scrollWidth > a.clientWidth || s.offsetHeight > a.clientHeight) && s2 > 30) {{ s2 -= 2; a.style.fontSize = s2 + 'px'; }}
+</script></body></html>"""
+
+
+def cover_html(book: Book, art_name: str = "") -> str:
+    if art_name:
+        return art_cover_html(book, art_name)
     dark, light, accent = GENRES.get(book.genre, GENRES["novel"])
     e = html.escape
     genre_names = GENRE_LABELS.get(book.language if book.language in GENRE_LABELS else "en", GENRE_LABELS["en"])
