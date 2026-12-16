@@ -23,6 +23,7 @@ SCRIPTS = ("latin", "cyrillic", "")
 RIGHTS = ("public_domain", "permission", "licensed")
 OLD_TERM_EXPIRED_UNTIL = 1971   # life+50 had run out by then, before the 2021 change
 MIN_DESCRIPTION = 200
+ART_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 
 # Genre slugs from the content plan, with their cover colours (dark, light, accent).
 GENRES = {
@@ -98,6 +99,7 @@ class Book:
     rights_note: str = ""
     confirmation: str = ""
     credit: str = ""
+    cover_art: str = ""
     permission_from: str = ""
     permission_date: str = ""
     # layout
@@ -120,6 +122,17 @@ class Book:
     @property
     def author_line(self) -> str:
         return ", ".join(p.name for p in self.authors)
+
+    @property
+    def art_path(self) -> Path | None:
+        """The painted cover image: [cover] art = "file", else the first cover-art.* in the folder."""
+        if self.cover_art:
+            return self.folder / self.cover_art
+        for ext in ART_EXTENSIONS:
+            candidate = self.folder / f"cover-art{ext}"
+            if candidate.is_file():
+                return candidate
+        return None
 
     @property
     def page_mm(self) -> tuple[float, float]:
@@ -161,6 +174,7 @@ def load(folder: Path) -> Book:
         credit=" ".join(str(rights.get("credit", "")).split()),
         permission_from=str(rights.get("permission_from", "")).strip(),
         permission_date=str(rights.get("permission_date", "")).strip(),
+        cover_art=str(data.get("cover", {}).get("art", "")).strip(),
         text_file=layout.get("text_file", "text.md"),
         page=str(layout.get("page", "120x190")),
         font_size=float(layout.get("font_size", 11.5)),
