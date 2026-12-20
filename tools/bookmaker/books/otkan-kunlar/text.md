@@ -8360,7 +8360,9 @@ Otabek tovush egasini tanidi. Bu majnuna Zaynab edi.
 
 Yusufbek hoji xatmi qur’on qilib yurtka osh berdi, O‘zbek oyim qora kiyib ta’ziya ochdi.
 
-## Bitdi
+# Bitdi
+
+* * *
 
 # Yozg‘uchidan
 
