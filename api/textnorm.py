@@ -18,6 +18,11 @@ _APOSTROPHES = dict.fromkeys(map(ord, "‘’`´′ʹʻʼʽʾʿ"), APOSTROPHE)
 # must reach `normalize` as a letter. U+02BB is one; `normalize` turns it back into APOSTROPHE.
 _APOSTROPHES_AS_LETTERS = dict.fromkeys(map(ord, "'‘’`´′ʹʼʽʾʿ"), "ʻ")
 
+# One narrow spelling rule: "tk" and "tg" are the same text. Cyrillic ўтган is the word Latin
+# writers spell o'tgan, but the title is Oʻtkan kunlar (ўткан), so a Cyrillic reader typing
+# ўтган must still find it. Only this pair; no general k/g folding.
+_FOLDED = (("tk", "tg"),)
+
 _VOWELS = set("аеёиоуэюяўі")
 
 # Uzbek Cyrillic -> Uzbek Latin (lower case; `normalize` lowercases first).
@@ -48,10 +53,12 @@ def cyrillic_to_latin(text):
 
 
 def normalize(text):
-    """The form used for searching: one apostrophe, lower case, Latin letters, single spaces."""
+    """The form used for searching: one apostrophe, lower case, Latin letters, single spaces, tk as tg."""
     # Apostrophes first: NFKC would turn ´ into a space plus a combining accent.
     text = unicodedata.normalize("NFKC", (text or "").translate(_APOSTROPHES)).casefold()
     text = cyrillic_to_latin(text)
+    for old, new in _FOLDED:
+        text = text.replace(old, new)
     return " ".join(text.split())
 
 
