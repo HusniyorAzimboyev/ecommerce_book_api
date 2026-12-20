@@ -2,6 +2,14 @@ from django.db import models
 
 from api.book_text import validate_book_text
 from api.slugs import unique_slug
+from api.textnorm import normalize
+
+
+def _include_in_update_fields(kwargs, trigger, derived):
+    """save(update_fields=[...]) naming `trigger` must also write the field derived from it."""
+    fields = kwargs.get("update_fields")
+    if fields is not None and trigger in fields and derived not in fields:
+        kwargs["update_fields"] = [*fields, derived]
 
 
 class Author(models.Model):
@@ -11,10 +19,14 @@ class Author(models.Model):
     death_year = models.SmallIntegerField(null=True, blank=True)
     bio = models.TextField(blank=True)
     photo = models.ImageField(upload_to='authors/photos/', null=True, blank=True)
+    # The name in search form (see api.textnorm). Filled on save, never edited by hand.
+    search_name = models.CharField(max_length=400, blank=True, default="", editable=False)
 
     def save(self, *args, **kwargs):
         if not self.slug:
             self.slug = unique_slug(Author, self.name, "author", exclude_pk=self.pk)
+        self.search_name = normalize(self.name)
+        _include_in_update_fields(kwargs, "name", "search_name")
         return super().save(*args, **kwargs)
 
     def __str__(self):
@@ -80,6 +92,8 @@ class Book(models.Model):
     text = models.FileField(upload_to='books/texts/', null=True, blank=True, validators=[validate_book_text])
     pages =models.SmallIntegerField()
     description = models.TextField()
+    # Title and description in search form (see api.textnorm). Filled on save, never edited by hand.
+    search_text = models.TextField(blank=True, default="", editable=False)
 
     language = models.CharField(max_length=10, choices=Language.choices, default=Language.UZBEK)
     script = models.CharField(max_length=10, choices=Script.choices, blank=True)
@@ -129,6 +143,13 @@ class Book(models.Model):
     def author_names(self):
         """'First, Second' - what the old author_name column used to hold."""
         return ", ".join(a.name for a in self.people(BookAuthor.Role.AUTHOR))
+
+    def save(self, *args, **kwargs):
+        self.search_text = normalize(f"{self.title}\n{self.description}")
+        fields = kwargs.get("update_fields")
+        if fields is not None and ({"title", "description"} & set(fields)) and "search_text" not in fields:
+            kwargs["update_fields"] = [*fields, "search_text"]
+        return super().save(*args, **kwargs)
 
     def increase_stock(self,quantity):
         self.stock+=quantity
