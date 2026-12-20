@@ -2,8 +2,9 @@ from rest_framework.pagination import PageNumberPagination
 from rest_framework.viewsets import ModelViewSet
 from api.models import Book,Flashsale
 from api.serializers import BookSer
-from rest_framework.permissions import IsAuthenticated
+from rest_framework.permissions import AllowAny, IsAuthenticated
 from api.permissions import IsStaffOrReadOnly
+from api.throttles import AnonReaderThrottle
 from api.ranges import ranged_file_response
 from rest_framework import filters
 from api.filters import ProductFilter
@@ -19,11 +20,22 @@ class CustomPagination(PageNumberPagination):
 class ProductViewSet(ModelViewSet):
     permission_classes = [IsStaffOrReadOnly]
 
+    # Anyone may read a book online; what may be read is decided by the rights gate
+    # (_refuse_unless_readable), not by who is asking. Downloading the whole PDF still needs a login.
+    OPEN_READING_ACTIONS = ("read", "reader_text")
+
     def get_permissions(self):
-        # Browsing the catalog is public; reading or downloading the PDF needs a login.
-        if self.action in ("download_pdf", "read", "reader_text"):
+        if self.action in self.OPEN_READING_ACTIONS:
+            return [AllowAny()]
+        if self.action == "download_pdf":
             return [IsAuthenticated()]
         return super().get_permissions()
+
+    def get_throttles(self):
+        # Signed-out visitors are rate limited on the open reading endpoints.
+        if self.action in self.OPEN_READING_ACTIONS:
+            return [AnonReaderThrottle()]
+        return super().get_throttles()
 
     pagination_class = CustomPagination
     queryset = Book.objects.select_related("genre").prefetch_related("book_authors__author").order_by("-id")
@@ -111,7 +123,7 @@ class ProductViewSet(ModelViewSet):
 
     @action(detail=True, methods=["GET"], url_path="text", url_name="text")
     def reader_text(self, request, pk=None):
-        """The book as flowing text (JSON chapters) for the in-browser reader. Needs a login."""
+        """The book as flowing text (JSON chapters) for the in-browser reader. Open to everyone, through the rights gate."""
         book = self.get_object()
         refusal = self._refuse_unless_readable(book)
         if refusal:

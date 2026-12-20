@@ -27,8 +27,10 @@ class ReaderTests(APITestCase):
         self.book.pdf.save("readable.pdf", ContentFile(PDF))
         self.url = reverse("book-read", args=[self.book.id])
 
-    def test_requires_login(self):
-        self.assertEqual(self.client.get(self.url).status_code, 401)
+    def test_signed_out_visitor_can_read_a_public_book(self):
+        resp = self.client.get(self.url)
+        self.assertEqual(resp.status_code, 200)
+        self.assertEqual(b"".join(resp.streaming_content), PDF)
 
     def test_streams_pdf_inline_without_caching(self):
         self.client.force_authenticate(self.user)
@@ -58,8 +60,10 @@ class ReaderTests(APITestCase):
             self.assertEqual(resp.status_code, 200, header)
             self.assertEqual(b"".join(resp.streaming_content), PDF)
 
-    def test_range_requires_login(self):
-        self.assertEqual(self.client.get(self.url, HTTP_RANGE="bytes=0-3").status_code, 401)
+    def test_signed_out_visitor_gets_byte_ranges_too(self):
+        resp = self.client.get(self.url, HTTP_RANGE="bytes=0-3")
+        self.assertEqual(resp.status_code, 206)
+        self.assertEqual(resp["Content-Range"], f"bytes 0-3/{len(PDF)}")
 
     def test_book_without_pdf(self):
         book = Book.objects.create(title="No file", price=5, pages=10, stock=1, description="d", rights="public_domain")
@@ -94,8 +98,10 @@ class ReaderTextTests(APITestCase):
         self.book.text.save("flowing.text.json", ContentFile(TEXT))
         self.url = reverse("book-text", args=[self.book.id])
 
-    def test_requires_login(self):
-        self.assertEqual(self.client.get(self.url).status_code, 401)
+    def test_signed_out_visitor_can_read_the_text(self):
+        resp = self.client.get(self.url)
+        self.assertEqual(resp.status_code, 200)
+        self.assertEqual(b"".join(resp.streaming_content), TEXT)
 
     def test_serves_the_json_without_caching(self):
         self.client.force_authenticate(self.user)
