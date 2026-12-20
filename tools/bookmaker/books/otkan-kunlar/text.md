@@ -338,7 +338,7 @@ Ular to‘xtab so‘zlashqan o‘rinlaridan xayrlashib uzoqlashg‘ach, shundagi
 
 # 3. Bek oshiq
 
-Saroy tinch uyquda, tun yarim. Hasanali hujraning uzun burama qulufini ochibichkariga sham’ yoqdi va bekning to‘shagini yozib uning kirib yotishini kutib turdi. Ammo Otabek nima uchundir tez kira bermadi. Hujra eshigini ochilg‘anidan, sham’ yoqilib, o‘rin yozilg‘anidan go‘yo xabarsiz kabi ustung‘a suyalg‘ancha qotib turar edi.
+Saroy tinch uyquda, tun yarim. Hasanali hujraning uzun burama qulufini ochib ichkariga sham’ yoqdi va bekning to‘shagini yozib uning kirib yotishini kutib turdi. Ammo Otabek nima uchundir tez kira bermadi. Hujra eshigini ochilg‘anidan, sham’ yoqilib, o‘rin yozilg‘anidan go‘yo xabarsiz kabi ustung‘a suyalg‘ancha qotib turar edi.
 
 — O‘rningizni yozdim, bek.
 
@@ -6516,7 +6516,7 @@ So‘z navbati O‘zbek oyimg‘a keldi:
 
 Kumush Otabek ismini eshitkach, sekingina ko‘tarilib qo‘ydi. Oftob oyim Hasanalidan hamma sirni o‘rganib olg‘an, shuning uchun O‘zbek oyimning dovdirashiga tushundi:
 
-— Yuzimizga solmasangiz ham juda uyatlik bo‘l-g‘anmiz, — dedi.
+— Yuzimizga solmasangiz ham juda uyatlik bo‘lg‘anmiz, — dedi.
 
 Zaynab dasturxon ko‘tarib kirdi va mehmonlarga «Xush kelibsiz» aytkandan so‘ng dasturxonni yozdi. Dahlizdan — Oybodoq qo‘lidan yasalg‘an barkashlarni olar ekan, birikki qayta yer ostidan Kumushka ko‘z yubordi va Kumushning ko‘zi ham uning keyingi qarashida to‘qnashib oldi. Barkashlar qo‘yilib bo‘ldi. Oybodoq to‘rt choydish choyni mis tekligi bilan kirguzib berdi. Zaynab choydishlar yoniga mehmonlarga choy quyish uchun o‘ltirdi. O‘zbek oyim chiqib borg‘an Oybodoqni to‘xtatib so‘radi:
 

@@ -988,3 +988,7 @@ zimman-gizga => zimmangizga
 # yirtiq-yamoq => yirtiqyamoq
 # yolgʻon-yashiq => yolgʻonyashiq
 # yusuf-zulayxoga => yusufzulayxoga
+
+# ===== last two, approved after the run-together review
+ochibichkariga => ochib ichkariga
+boʻl-gʻanmiz => boʻlgʻanmiz
