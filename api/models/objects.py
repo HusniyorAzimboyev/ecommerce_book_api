@@ -94,6 +94,23 @@ class Book(models.Model):
     price = models.SmallIntegerField(default=0, blank=True)
     stock = models.SmallIntegerField(default=0, blank=True)
 
+    # Only these rights values let a book be read online. `unknown` never does.
+    READABLE_RIGHTS = (Rights.PUBLIC_DOMAIN, Rights.PERMISSION, Rights.LICENSED)
+
+    @property
+    def can_be_read(self):
+        """The reading gate: published, and we know we may show it (public domain, permission or licence).
+
+        Every way of reading a book (PDF stream, PDF download, flowing text, reading pings) goes
+        through this one rule. It says nothing about whether a file exists; see `can_read` for that.
+        """
+        return self.is_published and self.rights in self.READABLE_RIGHTS
+
+    @property
+    def can_read(self):
+        """True when the gate is open and there is a file the reader can open."""
+        return self.can_be_read and (self.has_readable_pdf or self.has_reader_text)
+
     @property
     def has_readable_pdf(self):
         """True when the uploaded file is a PDF the online reader can open."""

@@ -40,7 +40,9 @@ class LibraryEntrySer(serializers.ModelSerializer):
 
 
 class ReadingPingSer(serializers.Serializer):
-    book = serializers.PrimaryKeyRelatedField(queryset=Book.objects.all())
+    # Only books that may be read; pinging an unpublished or rights-unknown book is refused.
+    book = serializers.PrimaryKeyRelatedField(
+        queryset=Book.objects.filter(is_published=True, rights__in=Book.READABLE_RIGHTS))
     page = serializers.IntegerField(min_value=1)
     total_pages = serializers.IntegerField(min_value=0, required=False, default=0)
     # Seconds read since the last ping; the client pings at least once a minute.

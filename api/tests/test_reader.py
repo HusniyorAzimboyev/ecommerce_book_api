@@ -23,7 +23,7 @@ class ReaderTests(APITestCase):
 
     def setUp(self):
         self.user = User.objects.create_user(phone_number="+998900000010", password="x")
-        self.book = Book.objects.create(title="Readable", price=5, pages=10, stock=1, description="d")
+        self.book = Book.objects.create(title="Readable", price=5, pages=10, stock=1, description="d", rights="public_domain")
         self.book.pdf.save("readable.pdf", ContentFile(PDF))
         self.url = reverse("book-read", args=[self.book.id])
 
@@ -62,13 +62,13 @@ class ReaderTests(APITestCase):
         self.assertEqual(self.client.get(self.url, HTTP_RANGE="bytes=0-3").status_code, 401)
 
     def test_book_without_pdf(self):
-        book = Book.objects.create(title="No file", price=5, pages=10, stock=1, description="d")
+        book = Book.objects.create(title="No file", price=5, pages=10, stock=1, description="d", rights="public_domain")
         self.client.force_authenticate(self.user)
         self.assertEqual(self.client.get(reverse("book-read", args=[book.id])).status_code, 404)
         self.assertFalse(self.client.get(reverse("book-detail", args=[book.id])).data["book"]["has_pdf"])
 
     def test_non_pdf_file_is_not_readable(self):
-        book = Book.objects.create(title="Slides", price=5, pages=10, stock=1, description="d")
+        book = Book.objects.create(title="Slides", price=5, pages=10, stock=1, description="d", rights="public_domain")
         book.pdf.save("slides.pptx", ContentFile(b"PK"))
         self.client.force_authenticate(self.user)
         self.assertEqual(self.client.get(reverse("book-read", args=[book.id])).status_code, 404)
@@ -90,7 +90,7 @@ TEXT = (
 class ReaderTextTests(APITestCase):
     def setUp(self):
         self.user = User.objects.create_user(phone_number="+998900000011", password="x")
-        self.book = Book.objects.create(title="Flowing", price=0, pages=10, stock=0, description="d")
+        self.book = Book.objects.create(title="Flowing", price=0, pages=10, stock=0, description="d", rights="public_domain")
         self.book.text.save("flowing.text.json", ContentFile(TEXT))
         self.url = reverse("book-text", args=[self.book.id])
 
@@ -106,7 +106,7 @@ class ReaderTextTests(APITestCase):
         self.assertEqual(b"".join(resp.streaming_content), TEXT)
 
     def test_book_without_text_is_404_and_flagged(self):
-        book = Book.objects.create(title="PDF only", price=0, pages=10, stock=0, description="d")
+        book = Book.objects.create(title="PDF only", price=0, pages=10, stock=0, description="d", rights="public_domain")
         self.client.force_authenticate(self.user)
         self.assertEqual(self.client.get(reverse("book-text", args=[book.id])).status_code, 404)
         self.assertFalse(self.client.get(reverse("book-detail", args=[book.id])).data["book"]["has_text"])

@@ -15,7 +15,7 @@ class LibraryTests(APITestCase):
     def setUp(self):
         self.user = User.objects.create_user(email="r@example.com", password="x")
         self.other = User.objects.create_user(email="o@example.com", password="x")
-        self.book = Book.objects.create(title="B", price=5, pages=10, stock=1, description="d")
+        self.book = Book.objects.create(title="B", price=5, pages=10, stock=1, description="d", rights="public_domain")
         self.client.force_authenticate(self.user)
 
     def url(self, book_id=None):
@@ -57,7 +57,7 @@ class LibraryTests(APITestCase):
 class PingAndStatsTests(APITestCase):
     def setUp(self):
         self.user = User.objects.create_user(email="p@example.com", password="x")
-        self.book = Book.objects.create(title="B", price=5, pages=10, stock=1, description="d")
+        self.book = Book.objects.create(title="B", price=5, pages=10, stock=1, description="d", rights="public_domain")
         self.client.force_authenticate(self.user)
 
     def ping(self, **data):
