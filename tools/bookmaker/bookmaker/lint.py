@@ -68,6 +68,18 @@ def _known(piece: str, vocab: Counter, depth: int = 3) -> bool:
     return False
 
 
+# Written together in Uzbek and not a mistake: a verb stem plus a helper verb (qilabering, chiqolmayman,
+# beraturgan), -kina/-gina, -noma, -inchi/-guncha. The run-together finder skips these.
+_HELPERS = ("ber", "tur", "yoz", "qol", "yot", "yur", "ol", "bil", "boshla", "qoy", "ko'r", "koʻr")
+_NOT_GLUE = ("kina", "gina", "qina", "noma", "inch", "kunch", "gunch", "roq", "ish", "siz")
+
+
+def _looks_normal(left: str, right: str) -> bool:
+    if right.startswith(_NOT_GLUE):
+        return True
+    return right.startswith(_HELPERS)
+
+
 @dataclass
 class Hit:
     kind: str                 # "hyphen", "joined", "spaced", "caps", "dangling"
@@ -200,7 +212,7 @@ def check_text(slug: str, title: str, source: str, max_contexts: int = 2) -> Rep
         best = None
         for i in range(3, len(word) - 3):
             left, right = word[:i], word[i:]
-            if len(right) < 4 or len(left) < 4 or left in ENDINGS or right in ENDINGS or right.startswith(("ish", "siz")):
+            if len(right) < 4 or len(left) < 4 or left in ENDINGS or right in ENDINGS or _looks_normal(left, right):
                 continue
             score = min(vocab[left], vocab[right])
             if vocab[left] >= 5 and vocab[right] >= 3 and (best is None or score > best[0]):
@@ -209,6 +221,8 @@ def check_text(slug: str, title: str, source: str, max_contexts: int = 2) -> Rep
             seen_join.add(word)
             _, left, right = best
             ms = [m for m in re.finditer(rf"(?<![^\W\d_]){re.escape(word)}(?![^\W\d_])", text, flags=re.IGNORECASE)]
+            if ms and all(m.group(0)[:1].isupper() for m in ms):
+                continue                                   # always capitalised: a name (Xudoyorxonning)
             report.hits.append(Hit("joined", "", word, f"{left} {right}", count,
                                    f"“{left}” x{vocab[left]} and “{right}” x{vocab[right]} are both words here",
                                    [_context(text, m.start(), m.end()) for m in ms[:max_contexts]]))
@@ -312,6 +326,9 @@ def proposed_fixes(r: Report) -> str:
 
 # ----------------------------------------------------------------------------- applying
 
+LINE_PREFIX = "line:"
+
+
 def parse_fixes(text: str) -> list[tuple[str, str]]:
     pairs = []
     for n, raw in enumerate(text.replace("\r\n", "\n").split("\n"), 1):
@@ -321,9 +338,13 @@ def parse_fixes(text: str) -> list[tuple[str, str]]:
         if "=>" not in line:
             raise ValueError(f"fixes line {n}: expected  broken => fixed")
         old, new = (s.strip() for s in line.split("=>", 1))
+        is_line = old.startswith(LINE_PREFIX)           # "line: BIRINCHI MAJLIS => ## Birinchi majlis"
+        if is_line:
+            old = old[len(LINE_PREFIX):].strip()
         if not old or not new or old == new:
             raise ValueError(f"fixes line {n}: nothing to change")
-        pairs.append((markup.fix_apostrophes(old), markup.fix_apostrophes(new)))
+        old, new = markup.fix_apostrophes(old), markup.fix_apostrophes(new)
+        pairs.append((LINE_PREFIX + old if is_line else old, new))
     return pairs
 
 
@@ -343,6 +364,16 @@ def apply_fixes(source: str, pairs: list[tuple[str, str]]) -> tuple[str, Counter
     done: Counter = Counter()
     out = source
     for old, new in pairs:
+        if old.startswith(LINE_PREFIX):
+            # a whole line (a scene title written in capitals) becomes the given line, e.g. a heading
+            whole = old[len(LINE_PREFIX):]
+            line_pattern = re.compile(rf"^[ \t]*{_loose(whole)}[ \t]*(?=\r?$)", re.MULTILINE)
+
+            def repl_line(m, old=old, new=new):
+                done[old] += 1
+                return new
+            out = line_pattern.sub(repl_line, out)
+            continue
         pattern = re.compile(rf"(?<![^\W\d_ʻʼ’'\-‘`´]){_loose(old)}(?![^\W\d_ʻʼ’'\-‘`´])", re.IGNORECASE)
 
         def repl(m, new=new, old=old):

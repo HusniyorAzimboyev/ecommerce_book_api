@@ -368,6 +368,16 @@ class TextCheckTests(unittest.TestCase):
         self.assertEqual([h.suggestion for h in r.of("spaced")], ["Bitdi"])
         self.assertEqual([h.word for h in r.of("caps")], ["YOZGʻUCHIDAN"])
 
+    def test_run_together_finder_flags_glued_words_but_not_helper_verbs_or_names(self):
+        text = ("Ochib kirdi. " * 6 + "Ichkariga bordi. " * 4 + "Qilaberingiz, dedi. Qila beringiz. Bering. " * 4
+                + "Qil. Qil. Qil. Qil. Qil. Ular ochibichkariga kirdi. Siz qilaberingiz. "
+                + "Xudoy aytdi. Xudoy kuldi. Bachcha keldi. Bachcha ketdi. Xudoy bachcha. Xudoybachcha keldi.")
+        r = self.check(text)
+        words = {h.word for h in r.of("joined")}
+        self.assertIn("ochibichkariga", words)
+        self.assertNotIn("qilaberingiz", words)       # verb + helper written together is normal
+        self.assertNotIn("xudoybachcha", words)       # always capitalised: a name
+
     def test_the_check_changes_nothing(self):
         before = self.TEXT
         self.check(before)
@@ -379,6 +389,14 @@ class TextCheckTests(unittest.TestCase):
         out, done = lint.apply_fixes(src, pairs)
         self.assertEqual(out, "Oʻzgarishni ko‘rdi. oʻzgarishni yana. Oʻzga-rishnilar emas. Bo‘lg‘an edi.\r\n")
         self.assertEqual(done["oʻzga-rishni"], 2)
+
+    def test_a_line_fix_turns_a_whole_capital_line_into_a_heading_and_nothing_else(self):
+        src = "Yorqin. Birinchi majlis keldi.\r\n\r\nBIRINCHI MAJLIS\r\n\r\nPoʻlat BIRINCHI MAJLIS dedi.\r\nTO’RTINCHI MAJLIS\r\n"
+        pairs = lint.parse_fixes("line: BIRINCHI MAJLIS => ## Birinchi majlis\nline: TOʻRTINCHI MAJLIS => ## Toʻrtinchi majlis\n")
+        out, done = lint.apply_fixes(src, pairs)
+        self.assertEqual(out, "Yorqin. Birinchi majlis keldi.\r\n\r\n## Birinchi majlis\r\n\r\n"
+                              "Poʻlat BIRINCHI MAJLIS dedi.\r\n## Toʻrtinchi majlis\r\n")
+        self.assertEqual(sum(done.values()), 2)
 
     def test_a_bad_fixes_line_is_refused(self):
         with self.assertRaises(ValueError):
