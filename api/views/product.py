@@ -8,12 +8,28 @@ from api.throttles import AnonReaderThrottle
 from api.ranges import ranged_file_response
 from rest_framework import filters
 from api.filters import ProductFilter
+from api.textnorm import apostrophes_as_letters, normalize
+from rest_framework.filters import search_smart_split
 from django_filters import rest_framework as django_filters
 from rest_framework.response import Response
 from rest_framework.decorators import action
 from django.utils import timezone
 from django.http import FileResponse
 from django.core.exceptions import ObjectDoesNotExist
+class NormalisedSearchFilter(filters.SearchFilter):
+    """?search= that ignores apostrophe style, case and script (Latin or Cyrillic).
+
+    The search words are put in the same form as the stored search fields (api.textnorm),
+    so "o'tkan", "oʻtkan", "o`tkan" and "Ўткан" all find "Oʻtkan kunlar".
+    """
+
+    def get_search_terms(self, request):
+        # DRF treats ' as a quote mark when it splits the query, which would mangle "o'tkan"
+        # or a lone "'". Turn apostrophes into letters first; normalize() maps them back.
+        query = apostrophes_as_letters(request.query_params.get(self.search_param, ""))
+        return [t for t in (normalize(term) for term in search_smart_split(query)) if t]
+
+
 class CustomPagination(PageNumberPagination):
     page_size = 8
 
@@ -48,8 +64,9 @@ class ProductViewSet(ModelViewSet):
         return qs
     serializer_class = BookSer
 
-    filter_backends = (filters.SearchFilter,django_filters.DjangoFilterBackend,filters.OrderingFilter)
-    search_fields = ["title","description","authors__name"]
+    filter_backends = (NormalisedSearchFilter,django_filters.DjangoFilterBackend,filters.OrderingFilter)
+    # Normalised copies of the title + description and the author names (see api.textnorm).
+    search_fields = ["search_text", "authors__search_name"]
     filterset_class = ProductFilter
     ordering_fields = ["price","id","title"]  # e.g. ?ordering=-price
 
