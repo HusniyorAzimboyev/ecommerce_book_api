@@ -1,6 +1,6 @@
 # Yozg‘uchidan
 
-Modomiki, biz yangi davrga oyoq qo‘ydik, bas, biz har bir yo‘sunda ham shu yangi davrning yangiliklari ketidan ergashamiz va shunga o‘xshash dostonchiliq, ro‘monchiliq va hikoyachiliqlarda ham yangarishg‘a, xalqimizni shu zamonning «Tohir-Zuhra»lari, «Chor darvesh»lari, «Farhod-Shirin» va «Bahromgo‘r»lari bilan tanishdirishka o‘zimizda majburiyat his etamiz. Yozmoqqa niyatlanganim ushbu — «O‘tkan kunlar», yangi zamon ro‘monchilig‘i bilan tanishish yo‘lida kichkina bir tajriba, yana to‘g‘risi, bir havasdir. Ma’lumki, har bir ishning ham yangi — ibtidoiy davrida talay kamchilik-lar bilan maydong‘a chiqishi, ahllarining yetishmaklari ila sekin-sekin tuzalib, takomulga yuz tutishi tabiiy bir holdir. Mana shuning daldasida havasimda jasorat etdim, havaskorlik orqasida kechaturgan qusur va xatolardan cho‘chib turmadim. Moziyg‘a qaytib ish ko‘rish xayrlik, deydilar. Shunga ko‘ra mavzu’ni moziydan, yaqin o‘tkan kunlardan, tari-ximizning eng kirlik, qora kunlari bo‘lg‘an keyingi «xon zamonlari»dan belguladim.
+Modomiki, biz yangi davrga oyoq qo‘ydik, bas, biz har bir yo‘sunda ham shu yangi davrning yangiliklari ketidan ergashamiz va shunga o‘xshash dostonchiliq, ro‘monchiliq va hikoyachiliqlarda ham yangarishg‘a, xalqimizni shu zamonning «Tohir-Zuhra»lari, «Chor darvesh»lari, «Farhod-Shirin» va «Bahromgo‘r»lari bilan tanishdirishka o‘zimizda majburiyat his etamiz. Yozmoqqa niyatlanganim ushbu — «O‘tkan kunlar», yangi zamon ro‘monchilig‘i bilan tanishish yo‘lida kichkina bir tajriba, yana to‘g‘risi, bir havasdir. Ma’lumki, har bir ishning ham yangi — ibtidoiy davrida talay kamchiliklar bilan maydong‘a chiqishi, ahllarining yetishmaklari ila sekin-sekin tuzalib, takomulga yuz tutishi tabiiy bir holdir. Mana shuning daldasida havasimda jasorat etdim, havaskorlik orqasida kechaturgan qusur va xatolardan cho‘chib turmadim. Moziyg‘a qaytib ish ko‘rish xayrlik, deydilar. Shunga ko‘ra mavzu’ni moziydan, yaqin o‘tkan kunlardan, tariximizning eng kirlik, qora kunlari bo‘lg‘an keyingi «xon zamonlari»dan belguladim.
 
 Abdulla Qodiriy (Julqunboy)
 
@@ -12,7 +12,7 @@ Abdulla Qodiriy (Julqunboy)
 
 Darbozasi sharqi-janubiyga qaratib qurilg‘an bu dong‘dor saroyni Toshkand, Samarqand va Buxoro savdogarlari egallaganlar, saroydagi bir-ikki hujrani istisno qilish bilan boshqalari musofirlar ila to‘la. Saroy ahli kunduzgi ish kuchlaridan bo‘shab hujralariga qaytqanlar, ko‘b hujralar kechlik osh pishirish ila mashg‘ul, shuning uchun kunduzgiga qarag‘anda saroy jonliq: kishilarning shaqillashib so‘zlashishlari, xoxolab kulishishlari saroyni ko‘kka ko‘targudek.
 
-Saroyning to‘rida boshqalarg‘a qarag‘anda ko‘rkamrak bir hujra, anovi hujralarga kiygiz to‘shalgani holda bu hujrada qip-qizil gilam, uttalarda bo‘z ko‘rpalar ko‘rilgan bo‘lsa, munda ipak va adras ko‘rpalar, narigilarda qora charog‘ sasig‘anda, bu hujrada sham’ yona-dir, o‘zga hujralarda yengil tabi’atlik, serchaqchaq kishi-lar bo‘lg‘anida bu hujraning egasi boshqacha yaratilishda.
+Saroyning to‘rida boshqalarg‘a qarag‘anda ko‘rkamrak bir hujra, anovi hujralarga kiygiz to‘shalgani holda bu hujrada qip-qizil gilam, uttalarda bo‘z ko‘rpalar ko‘rilgan bo‘lsa, munda ipak va adras ko‘rpalar, narigilarda qora charog‘ sasig‘anda, bu hujrada sham’ yonadir, o‘zga hujralarda yengil tabi’atlik, serchaqchaq kishilar bo‘lg‘anida bu hujraning egasi boshqacha yaratilishda.
 
 Og‘ir tabi’atlik, ulug‘ g‘avdalik, ko‘rkam va oq yuzlik, kelishgan, qora ko‘zlik, mutanosib qora qoshliq va endigina murti sabz urgan bir yigit. Bas, bu hujra bino va jihoz yog‘idan, ham ega jihatidan diqqatni o‘ziga jalb etarlik edi. Qandog‘dir bir xayol  ichida o‘lturg‘uchi bu yigit Toshkandning mashhur a’yonlaridan bo‘lg‘an Yusufbek hojining o‘g‘li — Otabek.
 
@@ -26,9 +26,9 @@ Ular hujraga kelib kirdilar. Otabek kelguchilarni ulug‘lab qarshiladi.
 
 — Bizni kechirasiz, bek aka, — deb Rahmat uzr aytdi, — vaqtsiz kelib sizni tinchsizladik.
 
-Otabek ularga yuqoridan joy ko‘rsatar ekan, yoqim-liq bir vaziyatda:
+Otabek ularga yuqoridan joy ko‘rsatar ekan, yoqimliq bir vaziyatda:
 
-— Tinchsizlamadingizlar, bil’aks quvontirdingiz-lar,— dedi, — shahringizga birinchi martaba kelishim bo‘l-g‘ani uchun tanishsizliq, yolg‘izliq meni juda zeriktirgan edi. Shu orada hujraga bir chol kirib ul ham mehmonlar bilan so‘rashib chiqdi. Bu chol Hasanali otliq bo‘lib, oltmish yoshlar chamasida, cho‘ziq yuzlik, do‘nggiroq peshonalik, sariqqa moyil, to‘garak qora ko‘zlik, oppoq uzun soqollik edi. Soqolining oqlig‘iga qaramasdan uning qaddida keksalik alomatlari sezilmas va tusida ham uncha o‘zgarish yo‘q edi.
+— Tinchsizlamadingizlar, bil’aks quvontirdingizlar,— dedi, — shahringizga birinchi martaba kelishim bo‘lg‘ani uchun tanishsizliq, yolg‘izliq meni juda zeriktirgan edi. Shu orada hujraga bir chol kirib ul ham mehmonlar bilan so‘rashib chiqdi. Bu chol Hasanali otliq bo‘lib, oltmish yoshlar chamasida, cho‘ziq yuzlik, do‘nggiroq peshonalik, sariqqa moyil, to‘garak qora ko‘zlik, oppoq uzun soqollik edi. Soqolining oqlig‘iga qaramasdan uning qaddida keksalik alomatlari sezilmas va tusida ham uncha o‘zgarish yo‘q edi.
 
 Otabek mehmonlarni tanchaga o‘tquzib, fotihadan so‘ng Hasanalidan so‘radi:
 
@@ -54,7 +54,7 @@ Otabek Rahmatning savoliga javob bermay eshikka qaradi. Hasanalini hujradan uzoq
 
 — Qulingiz? — Shundog‘.
 
-Hasanalini bolaliq vaqtida Erondan kishi o‘g‘irlab kelguchi bir turkman qo‘lidan Otabekning bobosi o‘n besh tillo barobariga sotib olgan edi. Hasanalining Otabeklar oilasida qulliqda bo‘lg‘anig‘a elli yillar chamasi zamon o‘tib, endi Otabeklar oilasining chin bir a’zosi bo‘lib ketkan. Xo‘jasi Yusufbek hojiga, ayniqsa, xo‘jazodasi Otabekka itoat va ixlosi tom bo‘lib, buning evaziga ulardan ham ishonch va hurmat ko‘rar edi. Hasanali o‘ttuz yoshliq vaqtida sotib olg‘an bir cho‘riga uylantirilgan bo‘lsa ham, ammo o‘g‘il qizlari bo‘lmag‘an, bo‘lsalar ham yoshliqda o‘lib ketkanlar. Shuning uchun bo‘lsa kerak, Otabekka ixlos qo‘yib, unga o‘z bolasi kabi qarar: «O‘lganimdan keyin ruhimga bir kalima qur’on o‘qusa, bir vaqtlar Hasanali ota ham bor edi deb yodlasa, menga shunisi kifoya» deb qaror bergan va hozirdan boshlab Otabekka bu to‘g‘rida sipo-rishlar berib, undan samimiy va’dalar olib yurg‘uchi oq ko‘ngil bir qul edi.
+Hasanalini bolaliq vaqtida Erondan kishi o‘g‘irlab kelguchi bir turkman qo‘lidan Otabekning bobosi o‘n besh tillo barobariga sotib olgan edi. Hasanalining Otabeklar oilasida qulliqda bo‘lg‘anig‘a elli yillar chamasi zamon o‘tib, endi Otabeklar oilasining chin bir a’zosi bo‘lib ketkan. Xo‘jasi Yusufbek hojiga, ayniqsa, xo‘jazodasi Otabekka itoat va ixlosi tom bo‘lib, buning evaziga ulardan ham ishonch va hurmat ko‘rar edi. Hasanali o‘ttuz yoshliq vaqtida sotib olg‘an bir cho‘riga uylantirilgan bo‘lsa ham, ammo o‘g‘il qizlari bo‘lmag‘an, bo‘lsalar ham yoshliqda o‘lib ketkanlar. Shuning uchun bo‘lsa kerak, Otabekka ixlos qo‘yib, unga o‘z bolasi kabi qarar: «O‘lganimdan keyin ruhimga bir kalima qur’on o‘qusa, bir vaqtlar Hasanali ota ham bor edi deb yodlasa, menga shunisi kifoya» deb qaror bergan va hozirdan boshlab Otabekka bu to‘g‘rida siporishlar berib, undan samimiy va’dalar olib yurg‘uchi oq ko‘ngil bir qul edi.
 
 Hasanali ustida bo‘lg‘an haligi gapdan keyin Rahmat so‘radi:
 
@@ -74,7 +74,7 @@ Ikkilanib berilgan bu javobdan Homid bilan Rahmat bir-birlariga qarashib oldilar
 
 — Kelgan kunimdan Marg‘iloning‘izni xushlamay boshlag‘an edim. Chunki tanishlarim yo‘q, musofirchilik bilinib qolayozg‘an edi. Endi bu soatdan boshlab Marg‘ilondan roziman, negaki, yo‘qlab kelguchi sizning kabi qadrdonlar ham bo‘lur ekan.
 
-— Kechiringiz, bek aka, — dedi Rahmat, — men sizning Marg‘ilon kelganingizni bu kun otamdan eshit-dim.
+— Kechiringiz, bek aka, — dedi Rahmat, — men sizning Marg‘ilon kelganingizni bu kun otamdan eshitdim.
 
 Yo‘qsa, albatta sizni zeriktirmas edim.
 
@@ -82,7 +82,7 @@ Yo‘qsa, albatta sizni zeriktirmas edim.
 
 — To‘g‘ri gap, — dedi Rahmat, — otam Toshkand borg‘anlarida to‘p-to‘g‘ri sizning eshikingizga tushsinlar-da, siz saroyga tushing. Bu taraf bilan sizdan o‘pkani biz qilsaq arziydir.
 
-— Haqqingiz bor, — dedi Otabek, — ammo bi-rinchidan, sizning havlingizni so‘rog‘lab topish menga qiyinroq ko‘rindi, undan so‘ng molimizni ortg‘an tuyakashlar shu saroyg‘a tayinlang‘an edilar.
+— Haqqingiz bor, — dedi Otabek, — ammo birinchidan, sizning havlingizni so‘rog‘lab topish menga qiyinroq ko‘rindi, undan so‘ng molimizni ortg‘an tuyakashlar shu saroyg‘a tayinlang‘an edilar.
 
 — Har holda bu uzr emas.
 
@@ -104,21 +104,21 @@ Otabekning labi qimirlamasdan choy quyib o‘tirgan Hasanali javob berdi:
 
 Hasanali Otabekning yolg‘iz «yo‘q» bilan to‘xtashiga qanoatlanmadi va bu to‘g‘rida o‘z tomonidan izohlar berishni lozim ko‘rdi:
 
-— Bek uchun bir necha joylarga qiz aytdirmak istalingan bo‘lsa ham, — dedi, — avval taqdir bitmaganlik, undan keyin bekning uylanishka bo‘lg‘an qarshiliq-laridan bu kungacha to‘y qilolmay kelamiz. Ulug‘ xo‘ja-mizning qat’iy niyatlari bu safardan qaytg‘ach bekni uylandirishdir.
+— Bek uchun bir necha joylarga qiz aytdirmak istalingan bo‘lsa ham, — dedi, — avval taqdir bitmaganlik, undan keyin bekning uylanishka bo‘lg‘an qarshiliqlaridan bu kungacha to‘y qilolmay kelamiz. Ulug‘ xo‘jamizning qat’iy niyatlari bu safardan qaytg‘ach bekni uylandirishdir.
 
 — Manimcha, uylanishdek nozik bir ish dunyoda yo‘qdir, — dedi Rahmat va Otabekka yuz o‘girdi. — Uylangach, xotining tab’ingga muvofiq kelsa bu juda yaxshi; yo‘qsa, munchalik og‘ir gap dunyoda bo‘lmas. Otabek Rahmatning bu so‘zini samimiyat bilan qarshiladi.
 
-— So‘zingizning to‘g‘rilig‘ida shubha yo‘q, — dedi,— ammo shuni ham qo‘shmoq kerakki, oladirg‘on xotiningiz sizga muvofiq bo‘lishi barobarida er ham xo-ting‘a muvofiquttab’ bo‘lsin.
+— So‘zingizning to‘g‘rilig‘ida shubha yo‘q, — dedi,— ammo shuni ham qo‘shmoq kerakki, oladirg‘on xotiningiz sizga muvofiq bo‘lishi barobarida er ham xoting‘a muvofiquttab’ bo‘lsin.
 
 — Xoting‘a muvofiq bo‘lish va bo‘lmasliqni uncha keragi yo‘q, — dedi Homid e’tirozlanib, — xotinlarga «er» degan ismning o‘zi kifoya... ammo jiyan aytkandek, xotin degan erga muvofiq bo‘lsa bas.
 
-Rahmat kulib Otabekka qaradi. Otabek ham isteh-zolik tabassum orasi Homidga ko‘z qirini tashladi.
+Rahmat kulib Otabekka qaradi. Otabek ham istehzolik tabassum orasi Homidga ko‘z qirini tashladi.
 
 — Uylanishdagi ixtiyorimiz, — dedi Rahmat, — ota-onalarimizda bo‘lg‘anliqdan, oladirg‘an kelinlari o‘g‘illarig‘a yoqsa emas, balki uning ota-onalari o‘zlariga yoqsa bas. Bu to‘g‘rida uylanguchi yigit bilan er qilg‘uchi qizning lom-mim deyishka haq va ixtiyorlari bo‘lmay, bu odatimiz ma’qul va mashru’ ishlardan emasdir. Masalan, men otaonamning yoqdirishlari bilan uylandim... ammo xotinim ota-onamga muvofiq bo‘lsa ham menga muvofiq emas, siz aytgandek, ehtimol men ham xotinimg‘a muvofiq emasdirman... So‘zingiz juda to‘g‘ri, bek aka.
 
 Otabek Rahmatning so‘zini ixlos bilan eshitdi va «sen nima deysan?» degandek qilib Homidga qaradi.
 
-— Jiyan, — dedi Homid Rahmatka qarab, — boshlab uylanishing albatta ota-onang uchun bo‘lib ulardan ranjib yurishingni o‘rni yo‘q. Xotining ko‘nglingga muvofiq kelmas ekan, muvofiqini olib, xotinni ikki qil. Bunisi ham kelishmasa uchunchisini ol. Xotinim muvofiq emas deb zorlanib, hasratlanib yurish er kishi-ning ishi emas. Rahmat Otabekka kulimsirab qaradida, tog‘asig‘a javob berdi.
+— Jiyan, — dedi Homid Rahmatka qarab, — boshlab uylanishing albatta ota-onang uchun bo‘lib ulardan ranjib yurishingni o‘rni yo‘q. Xotining ko‘nglingga muvofiq kelmas ekan, muvofiqini olib, xotinni ikki qil. Bunisi ham kelishmasa uchunchisini ol. Xotinim muvofiq emas deb zorlanib, hasratlanib yurish er kishining ishi emas. Rahmat Otabekka kulimsirab qaradida, tog‘asig‘a javob berdi.
 
 — Xotin ko‘paytirib, ular orasida azoblanishning nima hikmati bo‘lsin? — dedi. — Bir xotin bilan muhabbatlik umr kechirmak, manimcha, eng ma’qul ish. Masalan, ikki xotinliqning bittasi sizmi? Uyingizda har kuni janjal, bir daqiqa tinchlig‘ingiz yo‘q.
 
@@ -148,7 +148,7 @@ Homidning yuzidagi boyag‘i holat yana ham kuchlanib go‘yo toqatsizlang‘and
 
 — Uning havlisi poyafzal rastasining burchagidagi imoratdir. O‘zi davlatmand bir kishi; Toshkand ashroflarining ko‘blari bilan aloqador bo‘lg‘anliqdan balki otangiz bilan tanish chiqar.
 
-— Ehtimol, — dedi Otabek va nima uchundir g‘ayri-ixtiyoriy bir tebrandi. Uning yuzida bir o‘zgarish va vujudida bir chayqalish bor edi. Undagi bu o‘zgarishdan Rahmat xabarsiz bo‘lsa ham, ammo Homid uni yer ostidan ta’qib etar edi. Bu ta’qib Otabekdagi haligi o‘zga-rishni payqabmi yoki tasodifiymi edi, bu to‘g‘rida bir mulohaza aytish, albatta mumkin emas. Yana bir necha vaqt jim qoldilar.
+— Ehtimol, — dedi Otabek va nima uchundir g‘ayri-ixtiyoriy bir tebrandi. Uning yuzida bir o‘zgarish va vujudida bir chayqalish bor edi. Undagi bu o‘zgarishdan Rahmat xabarsiz bo‘lsa ham, ammo Homid uni yer ostidan ta’qib etar edi. Bu ta’qib Otabekdagi haligi o‘zgarishni payqabmi yoki tasodifiymi edi, bu to‘g‘rida bir mulohaza aytish, albatta mumkin emas. Yana bir necha vaqt jim qoldilar.
 
 — Endi biznikiga qachon mehmon bo‘lasiz, bek aka?
 
@@ -160,11 +160,11 @@ Rahmatning bu so‘zi bilan Otabek xayolidan bosh ko‘tardi:
 
 — Ovora bo‘lmoqning nima zarurati bor?
 
-— Bunda ovora bo‘lish degan narsa yo‘q. Iloji bo‘lsa sizni bu saroydan havlig‘a ko‘chiramiz. Hozirga bir kunni tayin qilib bizga mehmon bo‘ling-chi... Otam sizning bilan o‘lturishib Toshkand ahvolotini so‘zlash-makka mushtoqdirlar.
+— Bunda ovora bo‘lish degan narsa yo‘q. Iloji bo‘lsa sizni bu saroydan havlig‘a ko‘chiramiz. Hozirga bir kunni tayin qilib bizga mehmon bo‘ling-chi... Otam sizning bilan o‘lturishib Toshkand ahvolotini so‘zlashmakka mushtoqdirlar.
 
 — Bu saroydan sizlarnikiga ko‘chishim og‘ir, — dedi Otabek, — ammo otangizning ziyoratlariga borishg‘a har qachon hozirman.
 
-— Sog‘ bo‘ling, bek aka, boradirg‘an kuningizni ta-yin qila olasizmi? — Ma’lumingiz, kechalari bo‘sh bo‘laman, shuning bilan birga otangiz qaysi vaqtni ixtiyor qilsalar ijobat etishdan o‘zga choram bo‘lmas.
+— Sog‘ bo‘ling, bek aka, boradirg‘an kuningizni tayin qila olasizmi? — Ma’lumingiz, kechalari bo‘sh bo‘laman, shuning bilan birga otangiz qaysi vaqtni ixtiyor qilsalar ijobat etishdan o‘zga choram bo‘lmas.
 
 — Salomat bo‘lingiz, — dedi Rahmat, — shuni ham sizdan so‘rayin: o‘lturishka begona kishilar ham aytilsa mumkinmi, ozor chekmasmisiz? Chaqirilg‘anda ham o‘zimizga yaqin va ahl kishilar bo‘lur, masalan, Mirzakarim qutidor kabi.
 
@@ -218,7 +218,7 @@ Otabek uyaluv aralash kulimsirab qutidorg‘a qaradi:
 
 Akram hoji unga yo‘l bermadi.
 
-— Hoji akamiz bu kunda qanday ish bilan mash-g‘ullar?
+— Hoji akamiz bu kunda qanday ish bilan mashg‘ullar?
 
 Otabek:
 
@@ -236,21 +236,21 @@ Otabek:
 
 Otabekning bu javobidan yolg‘iz Akram hojigina emas balki, majlisning boshqa a’zolari ham ajablandilar.
 
-Otasining valine’mati bo‘lg‘an bir bekning zulmini iqror etish haqiqatan ham taajjubka loyiq edi. Azizbekning Turkiston xonlig‘ining eng zolim va mustabid sanalg‘an beklarining biri va uning o‘z qa-ramog‘ida bo‘lg‘an Toshkand aholisiga qilg‘an zulmlari Farg‘onaga doston, ammo Akram hojining bu savoli Azizbekning eng yaqini bo‘lg‘an bir kishining o‘g‘lini sinab ko‘rishlik uchun edi. Bu sinash natijasi Akram hojining taajjubini orttirdi va buning sirrini bilishka qi-ziqsindi:
+Otasining valine’mati bo‘lg‘an bir bekning zulmini iqror etish haqiqatan ham taajjubka loyiq edi. Azizbekning Turkiston xonlig‘ining eng zolim va mustabid sanalg‘an beklarining biri va uning o‘z qaramog‘ida bo‘lg‘an Toshkand aholisiga qilg‘an zulmlari Farg‘onaga doston, ammo Akram hojining bu savoli Azizbekning eng yaqini bo‘lg‘an bir kishining o‘g‘lini sinab ko‘rishlik uchun edi. Bu sinash natijasi Akram hojining taajjubini orttirdi va buning sirrini bilishka qiziqsindi:
 
 — Otangiz Azizbekning mushoviri ekan, — dedi Akram hoji, — nima uchun uni bir oz bo‘lsa ham yo‘lg‘a solmaydir?
 
-— Kechiringiz, amak, — deb Otabek kulimsiradi,— siz otamning mushovirlig‘ini boshqacharoq ongla-g‘ang‘a o‘xshadingiz... Bizning beklarga hukm vaqtida ham mushovir bo‘lmoq imkonsiz narsadir. Otam Azizbekning mushoviri va yaqin musohibi sanalsa ham va lekin bu juz’iy ishlardaginadir, buning uchun sizga bir misol keltiray, bu ish shu yaqin oralardag‘ina bo‘ldi: Toshkanddagi jum’alik gap majlislaridan birida bir kishi Azizbekni maxtar va bu maxtovg‘a qarshi ikkinchisi «nega munchalik maxtaysan, Azizbekning asli bir bachcha-da» der. Ularning bu muzokaralarini chetda eshitib turgan xufiyalardan biri bu so‘zni Azizbekning qulog‘iga yetkazur. Ertasiga Azizbek mazkur ikki kishini o‘z huzuriga oldirib maxtovchig‘a ulug‘ mansab ato qilar va ikkinchisini o‘limga buyurar... Bu hukm majlisida hozir turgan otam mahkumning gunohini so‘raganida Azizbek jallodga baqirar: «Tezroq olib chiq!» Otam tag‘in qulliq qilg‘anida jallodg‘a buyurar: «Qo‘ling-dag‘ini bo‘shatib, o‘rniga hojini olib chiq!» — Mana ko‘rdingizmi,
+— Kechiringiz, amak, — deb Otabek kulimsiradi,— siz otamning mushovirlig‘ini boshqacharoq onglag‘ang‘a o‘xshadingiz... Bizning beklarga hukm vaqtida ham mushovir bo‘lmoq imkonsiz narsadir. Otam Azizbekning mushoviri va yaqin musohibi sanalsa ham va lekin bu juz’iy ishlardaginadir, buning uchun sizga bir misol keltiray, bu ish shu yaqin oralardag‘ina bo‘ldi: Toshkanddagi jum’alik gap majlislaridan birida bir kishi Azizbekni maxtar va bu maxtovg‘a qarshi ikkinchisi «nega munchalik maxtaysan, Azizbekning asli bir bachcha-da» der. Ularning bu muzokaralarini chetda eshitib turgan xufiyalardan biri bu so‘zni Azizbekning qulog‘iga yetkazur. Ertasiga Azizbek mazkur ikki kishini o‘z huzuriga oldirib maxtovchig‘a ulug‘ mansab ato qilar va ikkinchisini o‘limga buyurar... Bu hukm majlisida hozir turgan otam mahkumning gunohini so‘raganida Azizbek jallodga baqirar: «Tezroq olib chiq!» Otam tag‘in qulliq qilg‘anida jallodg‘a buyurar: «Qo‘lingdag‘ini bo‘shatib, o‘rniga hojini olib chiq!» — Mana ko‘rdingizmi,
 
 otamning qadru qiymatini.
 
 — Bo‘lmasa aholi xong‘a shikoyatnoma yozmaydirmi?
 
-— Nechanchi shikoyatnomani so‘raysiz, — dedi Otabek, — Azizbekdan zulm, jafo ko‘rganlar bilan birgalikda endi o‘ninchi shikoyatnomamizni yuborg‘andir-miz... Lekin xonning yo‘lboshchisi bo‘lg‘an kishining o‘zi zulmda Azizbekdan bir necha zina baland o‘rinni ishg‘ol etkuchi kimsa bo‘lsa, biz qandog‘ qilayliq. Ammo shunisi ham borki, shu keyingi vaqtlarda Azizbek Qo‘qonning yorlig‘ va farmonlarini iltifotsiz qoldira boshladi. «Itoatdan bosh tortmasin...» degan mulohazada yozg‘an shikoyatlarimizdan markazning ko‘z yumishi ham ehtimoldir. Har holda Toshkand aholisi Azizbek istibdodidan ortiq to‘yindi, kimdan ko‘mak so‘rashg‘a ham bilmaydir.
+— Nechanchi shikoyatnomani so‘raysiz, — dedi Otabek, — Azizbekdan zulm, jafo ko‘rganlar bilan birgalikda endi o‘ninchi shikoyatnomamizni yuborg‘andirmiz... Lekin xonning yo‘lboshchisi bo‘lg‘an kishining o‘zi zulmda Azizbekdan bir necha zina baland o‘rinni ishg‘ol etkuchi kimsa bo‘lsa, biz qandog‘ qilayliq. Ammo shunisi ham borki, shu keyingi vaqtlarda Azizbek Qo‘qonning yorlig‘ va farmonlarini iltifotsiz qoldira boshladi. «Itoatdan bosh tortmasin...» degan mulohazada yozg‘an shikoyatlarimizdan markazning ko‘z yumishi ham ehtimoldir. Har holda Toshkand aholisi Azizbek istibdodidan ortiq to‘yindi, kimdan ko‘mak so‘rashg‘a ham bilmaydir.
 
 Yusufbek hojining qanday odam ekani ayniqsa Akram hojiga onglashilib, bu to‘g‘rida ortiq bahs qilinmadi va so‘z boshqa xususlarga o‘tdi.
 
-Ziyofat samimiyat bilan chaqirilg‘anliqdan dasturxon qadrlik mehmonga maxsus turlangan edi. Ziyo shohichi bilan o‘g‘li Rahmatning har zamon mehmonlarni dasturxonga qistashlari boshqalarning ishtahalarini ochishg‘a sabab bo‘lsa ham, ammo bizning Otabekka sira ham asar qilmas, xayollanib o‘ltirar edi. Ul nima to‘g‘rida xayol surib, qaysi to‘g‘rida o‘ylar edi — buni bi-lish qiyin bo‘lsa ham, biroq uning hozirgi ba’zi harakatlari diqqatni jalb etarlik edilar: xayol surar ekan, uning ko‘zlari ixtiyorsiz kabi qarshisidagi qutidorg‘a qaraydirlar, qutidorning ko‘zi o‘ziga tushdi deguncha ko‘zini undan olib dasturxondagi ko‘ngli tilamagan narsalarga urina boshlaydir... Otabekning bu holini majlisdagilar sezmasalar-da, ammo Homid uni ta’qib etkandek edi.
+Ziyofat samimiyat bilan chaqirilg‘anliqdan dasturxon qadrlik mehmonga maxsus turlangan edi. Ziyo shohichi bilan o‘g‘li Rahmatning har zamon mehmonlarni dasturxonga qistashlari boshqalarning ishtahalarini ochishg‘a sabab bo‘lsa ham, ammo bizning Otabekka sira ham asar qilmas, xayollanib o‘ltirar edi. Ul nima to‘g‘rida xayol surib, qaysi to‘g‘rida o‘ylar edi — buni bilish qiyin bo‘lsa ham, biroq uning hozirgi ba’zi harakatlari diqqatni jalb etarlik edilar: xayol surar ekan, uning ko‘zlari ixtiyorsiz kabi qarshisidagi qutidorg‘a qaraydirlar, qutidorning ko‘zi o‘ziga tushdi deguncha ko‘zini undan olib dasturxondagi ko‘ngli tilamagan narsalarga urina boshlaydir... Otabekning bu holini majlisdagilar sezmasalar-da, ammo Homid uni ta’qib etkandek edi.
 
 — Savdo bilan qanday shaharlarga bordingiz, bek?— deb qutidor so‘radi.
 
@@ -262,13 +262,13 @@ Ziyofat samimiyat bilan chaqirilg‘anliqdan dasturxon qadrlik mehmonga maxsus t
 
 ko‘b mashaqqatlar chekdim.
 
-— Chin savdogar siz emishsiz, — dedi qutidor, — biz shu yoshqa kelib hali o‘zimizning kattaroq shaharlari-mizni ham ko‘ralmadik; siz o‘risning Shamayigacha borg‘ansiz.
+— Chin savdogar siz emishsiz, — dedi qutidor, — biz shu yoshqa kelib hali o‘zimizning kattaroq shaharlarimizni ham ko‘ralmadik; siz o‘risning Shamayigacha borg‘ansiz.
 
 — Yurgan daryo, o‘lturgan bo‘ryo emish, — dedi Akram hoji.
 
 O‘ris shaharlariga borib savdo qilg‘uchilar Turkistonda juda oz hisobda bo‘lib, chet ellarni ko‘rgan Otabek majliska tansiqlandi. O‘rislar to‘g‘risida allaqanday xayoliy rivoyatlar eshitib yurgan qutidor va Ziyo shohichilar-ning Otabekdan haqiqiy holni bilgilari kelib, undan Shamayda ko‘rib, kechirganlarini so‘radilar. Otabek Shamay xotirotini so‘zlab berdi. O‘rislarning siyosiy, iqtisodiy va ijtimoiy taraqqiyotlarini eshitkuchilarni tongg‘a qoldirib, ortiq tafsiloti bilan aytib chiqg‘ach:
 
-— Shamayga bormasimdan ilgari o‘z hukmdorlig‘i-mizni ko‘rib; boshqalar ham shundaydir, deb o‘ylar edim, — dedi bek, — lekin Shamay manim fikrimni ost-ust qilib, o‘zimni ham butunlay boshqa kishi yasadi. Men o‘risning i ora ishlarini ko‘rib, o‘z idoramizning xuddi bir o‘yinchoq bo‘lg‘anlig‘ini iqror etishka majbur bo‘ldim... Bizning idoramiz bu kungi tartibsizligi bilan ketabersa holimizning nima bo‘lishig‘a aqlim yetmay qoldi. Shamayda ekanman, qanotim bo‘lsa, vatanga uchsam, to‘ppa-to‘g‘ri xon o‘rdasiga tushsam-da, o‘risning hukumat qonunlarini birma-bir arz qilsam, xon ham arzimni tinglasa-da, barcha elga yorlig‘ yozib o‘risning idora tartibini dasturilamal etishka buyursa, men ham bir oy ichida o‘z elimni o‘risniki bilan bir qatorda ko‘rsam... ammo o‘z elimga qaytib ko‘rdimki, Shamayda o‘ylag‘anlarim, oshiqqanlarim shirin bir xayol emish.
+— Shamayga bormasimdan ilgari o‘z hukmdorlig‘imizni ko‘rib; boshqalar ham shundaydir, deb o‘ylar edim, — dedi bek, — lekin Shamay manim fikrimni ost-ust qilib, o‘zimni ham butunlay boshqa kishi yasadi. Men o‘risning i ora ishlarini ko‘rib, o‘z idoramizning xuddi bir o‘yinchoq bo‘lg‘anlig‘ini iqror etishka majbur bo‘ldim... Bizning idoramiz bu kungi tartibsizligi bilan ketabersa holimizning nima bo‘lishig‘a aqlim yetmay qoldi. Shamayda ekanman, qanotim bo‘lsa, vatanga uchsam, to‘ppa-to‘g‘ri xon o‘rdasiga tushsam-da, o‘risning hukumat qonunlarini birma-bir arz qilsam, xon ham arzimni tinglasa-da, barcha elga yorlig‘ yozib o‘risning idora tartibini dasturilamal etishka buyursa, men ham bir oy ichida o‘z elimni o‘risniki bilan bir qatorda ko‘rsam... ammo o‘z elimga qaytib ko‘rdimki, Shamayda o‘ylag‘anlarim, oshiqqanlarim shirin bir xayol emish.
 
 Bu yerda so‘zimni eshitkuchi birov ham bo‘lmadi, bo‘lsalar ham: “Sening orzungni shu xonlar eshitadimi, shu beklar ijro qiladimi?” deb meni ma’yus qildilar. Ilgariroq men ularning gapiga bovar qilmay yursam, so‘ngg‘idan to‘g‘ri so‘zni aytkanlarini bildim. Darhaqiqat, mozoristonda «hayya alalfalah» xitobini kim eshitar edi.
 
@@ -286,13 +286,13 @@ Akram hoji:
 
 Homid ham boshqalardan qolishmas uchun: «Xudo kofirning dunyosini bergan» deb qo‘ydi.
 
-— Manimcha, o‘risning bizdan yuqoridalig‘i uning ittifoqidan bo‘lsa kerak, — dedi Otabek, — ammo biz-ning kundan-kunga orqag‘a ketishimizga o‘z ora nizo’imiz sabab bo‘lmoqda, deb o‘ylayman, boshqa xil aytkanda Ziyo amakining fikrlari qisman to‘g‘ri. Oramizda bu qo‘rqunch holatka bahaqqi tushunadirg‘an yaxshi odamlar yo‘q, bil’aks buzg‘uchi va nizo’chi unsurlar tomir yoyib, har zamon sodda xalqni halokat chuqurig‘a qarab tortadilar. Bu kungi qora chopon va qipchoq nizo’larini sizga bir timsol o‘rnida ko‘rsatayin: o‘ylab ko‘rilsin, bu nizo’lardan bizga qanchalik foyda va qipchoq og‘aynilarg‘a nima manfaat hosil bo‘lmoq-da?— Faqat bundan foydalang‘uchilar ikki xalq orasig‘a adovat urug‘ini sochib yurg‘uchi bir necha e’vogar boshluqlarg‘inadir. Masalan, Musulmonqulni kim xolis odam, deb o‘ylaydir? — Uning yurt uchun qon to‘kishdan boshqa nimaga foydasi tegdi? Musulmonqul o‘z g‘arazi yo‘lida orada yo‘q nizolarni qo‘zg‘ab, kuyavi Sheralixonni o‘ldirdi, gunohsiz Murodxonni shahid etdi, qo‘y kabi yovvosh Toshkand hokimi Salimsoqbekni o‘ldirib, o‘rniga Azizbekdek zolimni belguladi va o‘zini mingboshi deb e’lon qilib, aqlsiz bir go‘dakni (Xudoyorni) xon ko‘tarib el yelkasiga mindi. Tuzuk, agar Musulmonqul bu ishlarni bir yaxshi maqsadni kuzatib qilg‘anda, zolimlarni o‘rtadan ko‘tarib, yurtka osoyish berganda, unga kim nima deya olur edi? Holbuki, Toshkand tarixida misli ko‘rilmagan Azizbek kabi vah-shiyni faqat shu Musulmonqul qo‘lidan oldi. Basharti, Musulmonqul chin inson bo‘lsa, insondan vahshiy tug‘ilganini hech kim eshitkan chiqmas. Modomiki, o‘z g‘arazi yo‘lida istibdod orqali el ustiga hukmron bo‘lg‘unchilar yo‘qotilmas ekanlar, bizga najot yo‘qdir, magar shunday g‘arazchilarni ular kim bo‘lsalar ham ish boshidan quvlash va ular o‘rniga yaxshi xolis odamlarni o‘tquzish najotimizning yagona yo‘lidir.
+— Manimcha, o‘risning bizdan yuqoridalig‘i uning ittifoqidan bo‘lsa kerak, — dedi Otabek, — ammo bizning kundan-kunga orqag‘a ketishimizga o‘z ora nizo’imiz sabab bo‘lmoqda, deb o‘ylayman, boshqa xil aytkanda Ziyo amakining fikrlari qisman to‘g‘ri. Oramizda bu qo‘rqunch holatka bahaqqi tushunadirg‘an yaxshi odamlar yo‘q, bil’aks buzg‘uchi va nizo’chi unsurlar tomir yoyib, har zamon sodda xalqni halokat chuqurig‘a qarab tortadilar. Bu kungi qora chopon va qipchoq nizo’larini sizga bir timsol o‘rnida ko‘rsatayin: o‘ylab ko‘rilsin, bu nizo’lardan bizga qanchalik foyda va qipchoq og‘aynilarg‘a nima manfaat hosil bo‘lmoqda?— Faqat bundan foydalang‘uchilar ikki xalq orasig‘a adovat urug‘ini sochib yurg‘uchi bir necha e’vogar boshluqlarg‘inadir. Masalan, Musulmonqulni kim xolis odam, deb o‘ylaydir? — Uning yurt uchun qon to‘kishdan boshqa nimaga foydasi tegdi? Musulmonqul o‘z g‘arazi yo‘lida orada yo‘q nizolarni qo‘zg‘ab, kuyavi Sheralixonni o‘ldirdi, gunohsiz Murodxonni shahid etdi, qo‘y kabi yovvosh Toshkand hokimi Salimsoqbekni o‘ldirib, o‘rniga Azizbekdek zolimni belguladi va o‘zini mingboshi deb e’lon qilib, aqlsiz bir go‘dakni (Xudoyorni) xon ko‘tarib el yelkasiga mindi. Tuzuk, agar Musulmonqul bu ishlarni bir yaxshi maqsadni kuzatib qilg‘anda, zolimlarni o‘rtadan ko‘tarib, yurtka osoyish berganda, unga kim nima deya olur edi? Holbuki, Toshkand tarixida misli ko‘rilmagan Azizbek kabi vahshiyni faqat shu Musulmonqul qo‘lidan oldi. Basharti, Musulmonqul chin inson bo‘lsa, insondan vahshiy tug‘ilganini hech kim eshitkan chiqmas. Modomiki, o‘z g‘arazi yo‘lida istibdod orqali el ustiga hukmron bo‘lg‘unchilar yo‘qotilmas ekanlar, bizga najot yo‘qdir, magar shunday g‘arazchilarni ular kim bo‘lsalar ham ish boshidan quvlash va ular o‘rniga yaxshi xolis odamlarni o‘tquzish najotimizning yagona yo‘lidir.
 
 Otabek majliska tamoman yangi va eshitilmagan fikrlarni so‘zlab ketdi, ular bekning og‘zig‘a anqayishib qolgan edilar. Darhaqiqat, o‘z ora bitmas nizo’larning asli mansha’ini ul yaxshi onglab tahlil qilar va durust qiymat berar edi. Uning shu yo‘sun mulohaza va fikrlari majliska chuvalg‘an ipning uchini topib bergandek bo‘lib, lafzan bo‘lmasa ham ma’nan ularning tahsin va olqishlarini oldi.
 
 Otabek xufton namozi uchun tahorat olishg‘a mehmonxonadan chiqg‘an edi, uning keticha:
 
-— Otaning bolasi-da, — deb Ziyo shohichi mehmon-larga qarab qo‘ydi.
+— Otaning bolasi-da, — deb Ziyo shohichi mehmonlarga qarab qo‘ydi.
 
 — Umri uzoq bo‘lsin, — dedi Akram hoji, — yigitlarimiz ichida eng aqllig‘i ekan...
 
@@ -304,15 +304,15 @@ Bu maxtovlar bilan terisiga sig‘may ketkan Hasanali javob berdi:
 
 — Xudo har narsadan ham bergan yigit ekan, — dedi qutidor.
 
-Ahli majlis Otabekni ko‘klarga ko‘tarib maxtar edi, lekin Homid bu maxtashlarg‘a ishtirok etmas va nimadandir g‘ijing‘andek ko‘rinar edi. Shu orada qutidorning «uylanganmi?» deb Hasanalidan so‘rashi Ho-midga yana boshqacha holat berdi.
+Ahli majlis Otabekni ko‘klarga ko‘tarib maxtar edi, lekin Homid bu maxtashlarg‘a ishtirok etmas va nimadandir g‘ijing‘andek ko‘rinar edi. Shu orada qutidorning «uylanganmi?» deb Hasanalidan so‘rashi Homidga yana boshqacha holat berdi.
 
-Hasanalining so‘ra-g‘uchig‘a bekning qiz yoqdirmaslig‘ini sabab ko‘rsatib, shu kungacha uylanmay kelganligini tafsili bilan hikoya qilib berishidan so‘ng ul toqatsizlang‘andek bo‘ldi:
+Hasanalining so‘rag‘uchig‘a bekning qiz yoqdirmaslig‘ini sabab ko‘rsatib, shu kungacha uylanmay kelganligini tafsili bilan hikoya qilib berishidan so‘ng ul toqatsizlang‘andek bo‘ldi:
 
 — Balki begingizning tama’lari xon qizidadir, — dedi istehzo bilan Homid, — bundog‘ yigitlar uylanganlarida ham kishi qizini umr bo‘yi azob ichida o‘tkazadirlar...
 
-Sababiga tushunish qiyin bo‘lg‘an bu istehzoga qar-shi Hasanali sukut qilmadi:
+Sababiga tushunish qiyin bo‘lg‘an bu istehzoga qarshi Hasanali sukut qilmadi:
 
-— Men uning xon qizini olish maqsadi borlig‘ini bilmayman, — dedi kulimsirab, — biroq ul xon qizini olsa arzimaydirgan yigit emas... hatto zarxarid quli bo‘lg‘anim holda menga ham qattig‘ so‘z aytishdan saq-lang‘an bir yigit o‘z nikohida bo‘lg‘an ozod bir qizg‘a albatta zahmat bermas, deb o‘ylayman. Ba’zi xotin uradirgan va xotin ustiga xotin olib, xotinlarig‘a zulm qiladirg‘an hayvonsifat kishilardan bo‘lib ketishi menimcha ehtimoldan juda uzoqdir, inim mulla Homid...
+— Men uning xon qizini olish maqsadi borlig‘ini bilmayman, — dedi kulimsirab, — biroq ul xon qizini olsa arzimaydirgan yigit emas... hatto zarxarid quli bo‘lg‘anim holda menga ham qattig‘ so‘z aytishdan saqlang‘an bir yigit o‘z nikohida bo‘lg‘an ozod bir qizg‘a albatta zahmat bermas, deb o‘ylayman. Ba’zi xotin uradirgan va xotin ustiga xotin olib, xotinlarig‘a zulm qiladirg‘an hayvonsifat kishilardan bo‘lib ketishi menimcha ehtimoldan juda uzoqdir, inim mulla Homid...
 
 Hasanali o‘tkan faslda Homidning o‘z og‘zidan xotinlarig‘a qarshi qamchi ishlatkanini eshitkan edi. Shunga binoan uning bu oxirg‘i jumlasi Homidni yerga qaratib, lom deyishka majol bermay qo‘ydi. Ziyo shohichi qaynisi Homidga «Tuzlatildingmi»? degandek qilib qaradi va Hasanalidan afu so‘radi:
 
@@ -322,7 +322,7 @@ Qutidor ham Hasanalining ko‘nglini ko‘tarib tushdi:
 
 — Gapingiz to‘g‘ri, ota, — dedi, — Otabek xon qizig‘a loyiq bir yigit ekan. Bahslashish uchun Homidga yo‘l qolmag‘an edi. Bir turlik iljayib yer tegidan Hasanaliga ko‘z tashladi.
 
-Oshdan keyin boshlab Homid, so‘ngra boshqa meh-monlar tarqalishdilar. Otabek bilan qutidorning yo‘llari bir bo‘lg‘anliqdan birgalashib ketdilar. Qutidor havlisiga qayrilar ekan, bek bilan xayrlashdi:
+Oshdan keyin boshlab Homid, so‘ngra boshqa mehmonlar tarqalishdilar. Otabek bilan qutidorning yo‘llari bir bo‘lg‘anliqdan birgalashib ketdilar. Qutidor havlisiga qayrilar ekan, bek bilan xayrlashdi:
 
 — Albatta, birisi kun biznikiga marhamat qilasiz, tuzikmi?
 
@@ -334,17 +334,17 @@ bo‘lmasmi-a?
 
 — Rahmat... Xayr, salomat bo‘lingiz.
 
-Ular to‘xtab so‘zlashqan o‘rinlaridan xayrlashib uzoq-lashg‘ach, shundagi bir burchakdan choponig‘a burkangan bir kishi chiqib, haligilar kelgan tomong‘a qarab yurdi...
+Ular to‘xtab so‘zlashqan o‘rinlaridan xayrlashib uzoqlashg‘ach, shundagi bir burchakdan choponig‘a burkangan bir kishi chiqib, haligilar kelgan tomong‘a qarab yurdi...
 
 # 3. Bek oshiq
 
-Saroy tinch uyquda, tun yarim. Hasanali hujraning uzun burama qulufini ochibichkariga sham’ yoqdi va bekning to‘shagini yozib uning kirib yotishini kutib turdi. Ammo Otabek nima uchundir tez kira bermadi. Hujra eshigini ochilg‘anidan, sham’ yoqilib, o‘rin yozil-g‘anidan go‘yo xabarsiz kabi ustung‘a suyalg‘ancha qotib turar edi.
+Saroy tinch uyquda, tun yarim. Hasanali hujraning uzun burama qulufini ochibichkariga sham’ yoqdi va bekning to‘shagini yozib uning kirib yotishini kutib turdi. Ammo Otabek nima uchundir tez kira bermadi. Hujra eshigini ochilg‘anidan, sham’ yoqilib, o‘rin yozilg‘anidan go‘yo xabarsiz kabi ustung‘a suyalg‘ancha qotib turar edi.
 
 — O‘rningizni yozdim, bek.
 
 Otabek bu so‘z bilan hujraga kirdi va borib to‘shagi yonig‘a o‘lturdi. Hasanali bekning yeshinib yotishini kutib turar, chunki uni yotquzib yoqilg‘an sham’ni o‘zi bilan narigi hujraga olib chiqmoqchi edi. Biroq Otabek to‘shagi yonig‘a o‘lturdida, yana o‘ylab qoldi... Otabek bir necha kunlardan beri Hasanalining ko‘ziga boshqacha ko‘rinar edi.
 
-Hasanali Otabekda shu kungacha ko‘rilmagan qiziq bir holatka besh-olti kundan beri ajabsinib yurar edi. Hasanalini ajabsindirgan holat ham bekning shuning singari xayol ichida barchani unutib qo‘yishi va boshqa ishlarga e’tibor va parvosizligi edi. Hasanali bekning hozirg‘i ipidan-ninasigacha bo‘l-g‘an qiziq holini uzoq kuzatib turdi. Lekin Otabek xayol surishdan zerikmasa ham Hasanali kuzatishidan zerikdi.
+Hasanali Otabekda shu kungacha ko‘rilmagan qiziq bir holatka besh-olti kundan beri ajabsinib yurar edi. Hasanalini ajabsindirgan holat ham bekning shuning singari xayol ichida barchani unutib qo‘yishi va boshqa ishlarga e’tibor va parvosizligi edi. Hasanali bekning hozirg‘i ipidan-ninasigacha bo‘lg‘an qiziq holini uzoq kuzatib turdi. Lekin Otabek xayol surishdan zerikmasa ham Hasanali kuzatishidan zerikdi.
 
 — Menda yumushingiz yo‘qmi?
 
@@ -360,11 +360,11 @@ kuzatkuchiga qaradi:
 
 Hasanali sham’ni olib, o‘z hujrasiga chiqdi. Uning hujrasi Otabekning bilan bir qatorda bo‘lib, gazmol, poyafzal va shuning singari mollar ila to‘lg‘an va Otabekdan boshqa, alohida hujrada turishi ham shu mollarni saqlab yotish uchun edi. Hasanali o‘rnini yozar ekan «tavba» deb qo‘ydi.
 
-Yuqorida so‘zlang‘anidek, Otabekdagi bu holatni biror haftalardan beri payqasa ham hozirgidek andishaga tushmagan va bunchalik diqqat etmagan edi. Xo‘ja-zodasidagi bu holat uni har turlik mulohazalarga olib keta boshladi. To‘shagi ustiga o‘lturib, oq soqolini o‘ng qo‘li bilan tutamlab o‘ylar edi: savdo to‘g‘risida biror xato qildimi, Ziyo shohichinikida taomdan tuzukroq to-tinmadi, biror og‘rig‘i bormikan... Musofirchiliqda og‘risa... Ammo bu mulohazalarining bittasiga ham o‘zi qanoatlanmadi. Zero savdo to‘g‘rilari undan yashirin emas, og‘rig‘anda ham albatta shikoyat eshitar edi.
+Yuqorida so‘zlang‘anidek, Otabekdagi bu holatni biror haftalardan beri payqasa ham hozirgidek andishaga tushmagan va bunchalik diqqat etmagan edi. Xo‘jazodasidagi bu holat uni har turlik mulohazalarga olib keta boshladi. To‘shagi ustiga o‘lturib, oq soqolini o‘ng qo‘li bilan tutamlab o‘ylar edi: savdo to‘g‘risida biror xato qildimi, Ziyo shohichinikida taomdan tuzukroq to-tinmadi, biror og‘rig‘i bormikan... Musofirchiliqda og‘risa... Ammo bu mulohazalarining bittasiga ham o‘zi qanoatlanmadi. Zero savdo to‘g‘rilari undan yashirin emas, og‘rig‘anda ham albatta shikoyat eshitar edi.
 
-O‘ylab-o‘ylab bir narsaga ham aqli yetalmagach, o‘rnidan turib toqchada yonib turgan sham’ni o‘chirdi. Hujra orqa-o‘ngni ajratib bo‘lmasliq qorong‘ilandi. Qo-rong‘ida turtinib hujra eshigiga keldi-da, avaylab g‘ijirlatmay eshikni ochdi va sekingina tashqarig‘a bosh chi-qarib saroyni kuzatdi. Kishi yo‘qliqqa qanoat hosil etib, mahsichan oyog‘ini ohista qo‘yib Otabek hujrasining yonida to‘xtadi, saroyni yana qarab chiqdi. Saroy qopqorong‘ i, tinch uyquda, ammo bu tinchlikni saroy ot-xonasidagi otlarning kart-kurt xashak chaynashlari va atrofdagi xo‘rozlarning qichqirishlarig‘ina buzar edilar. Hasanali sekingina daricha ostig‘a yotib hujra ichiga quloq soldi. Hujra ichi tinch edi. Oradan uchto‘ rt daqiqa fursat o‘tib hujradan ship etkan tovush eshitmadi. Tag‘in bir necha daqiqa quloq uzmay turib, so‘ngra o‘rnidan qo‘zg‘almoqchi bo‘lg‘an edi, ichkaridan «ufff» degan ixrash eshitdi. Hasanalining quloqlari tikkayib o‘rnidan turdi, ko‘zi olalang‘an edi.
+O‘ylab-o‘ylab bir narsaga ham aqli yetalmagach, o‘rnidan turib toqchada yonib turgan sham’ni o‘chirdi. Hujra orqa-o‘ngni ajratib bo‘lmasliq qorong‘ilandi. Qorong‘ida turtinib hujra eshigiga keldi-da, avaylab g‘ijirlatmay eshikni ochdi va sekingina tashqarig‘a bosh chiqarib saroyni kuzatdi. Kishi yo‘qliqqa qanoat hosil etib, mahsichan oyog‘ini ohista qo‘yib Otabek hujrasining yonida to‘xtadi, saroyni yana qarab chiqdi. Saroy qopqorong‘ i, tinch uyquda, ammo bu tinchlikni saroy ot-xonasidagi otlarning kart-kurt xashak chaynashlari va atrofdagi xo‘rozlarning qichqirishlarig‘ina buzar edilar. Hasanali sekingina daricha ostig‘a yotib hujra ichiga quloq soldi. Hujra ichi tinch edi. Oradan uchto‘ rt daqiqa fursat o‘tib hujradan ship etkan tovush eshitmadi. Tag‘in bir necha daqiqa quloq uzmay turib, so‘ngra o‘rnidan qo‘zg‘almoqchi bo‘lg‘an edi, ichkaridan «ufff» degan ixrash eshitdi. Hasanalining quloqlari tikkayib o‘rnidan turdi, ko‘zi olalang‘an edi.
 
-— Bek og‘riq, — dedi ko‘ngildan va jazmlanib hujra eshigiga yurib keldi. Eshikni ochib Otabek yonig‘a kirmoqchi edi. Eshikni itarishka borg‘an qo‘lini qoldirib «balki og‘riq  emasdir» deb to‘xtaldi. Yana kiraymi, yo‘qmi, deb ikkilanib turg‘andan keyin yurib, o‘zining hujrasiga keldi. Ammo Otabek to‘g‘risidagi tashvishi boyag‘idan o‘n qayta ortqan edi. Yeshinib uxlarg‘a yotqan bo‘lsa ham bekning xususi uni ko‘z yumg‘ali qo‘ymadi. Bek to‘g‘risida har turlik xayollarga bormoqda edi. Yusufbek hojining «O‘g‘lim yosh, sen dunyoning issiq-sovug‘ini tatig‘an va manim ishongan kishimsan. O‘g‘limning har bir holidan xabar olib turish sening vazi-fangdir», deb ta’kidlashi, Otabekning onasi — O‘zbek oyimning yoshliq ko‘z bilan: «Seni xudoga, Otamni senga topshirdim!» — deb yolborishlari, zorillashlari uning quloqlari ostida takrorlang‘andek bo‘lar edilar. Uxlab ketalmadi. Ko‘ynakchan egniga choponini yopinib o‘rnidan turdi, hujradan chiqib Otabek darichasi ostig‘a yana kelib o‘lturdi.
+— Bek og‘riq, — dedi ko‘ngildan va jazmlanib hujra eshigiga yurib keldi. Eshikni ochib Otabek yonig‘a kirmoqchi edi. Eshikni itarishka borg‘an qo‘lini qoldirib «balki og‘riq  emasdir» deb to‘xtaldi. Yana kiraymi, yo‘qmi, deb ikkilanib turg‘andan keyin yurib, o‘zining hujrasiga keldi. Ammo Otabek to‘g‘risidagi tashvishi boyag‘idan o‘n qayta ortqan edi. Yeshinib uxlarg‘a yotqan bo‘lsa ham bekning xususi uni ko‘z yumg‘ali qo‘ymadi. Bek to‘g‘risida har turlik xayollarga bormoqda edi. Yusufbek hojining «O‘g‘lim yosh, sen dunyoning issiq-sovug‘ini tatig‘an va manim ishongan kishimsan. O‘g‘limning har bir holidan xabar olib turish sening vazifangdir», deb ta’kidlashi, Otabekning onasi — O‘zbek oyimning yoshliq ko‘z bilan: «Seni xudoga, Otamni senga topshirdim!» — deb yolborishlari, zorillashlari uning quloqlari ostida takrorlang‘andek bo‘lar edilar. Uxlab ketalmadi. Ko‘ynakchan egniga choponini yopinib o‘rnidan turdi, hujradan chiqib Otabek darichasi ostig‘a yana kelib o‘lturdi.
 
 Tun ayoz, izg‘iriq yel to‘rt tarafka yugurib jon achitmakchi bo‘lar edi. Hasanali yarim yalang‘och holda junjayib daricha ostida, izg‘iriq quchog‘ida o‘lturar erdi. Ul yegan sovug‘ig‘a iltifot etmas, vujudini izg‘iriqqa topshirib, fikrini hujra ichiga yuborg‘an edi.
 
@@ -392,7 +392,7 @@ Ertalabki choy hozirlang‘an. Otabek xomush o‘lturub, Hasanali ersa uning hol
 
 Otabek savol tashlag‘uchig‘a qarab oldi va tasdiq ishorasini berib:
 
-— Bilmadim, — dedi va bir oz to‘xtab izoh berdi. — Xomushligim sizga ham sezildimi, bilmadim... Mar-g‘ilon havosi mizojimga to‘g‘ri kelmaganga o‘xshaydir...
+— Bilmadim, — dedi va bir oz to‘xtab izoh berdi. — Xomushligim sizga ham sezildimi, bilmadim... Marg‘ilon havosi mizojimga to‘g‘ri kelmaganga o‘xshaydir...
 
 — Aytkaningizdek, — dedi Hasanali. — Marg‘ilonning havosi buziq ekan, bir-ikki kundan beri manim ham ahvolim o‘zgarib boshladi. Marg‘ilondan tez jo‘namasaq men ham ishdan chiqadirg‘an o‘xshayman...
 
@@ -410,7 +410,7 @@ Hasanalining sinashi nihoyatiga yetkandek bo‘ldi, hatto yuqoridag‘i javobni 
 
 — Aytingiz-chi, men sizning kimingiz?
 
-Otabek, Hasanalining maqsadig‘a tushunolmay maj-hul unga nazar tashladi:
+Otabek, Hasanalining maqsadig‘a tushunolmay majhul unga nazar tashladi:
 
 — Sizmi? — deb kulimsiradi. — Otam bo‘lmasangiz ham meni otaliq muhabbati bilan suygan sodiq va mehribon bir kishimsiz — ya’ni ma’naviy otam.
 
@@ -430,11 +430,11 @@ Hasanali tusini buzmadi:
 
 — Qiziq gaplar so‘zlaysiz, — dedi Otabek, taajjubi ortqan edi. — Menga qandog‘ yomonlik sog‘indingiz-ki, sizga ishonchim bitsin? Vasvasalanishning o‘rni yo‘q, mundan so‘ng ham sizning xayrixohona kengashlaringizga, ham vujudingizga muhtojman, amonatim, boshqam mundan keyin ham ona qornida saqlang‘andek sizda saqlanishig‘a ishonaman va bunga sizning ham amin bo‘lishingiz kerak, ota.
 
-— Lekin... til bilan ko‘ngil boshqa-boshqadir, o‘g‘-lim... Otabek bu ters va qo‘rs muqobaladan toqatsizlandi:
+— Lekin... til bilan ko‘ngil boshqa-boshqadir, o‘g‘lim... Otabek bu ters va qo‘rs muqobaladan toqatsizlandi:
 
 — Yanglishasiz, ota.
 
-— Yanglishmayman, bil’aks bilib, qanoatlanib so‘z-layman.
+— Yanglishmayman, bil’aks bilib, qanoatlanib so‘zlayman.
 
 — Tilim bilan ko‘nglimning boshqalig‘ini isbot qilingiz. Hasanali ginalik qiyofada qoshlarini chimirdi va:
 
@@ -464,7 +464,7 @@ Otabek o‘ziga qattig‘ tikilib turg‘an Hasanalidan yuzini chetka burishka m
 
 — ...
 
-Otabek qip-qizil qizarib gunohkorlardek yerga qara-g‘an edi. Hasanalining yuziga padorona tarahhum tusi kirib, keksalarga maxsus ohangdor bir tovush bilan bek-ning ustidagi og‘ir yukni ola boshladi:
+Otabek qip-qizil qizarib gunohkorlardek yerga qarag‘an edi. Hasanalining yuziga padorona tarahhum tusi kirib, keksalarga maxsus ohangdor bir tovush bilan bekning ustidagi og‘ir yukni ola boshladi:
 
 — Aybi yo‘q, o‘g‘lim, — dedi, — muhabbat juda oz yigitlarga muyassar bo‘ladig‘an yurak javharidir. Shuning bilan birga ko‘b vaqtlar kishiga zararlik ham bo‘lib chiqadir.
 
@@ -476,9 +476,9 @@ Bu keyingi gap bilan Otabek ko‘tarilib Hasanaliga qaradi va uzoq tin olib yana
 
 Poyafzal bozori va uning burchagidagi havli... O‘qug‘uvchi albatta bu havlining egasi bilan tanish chiqar. Ko‘rimsiz, chirk bosib qorayg‘an, juda ko‘b xizmat qilib keksaygan, ochib-yopqanda anvo’i — turlik dodi-faryod qiladirg‘an, bunda sanalg‘an sifatlarini bir yerga jamlab natija chiqarg‘anda «sharti ketib, parti qolg‘an» bir darbozaning ostonasidan uch-to‘rt qadam ichkariga kirilsa Buxoro zindonlaridan birini his etilur va qorong‘u yo‘lakning nihoyatidagi yorug‘liqqa tomon oshiqilur. Qoqilib-suqilib yo‘lak zindonidan qutiling‘ach bir ulug‘ ariq yoqasig‘a, o‘rdadek havliga chiqilur va rohat tin olinur. Havlining kun chiqarida kun botishig‘a qaratib soling‘an, uncha maxtarliq bo‘lmasa ham ammo zamonasining olding‘i binolaridan hisoblang‘an bir ayvon bilan bir uyga ko‘z tushadir. Sahn va binolar kishi zotidan bo‘sh, shuning uchun bu havli oilaning tashqarig‘i qismi — mehmonxona ekanligi onglashilur. Sahnning tun va kun botar jihatlari kichkina hujralar bilan o‘ralg‘an va bu hujralarning barcha eshiklari yopiq va qulflang‘an holda bo‘lib mollar bilan bandligi va uy egasining davlatlik kishi bo‘lg‘anlig‘i bilinur. Havlining janub tarafi do‘konlar orqasi, ammo katta tup gilos yog‘ochlari qoplab yotadirlar.
 
-Endi biz tashqari havlini qo‘yib mehmonxonaning yonidan ichkariga kiramiz. Ichkari havlining yo‘lagi ham nargisidek usti va bag‘ri yopiq — qorong‘u, yo‘lakning nihoyatiga borib o‘ngga yurilsa axtaxonaga, chapka yurilsa birinchi martaba kirganimizdek ulug‘ bir havliga chiqarmiz. Havlining to‘rt tarafi turlik ehtiyoj binolari bilan va to‘rdagi binoning ikki biqini katta uylar bilan o‘ralg‘an bo‘lib, shu ikki uyning orasig‘a o‘lturgan koshinkor va naqshin chorxari ayvon bu havlining birin-chi martaba ko‘zga chalinadirg‘an ortiqliqlaridandir. Shu chorxari ayvonning o‘rta bir yerida, ustiga atlas ko‘rpalar yopilg‘an tanchaning to‘rida devorga suyanib, avrasiga qora movut sirilgan sovsar po‘stin kiyib bir kishi o‘ltu-radir. Bu kishi bilan ikkinchi martaba tanishib o‘lturmaymiz, chunki, bu odam o‘qug‘uchi bilan tanishqan — Mirzakarim qutidor. Tanchaning ikki biqinida ikki xotin: bulardan bittasi ichidan atlas ko‘ynak, ustidan odmi xon atlas guppi kiygan, boshig‘a oq dakanani xom tashlag‘an, o‘ttuz besh yoshlar chamaliq go‘zal, xush bichim bir xotin. Yuzidan muloyimlik, eriga itoat, to‘g‘riliq ma’nolari tomib turg‘an bu xotin qutidorning rafiqasi — Oftob oyim, ikkinchisi yetmishlardan o‘tkan bir kampir.
+Endi biz tashqari havlini qo‘yib mehmonxonaning yonidan ichkariga kiramiz. Ichkari havlining yo‘lagi ham nargisidek usti va bag‘ri yopiq — qorong‘u, yo‘lakning nihoyatiga borib o‘ngga yurilsa axtaxonaga, chapka yurilsa birinchi martaba kirganimizdek ulug‘ bir havliga chiqarmiz. Havlining to‘rt tarafi turlik ehtiyoj binolari bilan va to‘rdagi binoning ikki biqini katta uylar bilan o‘ralg‘an bo‘lib, shu ikki uyning orasig‘a o‘lturgan koshinkor va naqshin chorxari ayvon bu havlining birinchi martaba ko‘zga chalinadirg‘an ortiqliqlaridandir. Shu chorxari ayvonning o‘rta bir yerida, ustiga atlas ko‘rpalar yopilg‘an tanchaning to‘rida devorga suyanib, avrasiga qora movut sirilgan sovsar po‘stin kiyib bir kishi o‘lturadir. Bu kishi bilan ikkinchi martaba tanishib o‘lturmaymiz, chunki, bu odam o‘qug‘uchi bilan tanishqan — Mirzakarim qutidor. Tanchaning ikki biqinida ikki xotin: bulardan bittasi ichidan atlas ko‘ynak, ustidan odmi xon atlas guppi kiygan, boshig‘a oq dakanani xom tashlag‘an, o‘ttuz besh yoshlar chamaliq go‘zal, xush bichim bir xotin. Yuzidan muloyimlik, eriga itoat, to‘g‘riliq ma’nolari tomib turg‘an bu xotin qutidorning rafiqasi — Oftob oyim, ikkinchisi yetmishlardan o‘tkan bir kampir.
 
-Oftob oyimning onasi — Oysha bibi. O‘choq boshida qo‘polg‘ina, qirq besh yoshlar chamaliq yana bir xotin choy qaynatib yuradir. Bu xotin ersa oilaning cho‘risi — To‘ybeka. Biz bular bilan tanishishni shu yerda qoldirib ayvonning chap tarafidagi daricha orqalik uyga kiramiz, ham uyning to‘riga soling‘an atlas ko‘rpa, par yostiq quchog‘ida sovuqdan erinibmi va yo boshqa bir sabab bilanmi uyg‘oq yotqan bir qizni ko‘ramiz. Uning qora zulfi par yostiqning turlik tomonig‘a tartibsiz suratda to‘zg‘ib, quyuq jinggila kiprak ostidag‘i timqora ko‘zlari bir nuqtag‘a tikilgan-da, nimadir bir narsani ko‘rgan kabi... qop-qora kamon, o‘tib ketkan nafis, qiyig‘ qoshlari chimirilganda, nimadir bir narsadan cho‘chigan kabi... to‘lg‘an oydek g‘uborsiz oq yuzi bir oz qizilliqg‘a aylangan-da, kimdandir uyalg‘an kabi... Shu vaqt ko‘rpani qayirib ushlagan oq nozik qo‘llari bilan latif burnining o‘ng tomonida, tabi’atning nihoyatda usta qo‘li bilan qo‘ndirilg‘an qora xolini qashidi va boshini yostiqdan olib o‘lturdi. Sariq rupoh atlas ko‘ynakning ustidan uning o‘rtacha ko‘kragi bir oz ko‘tarilib turmoq-da edi. Turib o‘lturgach boshini bir silkitdi-da, ijirg‘anib qo‘ydi. Silkinish orqasida uning yuzini to‘zg‘ig‘an soch tolalari o‘rab olib jonso‘z bir suratka kirgizdi. Bu qiz suratida ko‘ringan malak qutidorning qizi — Kumushbibi edi.
+Oftob oyimning onasi — Oysha bibi. O‘choq boshida qo‘polg‘ina, qirq besh yoshlar chamaliq yana bir xotin choy qaynatib yuradir. Bu xotin ersa oilaning cho‘risi — To‘ybeka. Biz bular bilan tanishishni shu yerda qoldirib ayvonning chap tarafidagi daricha orqalik uyga kiramiz, ham uyning to‘riga soling‘an atlas ko‘rpa, par yostiq quchog‘ida sovuqdan erinibmi va yo boshqa bir sabab bilanmi uyg‘oq yotqan bir qizni ko‘ramiz. Uning qora zulfi par yostiqning turlik tomonig‘a tartibsiz suratda to‘zg‘ib, quyuq jinggila kiprak ostidag‘i timqora ko‘zlari bir nuqtag‘a tikilgan-da, nimadir bir narsani ko‘rgan kabi... qop-qora kamon, o‘tib ketkan nafis, qiyig‘ qoshlari chimirilganda, nimadir bir narsadan cho‘chigan kabi... to‘lg‘an oydek g‘uborsiz oq yuzi bir oz qizilliqg‘a aylangan-da, kimdandir uyalg‘an kabi... Shu vaqt ko‘rpani qayirib ushlagan oq nozik qo‘llari bilan latif burnining o‘ng tomonida, tabi’atning nihoyatda usta qo‘li bilan qo‘ndirilg‘an qora xolini qashidi va boshini yostiqdan olib o‘lturdi. Sariq rupoh atlas ko‘ynakning ustidan uning o‘rtacha ko‘kragi bir oz ko‘tarilib turmoqda edi. Turib o‘lturgach boshini bir silkitdi-da, ijirg‘anib qo‘ydi. Silkinish orqasida uning yuzini to‘zg‘ig‘an soch tolalari o‘rab olib jonso‘z bir suratka kirgizdi. Bu qiz suratida ko‘ringan malak qutidorning qizi — Kumushbibi edi.
 
 Kumushbibi bir necha kundan beri sovuq havo tegdirib, bosh og‘rig‘i va ko‘z tinishka o‘xshash og‘rig‘lardan shikoyat qilib yurar, shuning uchun onasi «tinch uxlasin, ortiq urinmasin» deb bu kun namozga ham uyg‘otdirmag‘an edi. Kumush, kiyinib uydan chiqdi, To‘ybeka tomonidan hozirlanib berilgan issig‘ suv bilan yuzini yuvdi. Uyiga kirib artinib, tuzatingach ayvonga chiqdi. Ayvondagilarga salom berib otasining yonig‘a kelib o‘lturdi.
 
@@ -510,11 +510,11 @@ Choyni ichib bo‘lg‘andan keyin qutidor fotiha o‘qub o‘rnidan turdi:
 
 — Bor.
 
-— Bor bo‘lsa yaxshi. Bir ozdan so‘ng et olib kirguzarman, varaqi pishirib qo‘yingiz. Oftob oyim varaqi pishirishdan u kungi mehmon-ning uncha-muncha kishi bo‘lmag‘anlig‘ini bildi.
+— Bor bo‘lsa yaxshi. Bir ozdan so‘ng et olib kirguzarman, varaqi pishirib qo‘yingiz. Oftob oyim varaqi pishirishdan u kungi mehmonning uncha-muncha kishi bo‘lmag‘anlig‘ini bildi.
 
 — Qanaqa mehmon edi?
 
-— Sen tanimassan, toshkandlik bir yigit, tag‘i shu yerda-gi uch-to‘rtta og‘aynilar.
+— Sen tanimassan, toshkandlik bir yigit, tag‘i shu yerdagi uch-to‘rtta og‘aynilar.
 
 Tuzikmi, aytkanlarimni uqdingmi?
 
@@ -524,11 +524,11 @@ Kumushbibi otasining so‘ziga iltifot qilmadi. Qutidor do‘koniga jo‘nag‘a
 
 Kumushbibi xomush edi. Bir narsa to‘g‘risida o‘ylarmidi yoki bosh og‘rig‘isi kuchlikmidi, har holda namozshom gul kabi yopiq edi. Qarshisida o‘lturg‘an buvisining o‘tkanketkandan qilg‘an hikoyalariga erinibgina quloq berar va ko‘nglini ochish uchun aytilgan qiziq so‘zlarga iljayish bilan javoblanar edi.
 
-Kumushbibi o‘zining bir soatcha vaqtini shu ko‘yi kechirdi, so‘ngra o‘rnidan turib kichkina latif oyoqla-rig‘a otasining yaqindag‘ina olib bergan qala kavshini kiydi va oshxona yumishi bilan qorishib yotqan onasi-ning oldig‘a bordi.
+Kumushbibi o‘zining bir soatcha vaqtini shu ko‘yi kechirdi, so‘ngra o‘rnidan turib kichkina latif oyoqlarig‘a otasining yaqindag‘ina olib bergan qala kavshini kiydi va oshxona yumishi bilan qorishib yotqan onasining oldig‘a bordi.
 
 Kumushbibi endi o‘n yettini qo‘yib o‘n sakkizga qadam bosqanliqdan bo‘yi ham onasig‘a yetayozg‘an, ammo jussasi onasig‘a ko‘ra to‘laroq edi. Onasining yumishig‘a bir oz qarab turg‘anidan keyin tashqarig‘a tomon ketdi. Ayvonning bir chetidan mehmonxonada gilam to‘shab uringan To‘ybekaga qarang‘an bo‘ldi-da, ayvonning o‘rta ustuniga kelib suyandi. Endi boyag‘ig‘a qarag‘anda bir oz yengillangansumon, jon olg‘uchi qora ko‘zlari harakatlana boshlag‘an, bo‘g‘riqqan qizil yuzlari ochilinqirag‘an edilar. Ayvon ustuniga suyang‘ach, qora qiyig‘ qoshlarini chimirib ko‘cha yo‘lak tomong‘a qaradi, bir oz qarab turdi-da, ayvondan yerga tushib yo‘lak tomong‘a, ariq bo‘yig‘a ketdi.
 
-Suv bir do‘konning ostidan chiqib, bu havlida uch-to‘rt quloch chamasi ochiq havoda oqar va ko‘prik-tom ostig‘a ketar edi. Kumushbibi ariq bo‘yidan bir o‘rinni ko‘zladi-da, sakrab narigi yuziga o‘tdi va cho‘nqaydi. Uning ko‘zlari mulo-yimg‘ina suv ustiga og‘dilar. Ariqning musaffo tiniq suvi yovoshg‘ina oqib kelar, Kumushbibining qarshisig‘a yetkanda go‘yoki, uning ta’zimi uchun sekingina bir charx urib qo‘yar, o‘z ustida o‘lturgan sohiraning sihriga musaxxar bo‘lg‘an kabi tag‘i bir kattaroq doirada aylangach, ohistag‘ina ko‘prik ostig‘a oqib ketar edi. Ariq suvining nihoyatsiz bu harakatini uzoq ko‘zdan kechirib o‘lturg‘ach, qo‘l uzatib suvdan oldi va yuzini yuvdi. Uning yuzini o‘pib tushkan suv tomchilari bilan ariq harakatka kelib chayqaldi, go‘yoki suv ichida bir fitna yuz bergan edi... Ikkinchi, uchinchi qaytalab yuz yuvishda bu fitna tag‘i ham kuchaydi...
+Suv bir do‘konning ostidan chiqib, bu havlida uch-to‘rt quloch chamasi ochiq havoda oqar va ko‘prik-tom ostig‘a ketar edi. Kumushbibi ariq bo‘yidan bir o‘rinni ko‘zladi-da, sakrab narigi yuziga o‘tdi va cho‘nqaydi. Uning ko‘zlari muloyimg‘ina suv ustiga og‘dilar. Ariqning musaffo tiniq suvi yovoshg‘ina oqib kelar, Kumushbibining qarshisig‘a yetkanda go‘yoki, uning ta’zimi uchun sekingina bir charx urib qo‘yar, o‘z ustida o‘lturgan sohiraning sihriga musaxxar bo‘lg‘an kabi tag‘i bir kattaroq doirada aylangach, ohistag‘ina ko‘prik ostig‘a oqib ketar edi. Ariq suvining nihoyatsiz bu harakatini uzoq ko‘zdan kechirib o‘lturg‘ach, qo‘l uzatib suvdan oldi va yuzini yuvdi. Uning yuzini o‘pib tushkan suv tomchilari bilan ariq harakatka kelib chayqaldi, go‘yoki suv ichida bir fitna yuz bergan edi... Ikkinchi, uchinchi qaytalab yuz yuvishda bu fitna tag‘i ham kuchaydi...
 
 Nozik oyoqlar toldilar shekillik, sadaf kabi oq tishlarini bir-ikki qaytalab chaydi, ariq bo‘yini va uning suvlarini tashlab ketdi. Boyag‘ig‘a qarag‘anda anchagina yengillanib ichkariga kirdi, harakatlari ham bir muncha o‘zgargan edi. Oysha buvi undagi bu o‘zgarishdan so‘yindi:
 
@@ -600,7 +600,7 @@ Qutidor mehmonlarni jo‘natib yotish uchun yeshinar ekan, Oftob oyim so‘radi:
 
 — Bor, — dedi qutidor va g‘italandi, — xudo kishiga o‘g‘il bersa shundayini bersin-da.
 
-Oftob oyim kula-kula To‘ybekaning Otabek to‘g‘ri-sida so‘zlagan gaplarini va Kumush bilan bo‘lg‘an mojarosini so‘zlab chiqdi. Qutidor ham kulgidan o‘zini to‘xtatolmas ekan:
+Oftob oyim kula-kula To‘ybekaning Otabek to‘g‘risida so‘zlagan gaplarini va Kumush bilan bo‘lg‘an mojarosini so‘zlab chiqdi. Qutidor ham kulgidan o‘zini to‘xtatolmas ekan:
 
 — Tentagingning aqli balo, kiroyi kuyaving shundog‘ bo‘lsa, — dedi.
 
@@ -612,7 +612,7 @@ Bu xabarlar xalq tomonidan juda oddiy, ortiqcha sovuqqonliq bilan qarshi olindil
 
 — Oq bilan qorani ajratolmag‘an fuqaroning bir necha g‘arazgo‘ mustabidlar kayfi yo‘lida bir-birisining qonig‘a tashna bo‘lishlari va natijada istiqbolning vahim ko‘rinishlari! Shunday qayg‘ular ichida bo‘kib o‘lturar ekan, Hasanali qo‘lida bir maktub bilan hujraga kirdi. Maktubni Otabekka uzatib — «Toshkanddan emish, otangizdan bo‘lsa kerak» dedi. Otabek xatni ochdi: katta qog‘ozda, yo‘g‘on qalam bilan yozilg‘an uzun bir maktub edi. O‘qudi (aynan):
 
-«Huvalboriy ...ko‘zimizning nuri, belimizning quvvati, hayotimizning mevasi o‘g‘limiz mulla Otabekka yetib ma’lum va ravshan bo‘lg‘aykim, alhamdulilloh biz duogo‘y padaringiz, mushtipar onangiz va yaqin do‘stlaringiz munda Xaq taoloning hifzi himoyatida sihhat va salomat bo‘lib ko‘z nurimizning duoyi jonini subhi shom, balki aladdavom rabbulolamindan rajo va tamanno etmakdamiz. Janobi Haq bod fursatlarda, yaqin va sa’id soatlarda to‘kis-tugallik birlan diydor ko‘rishmakka nasib va ro‘zi qilsin, omin yorabbulolamin. Ba’dab so‘zimiz: o‘g‘lim, Marg‘ilong‘a sihhat va salomat yetish maktubingni olib haq taolog‘a shukurlar qildik. Bizning Toshkanddan ahvol so‘rasang, balki Marg‘ilong‘a ham eshitilgandir, munda Azizbek qandog‘dir bir kuchka tayanib Qo‘qong‘a isyon etdi. Xazina hisobini olish uchun kelg‘an devon beklarini o‘ldirib o‘rda darbozasiga osdi, bunga qarshi Qo‘qon ham tinch yotmag‘an bo‘lsa kerak. Bu kun Kirovchidan besh ming sipoh ila Normuhammad qushbegini Toshkand ustiga buyurilg‘anlig‘in eshitdik. Fuqaroning tag‘in qandog‘ ko‘rguliklari bor ekan, o‘g‘lim! Kechagina qonliq qilichini fuqaro ustida yurguzib turg‘an Azizbekka uning tig‘i zulmi bilan qora qonig‘a belanilgan o‘g‘lining, otasining, onasining, og‘asining mazlum gavdasi tuproq ostida hali chirib bitmay turib bu kun xalq yana Azizbekka, o‘sha qonxo‘rg‘a o‘z qoni bilan yamin etdi; Azizbekni to o‘zining bir tomchi qoni qolg‘unchaliq himoya qilmoqqa ond ichdi. Azizbekning buyrug‘i bilan kecha o‘rda tegiga barcha Toshkand xalqi yig‘ilg‘an, bu yig‘inda ulamolar ham bor, fuzalo ham bor; xulosa, shaharning har bir sinfidan ham hozir edi. Azizbek o‘rda qorovulxonasidan turib fuqarog‘a salom qildi. Azizbekning salomiga musharraf bo‘lg‘unchilarning ko‘z-laridan yoshlar oqmoqda edi. O‘g‘lim, sen bir qadar oq bilan qorani ajrata olasan, yozg‘anlarimni diqqat bilan o‘qi. Azizbek o‘rda darbozasig‘a osilg‘an ikki gavdani ko‘rsatib so‘radi:
+«Huvalboriy ...ko‘zimizning nuri, belimizning quvvati, hayotimizning mevasi o‘g‘limiz mulla Otabekka yetib ma’lum va ravshan bo‘lg‘aykim, alhamdulilloh biz duogo‘y padaringiz, mushtipar onangiz va yaqin do‘stlaringiz munda Xaq taoloning hifzi himoyatida sihhat va salomat bo‘lib ko‘z nurimizning duoyi jonini subhi shom, balki aladdavom rabbulolamindan rajo va tamanno etmakdamiz. Janobi Haq bod fursatlarda, yaqin va sa’id soatlarda to‘kis-tugallik birlan diydor ko‘rishmakka nasib va ro‘zi qilsin, omin yorabbulolamin. Ba’dab so‘zimiz: o‘g‘lim, Marg‘ilong‘a sihhat va salomat yetish maktubingni olib haq taolog‘a shukurlar qildik. Bizning Toshkanddan ahvol so‘rasang, balki Marg‘ilong‘a ham eshitilgandir, munda Azizbek qandog‘dir bir kuchka tayanib Qo‘qong‘a isyon etdi. Xazina hisobini olish uchun kelg‘an devon beklarini o‘ldirib o‘rda darbozasiga osdi, bunga qarshi Qo‘qon ham tinch yotmag‘an bo‘lsa kerak. Bu kun Kirovchidan besh ming sipoh ila Normuhammad qushbegini Toshkand ustiga buyurilg‘anlig‘in eshitdik. Fuqaroning tag‘in qandog‘ ko‘rguliklari bor ekan, o‘g‘lim! Kechagina qonliq qilichini fuqaro ustida yurguzib turg‘an Azizbekka uning tig‘i zulmi bilan qora qonig‘a belanilgan o‘g‘lining, otasining, onasining, og‘asining mazlum gavdasi tuproq ostida hali chirib bitmay turib bu kun xalq yana Azizbekka, o‘sha qonxo‘rg‘a o‘z qoni bilan yamin etdi; Azizbekni to o‘zining bir tomchi qoni qolg‘unchaliq himoya qilmoqqa ond ichdi. Azizbekning buyrug‘i bilan kecha o‘rda tegiga barcha Toshkand xalqi yig‘ilg‘an, bu yig‘inda ulamolar ham bor, fuzalo ham bor; xulosa, shaharning har bir sinfidan ham hozir edi. Azizbek o‘rda qorovulxonasidan turib fuqarog‘a salom qildi. Azizbekning salomiga musharraf bo‘lg‘unchilarning ko‘zlaridan yoshlar oqmoqda edi. O‘g‘lim, sen bir qadar oq bilan qorani ajrata olasan, yozg‘anlarimni diqqat bilan o‘qi. Azizbek o‘rda darbozasig‘a osilg‘an ikki gavdani ko‘rsatib so‘radi:
 
 «Fuqaro! Ko‘rasizmi bu ikki gunohkorni, nima uchun bu jazog‘a mustahiq bo‘ldilar?»
 
@@ -622,11 +622,11 @@ Xalq:
 
 Azizbekning o‘zi javob berdi:
 
-«Bular Musulmon cho‘loqni sarkardalaridan, qip-choqlarning yo‘lboshchilaridan va qora choponning dushmanlaridan bo‘lgan ikki to‘ng‘izning gavdalari! Men bularni siz qora chopon fuqarom tomonidan o‘ch uchun o‘ldirdim, siz qora chopon og‘aynilarning qipchoq qo‘lida shahid bo‘lg‘an qarindoshlaringizning ruhlarini shodlandirmoq uchun o‘ldirdim! Yoki bu harakatim adolatdan emasmi, fuqaro!»
+«Bular Musulmon cho‘loqni sarkardalaridan, qipchoqlarning yo‘lboshchilaridan va qora choponning dushmanlaridan bo‘lgan ikki to‘ng‘izning gavdalari! Men bularni siz qora chopon fuqarom tomonidan o‘ch uchun o‘ldirdim, siz qora chopon og‘aynilarning qipchoq qo‘lida shahid bo‘lg‘an qarindoshlaringizning ruhlarini shodlandirmoq uchun o‘ldirdim! Yoki bu harakatim adolatdan emasmi, fuqaro!»
 
 Xalq javob berdi:
 
-«Adolat! Xo‘b qilg‘ansiz, taqsir! Qipchoqlarning ja-zolari shunday bo‘lmog‘i kerak!»
+«Adolat! Xo‘b qilg‘ansiz, taqsir! Qipchoqlarning jazolari shunday bo‘lmog‘i kerak!»
 
 Azizbek maqsadg‘a ko‘chdi:
 
@@ -638,7 +638,7 @@ Xalq o‘zining quyidag‘i javobi bilan ko‘kni ko‘tardi:
 
 Azizbek xalqqa tashakkur aytib yarasini yordi:
 
-«Rahmat fuqaro! Eshitamanki, qipchoqlar Normu-hammad qushbegi qo‘l ostida Toshkand ustiga harakat boshlag‘an emishlar. Bunga qarshi bizning hozirlanishimiz kerakmi, yo‘qmi fuqaro?!»
+«Rahmat fuqaro! Eshitamanki, qipchoqlar Normuhammad qushbegi qo‘l ostida Toshkand ustiga harakat boshlag‘an emishlar. Bunga qarshi bizning hozirlanishimiz kerakmi, yo‘qmi fuqaro?!»
 
 Xalq:
 
@@ -652,9 +652,9 @@ Xalq:
 
 «Siz omon bo‘lib osoyish o‘ltirsangiz, qipchoqqa yo‘l bermaymiz, taqsir! Qo‘rg‘on tuzatishka fotiha beringiz, taqsir!»
 
-Azizbek fotiha berdi. Xalq urush hozirlig‘ig‘a kirishdi. Ana, o‘g‘lim, bizning xalqning holiga yig‘lashni ham bilmaysan, kulishni ham! Har holda Toshkand ustiga yana qonliq bulutlar chiqdi, ishning oxiri nima bilan tinchlanar— bu bir xudog‘ag‘ina ma’lumdir. Boshqa so‘zlardan ham ortiqroq esingga shuni solib o‘tayki, siyosat to‘g‘rila-rida o‘ylanibroq so‘zla!
+Azizbek fotiha berdi. Xalq urush hozirlig‘ig‘a kirishdi. Ana, o‘g‘lim, bizning xalqning holiga yig‘lashni ham bilmaysan, kulishni ham! Har holda Toshkand ustiga yana qonliq bulutlar chiqdi, ishning oxiri nima bilan tinchlanar— bu bir xudog‘ag‘ina ma’lumdir. Boshqa so‘zlardan ham ortiqroq esingga shuni solib o‘tayki, siyosat to‘g‘rilarida o‘ylanibroq so‘zla!
 
-Arzimagan sabablar bilan talaf bo‘lgan jonlarni hamisha ko‘z oldingda tut! Sen bilan manim ko‘ngillari-mizdagi yaratg‘uchig‘ag‘ina ma’lum bo‘lib, ammo Farg‘onada meni Azizbekning sherikidir, deb o‘ylashlari va seni bir fitnachining o‘g‘li, deb tanishlari ehtimoldan yiroq emasdir, shu jihatlarni mulohaza qilib oyog‘ bos! Bu tinchsizlik vaqtida sen bilan manim hayotimizning tahlika ostida bo‘lg‘anlig‘ini unutma! Shuni ham aytib qo‘yayki, bu tinchliksiz bosilmag‘uncha Toshkandga kelmasliging maslahatdir.
+Arzimagan sabablar bilan talaf bo‘lgan jonlarni hamisha ko‘z oldingda tut! Sen bilan manim ko‘ngillarimizdagi yaratg‘uchig‘ag‘ina ma’lum bo‘lib, ammo Farg‘onada meni Azizbekning sherikidir, deb o‘ylashlari va seni bir fitnachining o‘g‘li, deb tanishlari ehtimoldan yiroq emasdir, shu jihatlarni mulohaza qilib oyog‘ bos! Bu tinchsizlik vaqtida sen bilan manim hayotimizning tahlika ostida bo‘lg‘anlig‘ini unutma! Shuni ham aytib qo‘yayki, bu tinchliksiz bosilmag‘uncha Toshkandga kelmasliging maslahatdir.
 
 Toshkand tinchlangandan keyin (agar salomat bo‘lsam) o‘zim xabar yuborurman. Munda barcha yoru do‘st salomat, mendan Hasanaliga salom ayt! Addoi otang Yusufbek hoji.
 
@@ -664,7 +664,7 @@ Toshkand,
 
 Otabek maktubni tugatib, tushunmay o‘tkan jumlalarini qayta ko‘zdan kechirar ekan, Azizbek voqi’asi ustiga kelganda ixtiyorsiz «tulki» deb yubordi.
 
-«...bosilmag‘uncha Toshkandka kelmasliging masla-hatdir!» — bu jumlani o‘qug‘anda, — undog‘ bo‘lsa sira tinchimangiz, — dedi-da, yovoshg‘ina iljayib qo‘ydi...
+«...bosilmag‘uncha Toshkandka kelmasliging maslahatdir!» — bu jumlani o‘qug‘anda, — undog‘ bo‘lsa sira tinchimangiz, — dedi-da, yovoshg‘ina iljayib qo‘ydi...
 
 # 7. Majburiyat
 
@@ -674,7 +674,7 @@ Kechadan beri kishilar og‘zida: «Normuhammad qushbegi yaralangan, Qo‘qon yi
 
 Anovi yarasining ustiga Toshkand foji’asi kelib qo‘shilg‘ach, Otabek tag‘in ham xayolchanlangan, tag‘in ham xomushligini ortdirgan edi. Hatto ba’zi kunlar hujrasidan tashqarig‘a chiqmas, kishilar bilan so‘zlashmas, boshqacha aytkanda kundan-kunga go‘shanishinlikka yaqinlashib borar edi.
 
-Bu kun ertalabki choydan so‘ng Hasanali kechagi fikrini chinlab amalga oshirmoqchi bo‘ldi. Chunki Otabekdagi o‘zgarish — kundan-kunga rangining siniqib borishi, hujradan chetka chiqmasligi, xomushligi va boshqalar Hasanalini yaxshig‘ina qo‘rquvg‘a solg‘an, o‘zining faqat tomoshachig‘ina bo‘lib yurishidan rizosiz-langan edi. Durust, ul Otabekning muhabbatiga voqif bo‘lg‘anidan beri bir daqiqa ham uni o‘zining ko‘z o‘ngidan uzoq tutmag‘an: mahbubasi kim, kimning qizi, birar ebini qilsa mumkinmi? — Mana shuningdek masalalarni tekshirib, bilib ham o‘ylab kelgan edi. Ammo bu to‘g‘rida Otabekning ko‘magiga chinlab bel bog‘lashdan uni ba’zi ehtimollar to‘xtatib: «Otabek yosh, yoshlar muhabbati uchar qush, balki, bu kun-erta unutib ham yuborar» kabi mulohazalarda bo‘ling‘an edi. Nihoyat, Otabekdagi o‘ychanliq va o‘zgacha hollarning kundan-kunga kuchayib borishi Hasanali haligi mulohazadan voz kechdirib, boshqa yo‘sunlarni qaratmoqqa majbur etdi.
+Bu kun ertalabki choydan so‘ng Hasanali kechagi fikrini chinlab amalga oshirmoqchi bo‘ldi. Chunki Otabekdagi o‘zgarish — kundan-kunga rangining siniqib borishi, hujradan chetka chiqmasligi, xomushligi va boshqalar Hasanalini yaxshig‘ina qo‘rquvg‘a solg‘an, o‘zining faqat tomoshachig‘ina bo‘lib yurishidan rizosizlangan edi. Durust, ul Otabekning muhabbatiga voqif bo‘lg‘anidan beri bir daqiqa ham uni o‘zining ko‘z o‘ngidan uzoq tutmag‘an: mahbubasi kim, kimning qizi, birar ebini qilsa mumkinmi? — Mana shuningdek masalalarni tekshirib, bilib ham o‘ylab kelgan edi. Ammo bu to‘g‘rida Otabekning ko‘magiga chinlab bel bog‘lashdan uni ba’zi ehtimollar to‘xtatib: «Otabek yosh, yoshlar muhabbati uchar qush, balki, bu kun-erta unutib ham yuborar» kabi mulohazalarda bo‘ling‘an edi. Nihoyat, Otabekdagi o‘ychanliq va o‘zgacha hollarning kundan-kunga kuchayib borishi Hasanali haligi mulohazadan voz kechdirib, boshqa yo‘sunlarni qaratmoqqa majbur etdi.
 
 Garchi uning qarori bir nuqta ustida to‘xtag‘an bo‘lsa ham shu holda tinib turmadi, yana yuz turlik boshqacha yo‘sunlarni o‘yladi, ming turlik xayollarga borib qaytdi, ammo ularning bittasini ham Otabek og‘rig‘ig‘a em deb topmadi va nihoyat:
 
@@ -688,7 +688,7 @@ Otabek ko‘zini kitobdan uzmay javob berdi:
 
 — Yumishim yo‘q, boraveringiz.
 
-Hasanali chiqdi. Qosh qorayib, qorong‘u tushayoz-g‘an edi. Havo bulut, achchig‘, sovuq yel to‘rt to-mong‘a yugurar, onda-sonda qor uchqunlarini quvlab ziriqtirar edi. Eruv vaqtida yarim beldan loy kechishka to‘g‘ri keladigan ko‘chalarning loyi qatqaloqlang‘an, shuning uchun yurguchi qiynalmas, aksincha ola-chalpoq qor pag‘alarini bosishdan vujudga kelgan oyoq ostidag‘i «g‘arch-g‘urch» tovushlari kishiga bir turlik kayf, musiqaviy yengillik berar edilar. Do‘konlar yopiq bo‘lsalar ham choyxonalar ochiq, kishilar o‘rtaga gulxan solib, choyxonachining bachchasini gohi o‘zlariga xon ko‘tarib va gohi «xon qizi» deb ham qo‘yadirlar. Xon saylag‘uchilar orasida yosh yigitlar bor bo‘lg‘anidek, katta sallalik mullanamolar, yetmish yoshliq keksalar ham ko‘rinadirlar... Qish kechalari juda uzun, shuning uchun choyxonalar obod; xalq lazzatlanib bachchaning tabarruklangan choyini ichadir, husniga tamosho qilib xudoning qudratiga hayron qoladilar...
+Hasanali chiqdi. Qosh qorayib, qorong‘u tushayozg‘an edi. Havo bulut, achchig‘, sovuq yel to‘rt tomong‘a yugurar, onda-sonda qor uchqunlarini quvlab ziriqtirar edi. Eruv vaqtida yarim beldan loy kechishka to‘g‘ri keladigan ko‘chalarning loyi qatqaloqlang‘an, shuning uchun yurguchi qiynalmas, aksincha ola-chalpoq qor pag‘alarini bosishdan vujudga kelgan oyoq ostidag‘i «g‘arch-g‘urch» tovushlari kishiga bir turlik kayf, musiqaviy yengillik berar edilar. Do‘konlar yopiq bo‘lsalar ham choyxonalar ochiq, kishilar o‘rtaga gulxan solib, choyxonachining bachchasini gohi o‘zlariga xon ko‘tarib va gohi «xon qizi» deb ham qo‘yadirlar. Xon saylag‘uchilar orasida yosh yigitlar bor bo‘lg‘anidek, katta sallalik mullanamolar, yetmish yoshliq keksalar ham ko‘rinadirlar... Qish kechalari juda uzun, shuning uchun choyxonalar obod; xalq lazzatlanib bachchaning tabarruklangan choyini ichadir, husniga tamosho qilib xudoning qudratiga hayron qoladilar...
 
 Hasanali Ziyo shohichining tashqarisig‘a kelib kirdi-da, mehmonxona darichasiga qaradi. Daricha tirqishidan ko‘rilgan yorug‘liq mehmonxonada kishi borliqni bildirar edi. Hasanali tuzatinib oldi va ichkariga kirdi. Ziyo shohichi namoz o‘qumoqda bo‘lib, mehmonxona chet kishidan xoli edi. Bu tasodufdan Hasanali so‘yindi va Ziyo akaning namozni bitirishini kutib o‘lturdi. Ziyo shohichi yonig‘a salom berib joynamozdan orqasiga qarab qo‘ydi. Fotihaga qo‘l ko‘tardi. Fotihadan so‘ng kelib Hasanali bilan so‘rashdi:
 
@@ -698,7 +698,7 @@ Hasanali Ziyo shohichining tashqarisig‘a kelib kirdi-da, mehmonxona darichasig
 
 Tancha tevaragiga ulturishdilar. Bir muncha vaqt so‘zsiz edilar. Ziyo shohichi bu vaqtsiz tashrifka tushuna olmay «nima qilib yurasan?» degandek etib, bir necha qayta Hasanaliga qarab oldi.
 
-— Ajablanmangiz, boy aka, kelishimda bir majbu-riyat bor.
+— Ajablanmangiz, boy aka, kelishimda bir majburiyat bor.
 
 — Sizni Otabek yubordimi?
 
@@ -716,7 +716,7 @@ Hasanali kulimsirab oldi:
 
 — Xo‘sh.
 
-— O‘zingizga ma’lumki, — dedi tuzuklanib Hasan-ali, — Marg‘ilon kelganimizga yigirma besh kun, bir oylar chamasi fursat o‘tdi. Shundan beri Otabek dard-mand.
+— O‘zingizga ma’lumki, — dedi tuzuklanib Hasanali, — Marg‘ilon kelganimizga yigirma besh kun, bir oylar chamasi fursat o‘tdi. Shundan beri Otabek dard-mand.
 
 Ziyo aka ajablangan edi:
 
@@ -786,7 +786,7 @@ Ziyo aka qo‘l silkib:
 
 # 8. Qutlug' bo'lsin
 
-...Ziyo shohichining kulib aytkan so‘zlariga qutidor sira ham tushunmas va kutilmagan mehmonlarning ke-lish sababini so‘ramoqdan iymanar edi.
+...Ziyo shohichining kulib aytkan so‘zlariga qutidor sira ham tushunmas va kutilmagan mehmonlarning kelish sababini so‘ramoqdan iymanar edi.
 
 — Olovni qo‘yaturib, qudalarga dasturxon olib chiqingiz.
 
@@ -800,11 +800,11 @@ Ziyo aka so‘z o‘nqovi kelganini payqab Hasanalining jim turishiga ishorat qi
 
 — Bizning sizga chaqirilmag‘an mehmon bo‘lishimiz ham Otabekning sog‘lig‘i uchundir.
 
-Qutidor bu javobdan bir narsa tushunolmadi va shu-ning uchun qaytalab so‘radi:
+Qutidor bu javobdan bir narsa tushunolmadi va shuning uchun qaytalab so‘radi:
 
 — Otabek sog‘mi?
 
-— Bu kungacha Otabek salomat, — dedi Ziyo aka salmoqlab, — ammo bekning mundan keyingi sog‘lig‘i sizning qo‘lingizda qolg‘ang‘a o‘xshaydir. Qutidor yana tushunolmay taajjub bilan mehmon-larga qarab oldi.
+— Bu kungacha Otabek salomat, — dedi Ziyo aka salmoqlab, — ammo bekning mundan keyingi sog‘lig‘i sizning qo‘lingizda qolg‘ang‘a o‘xshaydir. Qutidor yana tushunolmay taajjub bilan mehmonlarga qarab oldi.
 
 — Tushunolmadim...
 
@@ -820,11 +820,11 @@ Ziyo aka boyag‘i vaziyatini buzmadi:
 
 — Ajablanmangiz, o‘rtoq, — dedi, — bekning mundan keyingi sog‘lig‘i sizning ixtiyoringizda; bu o‘yin emas — to‘g‘ri gap.
 
-Qutidor to‘sindan muddaoning kim va nima to‘g‘ri-sida bo‘lg‘anlig‘ini payqab qoldi va o‘zida bir turlik o‘ngg‘aysizlik sezdi. Ziyo aka To‘ybekaning yozgan dasturxonini tuzatib, kulchalarni sindirdi. Hasanali bilan qutidorni nong‘a taklif qilib o‘zi maqsadni ochiqroq onglatmoqchi bo‘ldi:
+Qutidor to‘sindan muddaoning kim va nima to‘g‘risida bo‘lg‘anlig‘ini payqab qoldi va o‘zida bir turlik o‘ngg‘aysizlik sezdi. Ziyo aka To‘ybekaning yozgan dasturxonini tuzatib, kulchalarni sindirdi. Hasanali bilan qutidorni nong‘a taklif qilib o‘zi maqsadni ochiqroq onglatmoqchi bo‘ldi:
 
 — Muhabbat degan narsa juda oz kishilarga nasib bo‘ladirg‘an bir durri bebahodir, — dedi Ziyo aka. — Qadrdoningiz Yusufbek hojining o‘g‘li Otabek — bir necha kunlardan buyon pinhoniy bir dard bilan og‘rir edi. Ko‘rinishda uning quli, ammo haqiqatda Otabekning ma’naviy padari bo‘lg‘an Hasanali ota uning maxfiy dardining asli omilini izlaydir, bekning o‘zi bo‘lsa o‘z holi to‘g‘risida hech narsa sezdirmay dardin yashiradir.
 
-Shundog‘ qilib xo‘jasiga ixloslik Hasanalining tajribalik kuzatishidan bekning maxfiy dardi uzoqqa qocholmay natijada sir ochiladir... Shari’at ishiga sharm yo‘q, deydirlar o‘rtoq, agarchi siz bilan menga bir muncha og‘irroq bo‘lsa ham yana so‘zlab o‘tishga hojat bor: kunlardan bir kun taqdir shamoli yuradir-da bir kimsa-ning iffat pardasi ostida o‘lturgan qizining yuzidagi niqobini ko‘tarib ikkinchi tomondan bizning Otabekni shu afifaga  ro‘baro‘ qiladir. Shu daqiqadan boshlab bekda u afifaga qarshi bir ishq, ham chin bir ishq tug‘uladir...
+Shundog‘ qilib xo‘jasiga ixloslik Hasanalining tajribalik kuzatishidan bekning maxfiy dardi uzoqqa qocholmay natijada sir ochiladir... Shari’at ishiga sharm yo‘q, deydirlar o‘rtoq, agarchi siz bilan menga bir muncha og‘irroq bo‘lsa ham yana so‘zlab o‘tishga hojat bor: kunlardan bir kun taqdir shamoli yuradir-da bir kimsaning iffat pardasi ostida o‘lturgan qizining yuzidagi niqobini ko‘tarib ikkinchi tomondan bizning Otabekni shu afifaga  ro‘baro‘ qiladir. Shu daqiqadan boshlab bekda u afifaga qarshi bir ishq, ham chin bir ishq tug‘uladir...
 
 Ziyo shohichi o‘z tomonidan ham yana bir muncha gaplarni qo‘shib chatib, so‘zini tugatdi. Qutidor yaxshig‘ina o‘ng‘aysizlangan edi. Qutidorgina emas, sovchilar ham o‘ng‘aysizlangan edilar. Masalaning noziklig‘iga uchavlari ham tushunarlar va shuning uchun ittifoq qilgandek chuqur bir sukutka ketgan edilar.
 
@@ -842,7 +842,7 @@ Qutidor o‘zining joysiz savolidan o‘kinib yerga qaradi. O‘rtada tag‘in s
 
 Bu so‘zdan keyin Hasanalining yuragi bezillay boshladi. Chunki shu daqiqada qutidor og‘zidan yo rad va yo qabul javobi eshitar edi. Ikkinchi tomonda, kutilmagan bu sovchiliqqa ishonishnida, ishonmasnida bilmay shoshib o‘lturgan qutidor ham o‘zining og‘zig‘a tikilib turg‘uchi ikki kishiga qanday javob aytish uchun garangsigan edi.
 
-— Otabek kabi bir yigitni o‘g‘ul qilish sharafiga noil bo‘la olsam o‘zimni eng baxtlik otalardan sanar edim, — dedi nihoyat qutidor, — ammo bu to‘g‘ridagi hamma ix-tiyor o‘z qo‘limda bo‘lmay orada ko‘krak suti berib o‘sdirg‘an xotin ham bor... Bu ish uchun yolg‘iz o‘zim qabul javobi bersam-da, onasi bir chekkada qoldirilsa, ehtimol, puxta ish qilmag‘an bo‘larmiz. Agar maslahat ko‘rsalaringiz bu to‘g‘rida uning bilan kengashib ko‘rar edim...
+— Otabek kabi bir yigitni o‘g‘ul qilish sharafiga noil bo‘la olsam o‘zimni eng baxtlik otalardan sanar edim, — dedi nihoyat qutidor, — ammo bu to‘g‘ridagi hamma ixtiyor o‘z qo‘limda bo‘lmay orada ko‘krak suti berib o‘sdirg‘an xotin ham bor... Bu ish uchun yolg‘iz o‘zim qabul javobi bersam-da, onasi bir chekkada qoldirilsa, ehtimol, puxta ish qilmag‘an bo‘larmiz. Agar maslahat ko‘rsalaringiz bu to‘g‘rida uning bilan kengashib ko‘rar edim...
 
 Qutidorning javobidan samimiyat va ixlos ma’nolari tomib turar edi. Javobni eshitkan sovchilarning tomiriga umid qonlari yugurib ketdi.
 
@@ -884,17 +884,17 @@ Oftob oyimning bu so‘zi bilan qutidor bosh qashib oldi va umidsiz bir tovushda
 
 — Men ham shunisiga hayron bo‘lib qoldim, — dedi.— Yo‘qsa o‘zi ayni biz qidirg‘an, har to‘g‘rida ham yetuk bir yigit edi.
 
-Oftob oyim boshqa xotinlarimizdek erining ra’yi va xohishini, umuman butun shaxsini ehtirom qilg‘uchi bir xotindir. Shuning uchun erining hozirg‘i ra’yini garchi o‘z tilagiga bus-butun zid topsa ham yolg‘iz «musofirlik» masalasi bilangina gapka xotima bermay, boshqa taraf-lardan ham kamchiliklar topib asoslik suratda qutidor-ning Otabekka tomon haroratlanayozg‘an yuragiga sovuq suv sepmakchi bo‘ldi:
+Oftob oyim boshqa xotinlarimizdek erining ra’yi va xohishini, umuman butun shaxsini ehtirom qilg‘uchi bir xotindir. Shuning uchun erining hozirg‘i ra’yini garchi o‘z tilagiga bus-butun zid topsa ham yolg‘iz «musofirlik» masalasi bilangina gapka xotima bermay, boshqa taraflardan ham kamchiliklar topib asoslik suratda qutidorning Otabekka tomon haroratlanayozg‘an yuragiga sovuq suv sepmakchi bo‘ldi:
 
 — O‘zi qanday kishining o‘g‘li, otasi sizga tanishmi?
 
-Oftob oyimning bu savoli o‘zi uchun zararlik bo‘lib chiqdi. Chunki qutidor, Yusufbek hojining qanday kishi bo‘lg‘anlig‘ini, bu kunda qaysi ishda ekanligini va o‘ziga bo‘lg‘an munosabatini mayda-chuyda tafsilotlari bilan so‘zlab chiqib, so‘zi oxirida: «Yigitning naslini ayb-sitib bo‘lmaydir, to‘g‘risiga ko‘chkanda bu yigit naslan bizdan allaqancha yuqorida turadir», deb qo‘ydi.
+Oftob oyimning bu savoli o‘zi uchun zararlik bo‘lib chiqdi. Chunki qutidor, Yusufbek hojining qanday kishi bo‘lg‘anlig‘ini, bu kunda qaysi ishda ekanligini va o‘ziga bo‘lg‘an munosabatini mayda-chuyda tafsilotlari bilan so‘zlab chiqib, so‘zi oxirida: «Yigitning naslini aybsitib bo‘lmaydir, to‘g‘risiga ko‘chkanda bu yigit naslan bizdan allaqancha yuqorida turadir», deb qo‘ydi.
 
 Oftob oyim endi ikkinchi turlik yo‘l bilan ketdi:
 
 — Uylanganmi, yo‘qmi?
 
-— Uylanmagan. Buni qaysidir bir majlisda uning qu-lidan eshitkan edim.
+— Uylanmagan. Buni qaysidir bir majlisda uning qulidan eshitkan edim.
 
 — Yoshi nechalarda bor?
 
@@ -908,7 +908,7 @@ Oftob oyim endi ikkinchi turlik yo‘l bilan ketdi:
 
 Oftob oyim o‘z fikrini ochiq aytishka yuraksina olmas, erining ko‘ngli olinishidan qo‘rqar, ammo — «musofir» masalasiga jonu dildan qarshi edi.
 
-— Siz muvofiq ko‘rgan bir ishqa qarshi tushib, ra’yingizni qaytaraolmayman, — dedi ko‘b o‘ylag‘andan keyin Oftob oyim, — chunki nima bo‘lg‘anda ham siz-ning otaliq ismingiz bor, ham ko‘broq ixtiyor sizning qo‘lingizdadir. Men albatta ko‘zingizning oqu qorasi bo‘lg‘an yolg‘iz qizingizni yaramas, bo‘lmag‘ur kishiga tutib berarsiz, deb bilmayman. Bu jihat bilan bu ishka rizolig‘im bilinsa ham biroq qarshilig‘im shundadirki, kuyav toshkandlik bo‘lg‘andan so‘ng qizingizni o‘zi bilan birga olib ketar va siz bilan meni yolg‘iz bolamizdan ayirar... Bunga qolg‘anda sizni bilmasam-da, ammo mening bunday  judoliqqa sira toqatim yo‘qdir... Mana shu ta-rafni yengilroq o‘ylag‘anga o‘xshadingiz, jonim.
+— Siz muvofiq ko‘rgan bir ishqa qarshi tushib, ra’yingizni qaytaraolmayman, — dedi ko‘b o‘ylag‘andan keyin Oftob oyim, — chunki nima bo‘lg‘anda ham sizning otaliq ismingiz bor, ham ko‘broq ixtiyor sizning qo‘lingizdadir. Men albatta ko‘zingizning oqu qorasi bo‘lg‘an yolg‘iz qizingizni yaramas, bo‘lmag‘ur kishiga tutib berarsiz, deb bilmayman. Bu jihat bilan bu ishka rizolig‘im bilinsa ham biroq qarshilig‘im shundadirki, kuyav toshkandlik bo‘lg‘andan so‘ng qizingizni o‘zi bilan birga olib ketar va siz bilan meni yolg‘iz bolamizdan ayirar... Bunga qolg‘anda sizni bilmasam-da, ammo mening bunday  judoliqqa sira toqatim yo‘qdir... Mana shu tarafni yengilroq o‘ylag‘anga o‘xshadingiz, jonim.
 
 — So‘zlaring to‘g‘ri, xotin, — dedi o‘ylab qutidor, — lekin taqdir bitkandanmi, nimadan bo‘lsa ham bu yigitka qarshi ko‘nglim jizillab turadir. Bu fikrim senga ma’qul tushadimi, yo‘qmi, har holda biz endi uzoq o‘ylashib o‘lturmayliq-da, o‘z xohishimizcha qilib javob beraylik: masalan, sovchilarg‘a rizolig‘imizni bildirib, ammo Kumushni Marg‘ilondan olib ketmaslikni shart qilaylik. Agar shartimizni qabul qilsalar yolg‘iz bolamiz ikki bo‘lib — ayni bizning muddaomiz; yo‘q, qabul qilmasalar ul vaqtda kinalari o‘zlaridan bo‘lsin, mana bu maslahatka nima deysan, xotin?
 
@@ -916,7 +916,7 @@ Oftob oyim o‘z fikrini ochiq aytishka yuraksina olmas, erining ko‘ngli olini
 
 — Biz ta’nani kuyav qilmaymiz, — dedi qutidor, — bizga chin yigit kerak, xalq «musofirga berdi» deb so‘z qilsa — qilsin.
 
-Oftob oyim eridagi maylni boshdayoq payqagan edi, shuning uchun tilar-tilamas «o‘zingiz bilasiz» javobini berdi. Javobni olib qutidor sovchilar oldig‘a chiqdi va ma’lum shartni ularga e’lon qildi. Bu shartni Otabek ismidan Ziyo shohichi qabul etib qutidorni Otabekdek bir yigitni kuyav qilishi bilan tabrikladi va shu takallufsiz sovchilik ila umr savdosi bitkan hisoblandi. Ikki yosh-ning muhabbatlik, uvalik-juvalik bo‘lishlarig‘a duo qi-ling‘ach sovchilarg‘a zarrin to‘nlar kiydirildi. Hasanali qutidorga o‘zining minnatdorchiligini aytib tugata olmas, so‘z oralarida uni duolar bilan g‘arq etmakda edi.
+Oftob oyim eridagi maylni boshdayoq payqagan edi, shuning uchun tilar-tilamas «o‘zingiz bilasiz» javobini berdi. Javobni olib qutidor sovchilar oldig‘a chiqdi va ma’lum shartni ularga e’lon qildi. Bu shartni Otabek ismidan Ziyo shohichi qabul etib qutidorni Otabekdek bir yigitni kuyav qilishi bilan tabrikladi va shu takallufsiz sovchilik ila umr savdosi bitkan hisoblandi. Ikki yoshning muhabbatlik, uvalik-juvalik bo‘lishlarig‘a duo qiling‘ach sovchilarg‘a zarrin to‘nlar kiydirildi. Hasanali qutidorga o‘zining minnatdorchiligini aytib tugata olmas, so‘z oralarida uni duolar bilan g‘arq etmakda edi.
 
 — To‘nlar muborak bo‘lsin!
 
@@ -928,11 +928,11 @@ Qutidor ixlos va samimiyat bilan:
 
 # 9. Qarshilash
 
-Bu kungi kutilmagan tun Hasanali otani gangitkan, uning keksa ko‘zlari uyqu bilan tamom chaplashib olg‘an edilar. Ul bu xabarni ertaga ertalab qaysi yo‘sun bilan bekka bildirish yo‘llarini o‘ylar edi. Bu favqulodda so‘yinch xabarni bekning qaysi yo‘sunda qarshilashini o‘ylar edi. Bu xabarni eshitish bilan Otabekda ko‘riladirgan o‘zgarishlarni, hollarni, harakatlarni... barchasini birma-bir ko‘nglidan kechirar edi. Bu gapni eshitgach, haftalab hujra ichidan chiqmay yotqan bekni ko‘chalarda, bozorlarda, qutidor uylarida shodlanib, ruhlanib yurganini ko‘rar edi. Bu o‘ylarni tugatkandan keyin uning ko‘zlari uyqu sari yumila boshlab, qarshisig‘a Otabek kelib to‘xtar edi: «Ota, men sizning bu qilg‘an yaxshilig‘ingizni sira unutmasman» deb minnatdorlik qilg‘andek bo‘lar edi. Hasanali uyg‘onib ketar va qaytadan shu to‘g‘rida o‘ylab boshlar edi: «Bechora. Suyganing to‘g‘risida o‘ylay-o‘ylay boshlaring og‘rib, ohlar tortib yotadirgandirsan... Yordamching yo‘qlig‘i-dan umiding kesilib, hasratingni kimga aytishni bilmaydirg‘ andirsan. Qayg‘irma begim. Hasanali otang u to‘g‘rida ham seni yodidan chiqarmadi... Bu kecha se-ning qayg‘uliq kechalaringning eng keyingisi va oydinliq ham she’riyatlik tunlaringning arafasidir, begim».
+Bu kungi kutilmagan tun Hasanali otani gangitkan, uning keksa ko‘zlari uyqu bilan tamom chaplashib olg‘an edilar. Ul bu xabarni ertaga ertalab qaysi yo‘sun bilan bekka bildirish yo‘llarini o‘ylar edi. Bu favqulodda so‘yinch xabarni bekning qaysi yo‘sunda qarshilashini o‘ylar edi. Bu xabarni eshitish bilan Otabekda ko‘riladirgan o‘zgarishlarni, hollarni, harakatlarni... barchasini birma-bir ko‘nglidan kechirar edi. Bu gapni eshitgach, haftalab hujra ichidan chiqmay yotqan bekni ko‘chalarda, bozorlarda, qutidor uylarida shodlanib, ruhlanib yurganini ko‘rar edi. Bu o‘ylarni tugatkandan keyin uning ko‘zlari uyqu sari yumila boshlab, qarshisig‘a Otabek kelib to‘xtar edi: «Ota, men sizning bu qilg‘an yaxshilig‘ingizni sira unutmasman» deb minnatdorlik qilg‘andek bo‘lar edi. Hasanali uyg‘onib ketar va qaytadan shu to‘g‘rida o‘ylab boshlar edi: «Bechora. Suyganing to‘g‘risida o‘ylay-o‘ylay boshlaring og‘rib, ohlar tortib yotadirgandirsan... Yordamching yo‘qlig‘idan umiding kesilib, hasratingni kimga aytishni bilmaydirg‘ andirsan. Qayg‘irma begim. Hasanali otang u to‘g‘rida ham seni yodidan chiqarmadi... Bu kecha sening qayg‘uliq kechalaringning eng keyingisi va oydinliq ham she’riyatlik tunlaringning arafasidir, begim».
 
 Hasanalining ko‘zlari tag‘in uyqug‘a ketar, qarshisig‘a Otabek bilan ko‘hlik, ko‘rkam bir qiz kelib chiqar va ikkisi unga qarab iljayishar edilar: «Bizning chin otamizsiz» degandek bo‘lar edilar. Hasanalining yana uyqusi qochar edi. Yoshim oltmish to‘rtka yetdi, o‘g‘ul-qizim bo‘lmadi... Dunyodan charog‘chisiz boraman... Darvoqi’ Otabek menga o‘g‘ulliq qilmasmi, xotini menga qiz bo‘lmasmi, ularning bolalari meni «bobo» deb ketimdan yugurmasmikinlar? Tuproq ostlarida unutilib yotqan kezlarimda: «Bir vaqt  Hasanali otamiz ham bor edi», deb yodlasalar, yaxshiliq bilan eslasalar yetar menga shu».
 
-Tunlar uzoq, tongni otdirib, Otabekni quvondi-rishg‘acha sabr chidamas, ko‘z yumishg‘a haligidek xayol-lar mone’ bo‘lar edilar. Shu yo‘sun yarim uyqu holatda tongni otdirib so‘yintirish soatlari ham yetdi.
+Tunlar uzoq, tongni otdirib, Otabekni quvondirishg‘acha sabr chidamas, ko‘z yumishg‘a haligidek xayollar mone’ bo‘lar edilar. Shu yo‘sun yarim uyqu holatda tongni otdirib so‘yintirish soatlari ham yetdi.
 
 Choydan keyin hujrasiga chiqib ketkan Hasanali qo‘ltug‘ida bir narsa bilan kirib bek qarshisig‘a o‘lturdi. Otabekdagi sukut, xayol, fikr kabi holatlarni yulib, yulqib olib, ular o‘rniga chechak donalari ekib, umid suvlari sepmakchi edi. Hasanali:
 
@@ -988,17 +988,17 @@ To‘y uchun yangi ko‘rpalar qoplamoqchi bo‘ladilar, par to‘shaklar olmoqc
 
 — Chunki odat shul! Kumush ota-ona yoqtirg‘an kishiga rozi bo‘lish uchun majbur!
 
-Kumushbibi kuyavning kim bo‘lg‘anlig‘ini To‘ybe-kaning shu so‘zlaridan so‘ng payqab oldi:
+Kumushbibi kuyavning kim bo‘lg‘anlig‘ini To‘ybekaning shu so‘zlaridan so‘ng payqab oldi:
 
  — Mana, bekachim, — dedi kulib To‘ybeka. — To‘ybeka opangni sen hech narsaga sanamaysan. Biroq uning nafsilamrda karomati bor. Opang bir narsani tiliga va yo ko‘ngliga oldimi, darrav farishtalar «omin!» deydirlar. Anovi kungi yosh mehmonni senga maxtasam achchig‘landing, ammo kelib-kelib bu kun seni o‘shanga berdilar... Endi mundan keyin To‘ybeka opangg‘a ixlos qo‘y, bekachim!
 
 Bu xabarni eshitkuchi Kumushbibining qora ko‘zlari jiq yoshg‘a to‘lib, kipraklari yosh bilan belandilar.
 
-— Yig‘lama bekachim, — dedi To‘ybeka, — biz bi-lamiz sizning ko‘z yoshlaringizning nimaga ekanin: erlar so‘yinganda kulsalar, sizga o‘xshash qizlar yig‘laydirlar; sizning yig‘lag‘aningiz — quvong‘aningiz... Meni erga berganlarida senga o‘xshash men ham yig‘lag‘an edim, ammo ichimdan nikoh kunining tezroq kelishini kuta-kuta o‘lgan edim.
+— Yig‘lama bekachim, — dedi To‘ybeka, — biz bilamiz sizning ko‘z yoshlaringizning nimaga ekanin: erlar so‘yinganda kulsalar, sizga o‘xshash qizlar yig‘laydirlar; sizning yig‘lag‘aningiz — quvong‘aningiz... Meni erga berganlarida senga o‘xshash men ham yig‘lag‘an edim, ammo ichimdan nikoh kunining tezroq kelishini kuta-kuta o‘lgan edim.
 
 — Toqatim tugadi, opa, — dedi Kumush, — ortiq so‘zlamangiz.
 
-— So‘zlamayman, — dedi To‘ybeka, — lekin sirasini so‘zlayman... Oh, ko‘rsang edi bir kuyavni. Qanday chiroylik, qanday aqllik ekanini bilar eding, bekachim. Yulduzingiz nax bir-biringizga to‘g‘ri tushkan ekan, ik-kingizning ham bir-biravingizdan kamligingiz yo‘q. Kumushbibi ortiq chidalmadi, qo‘rqunch bir tovush bilan hayqirdi:
+— So‘zlamayman, — dedi To‘ybeka, — lekin sirasini so‘zlayman... Oh, ko‘rsang edi bir kuyavni. Qanday chiroylik, qanday aqllik ekanini bilar eding, bekachim. Yulduzingiz nax bir-biringizga to‘g‘ri tushkan ekan, ikkingizning ham bir-biravingizdan kamligingiz yo‘q. Kumushbibi ortiq chidalmadi, qo‘rqunch bir tovush bilan hayqirdi:
 
 — Oh, o‘laman, ko‘b so‘zlama!
 
@@ -1016,7 +1016,7 @@ Oftob oyim To‘ybekani qarg‘ab berdi:
 
 Onalar Kumushning bu hayqirig‘ini uyalg‘anga yo‘ydilar-da, yana uyga kirib bisot kavlashka, to‘y hozirligini ko‘rishka mashg‘ul bo‘ldilar.
 
-Kumushbibi bir necha fursatkacha shu ko‘yi burkanib yotdi. So‘ngra o‘rnidan turib tashqari havliga qarab ketdi. Ko‘b yig‘lag‘anliqdan ko‘zlari qizarg‘an, qovoq-lari shishkan, yuzlar bo‘rtkan edi. Ammo bu o‘zgarishlar uning husnini, latofatini bir zarra ham kamitmay balki, o‘n qayta oshirg‘an edilar. Tashqarig‘a chiqg‘andan keyin ayvonning tumshug‘iga kelib o‘lturdi va o‘ng qo‘lining kaftiga yuzini olib fikrga toldi. Shu holda uzoq qoldi. Shundan keyin ul qo‘lini yuzidan bo‘shatdi-da, entikib dam oldi va kimnidir izlagandek, kimnidir kutgandek tevaragiga qarab qo‘ydi...
+Kumushbibi bir necha fursatkacha shu ko‘yi burkanib yotdi. So‘ngra o‘rnidan turib tashqari havliga qarab ketdi. Ko‘b yig‘lag‘anliqdan ko‘zlari qizarg‘an, qovoqlari shishkan, yuzlar bo‘rtkan edi. Ammo bu o‘zgarishlar uning husnini, latofatini bir zarra ham kamitmay balki, o‘n qayta oshirg‘an edilar. Tashqarig‘a chiqg‘andan keyin ayvonning tumshug‘iga kelib o‘lturdi va o‘ng qo‘lining kaftiga yuzini olib fikrga toldi. Shu holda uzoq qoldi. Shundan keyin ul qo‘lini yuzidan bo‘shatdi-da, entikib dam oldi va kimnidir izlagandek, kimnidir kutgandek tevaragiga qarab qo‘ydi...
 
 — Ariq bo‘yi, sirlik ariq bo‘yi.
 
@@ -1030,7 +1030,7 @@ Qutidorning tashqarisig‘a er mehmonlar, ichkarisiga xotin mehmonlar to‘lg‘
 
 Ichkarida xotinlar majlisi: onalarcha aytkanda, ular qum-tuproqdek ko‘b, biroq majlisning borishida tartib yo‘q, havli yuzi va uylar xotinlar bilan to‘lg‘an, qaysi havli yuzida bir tovoq oshni yeb o‘lturadir, kim yig‘lag‘an bolasini ovitish bilan ovora, birav yor-yor o‘qub, tag‘in bittasining quvonchi ichiga sig‘may xaxolab dunyoni buzadi, xullas bag‘-bug‘ yetti qat ko‘kdan oshadir...
 
-Oftob oyim qayg‘uliroq, tusi bir oz siniqqansumon... Mehmon kutib charchag‘anidanmi, nimadan bo‘lsa ham juda kalavlagan, ba’zan qiladirg‘an ishidan ham yanglishib ketkani, masalan, uyga kirmakchi bo‘lib tavanxo-naga kirib qolg‘ani ko‘riladir. To‘yga kelgan xotinlarning «To‘ylar muborak, kuyav o‘g‘ul muborak!» deb so‘rashlarig‘a ham ishonchsiz bir ohangda «Qutlug‘ bo‘lsin», deydir.
+Oftob oyim qayg‘uliroq, tusi bir oz siniqqansumon... Mehmon kutib charchag‘anidanmi, nimadan bo‘lsa ham juda kalavlagan, ba’zan qiladirg‘an ishidan ham yanglishib ketkani, masalan, uyga kirmakchi bo‘lib tavanxonaga kirib qolg‘ani ko‘riladir. To‘yga kelgan xotinlarning «To‘ylar muborak, kuyav o‘g‘ul muborak!» deb so‘rashlarig‘a ham ishonchsiz bir ohangda «Qutlug‘ bo‘lsin», deydir.
 
 Oftob oyim donxonaning eshigidan turib xotinlar orasidan kimnidir o‘z yonig‘a chaqirdi. Yoshi ellidan oshqan, kulgusi ichiga to‘lib toshqan bir xotinni duvurdanchiqib, o‘ziga qarab yurganini ko‘rgandan keyin donxonag‘a kirdi. Xotin ham ichkariga kirgach, Oftob oyim eshikni qiya bekladi-da, qayg‘uliq bir boqish bilan xoting‘a qaradi.
 
@@ -1060,7 +1060,7 @@ Xotin Oftob oyimning bu gapidan hayron bo‘ldi va o‘ylab so‘radi:
 
 — Biladir, — dedi oyim, uning oldida biz jo‘rttaga kuyavni maxtashamiz, lekin bu maxtovlarni eshitgusi kelmay, qaytag‘a yig‘isinig‘ina ortdiradir.
 
-Xotinning ham bu gapdan hayrati ortdi va bundan qanday sir borlig‘iga aqli yetmadi. Oftob oyimni yupatish uchun o‘tkan-ketkandan va boshda yig‘lab erga tekkan qizlarning chimildiqda yigit bilan apoq-chapoq bo‘li-shib ketkanlaridan hikoya qildi:
+Xotinning ham bu gapdan hayrati ortdi va bundan qanday sir borlig‘iga aqli yetmadi. Oftob oyimni yupatish uchun o‘tkan-ketkandan va boshda yig‘lab erga tekkan qizlarning chimildiqda yigit bilan apoq-chapoq bo‘lishib ketkanlaridan hikoya qildi:
 
 — Qayg‘irma, Oftob, — dedi, — kuyaving bunchalik suluv bo‘lsa, gap-so‘zda tenggi bo‘lmasa, hali chimildiqda qizingning pechak guldek bo‘lib eriga chirmashqanini ko‘rarmiz.
 
@@ -1078,13 +1078,13 @@ Xotinning ham bu gapdan hayrati ortdi va bundan qanday sir borlig‘iga aqli yet
 
 Qizlar majlisi — gullar, lolalar, to‘tilar, qumrilar majlisi! Bu uyda — Kumushbibining tog‘asining uyida qizlar majlisi, gullar majlisi!
 
-Bu uyga o‘ttuz-qirq chamaliq qizlar yig‘ilg‘anlar, yig‘ilishdan maqsad: qizlar o‘zlarining eng latif, eng go‘zal bir a’zolarini bu kun xotinliq olamiga uzatmoq-chidirlar. Bu uzatish majlisini jonlik, ruhlik o‘tkazmak uchun barcha qizlar o‘zlarining eng asil, eng nafis kiyimlarini kiyib, favqulodda yasanib, husn olamini yana bir qat, yana bir qayta bejabdirlar. Agar bu uyga kirib, bu majlis a’zolarini bir martaba ko‘zdan kechirsangiz, hozirdanoq aytib qo‘yish mumkin-ki, albatta esingiz chiqib ketar:
+Bu uyga o‘ttuz-qirq chamaliq qizlar yig‘ilg‘anlar, yig‘ilishdan maqsad: qizlar o‘zlarining eng latif, eng go‘zal bir a’zolarini bu kun xotinliq olamiga uzatmoqchidirlar. Bu uzatish majlisini jonlik, ruhlik o‘tkazmak uchun barcha qizlar o‘zlarining eng asil, eng nafis kiyimlarini kiyib, favqulodda yasanib, husn olamini yana bir qat, yana bir qayta bejabdirlar. Agar bu uyga kirib, bu majlis a’zolarini bir martaba ko‘zdan kechirsangiz, hozirdanoq aytib qo‘yish mumkin-ki, albatta esingiz chiqib ketar:
 
 — Bu gulmi, ko‘hlik? Yo‘q narigisi! Undan ko‘ra bunisi! Barisidan ham o‘ttasi!.. Ana shunday qilib esdan ham ajrarsiz, gul tanlashda bir qarorg‘a kelalmay el ichida kulgiga ham qolursiz, rasvo ham bo‘lursiz.
 
 Mana, majlis a’zolari shunaqangg‘i bir-biravidan o‘toq malaklar, parilar edilar. Majlisning shoirlari, o‘yinchilari, childirma va dutorchilari — barchasi ham hozir bo‘lib faqat Kumushbibigina hammomdan qaytmag‘an edi. Shuning uchun majlis ochilmag‘an, ochilsa ham ruhsizroq, Kumush kelgach, majliska ruh kirishiga barcha ishonadir va uni to‘zimsizlanib kutadir.
 
-Kimdir, oradan bittasi «kelishdi!» deb yubordi. Barcha qizlar uyning darichasi yonig‘a uymalashib havlig‘a qaradilar. Chindan ham ul yonida ikki yangasi bilan kelgan edi. Shu choqda bizga Otabek kerak edi! Nega desangiz, ul kelsin edi-da, suyganini bir ko‘rsin edi: hammom bilan ul... faqat jong‘ina so‘raydir, majruh ko‘kslarga o‘qqina otadir... Boshdag‘i oq shohi ro‘ymol, ichdagi oq shohi ko‘ynak, ustdagi oq kumush zarrin siril-gan po‘stin, baqbaqalarni o‘rab o‘pib turg‘an yoqa qunduzlarining kelishkani, solinib tushkan qora jinggila sochlarning bo‘yin tevaragiga chirmashqani, xom nuqra yuzlarning bo‘g‘riqqani...
+Kimdir, oradan bittasi «kelishdi!» deb yubordi. Barcha qizlar uyning darichasi yonig‘a uymalashib havlig‘a qaradilar. Chindan ham ul yonida ikki yangasi bilan kelgan edi. Shu choqda bizga Otabek kerak edi! Nega desangiz, ul kelsin edi-da, suyganini bir ko‘rsin edi: hammom bilan ul... faqat jong‘ina so‘raydir, majruh ko‘kslarga o‘qqina otadir... Boshdag‘i oq shohi ro‘ymol, ichdagi oq shohi ko‘ynak, ustdagi oq kumush zarrin sirilgan po‘stin, baqbaqalarni o‘rab o‘pib turg‘an yoqa qunduzlarining kelishkani, solinib tushkan qora jinggila sochlarning bo‘yin tevaragiga chirmashqani, xom nuqra yuzlarning bo‘g‘riqqani...
 
 Yangalar Kumushni havlidan turib qizlarg‘a topshirdilar:
 
@@ -1092,7 +1092,7 @@ Yangalar Kumushni havlidan turib qizlarg‘a topshirdilar:
 
 Ikki-uch qiz chopib havlig‘a tushdilar-da, Kumushbibidan paranjini olib uyga boshladilar. Yangalar Kumushni qizlarg‘a topshirib ketdilar. Havli er va xotindan bo‘sh, yolg‘iz qizlarg‘agina xoslanib qoldi.
 
-Kumushbibi boshlag‘uchi qizlar bilan uyga kirdi, undan ongqan atir islari bilan uy to‘ldi. Qizlar o‘zlari-ning bir turlikkina so‘zlashishlari bilan Kumush ila ko‘risha boshladilar:
+Kumushbibi boshlag‘uchi qizlar bilan uyga kirdi, undan ongqan atir islari bilan uy to‘ldi. Qizlar o‘zlarining bir turlikkina so‘zlashishlari bilan Kumush ila ko‘risha boshladilar:
 
 — Esonmisiz, sarupolar muborak?
 
@@ -1100,7 +1100,7 @@ Kumushbibining qizlarg‘a bergan javobi eshitilar-eshitilmaslik edi:
 
 — Qutlug‘...
 
-Kumushbibi uyning to‘riga o‘tquzildi. Qizlar uyning tevaragiga o‘lturishib olg‘andan keyin orag‘a nima uchundir bir jimjitlik kirdi. Qizlar ma’nolik qilib yer ostidan Kumushka  qaraydirlar. Majlisda bir xil ma’yusi-yat. Qizlar nimani o‘ylaydirlar va nima to‘g‘risida ma’yuslanadirlar, bu ersa qizlarning bizga noma’lum bo‘lg‘an ichki sirlaridir. Qizlar ipka chizilg‘an guldek uy tevaragini olg‘anlar, buning ustiga yovoshliq, o‘ychanliq ularning tuslariga ma’naviy bir husn va jiddiyat berib, birga yuz husn qo‘shqan edi. Agar biz shu kezda zarshunosliq uchun yeng shimarsak, ya’ni gulni guldan ajratadurg‘an bo‘lsaq boyag‘idek esankirab, mutaraddid qolmaymiz, chunki Kumushbibi lolalar isidagi bir gul va yo yulduzlar orasidag‘i to‘lg‘an oy edi.
+Kumushbibi uyning to‘riga o‘tquzildi. Qizlar uyning tevaragiga o‘lturishib olg‘andan keyin orag‘a nima uchundir bir jimjitlik kirdi. Qizlar ma’nolik qilib yer ostidan Kumushka  qaraydirlar. Majlisda bir xil ma’yusiyat. Qizlar nimani o‘ylaydirlar va nima to‘g‘risida ma’yuslanadirlar, bu ersa qizlarning bizga noma’lum bo‘lg‘an ichki sirlaridir. Qizlar ipka chizilg‘an guldek uy tevaragini olg‘anlar, buning ustiga yovoshliq, o‘ychanliq ularning tuslariga ma’naviy bir husn va jiddiyat berib, birga yuz husn qo‘shqan edi. Agar biz shu kezda zarshunosliq uchun yeng shimarsak, ya’ni gulni guldan ajratadurg‘an bo‘lsaq boyag‘idek esankirab, mutaraddid qolmaymiz, chunki Kumushbibi lolalar isidagi bir gul va yo yulduzlar orasidag‘i to‘lg‘an oy edi.
 
 Orada hamon boyag‘i jimjitlik hukm surar edi.
 
@@ -1110,13 +1110,13 @@ Har bir majlisning jonlandirg‘uchi, idora qilg‘uchi bir-ikki qahramoni bor b
 
 Gulsinning yonig‘a Xonimbibi qo‘shilishdi:
 
-— Ko‘b o‘ylashmang, o‘rtoqlar! — dedi, — baribir bu gap hammamizning ham boshimizda bor! Tur Savra! Havlig‘a olov yoqib childirmangni qizit! Anorgul, sen dutoringni ol! Kumushbibi, siz uncha xayol surmang kulib o‘lturing. Baribir ertaga joysiz chekkan qayg‘in-gizdan o‘kinarsiz! — dedi-da, majlisni ost-ust kuldirib yubordi.
+— Ko‘b o‘ylashmang, o‘rtoqlar! — dedi, — baribir bu gap hammamizning ham boshimizda bor! Tur Savra! Havlig‘a olov yoqib childirmangni qizit! Anorgul, sen dutoringni ol! Kumushbibi, siz uncha xayol surmang kulib o‘lturing. Baribir ertaga joysiz chekkan qayg‘ingizdan o‘kinarsiz! — dedi-da, majlisni ost-ust kuldirib yubordi.
 
 Kumushbibi ham ixtiyorlik, ixtiyorsiz bu kulgulikka tortilib, uning yovoshqina iljayishidan yoqutdek lablari ostidagi sadaf kabi oq tishlari bir oz ko‘rinib qo‘ydilar. Shu gapdan keyin majliska kutilmagan bir ruh kirdi. Anorgulning qo‘lidag‘i dutor «O‘rtoqlar» kuyini tanlarga larza berib, tarona qildi. Xonimbibi qizlarg‘a qistatib o‘lturmay o‘rnidan sakrab turdi-da, o‘ynab ham ketdi. Dutor yonig‘a childirmaning chertmagi kelib qo‘shilg‘andan keyin bazm tag‘in ham jonlandi. Chapaklar ham ko‘tarildi.
 
-O‘yin qizib borar edi, uning daricha eshiklari beklanib toqchalarg‘a sham’ yoqil-g‘andan so‘ng, bazmning ruhi yana oshdi. Yel bilan o‘ynashib yong‘an sham’ nuri qizlarni allaqanday ajib holatka qo‘ymoqda, majlis ersa «Alif laylo» hikoyala-ridagi «parilar» bazmini xotirlatmoqda edi. Dutor «Ifor» kuyini chalib, childirma ham nozik yo‘l bilan unga qo‘shilisha bordi. O‘yin ham bir turlik nazokat kasb etib, Gulsinbibi yo‘rg‘alay ketdi. Dutor ko‘ngilning allaqanday ingichka joyini qitiqlaydir, childirma yurakni nimagadir oshiqdirib, Gulsin qizning yo‘rg‘alashi borliq a’zoni zirillatadir. Bazm juda qiziq, juda ko‘ngillik edi.
+O‘yin qizib borar edi, uning daricha eshiklari beklanib toqchalarg‘a sham’ yoqilg‘andan so‘ng, bazmning ruhi yana oshdi. Yel bilan o‘ynashib yong‘an sham’ nuri qizlarni allaqanday ajib holatka qo‘ymoqda, majlis ersa «Alif laylo» hikoyalaridagi «parilar» bazmini xotirlatmoqda edi. Dutor «Ifor» kuyini chalib, childirma ham nozik yo‘l bilan unga qo‘shilisha bordi. O‘yin ham bir turlik nazokat kasb etib, Gulsinbibi yo‘rg‘alay ketdi. Dutor ko‘ngilning allaqanday ingichka joyini qitiqlaydir, childirma yurakni nimagadir oshiqdirib, Gulsin qizning yo‘rg‘alashi borliq a’zoni zirillatadir. Bazm juda qiziq, juda ko‘ngillik edi.
 
-Kumushbibini ham bu qiziq bazmdan boshqalardek hissa oladir, so‘yinib quvonadir, deb o‘ylanmasin, chunki vujudi qizlar bazmi ichida bo‘lsa ham xayoli allaqa-yoqlarda uchib yurgandek, ko‘zlari o‘ynag‘uchi qizlarda bo‘lsa ham, ammo haqiqatda boshqa bir narsani ko‘rgandek... Ko‘rinishdan natija chiqarib aytkanda, bu qiziq majlis uning uchun bazm o‘rnini emas, aza joyini tutqandek...
+Kumushbibini ham bu qiziq bazmdan boshqalardek hissa oladir, so‘yinib quvonadir, deb o‘ylanmasin, chunki vujudi qizlar bazmi ichida bo‘lsa ham xayoli allaqayoqlarda uchib yurgandek, ko‘zlari o‘ynag‘uchi qizlarda bo‘lsa ham, ammo haqiqatda boshqa bir narsani ko‘rgandek... Ko‘rinishdan natija chiqarib aytkanda, bu qiziq majlis uning uchun bazm o‘rnini emas, aza joyini tutqandek...
 
 Ikki soatlik qiziq bir bazmdan so‘ng qizlar charchadilar-da, o‘yinni to‘xtatdilar. Gulsin bilan Xonimbibi endi dutor bilan qo‘shiqqa o‘lturdilar. Gulsin o‘zining qo‘ng‘uroqdek tovshi bilan «Yig‘larman» kuyidan boshladi:
 
@@ -1182,15 +1182,15 @@ Qizlarg‘a to‘yxonadan oshlar, tavanlar kelib tortildi. Oshdan keyin yangalar
 
 # 11. Kutilmagan baxt
 
-Kumushbibidan vakolat olish ham juda qiyin bo‘ldi. Domlaning: Sizkim Kumushbibi Mirzakarim qizi, o‘zingizni toshkandlik, musulmon Otabek Yusufbek hoji o‘g‘liga bag‘ishlamoq vakolatini amakingiz Muham-madrahim Yo‘ldosh o‘g‘liga topshirdingizmi? degan so‘rog‘i olti, yetti qaytarilg‘andan keyin, shunda ham yangalar qistog‘i ostida arang uning rizolig‘i olindi.
+Kumushbibidan vakolat olish ham juda qiyin bo‘ldi. Domlaning: Sizkim Kumushbibi Mirzakarim qizi, o‘zingizni toshkandlik, musulmon Otabek Yusufbek hoji o‘g‘liga bag‘ishlamoq vakolatini amakingiz Muhammadrahim Yo‘ldosh o‘g‘liga topshirdingizmi? degan so‘rog‘i olti, yetti qaytarilg‘andan keyin, shunda ham yangalar qistog‘i ostida arang uning rizolig‘i olindi.
 
-Kechki soat beshlarda qutidorning havlisi to‘rt ko‘z bilan kuyav kelishini kutadir. Kuyav uchun palovlar, quyuq-suyuq oshlar, necha turlik ne’matlar hozirlanib, bular ham kuyavning intizorida turadirlar. Nihoyat, soat besh yarimlarda kuyav keldi. Yigirma-o‘ttiz chog‘liq yosh yigitlar — Rahmatning o‘rtoqlari, ular orasida Otabek — kuyav ko‘rindi: boshida simobi shohi salla, ustidan qora movut sirilgan sovsar po‘stin, ichida o‘zi-ning Shamayda tiktirgani osmoni rang movut kamzul, movut shim: oyog‘ida qalapoy afzali, belida Kumushbibining usta qo‘li bilan tikilgan shohi qiyig‘... Yuzlar qizil, og‘iz irpaygan, ko‘zlar o‘ynab allakimni qidiradir. Oshlarini yeb bo‘lsalar ham jo‘rttaga kuyav ko‘rish uchun o‘lturg‘an mahalla kishilari bir-birlarini turtishib: «Tuzuk-tuzuk, kuyavlikka arzigundek, chakki chakkiga tushmapti, olmayu-anor» deyishdilar. Tomda kuyav kutib o‘lturg‘an xotinlar ichidan Oftob oyimning egachisi oshiqib singlisi yonig‘a tushdi-da: «Oftob, darrav isiriq hozirla, kuyavingni yomon ko‘zdan o‘zi asrasin!» dedi. Qutidor eshik ostida qo‘l qovishtirib mehmonlarni kutib oladir, yer ostidan kuyaviga ko‘z qirini tashlab, kishiga sezdirmay o‘zicha kulimsirab qo‘yadir. Mehmonxona ayvonida oq soqolliq, ko‘rkam siymo va og‘ir tabi’atlik domla bilan Ziyo shohichi, Hasanali, qiz vakili va tag‘in bir necha kishilar o‘ltu-radilar. Yigitlar kuyavni domlalar qarshisig‘a kelturib to‘xtatqandan keyin Otabek vakili bo‘lg‘an Ziyo shohichi bilan Kumush qiz vakili Muhammadrahim oralarida mahr masalasi ochiladir. Ko‘b tortishqandan so‘ng quyidag‘i mablag‘lar mahr qilib belgulanadirlar: uch yuz oltin pul, mundan keyin olib berish va’dasi bilan Marg‘ilondan o‘radek bir havli, sog‘ish uchun sigir, as-bobi ro‘zgor... Bunga Otabek ham o‘z rizolig‘ini bildiradir. Domla xutba boshlaydir. Forsiycha o‘qulg‘an hamd, salovot va boshqalardan so‘ng xutba eng nozik bir o‘ringa kelib to‘xtaydir: «Sizkim Otabek Yusufbek hoji o‘g‘li Kumushbibi Mirzakarim qizini o‘zingizga shar’iy xotinliqqa qabul qilasizmi?» — fors tilida so‘ralg‘an bu savol Otabeknnig kulgusini qistatib, ko‘nglidan kechi-radir:
+Kechki soat beshlarda qutidorning havlisi to‘rt ko‘z bilan kuyav kelishini kutadir. Kuyav uchun palovlar, quyuq-suyuq oshlar, necha turlik ne’matlar hozirlanib, bular ham kuyavning intizorida turadirlar. Nihoyat, soat besh yarimlarda kuyav keldi. Yigirma-o‘ttiz chog‘liq yosh yigitlar — Rahmatning o‘rtoqlari, ular orasida Otabek — kuyav ko‘rindi: boshida simobi shohi salla, ustidan qora movut sirilgan sovsar po‘stin, ichida o‘zining Shamayda tiktirgani osmoni rang movut kamzul, movut shim: oyog‘ida qalapoy afzali, belida Kumushbibining usta qo‘li bilan tikilgan shohi qiyig‘... Yuzlar qizil, og‘iz irpaygan, ko‘zlar o‘ynab allakimni qidiradir. Oshlarini yeb bo‘lsalar ham jo‘rttaga kuyav ko‘rish uchun o‘lturg‘an mahalla kishilari bir-birlarini turtishib: «Tuzuk-tuzuk, kuyavlikka arzigundek, chakki chakkiga tushmapti, olmayu-anor» deyishdilar. Tomda kuyav kutib o‘lturg‘an xotinlar ichidan Oftob oyimning egachisi oshiqib singlisi yonig‘a tushdi-da: «Oftob, darrav isiriq hozirla, kuyavingni yomon ko‘zdan o‘zi asrasin!» dedi. Qutidor eshik ostida qo‘l qovishtirib mehmonlarni kutib oladir, yer ostidan kuyaviga ko‘z qirini tashlab, kishiga sezdirmay o‘zicha kulimsirab qo‘yadir. Mehmonxona ayvonida oq soqolliq, ko‘rkam siymo va og‘ir tabi’atlik domla bilan Ziyo shohichi, Hasanali, qiz vakili va tag‘in bir necha kishilar o‘lturadilar. Yigitlar kuyavni domlalar qarshisig‘a kelturib to‘xtatqandan keyin Otabek vakili bo‘lg‘an Ziyo shohichi bilan Kumush qiz vakili Muhammadrahim oralarida mahr masalasi ochiladir. Ko‘b tortishqandan so‘ng quyidag‘i mablag‘lar mahr qilib belgulanadirlar: uch yuz oltin pul, mundan keyin olib berish va’dasi bilan Marg‘ilondan o‘radek bir havli, sog‘ish uchun sigir, asbobi ro‘zgor... Bunga Otabek ham o‘z rizolig‘ini bildiradir. Domla xutba boshlaydir. Forsiycha o‘qulg‘an hamd, salovot va boshqalardan so‘ng xutba eng nozik bir o‘ringa kelib to‘xtaydir: «Sizkim Otabek Yusufbek hoji o‘g‘li Kumushbibi Mirzakarim qizini o‘zingizga shar’iy xotinliqqa qabul qilasizmi?» — fors tilida so‘ralg‘an bu savol Otabeknnig kulgusini qistatib, ko‘nglidan kechiradir:
 
 — Qabul qilasizmi-ya?
 
-Ul birinchi so‘roqdayoq — «uchib, qo‘nib qabul qi-lamiz» deb javob bermakchi bo‘lsa ham biroq xalq-ning— «o‘lib turg‘an ekan» deb qiladigan ta’nasidan cho‘chib, javob bermaydir. Yana bir qayta yuqoridagi «siz kim falonchi...» jumlasi domla tarafidan takrorlanadir. Kuyavlarga uchunchi so‘roqda javob berish odat hukmida bo‘lsa ham, Otabek bu takallufka chidalmaydir. Go‘yo uchinchi so‘roq o‘rnig‘a «Endi olmas ekansiz Kumushbibini...» deb majlis buziladirg‘andek seziladir-da, hamma tovshini qo‘yib, barchag‘a eshitdirib «Qabul qildik!» deb yuboradir.
+Ul birinchi so‘roqdayoq — «uchib, qo‘nib qabul qilamiz» deb javob bermakchi bo‘lsa ham biroq xalqning— «o‘lib turg‘an ekan» deb qiladigan ta’nasidan cho‘chib, javob bermaydir. Yana bir qayta yuqoridagi «siz kim falonchi...» jumlasi domla tarafidan takrorlanadir. Kuyavlarga uchunchi so‘roqda javob berish odat hukmida bo‘lsa ham, Otabek bu takallufka chidalmaydir. Go‘yo uchinchi so‘roq o‘rnig‘a «Endi olmas ekansiz Kumushbibini...» deb majlis buziladirg‘andek seziladir-da, hamma tovshini qo‘yib, barchag‘a eshitdirib «Qabul qildik!» deb yuboradir.
 
-Domla alhamdulilloh, alhamdulilloh... bilan nikoh-ni tugatib majlis tomonidan kelin bilan kuyavning haqlarig‘a duo boshlanadir, hamma duog‘a qo‘l ko‘tarib, hatto tomdag‘i tomoshachi xotinlarg‘acha «omin»ga ko‘maklashadirlar va shundan keyin nikoh majlisi yopiladir. Yigitlar kuyavni mehmonxonag‘a olib kiradirlar, ziyofat boshlanadir. Otabekda bir daqiqag‘a bo‘lsin to‘zim bo‘lmag‘an bir vaqtda bir necha soatlarga qarab cho‘zilg‘an bu tomoq majlisi bilan albatta ul yaxshi chiqisha olmaydir. Xuftanga yaqin bana’ji bir ishtiho bilan yeyilib bo‘shatilg‘an lagan, tovoqlar olinib dasturxonlar yig‘ildi. Bizningcha bir yarim soat, Otabekcha allaqancha yil hisoblangan bir fursat o‘tib, nihoyat,  yangalar kuyav so‘radilar. Ikki yoshg‘a muhabbatlik umr so‘rab fotiha o‘qilg‘andan so‘ng Otabek ichkariga uzatildi.
+Domla alhamdulilloh, alhamdulilloh... bilan nikohni tugatib majlis tomonidan kelin bilan kuyavning haqlarig‘a duo boshlanadir, hamma duog‘a qo‘l ko‘tarib, hatto tomdag‘i tomoshachi xotinlarg‘acha «omin»ga ko‘maklashadirlar va shundan keyin nikoh majlisi yopiladir. Yigitlar kuyavni mehmonxonag‘a olib kiradirlar, ziyofat boshlanadir. Otabekda bir daqiqag‘a bo‘lsin to‘zim bo‘lmag‘an bir vaqtda bir necha soatlarga qarab cho‘zilg‘an bu tomoq majlisi bilan albatta ul yaxshi chiqisha olmaydir. Xuftanga yaqin bana’ji bir ishtiho bilan yeyilib bo‘shatilg‘an lagan, tovoqlar olinib dasturxonlar yig‘ildi. Bizningcha bir yarim soat, Otabekcha allaqancha yil hisoblangan bir fursat o‘tib, nihoyat,  yangalar kuyav so‘radilar. Ikki yoshg‘a muhabbatlik umr so‘rab fotiha o‘qilg‘andan so‘ng Otabek ichkariga uzatildi.
 
 Hasanali mehmonxona ayvonida bekni kutib turar edi:
 
@@ -1198,9 +1198,9 @@ Hasanali mehmonxona ayvonida bekni kutib turar edi:
 
 — Qutlug‘ bo‘lsin.
 
-Hasanali boshdan-oyoq bekni kuzatdi, otaliq muhab-bati bilan bekning orqasini siladi va yoshli ko‘zlari bilan duo qilib unga ruxsat berdi. Otabek yangalar kutib turg‘an tarafka yurdi. Ul hozir qiziq holatda edi: bu nima gap, tushimi, o‘ngimi, nima gaplar o‘tib, nimalar bo‘lmoqda, bo‘lib turg‘an ish haqiqatmi?
+Hasanali boshdan-oyoq bekni kuzatdi, otaliq muhabbati bilan bekning orqasini siladi va yoshli ko‘zlari bilan duo qilib unga ruxsat berdi. Otabek yangalar kutib turg‘an tarafka yurdi. Ul hozir qiziq holatda edi: bu nima gap, tushimi, o‘ngimi, nima gaplar o‘tib, nimalar bo‘lmoqda, bo‘lib turg‘an ish haqiqatmi?
 
-Biz ichkariga kiramiz: havlining ikki tomoni to Kumushbibining uyigacha qator kuyav kutkan xotinlar, bola-chaqalar bilan to‘lg‘an. Ba’zan kutkuchi xotinlar-ning qo‘lida yonib turg‘an sham’, kuyav tushadirgan uy to‘y mollari bilan juda ham bejalgan. Yuqorida yozilib o‘tilgan qutidor uyining aksar jihozlari shu uyga, Kumush qiz uyiga ko‘chirilgan. Bir bulargina emas xotin-qizlar qo‘li bilan chatib ishlangan turlik ziynat chodirlari bilan ham bejalgan, shipda katta qandil, qandilda o‘ttuzlab sham’lar yonib uyni sirlik bir holatka qo‘yadirlar. Burchakda qizlar majlisida ko‘rilgan oq kiyim-lar bilan Kumushbibi turadir... Uning husni bejalgan uyning oqlari, ko‘klari, sariqlari va qizillari bilan tovlanib xayoliy bir siymoda... Ko‘z yoshlarini oquzib yangasi-ning so‘ziga quloq osmaydir. Tashqaridan eshitilgan «kuyav! kuyav!» so‘zi bilan tag‘in ham uning ko‘z yoshisi ko‘payib tusi ham o‘zgardi. Yangasi Kumushni shu holda qoldirib o‘zi yugirganicha eshikka chiqdi. Kuyav kelar edi: ikki tomonni sirib olg‘an xotin-qizlar o‘rtasidan Otabek kelar edi. Uning ketidan Oftob oyimning egachisi isiriq tutatar edi. Xotinlar qo‘llarida sham’ bilan unga qarar va kuzatib qolur edilar. Kuyav uyning yonig‘a yetdi. Uning yuzi uyatidan juda qizarg‘an, qochqali joy topolmas edi. Shu kezda uyning eshigi ochildi-da, yanga tomonidan qarshilandi.
+Biz ichkariga kiramiz: havlining ikki tomoni to Kumushbibining uyigacha qator kuyav kutkan xotinlar, bola-chaqalar bilan to‘lg‘an. Ba’zan kutkuchi xotinlarning qo‘lida yonib turg‘an sham’, kuyav tushadirgan uy to‘y mollari bilan juda ham bejalgan. Yuqorida yozilib o‘tilgan qutidor uyining aksar jihozlari shu uyga, Kumush qiz uyiga ko‘chirilgan. Bir bulargina emas xotin-qizlar qo‘li bilan chatib ishlangan turlik ziynat chodirlari bilan ham bejalgan, shipda katta qandil, qandilda o‘ttuzlab sham’lar yonib uyni sirlik bir holatka qo‘yadirlar. Burchakda qizlar majlisida ko‘rilgan oq kiyimlar bilan Kumushbibi turadir... Uning husni bejalgan uyning oqlari, ko‘klari, sariqlari va qizillari bilan tovlanib xayoliy bir siymoda... Ko‘z yoshlarini oquzib yangasining so‘ziga quloq osmaydir. Tashqaridan eshitilgan «kuyav! kuyav!» so‘zi bilan tag‘in ham uning ko‘z yoshisi ko‘payib tusi ham o‘zgardi. Yangasi Kumushni shu holda qoldirib o‘zi yugirganicha eshikka chiqdi. Kuyav kelar edi: ikki tomonni sirib olg‘an xotin-qizlar o‘rtasidan Otabek kelar edi. Uning ketidan Oftob oyimning egachisi isiriq tutatar edi. Xotinlar qo‘llarida sham’ bilan unga qarar va kuzatib qolur edilar. Kuyav uyning yonig‘a yetdi. Uning yuzi uyatidan juda qizarg‘an, qochqali joy topolmas edi. Shu kezda uyning eshigi ochildi-da, yanga tomonidan qarshilandi.
 
 — Kiringiz, bek.
 
@@ -1210,7 +1210,7 @@ Otabekning yurak urishi ehtimol yangasiga ham eshitilar edi... Otabek uyga kirga
 
 Kumushbibi begona qo‘ldan seskandi va qo‘llarini qutqazmoqqa tirishib:
 
-— Ushlamangiz, — dedi ham siquvchi qo‘ldan quti-lish uchun orqag‘a tislandi.
+— Ushlamangiz, — dedi ham siquvchi qo‘ldan qutilish uchun orqag‘a tislandi.
 
 Titrag‘an va qovjirag‘an bir tovushda:
 
@@ -1264,7 +1264,7 @@ Kumushbibi qizarindi.
 
 Otabek Marg‘ilon kelganning ikkinchi kuni poyafzal bozorida bo‘lg‘an edi. Asr namozning vaqti o‘tib borg‘anliqdan ul shundagi do‘kondorlarning birisidan tahorat olish uchun suv so‘radi. Ko‘chadagi suv ariqning tegidan sayoz oqar, shuning uchun undan foydalanish qulay emas edi. Do‘kondor unga suvning qulay o‘rnini ko‘rsatdi: «Mana shu burchakdagi darbozadan ichkariga kirsangiz, ariqning yuza joyini topib tahorat olursiz», dedi. Otabek do‘kondorning ko‘rsatishicha qutidorning tashqarisig‘a kirdi. Shu vaqt tasodufan nima yumish bilandir mehmonxonadan chiqib kelguchi farishtaga ko‘zi tushdi.
 
-Kumush ham ariq yoqasig‘a kelib to‘xtag‘an chingilin yigitka beixtiyor qarab qoldi. Ixtiyoriy emas, g‘ayri ixtiyoriy ikkisi ham bir-birisidan bir muncha vaqt ko‘z ololmadilar. Oxirda Kumush nimadandir cho‘chig‘andek bo‘ldi, yengilgina bir harakat bilan o‘zini ichkari yo‘lak tomong‘a burdi. Bu burilishdan uning orqa-o‘ngini tutib yotqan qirq kokillari to‘lqinlandilar. Kumush ichkariga qarab chopar ekan, yo‘l ustidan ariq-bo‘yida qotib turg‘an yigitka yana bir qarab qo‘ydi va bu qarashda unga yengilgina bir tabassum ham hadya qildi... Kumush ichkariga kirib ko‘zdan g‘oyib bo‘ldi, lekin Otabek yana bir necha daqiqa yerga mixlangandek qotib turdi... Oxirda ko‘zini katta ochib o‘tkan daqiqada uchrashkani xayoliy go‘zalni istab xayol-landi. Biroq haqiqat boshqacha edi. Tahorat olmoq uchun ariq bo‘yig‘a o‘lturdi. Ammo ko‘zi xayol yashi-ring‘an yo‘lakda edi. Tahoratlanib bo‘ldi, yana ko‘zini o‘sha tarafdan uzolmadi. Artinib olg‘andan keyin yana oyog‘ ustida to‘xtab qoldi. Yashiring‘an go‘zal ikkinchi qayta ko‘rinmadi, ehtimolki, Otabekni ipsiz bog‘lab, o‘zi qaysi burchakdan bo‘lsa ham asirini tamosha qilar edi. Ko‘b kutdi, asr namozini qazo qilib kuch bilan qutidor uyidan chiqdi va shu daqiqadan boshlab unda muhabbat mojarosi tug‘ilg‘an edikim, bu yog‘i o‘qug‘uchimizga ma’lumdir. Kumushbibining yuqorida «Siz o‘shami!» deb so‘rashi shunga binoan bo‘lib, ammo unga masalaning onglashilmay qolishi va chin baxtni bil’aks kutib olinishi qiziq edi. Shunday qilib ikki yoshning birinchi ham sof muhabbatlari qovishish bilan natijalandi.
+Kumush ham ariq yoqasig‘a kelib to‘xtag‘an chingilin yigitka beixtiyor qarab qoldi. Ixtiyoriy emas, g‘ayri ixtiyoriy ikkisi ham bir-birisidan bir muncha vaqt ko‘z ololmadilar. Oxirda Kumush nimadandir cho‘chig‘andek bo‘ldi, yengilgina bir harakat bilan o‘zini ichkari yo‘lak tomong‘a burdi. Bu burilishdan uning orqa-o‘ngini tutib yotqan qirq kokillari to‘lqinlandilar. Kumush ichkariga qarab chopar ekan, yo‘l ustidan ariq-bo‘yida qotib turg‘an yigitka yana bir qarab qo‘ydi va bu qarashda unga yengilgina bir tabassum ham hadya qildi... Kumush ichkariga kirib ko‘zdan g‘oyib bo‘ldi, lekin Otabek yana bir necha daqiqa yerga mixlangandek qotib turdi... Oxirda ko‘zini katta ochib o‘tkan daqiqada uchrashkani xayoliy go‘zalni istab xayollandi. Biroq haqiqat boshqacha edi. Tahorat olmoq uchun ariq bo‘yig‘a o‘lturdi. Ammo ko‘zi xayol yashiring‘an yo‘lakda edi. Tahoratlanib bo‘ldi, yana ko‘zini o‘sha tarafdan uzolmadi. Artinib olg‘andan keyin yana oyog‘ ustida to‘xtab qoldi. Yashiring‘an go‘zal ikkinchi qayta ko‘rinmadi, ehtimolki, Otabekni ipsiz bog‘lab, o‘zi qaysi burchakdan bo‘lsa ham asirini tamosha qilar edi. Ko‘b kutdi, asr namozini qazo qilib kuch bilan qutidor uyidan chiqdi va shu daqiqadan boshlab unda muhabbat mojarosi tug‘ilg‘an edikim, bu yog‘i o‘qug‘uchimizga ma’lumdir. Kumushbibining yuqorida «Siz o‘shami!» deb so‘rashi shunga binoan bo‘lib, ammo unga masalaning onglashilmay qolishi va chin baxtni bil’aks kutib olinishi qiziq edi. Shunday qilib ikki yoshning birinchi ham sof muhabbatlari qovishish bilan natijalandi.
 
 # 12. Chaqimchiliq
 
@@ -1280,7 +1280,7 @@ Beklar mahallasining boshlanishida, janubga qaratib qurilg‘an ulug‘ bir darb
 
 — Bek uydamilar?
 
-So‘zning beliga tepkani uchun yigitning birisi o‘shshayib so‘rag‘uchig‘a qaradi, ikkinchisi qo‘llari ora-sidag‘i miltig‘i bilan ichkariga ishorat qilib javob berdi:
+So‘zning beliga tepkani uchun yigitning birisi o‘shshayib so‘rag‘uchig‘a qaradi, ikkinchisi qo‘llari orasidag‘i miltig‘i bilan ichkariga ishorat qilib javob berdi:
 
 — Bor!
 
@@ -1316,7 +1316,7 @@ Kelguchi ko‘p tutulib tusi o‘ngg‘an gilam ustidan yurib borib, qo‘rboshi
 
 Homid o‘zining tovshig‘a yasama bir ohang berib arzini boshladi.
 
-— Janobi padari arus shahanshohi Musulmonqul bahodir zamoni adolatlarida ham, — dedi Homid, — qora choponliqlar hanuz tinch yotmay yurtni qipchoq og‘alarig‘a qarshi oyog‘landirmoqchi bo‘ladirlar, ishni yana tadbirsiz qora choponlar qo‘lig‘a olib mamlakatni buzg‘unliqqa solmoqchi bo‘ladirlar... Biz bunday buzu-qilar yolg‘iz Toshkanddagi Azizbek bilan uning yo‘lboshchisi bo‘lg‘an Yusufbek hoji, deb bilgan edik. Biroq ularning urug‘i bizning Marg‘ilong‘a ham sochilg‘an ekan.
+— Janobi padari arus shahanshohi Musulmonqul bahodir zamoni adolatlarida ham, — dedi Homid, — qora choponliqlar hanuz tinch yotmay yurtni qipchoq og‘alarig‘a qarshi oyog‘landirmoqchi bo‘ladirlar, ishni yana tadbirsiz qora choponlar qo‘lig‘a olib mamlakatni buzg‘unliqqa solmoqchi bo‘ladirlar... Biz bunday buzuqilar yolg‘iz Toshkanddagi Azizbek bilan uning yo‘lboshchisi bo‘lg‘an Yusufbek hoji, deb bilgan edik. Biroq ularning urug‘i bizning Marg‘ilong‘a ham sochilg‘an ekan.
 
 Qo‘rboshining ko‘zi ola-kula keldi:
 
@@ -1350,7 +1350,7 @@ Homid garangsidi va bir xil siniq tovushda:
 
 — Esimda bo‘lsa ham nozik bir joy edi, taqsir, — dedi.
 
-— Nozik bir joy edimi! — deb qo‘rboshi zaharxanda qildi. — Agar aytmasang o‘sha muttahamlar tiqiladir-g‘an chuqurg‘a sen ham tashlanasan.
+— Nozik bir joy edimi! — deb qo‘rboshi zaharxanda qildi. — Agar aytmasang o‘sha muttahamlar tiqiladirg‘an chuqurg‘a sen ham tashlanasan.
 
 — Kechiringiz, taqsir.
 
@@ -1402,11 +1402,11 @@ Qo‘rboshi yozdi:
 
 — Endi yo‘q, taqsir, — dedi Homid va so‘ziga shuni ham qo‘shdi, — Otabek bilan Mirzakarim qo‘lg‘a olinsalar ilonning boshi yanchilgan hisoblanib, o‘zgalarning qo‘lidan ish keladirgan odamlar emas, taqsir.
 
-Qo‘rboshi yozuvni bitirib qo‘yniga tiqdi — «Bo‘l-masa ish bitdi, ertaga erta bilan mojaroni eshitarsan», — dedi. Homid o‘rnidan turib qo‘rboshig‘a qulliq qilib chiqdi.
+Qo‘rboshi yozuvni bitirib qo‘yniga tiqdi — «Bo‘lmasa ish bitdi, ertaga erta bilan mojaroni eshitarsan», — dedi. Homid o‘rnidan turib qo‘rboshig‘a qulliq qilib chiqdi.
 
 # 13. Qamoq
 
-«Yormozor» mavzi’ida shahar qo‘rg‘onig‘a tiralib so-ling‘an o‘rda. O‘rda darbozasining sahni botmonlab hisoblang‘an mevazor bo‘lib, bunda olma, o‘rik, nok va tut yog‘ochlari xilig‘ina bor edilar. Darbozaning ikki biqinini o‘rab olg‘an loyig‘a gullar, naqshlar tushirilib ishlangan sakkiz gazlar yuksaklikda o‘rda qo‘rg‘oni, darbozaning ikki burjida alachami, bo‘zdanmi uzun choponlar kiyib, boshlarig‘a quloqchin qo‘ndirg‘an, qayish kamar ustidan qilich tiqinib miltiqlarig‘a suyang‘an ikki yigit ko‘rinadirlar — bular navbatchi o‘rda qorovuli, qorong‘i tushishka yaqinlashqanliqdan qiya yopilib turg‘an darbozani kimdir, ichkaridan bittasi zichlab yopdi-da, kuch sarf qilib darbozaning zo‘r zanjirini sharaqshuriq etib bog‘ladi. Hozir bizga o‘rda ichiga kirish mumkin bo‘lmag‘ani uchun qo‘rg‘onning tashqari tegrasida aylanib turayliq: darbozaning so‘l biqinig‘a qarab ikki yuz adim ketsak qo‘rg‘on devori tugalab, burja yetiladir. Qo‘rg‘on burjiga qorovul turish uchun maxsus manora shakilli joy yasalg‘an bo‘lsa ham hozirda navbatchidan xolidir. Shundan keyin bir bo‘shliq yer bilan qo‘rg‘onning janubiga qarab ketiladir. To‘rt yuz adimlab borilg‘ach, qo‘rg‘onning sharqi-janubi burjiga yetilib, bu burjini ham anovisidek qorovulsiz topiladir. Bu burjdan qarag‘an kishiga qo‘rg‘onning g‘arbi-janubi burji ham  ko‘rinib, shu yo‘sunda o‘rdaning to‘rt burjini aylanib chiqilsa bir ming olti yuz adim bosilg‘an bo‘lib o‘rda-ning g‘arb tomonidan biz tanishqan o‘rda darbozasig‘a kelinadir. Hozir qorong‘i ham o‘bdan tushkanliqdan kishi-kishini tanimasliq darajada edi. Boyag‘i darboza ustida ko‘ringan qorovullar hamon qora haykal kabi qotib turar edilar. Shahar ichidan o‘rda darbozasig‘a qarab kelmakda bo‘lg‘an bir necha ot oyog‘larini eshitib qorovullardan bittasi — «tuyoq tovshimi?» deb, ikkinchisiga savol tashlab qo‘ydi. Ikkinchi qorovul mo‘ralab-mo‘ralab yo‘lg‘a qaradi:
+«Yormozor» mavzi’ida shahar qo‘rg‘onig‘a tiralib soling‘an o‘rda. O‘rda darbozasining sahni botmonlab hisoblang‘an mevazor bo‘lib, bunda olma, o‘rik, nok va tut yog‘ochlari xilig‘ina bor edilar. Darbozaning ikki biqinini o‘rab olg‘an loyig‘a gullar, naqshlar tushirilib ishlangan sakkiz gazlar yuksaklikda o‘rda qo‘rg‘oni, darbozaning ikki burjida alachami, bo‘zdanmi uzun choponlar kiyib, boshlarig‘a quloqchin qo‘ndirg‘an, qayish kamar ustidan qilich tiqinib miltiqlarig‘a suyang‘an ikki yigit ko‘rinadirlar — bular navbatchi o‘rda qorovuli, qorong‘i tushishka yaqinlashqanliqdan qiya yopilib turg‘an darbozani kimdir, ichkaridan bittasi zichlab yopdi-da, kuch sarf qilib darbozaning zo‘r zanjirini sharaqshuriq etib bog‘ladi. Hozir bizga o‘rda ichiga kirish mumkin bo‘lmag‘ani uchun qo‘rg‘onning tashqari tegrasida aylanib turayliq: darbozaning so‘l biqinig‘a qarab ikki yuz adim ketsak qo‘rg‘on devori tugalab, burja yetiladir. Qo‘rg‘on burjiga qorovul turish uchun maxsus manora shakilli joy yasalg‘an bo‘lsa ham hozirda navbatchidan xolidir. Shundan keyin bir bo‘shliq yer bilan qo‘rg‘onning janubiga qarab ketiladir. To‘rt yuz adimlab borilg‘ach, qo‘rg‘onning sharqi-janubi burjiga yetilib, bu burjini ham anovisidek qorovulsiz topiladir. Bu burjdan qarag‘an kishiga qo‘rg‘onning g‘arbi-janubi burji ham  ko‘rinib, shu yo‘sunda o‘rdaning to‘rt burjini aylanib chiqilsa bir ming olti yuz adim bosilg‘an bo‘lib o‘rdaning g‘arb tomonidan biz tanishqan o‘rda darbozasig‘a kelinadir. Hozir qorong‘i ham o‘bdan tushkanliqdan kishi-kishini tanimasliq darajada edi. Boyag‘i darboza ustida ko‘ringan qorovullar hamon qora haykal kabi qotib turar edilar. Shahar ichidan o‘rda darbozasig‘a qarab kelmakda bo‘lg‘an bir necha ot oyog‘larini eshitib qorovullardan bittasi — «tuyoq tovshimi?» deb, ikkinchisiga savol tashlab qo‘ydi. Ikkinchi qorovul mo‘ralab-mo‘ralab yo‘lg‘a qaradi:
 
 — Uch otliq ko‘rinadir.
 
@@ -1426,7 +1426,7 @@ Darbozabon darbozani kuchanib yopar ekan, javob berdi:
 
 — Bilmadim, taqsir.
 
-O‘rdaning charog‘chisi darboza yaqinidag‘i mash’ala yog‘ochig‘a o‘t berib, butun o‘rda ichi yorib ketdi. Qo‘rboshi darbozaning o‘ng tarafiga qarab yurdi. Bu tomonda nihoyatda ziynatlanib bino qiling‘an oliy imoratlar bo‘lib, shahar ustalarining hamma san’at va mahoratlari shu binolarda gavdalanur edi. Qo‘rboshi bi-rinchi eshik yonida turg‘an yarog‘liq qorovuldan o‘tib, kichikrak, naqshliq bir uyga kirdi. Ikkinchi eshikdan o‘tib, ulug‘ bir zolga chiqdi. Zol juda nafis ishlangan edi: oltin qandildagi ellilab sham’larning nuri bilan munaq-qash devorlarning oltin, kumush, ko‘k-qizil, oq-pushti, sariq-qora gullari yulduzlardek yashnab, uyga bir xa-yoliylik berar edilar. Uyning ostig‘a to‘shalgan qizil lola gullik gilam kishini go‘yo bir chamanda his etdirar edi. Zolning to‘rida, kichkina haldor bir eshikcha yonida, atlas ko‘rpacha ustida o‘n besh yoshlar chamaliq, qizil duxobadan kiyingan ko‘rkam bir o‘g‘lon palov yeb turar edi.
+O‘rdaning charog‘chisi darboza yaqinidag‘i mash’ala yog‘ochig‘a o‘t berib, butun o‘rda ichi yorib ketdi. Qo‘rboshi darbozaning o‘ng tarafiga qarab yurdi. Bu tomonda nihoyatda ziynatlanib bino qiling‘an oliy imoratlar bo‘lib, shahar ustalarining hamma san’at va mahoratlari shu binolarda gavdalanur edi. Qo‘rboshi birinchi eshik yonida turg‘an yarog‘liq qorovuldan o‘tib, kichikrak, naqshliq bir uyga kirdi. Ikkinchi eshikdan o‘tib, ulug‘ bir zolga chiqdi. Zol juda nafis ishlangan edi: oltin qandildagi ellilab sham’larning nuri bilan munaqqash devorlarning oltin, kumush, ko‘k-qizil, oq-pushti, sariq-qora gullari yulduzlardek yashnab, uyga bir xayoliylik berar edilar. Uyning ostig‘a to‘shalgan qizil lola gullik gilam kishini go‘yo bir chamanda his etdirar edi. Zolning to‘rida, kichkina haldor bir eshikcha yonida, atlas ko‘rpacha ustida o‘n besh yoshlar chamaliq, qizil duxobadan kiyingan ko‘rkam bir o‘g‘lon palov yeb turar edi.
 
 Qo‘rboshi eshikdan kirar ekan, o‘g‘long‘a qarab kulimsiradi:
 
@@ -1446,7 +1446,7 @@ Ahmadxon qo‘lig‘a siqquncha osh olib qo‘rboshig‘a tutti, qo‘rboshi ixl
 
 Ko‘b fursat o‘tmadi. To‘rdagi kichkina eshik ochilib ichkaridan to‘la yuzlik, o‘siq qoshliq, og‘ir qarag‘uchi ko‘zlik, siyrak soqol, o‘rta bo‘yliq, ustidan kimxob to‘n kiyib, beliga qilich osqan qirq besh yoshlar chamasida bir kishi ko‘rindi. Ahmadxon bilan qo‘rboshining o‘rinlaridan turib ta’zim qilishlaridan bu zotning kim ekanligi bilinar edi. Bu kishi kelib atlas ko‘rpacha ustiga o‘lturdi va o‘zining salmoq tovshi bilan:
 
-— Qalay, Xoliqbek, — dedi, — yurtlaringiz tinch-likmi, o‘lturing.
+— Qalay, Xoliqbek, — dedi, — yurtlaringiz tinchlikmi, o‘lturing.
 
 — Xudog‘a shukur, davlatlari ko‘lankasida, — deb qo‘rboshi tavozi’landi va qo‘l qovushtirib qushbegining yaqinig‘a cho‘kkaladi. Ahmadxon bo‘sh laganni dastur-xoni bilan ko‘tarib qushbegi kirgan eshikdan chiqdi.
 
@@ -1460,7 +1460,7 @@ Qo‘rboshi yuziga jiddiylik holati berdi:
 
 — Davlatlari yori bersa hukumatimiz uchun qo‘rqunch bo‘lg‘an buzuqilar uyasini topqandekman, — dedi.
 
-Qushbegi o‘ziga o‘ng‘aysizliq bermakda bo‘lg‘an qilichini tizasiga olib hamon sovuqqonliliq bilan so‘ra-di:
+Qushbegi o‘ziga o‘ng‘aysizliq bermakda bo‘lg‘an qilichini tizasiga olib hamon sovuqqonliliq bilan so‘radi:
 
 — Qanday buzuqilar uyasi?
 
@@ -1482,7 +1482,7 @@ Qushbegi ko‘tarilinqirab oldi va ko‘zlari bir oz kattaroq ochildi:
 
 — Taqsir... ismi Otabek.
 
-Qushbegining ko‘zi yondi... Manglay etlari tirishib, so‘l qo‘l bilan soqolini tutamlab fikrga ketdi. Bu xabar unga boshqacha ta’sir bergan edi: Toshkandning Qo‘qong‘a qarshi isyon qilg‘an bir zamonida, isyonchi-lardan biri ham birinchisi bo‘lib tanilg‘an Yusufbek hojidek bir kimsaning o‘z o‘g‘lini Marg‘ilonga yuborib, bunda ham isyon chiqarish qasdida bo‘lmog‘i uningcha juda yaqin va shubhasiz edi.
+Qushbegining ko‘zi yondi... Manglay etlari tirishib, so‘l qo‘l bilan soqolini tutamlab fikrga ketdi. Bu xabar unga boshqacha ta’sir bergan edi: Toshkandning Qo‘qong‘a qarshi isyon qilg‘an bir zamonida, isyonchilardan biri ham birinchisi bo‘lib tanilg‘an Yusufbek hojidek bir kimsaning o‘z o‘g‘lini Marg‘ilonga yuborib, bunda ham isyon chiqarish qasdida bo‘lmog‘i uningcha juda yaqin va shubhasiz edi.
 
 — Ul hozir qayerda turadir?
 
@@ -1544,7 +1544,7 @@ Qushbegi qo‘lidagi ro‘yxatka qarab oldi va davom etdi:
 
 Otabekdagi boyag‘i tushunmaslik bir shubhaga alishindi. Ammo parvosizcha javobini beraverdi:
 
-— Qulimiz bo‘ladir, Toshkanddan kelgandagi yo‘l-doshim shu siz aytkan Hasanali edi.
+— Qulimiz bo‘ladir, Toshkanddan kelgandagi yo‘ldoshim shu siz aytkan Hasanali edi.
 
 — Hasanali bu kunda qayerda?
 
@@ -1594,13 +1594,13 @@ Qutidor javob berdi:
 
 — Xo‘b. Otabek, siz javob beringiz: Akram hoji bilan bo‘lg‘an majlislaringiz kimnikida edi?
 
-Otabek bunday so‘roqlarning bekorga emasligini payqab, buning tegida qanday bo‘lsa ham bir gap borli-g‘ig‘a ishondi:
+Otabek bunday so‘roqlarning bekorga emasligini payqab, buning tegida qanday bo‘lsa ham bir gap borlig‘ig‘a ishondi:
 
 — Birinchi majlisimiz mundan bir oy chamasi burun Ziyo aka deganning uyida, ikkinchisi (qutidorg‘a imo qilib) bu kishinikida bo‘lg‘an edi. Shu majlislarda Akram hoji ham bor edi.
 
 — Ziyo akanikida bo‘lg‘an majlisingizga kimlar ishtirok qildi?
 
-— Men, Ziyo shohichi, bu kishi (qutidor), — dedi va bir oz o‘ylanib oldi, — Ziyo akaning o‘g‘li — Rahmat, Akram hoji, Hasanali, Homid ismlik yana bir kishi. Homid ismini eshitkan qo‘rboshi tasdiq qilg‘andek bir harakat yasab qo‘ydi. Qushbegi qo‘rboshig‘a yer tegidan ko‘z yuborib oldi-da, davom qildi:
+— Men, Ziyo shohichi, bu kishi (qutidor), — dedi va bir oz o‘ylanib oldi, — Ziyo akaning o‘g‘li — Rahmat, Akram hoji, Hasanali, Homid ismlik yana bir kishi. Homid ismini eshitkan qo‘rboshi tasdiq qilg‘andek bir harakat yasab qo‘ydi. Qushbegi qo‘rboshig‘a yer tegidan ko‘z yuborib oldida, davom qildi:
 
 — Ikkinchi majlisingizda kimlar bo‘ldi?
 
@@ -1616,15 +1616,15 @@ Otabek bunday so‘roqlarning bekorga emasligini payqab, buning tegida qanday bo
 
 Toshkandga qaytish o‘zi aqlsizlik bo‘lar edi.
 
-— Qorachoponchi bo‘lg‘aningiz uchun, — dedi isteh-zo qilib qushbegi, — qipchoq og‘aynilardan qo‘rqdin-gizmi?
+— Qorachoponchi bo‘lg‘aningiz uchun, — dedi istehzo qilib qushbegi, — qipchoq og‘aynilardan qo‘rqdingizmi?
 
-— So‘zingizga tushunolmayman, — dedi kulib Otabek. Bu gapni oddiy kishiga aytkandek qilib so‘zladi. Qutidor uning bu aytkan gapidan emas, kulishidan nihoyat darajada qo‘rquvg‘a tushib o‘zida issiqliq-sovug‘liq bir holat his etkan edi. Hokimlarga garchi to‘g‘ri bo‘lg‘anda ham dag‘alroq so‘z aytish o‘limni tilash bilan teng edi. O‘tabboy qushbegi zamona hokimlarining tuzugi bo‘lsa ham, ko‘p bo‘lmasa ozroq ular-ning ta’siri bunda ham bor edi. Otabekning bu gapidan qizishdi:
+— So‘zingizga tushunolmayman, — dedi kulib Otabek. Bu gapni oddiy kishiga aytkandek qilib so‘zladi. Qutidor uning bu aytkan gapidan emas, kulishidan nihoyat darajada qo‘rquvg‘a tushib o‘zida issiqliq-sovug‘liq bir holat his etkan edi. Hokimlarga garchi to‘g‘ri bo‘lg‘anda ham dag‘alroq so‘z aytish o‘limni tilash bilan teng edi. O‘tabboy qushbegi zamona hokimlarining tuzugi bo‘lsa ham, ko‘p bo‘lmasa ozroq ularning ta’siri bunda ham bor edi. Otabekning bu gapidan qizishdi:
 
 — Qipchoq dushmani bo‘lg‘an otangiz Yusufbek hojini unutdingizmi? Otangizning sizga bergan vakolati qayerda qoldi?
 
 — Qipchoq dushmani kim, otam kimga qanday vakolat bergan, xudo haqqi uchun ochib so‘zlangiz, yo‘qsa yorilaman, taqsir!
 
-— O‘zingizni tag‘ofulga solmangiz, bek yigit, — dedi qushbegi, — otangizning kim ekanini, sizni Marg‘ilonga nima uchun yuborg‘anini, qutidor bilan munda qanday ishlar qilmoqda bo‘lg‘anlig‘ingizni, barchasini hujjatlari bilan bilamiz. Siz marg‘ilonlik og‘aynilarni qipchoqlarg‘a qarshi oyoqlandirmoqchi bo‘lasiz, buni ham yaxshi bi-lamiz!..
+— O‘zingizni tag‘ofulga solmangiz, bek yigit, — dedi qushbegi, — otangizning kim ekanini, sizni Marg‘ilonga nima uchun yuborg‘anini, qutidor bilan munda qanday ishlar qilmoqda bo‘lg‘anlig‘ingizni, barchasini hujjatlari bilan bilamiz. Siz marg‘ilonlik og‘aynilarni qipchoqlarg‘a qarshi oyoqlandirmoqchi bo‘lasiz, buni ham yaxshi bilamiz!..
 
 Otabek
 
@@ -1640,9 +1640,9 @@ Qutidor suratdek qotib qoldi, Otabek bo‘lsa o‘zidagi hayajonni kuch hol bila
 
 Uch-to‘rt daqiqalik sukutdan keyin Otabek tilga keldi:
 
-— Biz bu daqiqada sizning fikringizcha go‘yo bir ig‘vogar, go‘yo bir isyonchi bo‘lib tanilib turibmiz, — dedi bek, — chindan ham shundog‘ kishilarmizmi, yo‘qmi, buni albatta sizning tekshirishlaringiz, haqiqat-laringiz ko‘rsatar. Men sizning qilichingiz ostida o‘lim-dan qo‘rqib yoki sizga xushomad uchun so‘zlamay hukumat kishilarimiz orasida tushunadirg‘an bir odam bo‘lg‘anlig‘ingiz vajidan otamning ham o‘zimning qanday fikr va maslak kishisi ekanligimizni aytib o‘tmakchi bo‘laman: biz na qipchoqlarg‘a tarafdor bir kishi va na shaharlik og‘aynilarg‘a. Bu ikki firqa bizning nazari-mizda bir-birisidan mumtoz, idora ishida biri-biridan ortiqroq xalqlar emasdir. Shunga binoan Turkiston xalqlarining istiqbollarini bu ikki firqaning bittasiga havola qilish baayni qo‘yni bo‘riga topshirish qabilida bo‘ladir. Nega desangiz, har ikki tomonning ish boshig‘a intilgan kishilarining ko‘kragiga qo‘l solib ko‘rsangiz, birisining faqat el talamoq, boyliq ortdirmoqqag‘ina bo‘lg‘an g‘arazini, ikkinchisining ko‘rkli xotinlar, yuqori turmishlar uchun bo‘lg‘an maqsadinig‘ina ko‘rib, ikki oradan «elni tinchitay, el ham rohat-tirikchilik qilsin» degan uchunchi bir oliy maqsadni charog‘ yoqib axtarsangiz ham topolmassiz. Mana biz, taqsir, shu keyingi ishda ko‘rilmasa ham faqat shirin xayollardagina yurgan oliy firqag‘a o‘zimizda tarafdorlik his etamiz. Otamning Azizbekka yaqin turishi qipchoq dushmani, qora chopon tarafdori bo‘lg‘anidan emas, balki boyag‘i maslakka bir xizmat qilmoq uchundir. Taassufki, otam-ning Azizbekdan bo‘lg‘an umidi bo‘shka ketdi: bu kun ul o‘zining yaramas xayoli yo‘lida xondan yuz o‘girdi va bu orada qancha gunohsizning qoni to‘kilishiga sabab bo‘lmoqdadir. Manim bu so‘zlarimga ishoning-ishonmang, ixtiyor albatta sizdadir. Ammo bundog‘ eng jo‘n bo‘hton bilan qoralanishimg‘a vijdonim qarshisida so‘ng daraja muazzabman, taqsir!
+— Biz bu daqiqada sizning fikringizcha go‘yo bir ig‘vogar, go‘yo bir isyonchi bo‘lib tanilib turibmiz, — dedi bek, — chindan ham shundog‘ kishilarmizmi, yo‘qmi, buni albatta sizning tekshirishlaringiz, haqiqat-laringiz ko‘rsatar. Men sizning qilichingiz ostida o‘limdan qo‘rqib yoki sizga xushomad uchun so‘zlamay hukumat kishilarimiz orasida tushunadirg‘an bir odam bo‘lg‘anlig‘ingiz vajidan otamning ham o‘zimning qanday fikr va maslak kishisi ekanligimizni aytib o‘tmakchi bo‘laman: biz na qipchoqlarg‘a tarafdor bir kishi va na shaharlik og‘aynilarg‘a. Bu ikki firqa bizning nazarimizda bir-birisidan mumtoz, idora ishida biri-biridan ortiqroq xalqlar emasdir. Shunga binoan Turkiston xalqlarining istiqbollarini bu ikki firqaning bittasiga havola qilish baayni qo‘yni bo‘riga topshirish qabilida bo‘ladir. Nega desangiz, har ikki tomonning ish boshig‘a intilgan kishilarining ko‘kragiga qo‘l solib ko‘rsangiz, birisining faqat el talamoq, boyliq ortdirmoqqag‘ina bo‘lg‘an g‘arazini, ikkinchisining ko‘rkli xotinlar, yuqori turmishlar uchun bo‘lg‘an maqsadinig‘ina ko‘rib, ikki oradan «elni tinchitay, el ham rohat-tirikchilik qilsin» degan uchunchi bir oliy maqsadni charog‘ yoqib axtarsangiz ham topolmassiz. Mana biz, taqsir, shu keyingi ishda ko‘rilmasa ham faqat shirin xayollardagina yurgan oliy firqag‘a o‘zimizda tarafdorlik his etamiz. Otamning Azizbekka yaqin turishi qipchoq dushmani, qora chopon tarafdori bo‘lg‘anidan emas, balki boyag‘i maslakka bir xizmat qilmoq uchundir. Taassufki, otamning Azizbekdan bo‘lg‘an umidi bo‘shka ketdi: bu kun ul o‘zining yaramas xayoli yo‘lida xondan yuz o‘girdi va bu orada qancha gunohsizning qoni to‘kilishiga sabab bo‘lmoqdadir. Manim bu so‘zlarimga ishoning-ishonmang, ixtiyor albatta sizdadir. Ammo bundog‘ eng jo‘n bo‘hton bilan qoralanishimg‘a vijdonim qarshisida so‘ng daraja muazzabman, taqsir!
 
-Qushbegi Otabekning bu gaplaridan yaxshig‘ina taraddudga tushkan edi, ammo — «Azizbekning otalig‘i va kengashchisi» bo‘lg‘an Yusufbek hojining o‘g‘li bo‘lishi uning miyasini qotirg‘an, balki, bu gaplar shunday ehtimollarga qarshi dastur qilib berilgan bo‘lmasin, degan fikrga kelgan edi. Otabekning yuqoridag‘i gapla-ridan so‘ng bo‘lg‘an undagi o‘zgarish ham faqat bu ishni yaxshilab tekshirish va hozirdan bir hukm bermaslikkina bo‘ldi.
+Qushbegi Otabekning bu gaplaridan yaxshig‘ina taraddudga tushkan edi, ammo — «Azizbekning otalig‘i va kengashchisi» bo‘lg‘an Yusufbek hojining o‘g‘li bo‘lishi uning miyasini qotirg‘an, balki, bu gaplar shunday ehtimollarga qarshi dastur qilib berilgan bo‘lmasin, degan fikrga kelgan edi. Otabekning yuqoridag‘i gaplaridan so‘ng bo‘lg‘an undagi o‘zgarish ham faqat bu ishni yaxshilab tekshirish va hozirdan bir hukm bermaslikkina bo‘ldi.
 
 — Har holda sizning yaxshi niyatlik kishilar bo‘lmag‘anlig‘ingiz ko‘zimiz o‘ngidadir, — dedi qushbegi,— shuning uchun to haqiqat oshkor bo‘lg‘unchalik har ikkingiz zindonda qolarsiz.
 
@@ -1650,17 +1650,17 @@ Otabek bir so‘z aytmay sukut qildi. Qutidor «chora yo‘qmi?» degandek qilib
 
 # 14. Najot istab Toshkandga
 
-Bu kun sakkiz kundan beriga — «kutilmagan bir baxt» egasi bo‘lib olg‘an Kumushbibi uchun bu hol kutilmagan bir baxtsizlik, kutilmagan bir falokat edi. Endigina «Bekni  uylantirdim, suyganiga qo‘shib quvontirdim», deb bu uylantirishning husni va qubhini tuzukrakkina o‘ylay olmag‘an Hasanali uchun ham bu voqi’a kichkina gap, ozg‘ina qayg‘u emas edi. Ko‘zining oqu qarosi, yolg‘iz qizini maxtovlik kuyavga berib, qizi bilan kuyavining bir daqiqa ham bir-birlaridan ajrasha olmag‘anlarini ko‘rib ko‘ynagiga sig‘may yurgan Oftob oyim uchun kuyavigina emas, hatto erining ham bu vartaga tushmog‘i chiday olarliq bir hol emas edi. Kumushbibi o‘zining «kutilmagan bir baxti» uchun ishonmag‘anday bo‘lib yurar edi. Chindan ham mundan keyin qaytadan qovishmog‘iga ishonmay qo‘ydi. Hasanali «qutildim» degan edi, yana tog‘dek qayg‘ug‘a tutildi. Oftob oyimning so‘yingani ichiga tushdi.
+Bu kun sakkiz kundan beriga — «kutilmagan bir baxt» egasi bo‘lib olg‘an Kumushbibi uchun bu hol kutilmagan bir baxtsizlik, kutilmagan bir falokat edi. Endigina «Bekni  uylantirdim, suyganiga qo‘shib quvontirdim», deb bu uylantirishning husni va qubhini tuzukrakkina o‘ylay olmag‘an Hasanali uchun ham bu voqi’a kichkina gap, ozg‘ina qayg‘u emas edi. Ko‘zining oqu qarosi, yolg‘iz qizini maxtovlik kuyavga berib, qizi bilan kuyavining bir daqiqa ham birbirlaridan ajrasha olmag‘anlarini ko‘rib ko‘ynagiga sig‘may yurgan Oftob oyim uchun kuyavigina emas, hatto erining ham bu vartaga tushmog‘i chiday olarliq bir hol emas edi. Kumushbibi o‘zining «kutilmagan bir baxti» uchun ishonmag‘anday bo‘lib yurar edi. Chindan ham mundan keyin qaytadan qovishmog‘iga ishonmay qo‘ydi. Hasanali «qutildim» degan edi, yana tog‘dek qayg‘ug‘a tutildi. Oftob oyimning so‘yingani ichiga tushdi.
 
 Kumushbibi bilan Oftob oyimning bu falokatka qarshi topqan-tutqanlari yolg‘iz ko‘z yoshi to‘kishkina bo‘ldi. Bu falokatning og‘irlig‘i yana o‘zining tog‘dek kattaligi bilan Hasanalining ustiga tushdi. Kumushbibi eri bilan otasining najotlarini kimdan kutishni bilmas edi-da, qora ko‘zlarini jiq yoshg‘a to‘latib — «endi nima qilamiz?» degandek Hasanaliga termular edi. Qutidor oilasida boshqa er zoti bo‘lmag‘anliqdan Oftob oyim qarindoshlaridan «jonkuyar» deb tanilg‘an kishi Kumushning tog‘asi Ahmadbek bo‘lib, ul ham umrining ko‘pini Qo‘qondami, Xo‘janddami o‘tkarar, shuning uchun undan ham yori kutish uzoq gap edi. Mana bu jihatdan ham Kumush va onasining birdan-bir ishong‘ anlari yana Hasanalining o‘zi edi.
 
-Barcha og‘irliq Hasanalining ustida. O‘zingning tug‘ilib o‘sqan yeringda og‘a-inilaring, bilish-tanishlaring bo‘lib har nuchikda ulardan shuningdek og‘ir kunlarda so‘z bilan, ish bilan bir yordam ola bilasan. Ammo biz-ning Hasanali Toshkandda emas — Marg‘ilonda, musofaratda, kishilarini tanimag‘an bir shaharda. Boshda Hasanali Ziyo shohichi bilan uning o‘g‘li Rahmatdan yaxshig‘ina umid tutkan, har holda ulardan boshqa tayanarliq kishim yo‘q, deb o‘ylag‘an edi. Baxtka qarshi bu fikrdan ham tezda qo‘l yuvdi: Ziyo aka bilan Rahmat ham qo‘lg‘a olindilar va Hasanalining o‘zi ham qidirila boshlandi. Hasanali va Kumushbibilarning qayg‘ulari yana bir qat oshti, qo‘rqunchi ustiga qo‘rqunch qo‘shildi. Hasanali ham Otabeklar bilan birlikda birinchi kun qo‘shilib qamalg‘an bo‘lar edi, biroq uning saroyda bo‘lishi ulardan ajralib qolishig‘a sabab bo‘lg‘an edi. Qo‘rboshi yigitlari tomonidan Hasanali ham qidirilib boshlang‘ach, ulardagi «balki bu kun, erta bo‘shatib yuborarlar» degan umid ham bo‘shg‘a chiqdi. Boshda Hasanali o‘z erki bilan hukumatka topshirilib, mahbuslarga jazo kelsa birlikda tortib, qutilish muyassar bo‘lsa birga qutilishg‘a o‘ylab qarag‘an edi. Uning bu fikriga Kumush bilan onasi qarshi tushdilar: «Sizning ozod yurishingiz mahbuslar uchun balki foydali bo‘lar», dedilar. Hasanalining o‘zi ham ularning ra’yini muvofiq topdi. Biroq uning tashvishi ikki qat oshdi: har daqiqa hadukda, qo‘rboshi yigitlaridan qochib yashirinishg‘a, har soat joy yangilashka majbur edi.
+Barcha og‘irliq Hasanalining ustida. O‘zingning tug‘ilib o‘sqan yeringda og‘a-inilaring, bilish-tanishlaring bo‘lib har nuchikda ulardan shuningdek og‘ir kunlarda so‘z bilan, ish bilan bir yordam ola bilasan. Ammo bizning Hasanali Toshkandda emas — Marg‘ilonda, musofaratda, kishilarini tanimag‘an bir shaharda. Boshda Hasanali Ziyo shohichi bilan uning o‘g‘li Rahmatdan yaxshig‘ina umid tutkan, har holda ulardan boshqa tayanarliq kishim yo‘q, deb o‘ylag‘an edi. Baxtka qarshi bu fikrdan ham tezda qo‘l yuvdi: Ziyo aka bilan Rahmat ham qo‘lg‘a olindilar va Hasanalining o‘zi ham qidirila boshlandi. Hasanali va Kumushbibilarning qayg‘ulari yana bir qat oshti, qo‘rqunchi ustiga qo‘rqunch qo‘shildi. Hasanali ham Otabeklar bilan birlikda birinchi kun qo‘shilib qamalg‘an bo‘lar edi, biroq uning saroyda bo‘lishi ulardan ajralib qolishig‘a sabab bo‘lg‘an edi. Qo‘rboshi yigitlari tomonidan Hasanali ham qidirilib boshlang‘ach, ulardagi «balki bu kun, erta bo‘shatib yuborarlar» degan umid ham bo‘shg‘a chiqdi. Boshda Hasanali o‘z erki bilan hukumatka topshirilib, mahbuslarga jazo kelsa birlikda tortib, qutilish muyassar bo‘lsa birga qutilishg‘a o‘ylab qarag‘an edi. Uning bu fikriga Kumush bilan onasi qarshi tushdilar: «Sizning ozod yurishingiz mahbuslar uchun balki foydali bo‘lar», dedilar. Hasanalining o‘zi ham ularning ra’yini muvofiq topdi. Biroq uning tashvishi ikki qat oshdi: har daqiqa hadukda, qo‘rboshi yigitlaridan qochib yashirinishg‘a, har soat joy yangilashka majbur edi.
 
-Hasanali kunlarini tomoqsiz, tunlarini uyqusiz kechira boshladi: Otabeklar nega qamaldilar, qanday gunohlari bor ekan? Otabekning ipidan-ninasiga bo‘lg‘an sirri unga ma’lum emasmidi? — Bu jihat bilan o‘ylag‘anda «Qutidorlarning birar ishlari balosiga qoldi-yov», deb fikr qilar edi. Bu falokatni umumiyroq tekshirib boshlasa, xalq og‘zida maqol o‘rnida iste’mol qi-ling‘an «Ajalingning yetishi qilg‘an yozig‘ingdan emas— bek akangning qonsirashi» degan gap ko‘ngliga tushar edida, beixtiyor uflab yuborar edi. Oradan besh kunlab o‘tdi, mahbuslar zindon balosidan qutila olmag‘anlaridek, ularning qamalish sirlari ham hech kimga bilinmadi. Hasanali shu besh kun ichida mahbuslarning najotlari yo‘lida qora pullik ish chiqara olmag‘anidek, bundan keyin ham bir ish qila olishig‘a ko‘zi yetmay qoldi. Chunki qo‘rboshi yigitlaridan saqlana olishning o‘zi ham unga katta vazifa daraja-sida edi.
+Hasanali kunlarini tomoqsiz, tunlarini uyqusiz kechira boshladi: Otabeklar nega qamaldilar, qanday gunohlari bor ekan? Otabekning ipidan-ninasiga bo‘lg‘an sirri unga ma’lum emasmidi? — Bu jihat bilan o‘ylag‘anda «Qutidorlarning birar ishlari balosiga qoldi-yov», deb fikr qilar edi. Bu falokatni umumiyroq tekshirib boshlasa, xalq og‘zida maqol o‘rnida iste’mol qiling‘an «Ajalingning yetishi qilg‘an yozig‘ingdan emas— bek akangning qonsirashi» degan gap ko‘ngliga tushar edida, beixtiyor uflab yuborar edi. Oradan besh kunlab o‘tdi, mahbuslar zindon balosidan qutila olmag‘anlaridek, ularning qamalish sirlari ham hech kimga bilinmadi. Hasanali shu besh kun ichida mahbuslarning najotlari yo‘lida qora pullik ish chiqara olmag‘anidek, bundan keyin ham bir ish qila olishig‘a ko‘zi yetmay qoldi. Chunki qo‘rboshi yigitlaridan saqlana olishning o‘zi ham unga katta vazifa daraja-sida edi.
 
 Nihoyat, Marg‘ilonda turish fikridan qaytib, Toshkand jo‘nash xayoliga tushdi. Bu kunlarda ham Toshkand tinchsizligi bir taraflik bo‘lmag‘an, hanuz Toshkand Qo‘qon  sipohlari tomonidan muhosara holatida ekanligi to‘g‘risidagi xabarlar kelib turmoqda edi.
 
-Hasanali bu gaplardan xabarsiz emas, Toshkandga kirib olishning qay daraja qo‘rqunch bo‘lg‘anlig‘i ham uning ko‘z o‘ngida edi. Ish shundog‘ bo‘lsa ham ul Toshkand jo‘nash uchun o‘zida bir majburiyat his etar, najot yo‘llarini endi Toshkanddan izlamasa boshqa chora yo‘q edi. Qarorni shunga berib, bu fikrini Kumush bilan Oftob oyimg‘a so‘zladi. Ularda epaqalik bir miya, Ha-sanaliga yo‘l ko‘rsatadirg‘an ixtiyor qolmag‘an, topqanlari faqat yig‘i edi. Hasanalining «Siz bilan manim qo‘llarimizdan bir ish chiqadirg‘an o‘xshamaydir. Nima bo‘lsa ham men Toshkand borib, najotni o‘sha yerdan izlamasam bo‘lmas», deyishiga qarshi Kumushbibi bir xil siniq tovushda:
+Hasanali bu gaplardan xabarsiz emas, Toshkandga kirib olishning qay daraja qo‘rqunch bo‘lg‘anlig‘i ham uning ko‘z o‘ngida edi. Ish shundog‘ bo‘lsa ham ul Toshkand jo‘nash uchun o‘zida bir majburiyat his etar, najot yo‘llarini endi Toshkanddan izlamasa boshqa chora yo‘q edi. Qarorni shunga berib, bu fikrini Kumush bilan Oftob oyimg‘a so‘zladi. Ularda epaqalik bir miya, Hasanaliga yo‘l ko‘rsatadirg‘an ixtiyor qolmag‘an, topqanlari faqat yig‘i edi. Hasanalining «Siz bilan manim qo‘llarimizdan bir ish chiqadirg‘an o‘xshamaydir. Nima bo‘lsa ham men Toshkand borib, najotni o‘sha yerdan izlamasam bo‘lmas», deyishiga qarshi Kumushbibi bir xil siniq tovushda:
 
 — Marg‘ilondan topilmag‘an najot Toshkanddan topilsinmi? — dedi.
 
@@ -1670,17 +1670,17 @@ Hasanali bu gaplardan xabarsiz emas, Toshkandga kirib olishning qay daraja qo‘
 
 — Unday bo‘lmag‘ir xayollarga tushmang, qizim, — dedi, — qushbegi boshqalarg‘a qarag‘anda insoflik hokimdir. Xudo xohlasa, men Toshkanddan qaytquncha ular ham zindondan qutilurlar.
 
-Bu kun kechasi ul yo‘l tayyorliqlarini ko‘rdi. Minib ketishi uchun qutidorning saman yo‘rg‘asini belguladi. Ertasi ertalab Marg‘ilonning Qo‘qon darbozasidan bi-rinchi galda chiqg‘uchi Hasanali bo‘ldi.
+Bu kun kechasi ul yo‘l tayyorliqlarini ko‘rdi. Minib ketishi uchun qutidorning saman yo‘rg‘asini belguladi. Ertasi ertalab Marg‘ilonning Qo‘qon darbozasidan birinchi galda chiqg‘uchi Hasanali bo‘ldi.
 
 # 15. Toshkand qamalda
 
 Bu kun Toshkand qamalining elli birinchi kuni. Sovuq bir oz yumshab tushkan, quyosh ochiq havoda harakat etmakda edi. Yerlar erib, hamma yoq shilt-pilt loy, qo‘rg‘on kungiralaridagi qirovlar bo‘g‘qa aylanib ko‘kka ko‘tarilmakda edilar.
 
-Bu kun tongdan boshlab, Toshkandning Samarqand darbozasi tomonidan bo‘lg‘an qo‘qonlilarning hujum-lari o‘zlari uchun so‘ng darajada halokat bilan tugalgan. Qo‘qon sipohlari endigi hujumgacha shikastrextlarini tuzatish, yaralarini bog‘lash, damlarini olish uchun qo‘rg‘on yonidan qayoqqadir, qo‘shlariga ketkanlar. Qaramoqqag‘ina emas, so‘zlashka ham dahshat: Kamolon darbozasi bilan Samarqandg‘acha bo‘lg‘an qo‘rg‘on ostlari (bu ikki darboza oralari besh yuz adim keladir) boshsiz va ishtondan boshqasi tunalgan inson gavdalari bilan to‘libdir. Bu ochiq mozoristonni qo‘rg‘on kungiralari ustida mudofaadan so‘ng charchab, quyoshda jilinib o‘lturgan sallalik, qalpoqlik va popoqlik Toshkand mudofi’lari ming turlik shodliqlar ichida tomosha qiladirlar. Bu ikki darboza orasida ikki xil holat hukm suradir — qo‘rg‘on ostlarida jahannam dahshati bilan yalang‘och, boshi tanidan olinib qora qonig‘a belangan odam gavdalari yotib, qo‘rg‘on ustida ikkinchi kishilar dunyo shodlig‘i ichida suzadirlar.
+Bu kun tongdan boshlab, Toshkandning Samarqand darbozasi tomonidan bo‘lg‘an qo‘qonlilarning hujumlari o‘zlari uchun so‘ng darajada halokat bilan tugalgan. Qo‘qon sipohlari endigi hujumgacha shikastrextlarini tuzatish, yaralarini bog‘lash, damlarini olish uchun qo‘rg‘on yonidan qayoqqadir, qo‘shlariga ketkanlar. Qaramoqqag‘ina emas, so‘zlashka ham dahshat: Kamolon darbozasi bilan Samarqandg‘acha bo‘lg‘an qo‘rg‘on ostlari (bu ikki darboza oralari besh yuz adim keladir) boshsiz va ishtondan boshqasi tunalgan inson gavdalari bilan to‘libdir. Bu ochiq mozoristonni qo‘rg‘on kungiralari ustida mudofaadan so‘ng charchab, quyoshda jilinib o‘lturgan sallalik, qalpoqlik va popoqlik Toshkand mudofi’lari ming turlik shodliqlar ichida tomosha qiladirlar. Bu ikki darboza orasida ikki xil holat hukm suradir — qo‘rg‘on ostlarida jahannam dahshati bilan yalang‘och, boshi tanidan olinib qora qonig‘a belangan odam gavdalari yotib, qo‘rg‘on ustida ikkinchi kishilar dunyo shodlig‘i ichida suzadirlar.
 
 Qo‘rg‘on ustidagi qahramonlardan bittasi kula-kula bir sarkardani otib o‘ldirganligini so‘zlab: «Padar la’natini o‘zim xo‘bam otdim-da, otning ustidan uch gaz ko‘tarilib yiqildi!» deydir. Tag‘in bittasi o‘liklar ichidan kimnidir ko‘rsatib: «Ana, ana, hov ana! O‘sha qipchoqqa o‘q tegib o‘lib o‘lalmay, yurib yuralmay ingrab yotqan ekan. Qilichim bilan boshini shartta kesib, belidagi oltin kamari va ustidagi kimxob po‘stunini olib chiqdim!» deydir. Har kim bu kungi urushdagi o‘zining erliklari bilan, qo‘lg‘a tushirgan oltin kamari, yoqut ko‘zlik uzugi, sovsar po‘stuni, kumush qinli qilichi va boshqa o‘ljalari bilan maxtanadir.
 
-Shu vaqtda qo‘rg‘on ustidan qo‘shiq tovshi eshiti-ladir:
+Shu vaqtda qo‘rg‘on ustidan qo‘shiq tovshi eshitiladir:
 
 Zamoning zamon bo‘lsin — yor,
 
@@ -1694,9 +1694,9 @@ Biz endi shu o‘liklar yoni bilan qo‘rg‘on bo‘ylab bir oz ilgariga yursak
 
 — Ochingiz bek aka, tezroq ochingiz!
 
-Darboza beklari bizga iltifot qilmay o‘ltura beradirlar. Bizning o‘n besh daqiqaliq jon achchig‘ida qaxshag‘animizdan keyin darbozabonlardan bittasi zerikib sekingina qo‘rg‘on devoriga chiqadir-da, mo‘ralab bizga qaraydir. Ul bizni aniq toshkandlik bo‘lg‘animizga ishonsa darbozaga solingan nortuyaning boshidek qulfni ming mashaqqat bilan ochib, zanji-rini tushuradir. Biz o‘zimizni ichkariga olg‘ach, darbozabon o‘zining hazmi ko‘targan qadar bizga po‘ng‘illaydilar-da, darbozani berklash harakatiga tushadir. Endi biz darbozaning hay’atiga qaraymiz: oshlangan qo‘y po‘stagidan po‘stun kiyib, beliga butun bir bo‘zdan belbog‘ bog‘lag‘an va belbog‘ig‘a yarim gaz chamaliq kalid osqan, turkman popoqlik bir kishi. Shundan keyin biz darbozaning o‘ng tomoniga qarab yuruymiz. Darbozadan o‘n besh adimlar narida, shiyponga o‘xshash to‘rt tarafi ochiq bir binoda darboza beklari gulxan solib, chilim chakib o‘lturadirlar. Biz qo‘rg‘onning osti bilan ilgarilashda davom etamiz. Endi biz boyagi mudofi’larni ichkaridan ko‘ramiz: mudofi’lar qo‘rg‘onning eng yuqorig‘i pog‘onasida o‘zlari-ning turlik tus va bichiqdagi kiyimlari bilan qaysilari shashvar tutib, qaysilari miltiq ushlab, qo‘rg‘on kungirasiga suyanib, boshlarini quyoshg‘a berib o‘lturadirlar. Qo‘rg‘onning Kamolon darbozasigacha bo‘lg‘an qo‘ruq o‘rinlari shu-ningdek mudofi’lar bilan to‘lg‘an bo‘lib, o‘ziga bir turlik ko‘rinish tashkil etadir.
+Darboza beklari bizga iltifot qilmay o‘ltura beradirlar. Bizning o‘n besh daqiqaliq jon achchig‘ida qaxshag‘animizdan keyin darbozabonlardan bittasi zerikib sekingina qo‘rg‘on devoriga chiqadir-da, mo‘ralab bizga qaraydir. Ul bizni aniq toshkandlik bo‘lg‘animizga ishonsa darbozaga solingan nortuyaning boshidek qulfni ming mashaqqat bilan ochib, zanjirini tushuradir. Biz o‘zimizni ichkariga olg‘ach, darbozabon o‘zining hazmi ko‘targan qadar bizga po‘ng‘illaydilar-da, darbozani berklash harakatiga tushadir. Endi biz darbozaning hay’atiga qaraymiz: oshlangan qo‘y po‘stagidan po‘stun kiyib, beliga butun bir bo‘zdan belbog‘ bog‘lag‘an va belbog‘ig‘a yarim gaz chamaliq kalid osqan, turkman popoqlik bir kishi. Shundan keyin biz darbozaning o‘ng tomoniga qarab yuruymiz. Darbozadan o‘n besh adimlar narida, shiyponga o‘xshash to‘rt tarafi ochiq bir binoda darboza beklari gulxan solib, chilim chakib o‘lturadirlar. Biz qo‘rg‘onning osti bilan ilgarilashda davom etamiz. Endi biz boyagi mudofi’larni ichkaridan ko‘ramiz: mudofi’lar qo‘rg‘onning eng yuqorig‘i pog‘onasida o‘zlarining turlik tus va bichiqdagi kiyimlari bilan qaysilari shashvar tutib, qaysilari miltiq ushlab, qo‘rg‘on kungirasiga suyanib, boshlarini quyoshg‘a berib o‘lturadirlar. Qo‘rg‘onning Kamolon darbozasigacha bo‘lg‘an qo‘ruq o‘rinlari shuningdek mudofi’lar bilan to‘lg‘an bo‘lib, o‘ziga bir turlik ko‘rinish tashkil etadir.
 
-Kamolon va Samarqand darbozalarining o‘rta bir yeri bo‘lg‘an qo‘rg‘on ostida kimxob to‘n kiyib, simobi salla o‘rag‘an, beliga kumush bog‘lab, qilich taqing‘an bir bek oldidagi bir uyum narsaga ishorat qilib yonidagi bir yigit-ka nimanidir uqdirmoqda edi. Biz yana elli-oltmish adim yurib haligi so‘zlashib turg‘an beklar yaqinig‘a borsaq, qo‘rg‘on tashqarisida ko‘rgan dahshatlarimizni o‘zining ko‘lagasida qoldiraturgan yana bir «dahshatlar tepasi»ga ko‘zimiz tushadir-da, qo‘rquvimizdan soatlab hushimizni yo‘qotib qo‘yishga majbur bo‘lamiz.
+Kamolon va Samarqand darbozalarining o‘rta bir yeri bo‘lg‘an qo‘rg‘on ostida kimxob to‘n kiyib, simobi salla o‘rag‘an, beliga kumush bog‘lab, qilich taqing‘an bir bek oldidagi bir uyum narsaga ishorat qilib yonidagi bir yigitka nimanidir uqdirmoqda edi. Biz yana elli-oltmish adim yurib haligi so‘zlashib turg‘an beklar yaqinig‘a borsaq, qo‘rg‘on tashqarisida ko‘rgan dahshatlarimizni o‘zining ko‘lagasida qoldiraturgan yana bir «dahshatlar tepasi»ga ko‘zimiz tushadir-da, qo‘rquvimizdan soatlab hushimizni yo‘qotib qo‘yishga majbur bo‘lamiz.
 
 Uch-to‘rt yuz inson boshidan turg‘uzilg‘an bir tepa.
 
@@ -1706,21 +1706,21 @@ Bu boshlar uyumi ustida turg‘an qo‘rg‘on begisi yonidag‘i yigitka boshla
 
 — Hudaychi, Sulaymon hudaychi! — deyishdilar.
 
-Hudaychi qo‘rg‘on begi qotig‘a yetib, bek hazratlari-ning hozir yetib kelishlariga bashorat berdi, yana oti-ning boshini burib yigitlari bilan orqag‘a qaytdi. Hudaychiboshining xabaridan bu kungi ulug‘ muzaffariyatni qutlag‘ali Azizbekning kelishi ma’lum bo‘lar edi.
+Hudaychi qo‘rg‘on begi qotig‘a yetib, bek hazratlarining hozir yetib kelishlariga bashorat berdi, yana otining boshini burib yigitlari bilan orqag‘a qaytdi. Hudaychiboshining xabaridan bu kungi ulug‘ muzaffariyatni qutlag‘ali Azizbekning kelishi ma’lum bo‘lar edi.
 
 Hudaychi jo‘nag‘ach, qo‘rg‘on begining paytavasiga qurt tushib, tipirchilab qoldi va u yoqdan-bu yoqqa yugira boshladi:
 
-— Hoy qo‘rg‘on ustidagi azamatlar! Hozir bo‘lingiz, yasov tortingiz, bek keladirlar! Hoy Husaynbek, darbo-zabonlarga yugir, hozir tursinlar! G‘anibek yuzboshi, siz yigitlaringizni tartiblangiz! Yasovulboshi, hozir bo‘lingiz!
+— Hoy qo‘rg‘on ustidagi azamatlar! Hozir bo‘lingiz, yasov tortingiz, bek keladirlar! Hoy Husaynbek, darbozabonlarga yugir, hozir tursinlar! G‘anibek yuzboshi, siz yigitlaringizni tartiblangiz! Yasovulboshi, hozir bo‘lingiz!
 
 Qo‘rg‘onning qo‘ruq o‘rnidagi qahramonlar harakatka keldilar, yuqori qo‘ruqdan bir pog‘ona quyig‘a tushib saf-yasov tortdilar. Shovqin-suron orasida qo‘rg‘on begi ot ustida qo‘rg‘onning u boshidan-bu boshig‘a chopib:
 
-— Hozir bo‘l, yigitlar! Tartibingni tuzat, salomga tayyorlan! — deb qichqirib yurar edi. Qahramonlar qo‘llaridag‘i miltiq, shashvar, oybolta, qilich va nayzalari bilan tizilishib oldilar. Safning o‘rta yeridan yashil bayroq ko‘tarildi. Shuning bilan Aziz parvonachining is-tiqbolig‘a lozim va vojib bo‘lg‘an barcha tartib va tantanaga hozirlanilg‘an bo‘lindi.
+— Hozir bo‘l, yigitlar! Tartibingni tuzat, salomga tayyorlan! — deb qichqirib yurar edi. Qahramonlar qo‘llaridag‘i miltiq, shashvar, oybolta, qilich va nayzalari bilan tizilishib oldilar. Safning o‘rta yeridan yashil bayroq ko‘tarildi. Shuning bilan Aziz parvonachining istiqbolig‘a lozim va vojib bo‘lg‘an barcha tartib va tantanaga hozirlanilg‘an bo‘lindi.
 
 # 16. Azizbek
 
-Oradan uch-to‘rt daqiqa o‘tkandan keyin Kamolon tarafidan bir yuz chamaliq sarkarda va yigitlari bilan Azizbek ko‘rindi. Tilla jabduqli qizil ayg‘irg‘a mingan, quyosh yog‘dusi bilan turlik tuska kirib tovlanadirg‘an, yoqa va etaklariga oltin uqa tutilgan kimxob to‘n kiyib, belidagi oltin kamarga kumush qinli jazoiri qilich osqan, boshig‘a oq shohidan salla o‘rab, oyoqlarini kumush uzangiga tiragan, siyrak qoshlik, cho‘qqi soqol, bug‘doy ranglik, qirq besh-elli yoshlar chamaliq bir kishi edi. Uning orqasidan qora otg‘a otlanib, zangori movutdan uqalik to‘n kiygan, kumush kamarning o‘ng tomonig‘a qilich, so‘lig‘a to‘fangcha qistirg‘an, boshig‘a barra popoq kiyib, jin yalag‘an deganlaridek qoshsiz, qoramtil yuzlik, ikki chakagining ustida bir oz, iyagida bir oz siyrak, ko‘rimsiz qora soqolliq, ko‘zlari ichiga botig‘roq, ammo qon quyilg‘ansumon bir kishi kelar edi. Bu kishi Azizbekning amri lashkari va o‘ng qo‘li bo‘lg‘an Rayimbek dodxoh edi. Uning qatoridag‘i ikkinchi kishi kichikroq saman otka otlanib, ustiga Buxoroning ola bayroq matasidan chopon kiyib, kamar o‘rniga choponini tugmalagan, boshig‘a katta salla o‘rab, qamchi sopi bilan egarning qoshig‘a takya qilg‘an; to‘la ko‘rkam yuzlik, katta malla ko‘zlik, uzun mosh-guruch soqollik mullanamo bir zot bo‘lib, bu kishi yaroqsiz edi. Azizbek orqasidan kelguchi bu ikki otliqdan so‘ng sipohlar turkumi boshlanib, zangor movutdan tizzagacha tushkan kalta kamzul, qizil movutdan shim, oyog‘ida sag‘ri etik, boshda Rayimbek dodxohning boshidag‘idek popoq, ammo ust tomoni qizil movutdan, oq qayishdan kamar, so‘lig‘a qilich osilib, o‘ng tomoniga to‘fangcha qisti-rilg‘an har qatorda to‘rttadan otliq kelmakda edilar. Sipohlarning keksaliklari to‘g‘risidagi nuqsonni e’tiborga olinmasa, ko‘rinish muntazam edi.
+Oradan uch-to‘rt daqiqa o‘tkandan keyin Kamolon tarafidan bir yuz chamaliq sarkarda va yigitlari bilan Azizbek ko‘rindi. Tilla jabduqli qizil ayg‘irg‘a mingan, quyosh yog‘dusi bilan turlik tuska kirib tovlanadirg‘an, yoqa va etaklariga oltin uqa tutilgan kimxob to‘n kiyib, belidagi oltin kamarga kumush qinli jazoiri qilich osqan, boshig‘a oq shohidan salla o‘rab, oyoqlarini kumush uzangiga tiragan, siyrak qoshlik, cho‘qqi soqol, bug‘doy ranglik, qirq besh-elli yoshlar chamaliq bir kishi edi. Uning orqasidan qora otg‘a otlanib, zangori movutdan uqalik to‘n kiygan, kumush kamarning o‘ng tomonig‘a qilich, so‘lig‘a to‘fangcha qistirg‘an, boshig‘a barra popoq kiyib, jin yalag‘an deganlaridek qoshsiz, qoramtil yuzlik, ikki chakagining ustida bir oz, iyagida bir oz siyrak, ko‘rimsiz qora soqolliq, ko‘zlari ichiga botig‘roq, ammo qon quyilg‘ansumon bir kishi kelar edi. Bu kishi Azizbekning amri lashkari va o‘ng qo‘li bo‘lg‘an Rayimbek dodxoh edi. Uning qatoridag‘i ikkinchi kishi kichikroq saman otka otlanib, ustiga Buxoroning ola bayroq matasidan chopon kiyib, kamar o‘rniga choponini tugmalagan, boshig‘a katta salla o‘rab, qamchi sopi bilan egarning qoshig‘a takya qilg‘an; to‘la ko‘rkam yuzlik, katta malla ko‘zlik, uzun mosh-guruch soqollik mullanamo bir zot bo‘lib, bu kishi yaroqsiz edi. Azizbek orqasidan kelguchi bu ikki otliqdan so‘ng sipohlar turkumi boshlanib, zangor movutdan tizzagacha tushkan kalta kamzul, qizil movutdan shim, oyog‘ida sag‘ri etik, boshda Rayimbek dodxohning boshidag‘idek popoq, ammo ust tomoni qizil movutdan, oq qayishdan kamar, so‘lig‘a qilich osilib, o‘ng tomoniga to‘fangcha qistirilg‘an har qatorda to‘rttadan otliq kelmakda edilar. Sipohlarning keksaliklari to‘g‘risidagi nuqsonni e’tiborga olinmasa, ko‘rinish muntazam edi.
 
-Qo‘rg‘on ustida yasov totqan qahramonlar qo‘l bog‘lab ikki bukilgansumon ta’zim bilan Azizbekni ilga-riga o‘tkaza boshladilar. Azizbek ularga qarshi oltin soplik qamchisini ko‘kragiga ko‘ndalang qo‘yib boshi bilan ham javob ishorasi berib oldinlar edi. Shu kezda boshlar uyumi yonida turg‘an qo‘rg‘on begisi otidan yerga tushib jilovini qovushtirilgan qo‘llari orasig‘a oldi. Boshlar uyumi bilan Azizbek orasi qirq-elli ot adimi qolg‘an edi.
+Qo‘rg‘on ustida yasov totqan qahramonlar qo‘l bog‘lab ikki bukilgansumon ta’zim bilan Azizbekni ilgariga o‘tkaza boshladilar. Azizbek ularga qarshi oltin soplik qamchisini ko‘kragiga ko‘ndalang qo‘yib boshi bilan ham javob ishorasi berib oldinlar edi. Shu kezda boshlar uyumi yonida turg‘an qo‘rg‘on begisi otidan yerga tushib jilovini qovushtirilgan qo‘llari orasig‘a oldi. Boshlar uyumi bilan Azizbek orasi qirq-elli ot adimi qolg‘an edi.
 
 Azizbek qahramonlarning salomlariga javob qaytarishni ham unutib, ko‘zini kesik boshlarga tikdi. Azizbekning orqasidag‘i sarkarda va sipohlar ham bu dahshat uyumiga egarga qiyshiq o‘lturib tomosha qilib kelar edilar. Azizbek kishilari bilan boshlar yonig‘a kelib to‘xtadi.  Azizbek bir muncha vaqt boshlarni tomosha qilib turdi-da, qarshida qo‘l bog‘lag‘an qo‘rg‘on begiga qarab iljaydi:
 
@@ -1728,9 +1728,9 @@ Azizbek bir muncha vaqt boshlarni tomosha qilib turdi-da, qarshida qo‘l bog‘
 
 — Barakalla g‘ayratlaringizga, — dedi Azizbek, — bu kun qipchoqlarg‘a rustamona javob berib, o‘zlarini ham itdek qirg‘ansiz. Bunchalik g‘ayrat ko‘rsatkan fuqarolarga rahmat, dunyo turguncha tursinlar!
 
-Azizbek tashakkurini bitirgach, hudaychi qo‘rg‘on ustidagi qahramonlarg‘a hamma tovshini qo‘yib qich-qirdi.
+Azizbek tashakkurini bitirgach, hudaychi qo‘rg‘on ustidagi qahramonlarg‘a hamma tovshini qo‘yib qichqirdi.
 
-— Bek janoblari bu kungi rustamona g‘ayratlarin-gizga rahmat aytib, haqlaringizga duo qiladirlar!
+— Bek janoblari bu kungi rustamona g‘ayratlaringizga rahmat aytib, haqlaringizga duo qiladirlar!
 
 Mudofi’lar dunyoni buzib javob berdilar:
 
@@ -1738,7 +1738,7 @@ Mudofi’lar dunyoni buzib javob berdilar:
 
 Azizbek qamchisini ko‘ndalang qo‘yib mudofi’larga qulliq qildi va hudaychiga buyurdi:
 
-— Qo‘rg‘on begiga kimxob to‘n, yuzboshilarg‘a atlas chopon, boshqa yigitlarga uch tangadan pul in’om beril-sin.
+— Qo‘rg‘on begiga kimxob to‘n, yuzboshilarg‘a atlas chopon, boshqa yigitlarga uch tangadan pul in’om berilsin.
 
 Hudaychining xabaridan so‘ng mudofi’lar javob qaytardilar:
 
@@ -1746,7 +1746,7 @@ Hudaychining xabaridan so‘ng mudofi’lar javob qaytardilar:
 
 Xazinachilar sipohlar orqasidan ikki otni yetaklashib hudaychi yonig‘a yetdilar. Bir otning ustiga choponlar ortilg‘an, ikkinchi otdag‘i katta xurjinning ikki ko‘zi liq tanga edi. Boshlab hudaychi ot ustidan bir kimxob to‘nni olib, qo‘rg‘on begiga kiydirdi. Qo‘rg‘on begi to‘nni kiyib Azizbek haqiga uzun duo qildi. So‘ngra hudaychi bir yigitka to‘n qo‘ltiqlatib, ikkinchi yigitka tangalardan oldirib qo‘rg‘on begi bilan birga qahramonlar yonig‘a chiqdi. Qo‘rg‘on begining ko‘rsatishicha kimga uch tanga pul, kimga adras chopon ulashilib boshlandi.
 
-Azizbek ot ustida boshlar uyumi tevaragida aylanib Rayimbek dodxoh va ola-bayroq to‘nlik kishiga o‘zining tanish sarkardalaridan bo‘lg‘an kimlarningdir boshlarini ko‘rsatmakda, tirik vaqtlarida nima ishlarda bo‘linib va qora choponlilarg‘a qanday zulmlar qilg‘anlarini so‘zlamakda edi. Azizbekning bu gaplarini Rayimbek dod-xoh samimiy eshitsa ham olabayroq to‘nlik odam «taqsir, taqsir» bilan javob berib, boshlar uyumidan jirkangansumon egarining qoshig‘a ko‘zini tikib turmoqda edi. Yarim soatlik bir fursatdan keyin qo‘rg‘onning boshdan-oyoq yasov tortqan qahramonlariga in’omlar ulashilib bitdi-da, hudaychi o‘zining quruq xurjini bilan Azizbek qotig‘a kelib qulluq qildi. Azizbek qarshisida qo‘l bog‘lab turg‘an qo‘rg‘on begidan so‘radi:
+Azizbek ot ustida boshlar uyumi tevaragida aylanib Rayimbek dodxoh va olabayroq to‘nlik kishiga o‘zining tanish sarkardalaridan bo‘lg‘an kimlarningdir boshlarini ko‘rsatmakda, tirik vaqtlarida nima ishlarda bo‘linib va qora choponlilarg‘a qanday zulmlar qilg‘anlarini so‘zlamakda edi. Azizbekning bu gaplarini Rayimbek dodxoh samimiy eshitsa ham olabayroq to‘nlik odam «taqsir, taqsir» bilan javob berib, boshlar uyumidan jirkangansumon egarining qoshig‘a ko‘zini tikib turmoqda edi. Yarim soatlik bir fursatdan keyin qo‘rg‘onning boshdan-oyoq yasov tortqan qahramonlariga in’omlar ulashilib bitdi-da, hudaychi o‘zining quruq xurjini bilan Azizbek qotig‘a kelib qulluq qildi. Azizbek qarshisida qo‘l bog‘lab turg‘an qo‘rg‘on begidan so‘radi:
 
 — Yigitlaringizning barchasi ham quruq qolmadimi?
 
@@ -1754,11 +1754,11 @@ Azizbek ot ustida boshlar uyumi tevaragida aylanib Rayimbek dodxoh va ola-bayroq
 
 — Qipchoqlarning bu kungi hujumi qay vaqtda bo‘ldi?
 
-— Tong yorir-yorimas Oq tepa tomonidan to‘p ota boshladilar, — dedi qo‘rg‘on begi, — o‘n besh daqiqa o‘tar-o‘tmas otliq qipchoq qo‘shinlari ko‘rinib Samar-qand darbozasiga yugirdilar. Shungacha men ham davla-tingiz soyasida ikki darboza oralarig‘a merganlarni yayratqan edim. Boshlab Samarqand darbozasi qo‘rug‘i-dan otishg‘a buyurdim. Merganlar o‘n besh daqiqa orqa-sini uzmay miltiqqa o‘t berib turdilar. Qipchoqlar biz-ning tomondan otilg‘an miltiq o‘qlarig‘a chidalmay, Samarqand darbozasini tashlab, Kamolon darbozasiga yuzlandilar. So‘ngra davlatlari ko‘lankasida Kamolon qo‘rug‘idag‘i merganlarni ishka qo‘ydim. Bir soat chamasi otishqandan so‘ng yov bizning o‘qimizg‘a chidalmay, ikki darboza orasida uch-to‘rt yuz o‘lik qoldirib, qochishg‘a majbur bo‘ldi. Bizdan yolg‘iz besh kishi o‘lib, to‘qqiz kishi yaralandi. Azizbek juda zavqlang‘an edi, yana bir qayta barakalla o‘qub, so‘radi:
+— Tong yorir-yorimas Oq tepa tomonidan to‘p ota boshladilar, — dedi qo‘rg‘on begi, — o‘n besh daqiqa o‘tar-o‘tmas otliq qipchoq qo‘shinlari ko‘rinib Samarqand darbozasiga yugirdilar. Shungacha men ham davlatingiz soyasida ikki darboza oralarig‘a merganlarni yayratqan edim. Boshlab Samarqand darbozasi qo‘rug‘idan otishg‘a buyurdim. Merganlar o‘n besh daqiqa orqasini uzmay miltiqqa o‘t berib turdilar. Qipchoqlar bizning tomondan otilg‘an miltiq o‘qlarig‘a chidalmay, Samarqand darbozasini tashlab, Kamolon darbozasiga yuzlandilar. So‘ngra davlatlari ko‘lankasida Kamolon qo‘rug‘idag‘i merganlarni ishka qo‘ydim. Bir soat chamasi otishqandan so‘ng yov bizning o‘qimizg‘a chidalmay, ikki darboza orasida uch-to‘rt yuz o‘lik qoldirib, qochishg‘a majbur bo‘ldi. Bizdan yolg‘iz besh kishi o‘lib, to‘qqiz kishi yaralandi. Azizbek juda zavqlang‘an edi, yana bir qayta barakalla o‘qub, so‘radi:
 
 — Normat qipchoq ko‘rindimi?
 
-— Yo‘q taqsir: qo‘rg‘on yaqinig‘a yo‘lamadi, yo‘la-g‘anda...
+— Yo‘q taqsir: qo‘rg‘on yaqinig‘a yo‘lamadi, yo‘lag‘anda...
 
 — O‘shanga hozir bo‘lmoq kerak.
 
@@ -1768,9 +1768,9 @@ Azizbek o‘z og‘zi bilan mudofi’larga «Men sizlardan rozi!» deb qichqirdi
 
 Bu kun Azizbek g‘olibiyat daldasida qo‘rg‘onlardan bir aylanib chiqmoqchi edi. Shuning uchun Samarqand darbozasidan o‘tib qo‘rg‘on osti bilan Chaqarg‘a qarab yurishdilar. Qo‘rg‘on Chaqarning chuqur jarlik arig‘ig‘a taqalib tugalar edi. Chaqar suvi ustiga qo‘rg‘on tiklash mumkin bo‘lmay, jarning usti qo‘rg‘ondan tabi’iy bo‘sh edi. Ammo jarning narigi tomoni bir tepadan iborat bo‘lib, janub biqini ma’lum Chaqar suvi bilan, g‘arbi Bo‘z suv va Ko‘kcha arig‘i bilan o‘ralg‘an burun kabi bu tepa qo‘rg‘onsiz ham dushmanning hujumiga o‘ngg‘aysiz edi. Tepa ustida sipoh turishi uchun bir necha binolar soling‘an, janubi-g‘arbig‘a qaratib bir, g‘arbg‘a qaratib bir va shimoli-g‘arbig‘a qaratib yana bir; barisi uchta to‘p qo‘yilg‘an edi. Bu tepa ustida doimiy to‘pchi va qorovullar turar edilar.
 
-Azizbek sipohlari ila jarga tushdi va suv kechib haligi tepaga yuzlandi. To‘pchi, qorovullar ko‘zdan kechi-rilib, ularga bir necha tangadan in’om berildi. Shundan keyin tepaning kun chiqishig‘a qarab qaytdilar. Chunki tepaning boshqa tomonlari yuqorida aytilgandek bir necha terak bo‘yi jarlik bo‘lg‘anliqdan Ko‘kcha darbozasiga o‘tish uchun Suzuk ota mozori yaqini bilan Ko‘kcha arig‘ig‘a tushilar va undan keyin Ko‘kcha qo‘rg‘onlarig‘a qaytib kelinur edi.
+Azizbek sipohlari ila jarga tushdi va suv kechib haligi tepaga yuzlandi. To‘pchi, qorovullar ko‘zdan kechirilib, ularga bir necha tangadan in’om berildi. Shundan keyin tepaning kun chiqishig‘a qarab qaytdilar. Chunki tepaning boshqa tomonlari yuqorida aytilgandek bir necha terak bo‘yi jarlik bo‘lg‘anliqdan Ko‘kcha darbozasiga o‘tish uchun Suzuk ota mozori yaqini bilan Ko‘kcha arig‘ig‘a tushilar va undan keyin Ko‘kcha qo‘rg‘onlarig‘a qaytib kelinur edi.
 
-Ko‘kcha qo‘rg‘onlari qo‘rug‘ida anovi qo‘rg‘onlarni-kidek mudofi’lar ko‘b bo‘lmasa ham, yo‘q ham emas edilar. Hudaychi Azizbekdan ilgariroqda qo‘riqchilarni ogohlantirib borar, miltiq, shashvar tutkan yosh va keksa muhofizlar uni salomlab qarshi olar edilar va Azizbekning «Rahmat fuqarolarim!» so‘zini eshitib yaxshig‘ina talta-yishib qolar edilar. Shu ravishda Ko‘kcha, Chig‘atoy, Sag‘bon, Qorasaroy, Taxtapul, Labzax darbozalarini o‘tib, eng keyin Qashqar darbozasiga yetdilar. Qashqar darbozasi o‘rdaga yaqin bo‘lg‘ani uchun munda muhofiz va sipohlar talayg‘ina bor edilar. Ularning salomlariga ko‘milib, Azizbek Qashqar darbozasining muyushiga yetkan ham edi, tashqaridan kimningdir darbozani oshig‘ich taq-taq urgani eshitilib, Azizbekning oti hurkibmi, qo‘rqibmi ketiga burulib to‘xtadi. Boshqalar ham to‘xtashg‘a majbur bo‘ldilar. Azizbek qarshisida qo‘l bog‘lab turg‘an darboza begig‘a baqirdi:
+Ko‘kcha qo‘rg‘onlari qo‘rug‘ida anovi qo‘rg‘onlarnikidek mudofi’lar ko‘b bo‘lmasa ham, yo‘q ham emas edilar. Hudaychi Azizbekdan ilgariroqda qo‘riqchilarni ogohlantirib borar, miltiq, shashvar tutkan yosh va keksa muhofizlar uni salomlab qarshi olar edilar va Azizbekning «Rahmat fuqarolarim!» so‘zini eshitib yaxshig‘ina taltayishib qolar edilar. Shu ravishda Ko‘kcha, Chig‘atoy, Sag‘bon, Qorasaroy, Taxtapul, Labzax darbozalarini o‘tib, eng keyin Qashqar darbozasiga yetdilar. Qashqar darbozasi o‘rdaga yaqin bo‘lg‘ani uchun munda muhofiz va sipohlar talayg‘ina bor edilar. Ularning salomlariga ko‘milib, Azizbek Qashqar darbozasining muyushiga yetkan ham edi, tashqaridan kimningdir darbozani oshig‘ich taq-taq urgani eshitilib, Azizbekning oti hurkibmi, qo‘rqibmi ketiga burulib to‘xtadi. Boshqalar ham to‘xtashg‘a majbur bo‘ldilar. Azizbek qarshisida qo‘l bog‘lab turg‘an darboza begig‘a baqirdi:
 
 — Nega qarab turasan, darboza ustiga chiq, kim ekan u it?! Darboza begi yugurib qo‘rg‘on devoriga chiqdi:
 
@@ -1780,7 +1780,7 @@ Ko‘kcha qo‘rg‘onlari qo‘rug‘ida anovi qo‘rg‘onlarni-kidek mudofi�
 
 # 17. Yusufbek hoji
 
-Rayimbek dodxohning yonidagi bizga tanish olabay-roq to‘nlik kishi Hasanalini ko‘rishi hamono:
+Rayimbek dodxohning yonidagi bizga tanish olabayroq to‘nlik kishi Hasanalini ko‘rishi hamono:
 
 — Ha-a-a, bizning Hasanali-ku! — dedi, — kel, Hasan ko‘rishaylik, Otabek esonmi?
 
@@ -1802,7 +1802,7 @@ Yusufbek hoji sipohlardan birining qo‘ltiqlashi bilan otig‘a minib, narida k
 
 — Nega vaqtsiz kelding, Otabek sog‘mi? — deb so‘radi.
 
-Yusufbek hoji Hasanaliga yetmasdanoq bu savolni berdi, Hasanali eshitmadimi yoxud eshitsa ham eshit-maganga solindimi, har nuchuk javob bermadi.
+Yusufbek hoji Hasanaliga yetmasdanoq bu savolni berdi, Hasanali eshitmadimi yoxud eshitsa ham eshitmaganga solindimi, har nuchuk javob bermadi.
 
 — Nega indamaysan?
 
@@ -1842,7 +1842,7 @@ Hasanali Otabekning Marg‘ilon borg‘anidan tortib, qamalishig‘acha bo‘lg�
 
 — Yaxshi, sen ular bilan qay yerlarda o‘lturish-ding?
 
-— Birinchi martaba Ziyo akanikida bo‘ldiq, ikkin-chi...
+— Birinchi martaba Ziyo akanikida bo‘ldiq, ikkinchi...
 
 — To‘xta, Ziyo akanikida mehmonlar necha kishi edilar?
 
@@ -1876,7 +1876,7 @@ Yusufbek hoji otining yolini qamchisi bilan tarar ekan, uch-to‘rt daqiqa o‘y
 
 — Homidni-chi?
 
-— Uni qidirmadilar shekillik... Otabek qamal-g‘andan so‘ng alla qayerda ko‘rgandek bo‘laman.
+— Uni qidirmadilar shekillik... Otabek qamalg‘andan so‘ng alla qayerda ko‘rgandek bo‘laman.
 
 — Bizga kelin bo‘lmishni, go‘zal, dedingmi?
 
@@ -1902,17 +1902,17 @@ Yusufbek hoji otining yolini qamchisi bilan tarar ekan, uch-to‘rt daqiqa o‘y
 
 Hoji javob bermadi. Ul javob bergali ham qo‘rqar edi. Uningcha ish juda nozik, g‘oyatda qo‘rqunch edi. Chunki, Marg‘ilon zindonida yotguchi qipchoq dushmani bo‘lg‘an Azizbek otalig‘ining o‘g‘li edi. Toshkandning isyon chiqarg‘an bir zamonida Otabekdek bir yigitning Marg‘ilonda qanday gunoh bilan bo‘lsa-bo‘lsin ushlanishi har jihatdan ham mudhish edi.
 
-Ul o‘g‘lining qutilishi yo‘lida har bir mulohaza ko‘chasiga kirib chiqmoqda, ammo har birisidan ham bo‘sh va umidsiz qaytmoqda edi. Eng so‘ng o‘g‘lig‘a hujum qilg‘an bu falokatning tadbiridan aqli ojiz qoldi, miyasi ishlashdan to‘xtadi va shundan so‘ng — «Parvar-digoro, keksaygan kunlarimda dog‘ini ko‘rsatma», dedi va ko‘z yoshlari bilan soqolini yuvdi.
+Ul o‘g‘lining qutilishi yo‘lida har bir mulohaza ko‘chasiga kirib chiqmoqda, ammo har birisidan ham bo‘sh va umidsiz qaytmoqda edi. Eng so‘ng o‘g‘lig‘a hujum qilg‘an bu falokatning tadbiridan aqli ojiz qoldi, miyasi ishlashdan to‘xtadi va shundan so‘ng — «Parvardigoro, keksaygan kunlarimda dog‘ini ko‘rsatma», dedi va ko‘z yoshlari bilan soqolini yuvdi.
 
 — Hasanali, zinhor uning qamalg‘anini onasi bilmasin.
 
 — Albatta.
 
-Shundan so‘ng otlarini yetaklashib ichkariga kir-dilar.
+Shundan so‘ng otlarini yetaklashib ichkariga kirdilar.
 
 # 18. Jar
 
-... Bu kun soat o‘n ikkida Otabek ila qutidorning isyon-chiliq gunohi bilan dorg‘a osilishlarini jarchi shaharga xabarlab yurar va xalq og‘zida Otabeklarning emish-memish hikoyalari edi.
+... Bu kun soat o‘n ikkida Otabek ila qutidorning isyonchiliq gunohi bilan dorg‘a osilishlarini jarchi shaharga xabarlab yurar va xalq og‘zida Otabeklarning emish-memish hikoyalari edi.
 
 Homid ila birgalashib kirgan mirshabni qo‘rboshi tashqarig‘a chiqmoqg‘a buyurdi-da, Homidni o‘lturishka imladi.
 
@@ -1924,7 +1924,7 @@ Tuyg‘un Homid qo‘rboshining nima maqsadi borlig‘ini payqadi:
 
 — To‘g‘ri so‘zlaysiz, taqsir, — dedi, — dunyoniki hamisha mirikam ikki, shu yetishmaslik balosidan to‘yib, ba’zi vaqtlarda kishining dunyodan chiqib ketkusi kelib qoladir. Yaxshikim, dunyoda oshna, og‘ayni degan kimsalar bor... Agar shular bo‘lmasachi, kishi allaqachon dunyodan chiqib ketadir. Shuning uchun men og‘aynilarni ko‘zlarim ustida tutaman, ularni muhtojliq chog‘larida ko‘rsam, o‘zimni garav qo‘yib bo‘lsa ham ehtiyojdan chiqarishg‘a tirishaman.
 
-Qo‘rboshi tizasi ustiga ko‘ndalang qo‘yg‘an qilichi-ning ikki tarafidan bosib, bir qo‘zg‘alib qo‘ydi:
+Qo‘rboshi tizasi ustiga ko‘ndalang qo‘yg‘an qilichining ikki tarafidan bosib, bir qo‘zg‘alib qo‘ydi:
 
 — Bali, bali, mulla Homid, munday og‘aynilarning sadaqasi ketsang ham arzir, — dedi tomoqlarini qirib qo‘ydi. — Shu kunlarda o‘g‘ilchalarning yoshi yetib, sunnati nabiyunani bajo keltirish taqozo etadir... To‘y keraklaridan ko‘pini tadorik qilg‘an bo‘lsam ham, yetishmagan yerlari ham ko‘b. Shuni sizning kelishingiz oldida o‘ylab o‘ltirar edim...
 
@@ -1944,13 +1944,13 @@ Qo‘rboshi davom etdi:
 
  — Marhamatingizga qulluq, — dedi Homid, — ammo shundog‘ bo‘lsa ham qarindoshlarim to‘g‘risida xavfdaman... Buning boshqacharog‘ bir ebini topib bo‘lmasmikin?
 
-Boyag‘i mukofotlar qo‘rboshini chinlab bosh og‘ri-tishg‘a majbur etar edi. Bu to‘g‘rida ul ancha o‘ylab oldi:
+Boyag‘i mukofotlar qo‘rboshini chinlab bosh og‘ritishg‘a majbur etar edi. Bu to‘g‘rida ul ancha o‘ylab oldi:
 
 — Kecha qushbegi oldida Otabeklarni qay ravishda ayblab so‘zlag‘an edingiz, tag‘in bir eshitib ishning rejasini olay-chi?
 
 — Qushbegiga so‘zlag‘anim shunday edi — «Otabek aytdi: endi bizning Toshkand xalqi qipchoqlarning jabru zulmi va tadbirsiz idorasi ostida yotib juda to‘ydi. Boshlab Toshkanddan qipchoq balosini yo‘qotish uchun Azizbek va otam boshliq isyonga tayyorlandilar. Shu maqsadda Marg‘ilon og‘aynilarini ham qipchoqlarg‘a qarshi oyoqlandirmoq uchun meni bu yerga yubordilar. Biz tokay qipchoqlar qo‘l ostida ezilamiz va bir hovuch dalatoblarg‘a bosh egamiz, dedi. Otabekning bu so‘ziga qutidor va Akram hojilar qo‘shilishib, unga bu yo‘lda yordamlashmakchi bo‘ldilar. Ammo men bo‘lsam bu gapka qarshi tushib: sizlarning bu fikrlaringiz yanglishdir, biz uch yil bo‘yi janobi O‘tabboy qushbegining qo‘l ostlarida yashab hech bir zulm ko‘rmadik. Shu holda hukumat ustiga iqdomimiz kufroni ne’mat bo‘lur, dedim. Otabek menga qattig‘ so‘zlar aytdi. Pochcham ila jiyanim bo‘lsa manim fikrimda edilar, ammo uyimizga kelgan mehmon, deb ularga ochiq qarshilik qilmadilar. Bu majlisdan keyin men bir necha vaqt Otabek va yo‘ldoshlarining qonlari to‘kilmasin, deb bu gapni ichimga solib yurdim. Biroq Toshkandda Azizbek va Yusufbek hojilar isyoni boshlang‘andan so‘ng, o‘zimning bu ishimni hukumatimiz uchun xiyonat bilib, qo‘rboshi janoblariga xabar berdim. O‘zimning sodiqona bu xizmatim evaziga janoblaridan ojizona o‘tinchim shulki, bu sirni sizlarga bildirguvchi men bo‘lg‘anlig‘imni o‘zlaridan boshqa kimarsa bilmasin, hatto muttahamlar ham sezmasinlar» — mana, faqirning Otabeklarni ayblashim va qarindoshlarni oqlashim xulosasi shundan iboratdir.
 
-— Barakalla, — dedi qo‘rboshi, — sizning bu gapla-ringiz juda ham o‘rinlik tushkan, men ishonamankim, Ziyo aka bilan Rahmat qutulurlar.
+— Barakalla, — dedi qo‘rboshi, — sizning bu gaplaringiz juda ham o‘rinlik tushkan, men ishonamankim, Ziyo aka bilan Rahmat qutulurlar.
 
 — Buni nimaga suyanib aytasiz?
 
@@ -1964,11 +1964,11 @@ Homid tag‘in bir mulohazaga tushkan edi. Uning bu holini kuzatib turg‘an qo�
 
 — Endi ortiq o‘ylamangiz, mulla Homid, — dedi, — orada siz qo‘rqarliq hech bir ish yo‘q.
 
-Homid nimadir aytmakchi bo‘lar edida, o‘ng‘aysiz-lanib to‘xtar edi. Bir kuni qayta og‘zini jo‘plab qarasa ham yana so‘zlay olmadi. Qo‘rboshi uning bu holidan xabar topdi:
+Homid nimadir aytmakchi bo‘lar edida, o‘ng‘aysizlanib to‘xtar edi. Bir kuni qayta og‘zini jo‘plab qarasa ham yana so‘zlay olmadi. Qo‘rboshi uning bu holidan xabar topdi:
 
 — Gapuring, gapuring, munda yot kishi yo‘q.
 
-Qo‘rboshining bu so‘zi daldasida Homid jasorat-landi:
+Qo‘rboshining bu so‘zi daldasida Homid jasoratlandi:
 
 — Bu kun hukm majlisida pochcham ila jiyanim so‘zlaridan yanglishib ketsalar nima bo‘ladir?
 
@@ -1978,13 +1978,13 @@ Homid yana ham o‘ngg‘aysizlanib tushdi, o‘zining ichki sirriga shu choqg�
 
 — Ayblash, oqlash so‘zlarimning ruhini siz bir yoqqa qo‘yabering-da, ishning ichki tomonini mulohaza qiling, qo‘rboshi aka, — dedi.
 
-Xoin ila sotilg‘an ko‘zlar to‘qnashdilarda, bir-birisidan ma’no olishdilar va oraga bir necha daqiqa so‘zsizlik, jimjitlik kirdi. Qo‘rboshi chindan ham bu o‘ringacha Homidning ichki sirriga muttali’ bo‘lmag‘an, qo‘lig‘a kirgan oltinlarni ham yolg‘iz uning qarindoshlarining qutilishlari yo‘lidagi choychaqalar, deb bilar edi. Ammo endi ilgari va hozirda kissaga tushkan oltinlarni Otabek ila qutidorning qon baholari ekanligini sezib vijdoni to‘lqinlanayozdi va mutaraddid bo‘ldi. Qo‘rboshi-ning bu holi Homidni ma’lum ikki yo‘l ustida qoldirgan edi. Bu ikki yo‘l ustida qolgan Homid sarosima edi. O‘zini jahannamga yuborish va najotka chiqa-rish ixtiyori qarshisidag‘i bekning qo‘lida edi. Unga tez-tez qarar va hol tili bilan unga yana ko‘b oltinlar va’da qilar edi. Bu va’dalarni Homidning yuzidan o‘qug‘an qo‘rboshi — «ikki kishining xun baholari!» qichqirmoqqa bo‘lgan vijdon sadosini eshitib o‘lturmadi:
+Xoin ila sotilg‘an ko‘zlar to‘qnashdilarda, bir-birisidan ma’no olishdilar va oraga bir necha daqiqa so‘zsizlik, jimjitlik kirdi. Qo‘rboshi chindan ham bu o‘ringacha Homidning ichki sirriga muttali’ bo‘lmag‘an, qo‘lig‘a kirgan oltinlarni ham yolg‘iz uning qarindoshlarining qutilishlari yo‘lidagi choychaqalar, deb bilar edi. Ammo endi ilgari va hozirda kissaga tushkan oltinlarni Otabek ila qutidorning qon baholari ekanligini sezib vijdoni to‘lqinlanayozdi va mutaraddid bo‘ldi. Qo‘rboshining bu holi Homidni ma’lum ikki yo‘l ustida qoldirgan edi. Bu ikki yo‘l ustida qolgan Homid sarosima edi. O‘zini jahannamga yuborish va najotka chiqarish ixtiyori qarshisidag‘i bekning qo‘lida edi. Unga tez-tez qarar va hol tili bilan unga yana ko‘b oltinlar va’da qilar edi. Bu va’dalarni Homidning yuzidan o‘qug‘an qo‘rboshi — «ikki kishining xun baholari!» qichqirmoqqa bo‘lgan vijdon sadosini eshitib o‘lturmadi:
 
 — Endi bunga qarshi qanday yo‘llar ko‘zlaysiz?
 
 Homid o‘zining najot tomonig‘a og‘ishqanini sezib entikdi:
 
-— Qushbegiga qilg‘an ayblash, oqlash yo‘llarimni pochcham ila jiyanimga tushundirish kerak, deb o‘ylay-man.
+— Qushbegiga qilg‘an ayblash, oqlash yo‘llarimni pochcham ila jiyanimga tushundirish kerak, deb o‘ylayman.
 
 — Tushundirsak, tag‘in yaxshi.
 
@@ -2012,7 +2012,7 @@ Homid uzoq o‘ylab turmadi, yuzidagi sovuq bir o‘zgarish ichida:
 
 O‘tkir, qonsirag‘an xanjarini beliga osib, oyboltasini ko‘targan jallod qushbegining hukmiga muntazir edi. Qushbegining o‘ng tomonida qo‘rboshidan tortib shahar a’yonlari, qarshisida Otabek, qutidor, Ziyo shohichi va uning o‘g‘li Rahmat — gunohkorlar va ularning orqasida muhofiz yigitlar.
 
-Otabek bilan qutidorning gunohlari ulug‘ bo‘lg‘an-liqdan qo‘llarida kishan, Ziyo aka bilan Rahmatning qo‘llarida bu narsa yo‘q edi. Qutidorning yuziga o‘lik tusi kirgan, Otabek bo‘lsa garangsigan qiyofatda. Anovilar o‘zlarini bir muncha tetik tutmoqda edilar.
+Otabek bilan qutidorning gunohlari ulug‘ bo‘lg‘anliqdan qo‘llarida kishan, Ziyo aka bilan Rahmatning qo‘llarida bu narsa yo‘q edi. Qutidorning yuziga o‘lik tusi kirgan, Otabek bo‘lsa garangsigan qiyofatda. Anovilar o‘zlarini bir muncha tetik tutmoqda edilar.
 
 Qushbegi o‘zining yozilib qo‘yilgan hukmnomasini qo‘lig‘a olib o‘qishg‘a hozirlandi. Hamma tip-tinch, yerga qarag‘an edi:
 
@@ -2026,7 +2026,7 @@ Ziyo aka bilan o‘g‘li zindong‘a jo‘natildilar va Otabek bilan qutidor ja
 
 Oradan o‘n daqiqa chamasi fursat kechkan edi, qushbegining a’yonga so‘zlab o‘lturgan hikoyasini tezroq bitishini kutmakda bo‘lgan qo‘rboshi nihoyat chidalmay o‘rnidan turdi va:
 
-— Dor ostig‘a borib hukm ijrosi vaqtida hozir tu-rishimg‘a ijozatlari bo‘ladirmi? — deb so‘radi. Ul bu so‘zni tugatar-tugatmas o‘rda qorovuli Pirmat ko‘rindi-da, qushbegiga qulluq qildi:
+— Dor ostig‘a borib hukm ijrosi vaqtida hozir turishimg‘a ijozatlari bo‘ladirmi? — deb so‘radi. Ul bu so‘zni tugatar-tugatmas o‘rda qorovuli Pirmat ko‘rindi-da, qushbegiga qulluq qildi:
 
 — Bir xotin kishi arzim bor deydir, kirsinmi?
 
@@ -2034,17 +2034,17 @@ Qushbegi qo‘rboshig‘a ruxsat ishorasini berib, Pirmatka dedi:
 
 — Kirsin.
 
-O‘xshamag‘an yerda bir xotinning arzga kelishi qo‘r-boshining ko‘ngliga shubha soldi. Majhula xotinning qanday arzi bo‘lg‘anlig‘ini bilib ketishka tilasa ham qushbegidan ruxsat olib qo‘yg‘ani uchun mahkamadan chiqishga majbur edi. Qo‘rboshi mahkama eshigidan dahlizga chiqar ekan, eskigina paranjiga o‘ralg‘an bir xotin qushbegi to‘g‘risig‘a to‘xtab, bukilib ta’zim qildi. Xotinda hayajon va entikish holatlari bor edi. Shuning uchun qo‘rboshining boyag‘i shubhasi yana kuchaydi, qushbegining ko‘zidan yo‘qolib turish maqsadida o‘zini eshikning orqasiga olib ketmay to‘xtadi.
+O‘xshamag‘an yerda bir xotinning arzga kelishi qo‘rboshining ko‘ngliga shubha soldi. Majhula xotinning qanday arzi bo‘lg‘anlig‘ini bilib ketishka tilasa ham qushbegidan ruxsat olib qo‘yg‘ani uchun mahkamadan chiqishga majbur edi. Qo‘rboshi mahkama eshigidan dahlizga chiqar ekan, eskigina paranjiga o‘ralg‘an bir xotin qushbegi to‘g‘risig‘a to‘xtab, bukilib ta’zim qildi. Xotinda hayajon va entikish holatlari bor edi. Shuning uchun qo‘rboshining boyag‘i shubhasi yana kuchaydi, qushbegining ko‘zidan yo‘qolib turish maqsadida o‘zini eshikning orqasiga olib ketmay to‘xtadi.
 
 Xotin shoshilib kavshini yeshdida, eshik ostida nimanidir paranji ichidan oxtarindi. Xotinning bu harakatiga tushunolmay ajablangan qushbegi:
 
 — Ichkariga kirib arzingizni so‘zlang, opa, — dedi.
 
-Xotin ichkariga kirdi va qushbegi oldig‘a borib unga nimadir berdida, orqasig‘a qaytib eshik yonig‘a kelib turdi. Xotinning berib ketkan narsasi uch, to‘rt buklangan bir qog‘oz edi. Qushbegi sekin-sekin qog‘oz taxtla-rini ocha boshladi...
+Xotin ichkariga kirdi va qushbegi oldig‘a borib unga nimadir berdida, orqasig‘a qaytib eshik yonig‘a kelib turdi. Xotinning berib ketkan narsasi uch, to‘rt buklangan bir qog‘oz edi. Qushbegi sekin-sekin qog‘oz taxtlarini ocha boshladi...
 
-— Xudo rizosi uchun tezroq. Yo‘qsa... ikki gunoh-sizning qonlarig‘a botarsiz!
+— Xudo rizosi uchun tezroq. Yo‘qsa... ikki gunohsizning qonlarig‘a botarsiz!
 
-Xotinning bu so‘zidan a’yon bir-birlariga qarash-dilar. Qushbegi tez-tez qog‘oz taxlarini ochib bitirdi va yo‘g‘on qalam bilan yozilgan uzun bir maktubni o‘qumoqqa oldi. Maktubni o‘qub chiqish uzoqqa cho‘zilg‘anliqdan nihoyatda toqatsizlashgan edi. Oxirda qushbegi maktubning so‘ngrog‘ig‘a kelib to‘xtadi-da, chaqirdi:
+Xotinning bu so‘zidan a’yon bir-birlariga qarashdilar. Qushbegi tez-tez qog‘oz taxlarini ochib bitirdi va yo‘g‘on qalam bilan yozilgan uzun bir maktubni o‘qumoqqa oldi. Maktubni o‘qub chiqish uzoqqa cho‘zilg‘anliqdan nihoyatda toqatsizlashgan edi. Oxirda qushbegi maktubning so‘ngrog‘ig‘a kelib to‘xtadi-da, chaqirdi:
 
 — Pirmat, Pirmat!
 
@@ -2134,7 +2134,7 @@ o‘qug‘anmisiz?
 
 Kumushbibi sachrab Pirmatning yuziga qaradi va uzoq tin olib qo‘ydi. Shu choqg‘acha xat o‘qub o‘lturgan ponsadboshi maktubdan yaxshi asarlangan edi. Maktubni yonidag‘ig‘a berar ekan, qushbegiga dedi:
 
-— Bu xat toshkandlik Yusufbek to‘g‘risidagi fikri-mizni tamom o‘zgartadir, taqsir!
+— Bu xat toshkandlik Yusufbek to‘g‘risidagi fikrimizni tamom o‘zgartadir, taqsir!
 
 Uning Azizbek tomonliq bir kishi ekanligi Farg‘onaning har bir xos va omi og‘zida naql qilinsa ham ammo hech bir kimsa uning ichiga kirib chiqmagandir. Har kimning ko‘nglidagini yolg‘iz bir xudodan boshqa kim bilsin!
 
@@ -2144,13 +2144,13 @@ Uning Azizbek tomonliq bir kishi ekanligi Farg‘onaning har bir xos va omi og�
 
 — Qutidordek qo‘ymizoj bir odamning bunday zo‘r ishka oralashqanlig‘iga aql ham bovar qilmas edi.
 
-Go‘yo bu so‘zlar Kumushbibining o‘chkan charog‘ini qaytadan yoqarlar, umid osmonining yo‘qolib, yashi-rinib ketkan yulduzlari yana qaytadan o‘z o‘rinlariga kelib qo‘ng‘andek bo‘lurlar, uning ko‘z o‘ngida joy olgan qoraliqlar shu yoqila boshlag‘an najot sham’lari partavi bilan o‘z-o‘zlaridan yo‘qolg‘andek ko‘rinarlar edi.
+Go‘yo bu so‘zlar Kumushbibining o‘chkan charog‘ini qaytadan yoqarlar, umid osmonining yo‘qolib, yashirinib ketkan yulduzlari yana qaytadan o‘z o‘rinlariga kelib qo‘ng‘andek bo‘lurlar, uning ko‘z o‘ngida joy olgan qoraliqlar shu yoqila boshlag‘an najot sham’lari partavi bilan o‘z-o‘zlaridan yo‘qolg‘andek ko‘rinarlar edi.
 
 Dahliz eshigi ostida bir durkum oyoq tovushlari eshitilib qo‘rboshi ko‘rindi.
 
 — Kelishdilar, taqsir, kirsinlarmi?
 
-Qushbegi javob berish o‘rniga maktubni olib ko‘rpacha ostig‘a yashirdi va Kumushbibini tanbihladi: «Majlisda manim ruxsatimdan boshqa so‘zlashingiz otangiz bilan eringizning o‘limlarini tilashingizdir, tushundingizmi?» Kumush qabul ifodasini bergandan so‘ng qushbegi dahlizda qarab turg‘an qo‘rboshig‘a «Kirsinlar» dedi. Kumushbibi ularni boya yo‘l ustida, yigitlar orasida ko‘rgan bo‘lsa ham biroq dahshat ichida faqat o‘rdaga qarab yugira bergan edi. Endi «Kirsinlar» jumlasini eshitgach, yuragi ortiqcha sho-pirinib ketdi, uning istiqbolig‘a turishni va bo‘ynig‘a osilib yig‘lashni tilasa-da, qarshisidagi «olabo‘jilar» bunga moni’ edilar. Shu vaqt yigitlar oldida, qo‘llarida kishan bo‘lg‘ani holda Otabek bilan qutidor kirdilar.
+Qushbegi javob berish o‘rniga maktubni olib ko‘rpacha ostig‘a yashirdi va Kumushbibini tanbihladi: «Majlisda manim ruxsatimdan boshqa so‘zlashingiz otangiz bilan eringizning o‘limlarini tilashingizdir, tushundingizmi?» Kumush qabul ifodasini bergandan so‘ng qushbegi dahlizda qarab turg‘an qo‘rboshig‘a «Kirsinlar» dedi. Kumushbibi ularni boya yo‘l ustida, yigitlar orasida ko‘rgan bo‘lsa ham biroq dahshat ichida faqat o‘rdaga qarab yugira bergan edi. Endi «Kirsinlar» jumlasini eshitgach, yuragi ortiqcha shopirinib ketdi, uning istiqbolig‘a turishni va bo‘ynig‘a osilib yig‘lashni tilasa-da, qarshisidagi «olabo‘jilar» bunga moni’ edilar. Shu vaqt yigitlar oldida, qo‘llarida kishan bo‘lg‘ani holda Otabek bilan qutidor kirdilar.
 
 — Yigitlar, siz chiqingiz! Qo‘rboshi, siz kishanlarni yeshingiz! — deb buyurdi qushbegi. O‘zining mundan keyingi ko‘rguliklarini foji’alar vodiysida ko‘rgan qo‘rboshi boshlab kishan kalidini qutidor qo‘lig‘a soldi. Kalidni burar ekan, uning qo‘li dirdir qaltiramoqda edi. Homidning noma’lum bir g‘arazi yo‘lida qurbon qilinayozg‘an va bu g‘arazda o‘zining ham ishtirokining borlig‘ig‘a qoyil bo‘lg‘an qo‘rboshi ishni bu yanglig‘ akslanishidan sirning ochilg‘anini muqarrar bilib, o‘zini shu soat jallod qo‘lig‘a topshirilishini aniq kutmakda edi. Ming balo bilan qutidor qo‘lini bo‘shatib, gal Otabekka yetdi. Otabek qo‘llarini bo‘shatg‘uchi qo‘rboshining bunchalik titrab, qaltirashidan o‘z raqiblaridan bittasi shu kishi bo‘lg‘anini o‘yladi. Garchi o‘zining najoti hali qorong‘u ersa-da,  qo‘rboshini bir sinab ko‘rish uchun hamma kuchini ikki ko‘ziga yig‘dida, unga qaradi. Favqulodda dahshat kasb etkan uning ko‘zlari qarshisida qo‘rboshining gunohkor ko‘zlari chiday olmadilar-da, yerga boqdilar, Otabekning bu sinashi o‘z fikrining to‘g‘ri bo‘lishi bilan natijalandi.
 
@@ -2208,7 +2208,7 @@ Otabekning bu so‘zidan keyin ponsadboshi — «endi bo‘lar» degandek qilib 
 
 Otabek ko‘rguchi ko‘zlariga ishonmag‘andek:
 
-— Taniyman, — dedi, — ta’rifini sizga so‘zlag‘a-nim, otam maktubi! Taajjub, buni sizga kim keltirdi, taqsir?
+— Taniyman, — dedi, — ta’rifini sizga so‘zlag‘anim, otam maktubi! Taajjub, buni sizga kim keltirdi, taqsir?
 
 Qushbegi yengilgina iljayib Kumushbibiga ishorat qildi:
 
@@ -2238,9 +2238,9 @@ Bu o‘ringacha boshqa bir mulohazada o‘lturgan qushbegi ularning so‘zlarini
 
 — Toshkand ketishka uni nima majbur qildi? — deb o‘rinsiz bir savol bergan edi qushbegi, Kumushbibi uning nima uchun ketkanligini aytib qanoatlantirdi. Masala yana xat ustiga o‘tib, Otabek qushbegidan so‘radi:
 
-— Qo‘lingizdag‘i maktub bilan ehtimol biz oqlan-g‘an chiqarmiz? — Qushbegidan tasdiq ishorasini olib davom etdi. — Hozir biz sizning adolatlik hukmingizdan bir narsani so‘raymiz: ul shuldurkim, bizning to‘g‘rimizda yomon maqsad bilan sizga chaqimchiliq qilg‘uchi ig‘vogar va g‘arazgo‘lar bu majliska hozirlansinlarda, o‘zlarining mash’um kashflarini va yo ko‘rgan-eshitkanlarini isbot qilib bizni qayta boshdan dor ostig‘a yuborsinlar. Bil’aks isbot qilolmas ekanlar, bizga qazig‘an chuqurlarig‘a o‘zlari yiqitilsinlar! Ado-latingizdan bizning talabimiz shul! — dedi va qo‘rboshig‘a qaradi. Uning yuzida qo‘rqish va iztirob alomatlari ko‘rdi.
+— Qo‘lingizdag‘i maktub bilan ehtimol biz oqlang‘an chiqarmiz? — Qushbegidan tasdiq ishorasini olib davom etdi. — Hozir biz sizning adolatlik hukmingizdan bir narsani so‘raymiz: ul shuldurkim, bizning to‘g‘rimizda yomon maqsad bilan sizga chaqimchiliq qilg‘uchi ig‘vogar va g‘arazgo‘lar bu majliska hozirlansinlarda, o‘zlarining mash’um kashflarini va yo ko‘rgan-eshitkanlarini isbot qilib bizni qayta boshdan dor ostig‘a yuborsinlar. Bil’aks isbot qilolmas ekanlar, bizga qazig‘an chuqurlarig‘a o‘zlari yiqitilsinlar! Adolatingizdan bizning talabimiz shul! — dedi va qo‘rboshig‘a qaradi. Uning yuzida qo‘rqish va iztirob alomatlari ko‘rdi.
 
-— Talabingiz o‘rinlik, — dedi qushbegi, — ammo xasmingizni bu majliska hozirlash uchun vaqtimiz ozdir va lekin bu kun uni qo‘lg‘a olarmiz va birisi kun beshovingizni bir yerga jam’lab o‘z hukmimizni berar-miz, — dedi. Kumushbibiga yuzini o‘girdi. — Qizim, sizning bunchalik zakovat va jasoratingizga otangiz bilan eringiz har qancha tashakkur aytsalar va o‘zlarining mundan so‘ngg‘i umrlarini sizning baxshishingiz, deb bilsalar arzir. Men ham sizning bu xizmatingiz evaziga eringiz bilan otangizni hozirdan boshlab ozod qildim. Ammo Otabek ish bir taraflik bo‘lg‘uncha o‘zining qochmaslig‘i uchun kafil berishka majburdir.
+— Talabingiz o‘rinlik, — dedi qushbegi, — ammo xasmingizni bu majliska hozirlash uchun vaqtimiz ozdir va lekin bu kun uni qo‘lg‘a olarmiz va birisi kun beshovingizni bir yerga jam’lab o‘z hukmimizni berarmiz, — dedi. Kumushbibiga yuzini o‘girdi. — Qizim, sizning bunchalik zakovat va jasoratingizga otangiz bilan eringiz har qancha tashakkur aytsalar va o‘zlarining mundan so‘ngg‘i umrlarini sizning baxshishingiz, deb bilsalar arzir. Men ham sizning bu xizmatingiz evaziga eringiz bilan otangizni hozirdan boshlab ozod qildim. Ammo Otabek ish bir taraflik bo‘lg‘uncha o‘zining qochmaslig‘i uchun kafil berishka majburdir.
 
 Hamma mol va mulki bilan qutidor Otabekka kafil bo‘ldi va qushbegining haqig‘a duo qilib, uchavlari mahkamadan birgalashib chiqdilar.
 
@@ -2256,7 +2256,7 @@ Azizbek, mundan keyingi Toshkandning mustaqil hukmdori Azizbek! Qipchoqlarg‘a 
 
 Hamma ish joyida, lekin bir narsagina ko‘ngilning ingichka yerini jarohatlaydir. Azizbek ko‘ziga hozir yorug‘ dunyo qorong‘u, bu qorong‘uliq ichida boyag‘i shirin xayollar, ishlatiladirgan toju taxtlar va boshqalar ko‘rinmay qoladirlar: yetmish kunlik qipchoq urushi ming turlik yo‘llar bilan yig‘ilg‘an xazinani barbod bergan, xazina qipchoqlar ustidan g‘alaba va istiqlol mastliklari yo‘lida qurig‘an, fuqaroning jon otib, qipchoqlarni qirib yo‘g‘ganlari uchun in’omlarga, ehsonlarga va oziq-ovqatlarg‘a qurbon qiling‘an.
 
-Mana shu edi Azizbekning ko‘z o‘nglarini qoron-g‘ulatadirg‘an jarohat! Bu ishning kengashiga emas, berilgan qarorni amalga oshirib berishlik uchun Yusufbek hojiga yigit yuborib, hozir uni to‘rt ko‘z bilan kutib o‘lturar edi. Nihoyat yarim soatlik bir kutishdan so‘ng Yusufbek hoji eshik ostidan ko‘rindi. Azizbek odatiy qarshilash yonig‘a bir navozish ham ilova qilib, hojiga yuqoridan joy ko‘rsatdi. Bu favqulodda navozish sababini o‘ylamoqqa hoji-ning vaqti yo‘q, chunki o‘zining qayg‘usi o‘ylashqa, fikrlashqa yetarlikdir. Ko‘zining oqu qorasi bo‘lg‘an Otabekning holi nima kechti, qorong‘i zindonlarda, rutubatlik, zax yer ostlarida ochlikdan, tashnalikdan, sovuqlikdan aziz ko‘kragini yerga berib jon berdimi-kin?— Zolim beklar, qonxo‘r hokimlar, rahmsiz jallodlar, mash’um dorlar va qo‘rqoq xalqlar orasida keksa otasini, mushtipar onasini ko‘ralmay dunyodan ketdimikin?
+Mana shu edi Azizbekning ko‘z o‘nglarini qorong‘ulatadirg‘an jarohat! Bu ishning kengashiga emas, berilgan qarorni amalga oshirib berishlik uchun Yusufbek hojiga yigit yuborib, hozir uni to‘rt ko‘z bilan kutib o‘lturar edi. Nihoyat yarim soatlik bir kutishdan so‘ng Yusufbek hoji eshik ostidan ko‘rindi. Azizbek odatiy qarshilash yonig‘a bir navozish ham ilova qilib, hojiga yuqoridan joy ko‘rsatdi. Bu favqulodda navozish sababini o‘ylamoqqa hojining vaqti yo‘q, chunki o‘zining qayg‘usi o‘ylashqa, fikrlashqa yetarlikdir. Ko‘zining oqu qorasi bo‘lg‘an Otabekning holi nima kechti, qorong‘i zindonlarda, rutubatlik, zax yer ostlarida ochlikdan, tashnalikdan, sovuqlikdan aziz ko‘kragini yerga berib jon berdimikin?— Zolim beklar, qonxo‘r hokimlar, rahmsiz jallodlar, mash’um dorlar va qo‘rqoq xalqlar orasida keksa otasini, mushtipar onasini ko‘ralmay dunyodan ketdimikin?
 
  — Mana shunday ming turlik vasvasalar ichida qarshisidag‘i Azizbekni ham unutmoqda edi. Azizbek bo‘lsa «javohir qadalg‘an tojlar, oltin taxtlar, nozanin parivashlar, dong‘dor mahramlar» haqidag‘ina o‘ylar edi.
 
@@ -2280,13 +2280,13 @@ Hojining bu so‘zi Azizbekni yashindek urdi. Uning ko‘z o‘nglari qorong‘i
 
 Yusufbek hoji yurt besaranjomlig‘i va o‘g‘ul qayg‘usi bilan asabiylashkan edi.
 
-Azizbekning bu ablahona qaro-riga qarshi qizishdi. Azizbekning bu zolimona buyrug‘ig‘a qarshi qattig‘ so‘zlar aytishka o‘ylasa ham achchig‘ini qanday kishiga aytilishini o‘ylab, o‘zini bir oz yig‘di.
+Azizbekning bu ablahona qaroriga qarshi qizishdi. Azizbekning bu zolimona buyrug‘ig‘a qarshi qattig‘ so‘zlar aytishka o‘ylasa ham achchig‘ini qanday kishiga aytilishini o‘ylab, o‘zini bir oz yig‘di.
 
 — Taqsir, amringizga qarshi tushadirg‘an joyim yo‘q,— dedi, — lekin shunisini bir oz o‘ylamoq kerakki, yurt yetmish kun qamal kechirdi. Onadan tug‘ma azoblar, ochliqlar o‘tkardi va o‘tkarmakda. Menga qolsa bu kunlarda o‘ttuz ikki tanga emas, o‘ttuz ikki qora pul solish ham og‘irdir. Yurt besh-o‘n kun orqa-o‘ngini olsin, so‘ngra... — Hoji so‘zini tugata olmadi, hojining ters so‘ziga chidalmagan Azizbek vahshiylarcha hayqirdi:
 
 — Nima deysan?!
 
-Hoji ishning bunchalik yomong‘a ketishini o‘yla-mag‘an edi. Shu daqiqada ishning oldini olmasa, endi gap faqat Azizbekning jallod chaqirishig‘a kelib qoldi:
+Hoji ishning bunchalik yomong‘a ketishini o‘ylamag‘an edi. Shu daqiqada ishning oldini olmasa, endi gap faqat Azizbekning jallod chaqirishig‘a kelib qoldi:
 
 — Taqsir, siz yig‘, der ekansiz ertaga emas, bu kundanoq yig‘a boshlayman. Yurt qani bermasinchi? Faqat menga sizning buyrug‘ingiz kifoyadir.
 
@@ -2314,13 +2314,13 @@ Boshlab Zanjirliq xalqi ko‘chalarga chip tashlash, Azizbekka qarshi urush hozi
 
 Xalq nihoyatda qizishdi. Go‘yo birisi quvrag‘an to‘qayg‘a o‘t turtdi. Ho‘lu quruq deganlaridek katta-kichik barobar yonmoqqa oldi.
 
-— Yaxshilig‘imizni unutdi, do‘ng‘iz! O‘ttuz ikki tan-gani yaxshilab beraylik biz unga! Ozi bir oy o‘tmas-danmi, andishasiz?! — degan so‘zlar eshitila boshladi. Darrov uch kishini Sebzor, Ko‘kcha va Beshyog‘och dahalariga xabar uchun jo‘natildi. Yo qirilib bitish va yo Azizbekni oradan ko‘tarishka fotiha o‘qildi.
+— Yaxshilig‘imizni unutdi, do‘ng‘iz! O‘ttuz ikki tangani yaxshilab beraylik biz unga! Ozi bir oy o‘tmas-danmi, andishasiz?! — degan so‘zlar eshitila boshladi. Darrov uch kishini Sebzor, Ko‘kcha va Beshyog‘och dahalariga xabar uchun jo‘natildi. Yo qirilib bitish va yo Azizbekni oradan ko‘tarishka fotiha o‘qildi.
 
 Orada bir soat ham o‘tmadi, butun do‘konlar yopilib, Toshkand ko‘chalari chiplar bilan to‘ldi. Barcha yarog‘langan, urushka hozir edi. Shaharning olalanish xabari o‘rdaga ham eshitildi. Ishni kichkina deb o‘ylag‘an Azizbek shahardan ahvol olish uchun Rayimbek dotqoni elli chog‘liq yigit bilan buyurdi. Ahvol olg‘uchilar Zanjirliqqa yetish bilan naq ishning qay darajaga yetkanini payqadilar: ko‘chalar chip bilan to‘lg‘an, chip orqalari shashvar, miltiq, xanjar, nayza ushlagan olomon bilan liq edi. Rayimbek dotqoning «Chiplarni yig‘ishtiringiz, o‘zlaringiz tarqalishingiz!» deb aytkan yaxshi so‘ziga quloq solg‘uchi bo‘lmadi. Dotqo dag‘allik qilgan edi, olomondan bittasi miltiq otib, ikki sipohni yiqib ham qo‘ydi.
 
 Kechki soat to‘rtlar, asrdan bir oz ertaroq hukumat askari bilan xalq orasida urush boshlandi. Yarim soatlik otish, chopishdan so‘ng sipohlar Zanjirliq olomonlarini qochirib, Baland masjid chipiga yetdilar. Jon achchig‘ig‘a uchragan Azizbek o‘rdaga bir muncha sipoh qoldirib, butun kuchini yig‘ishtirg‘an holda Rayimbek dotqo ko‘magiga yetishdi. Buning ila sipohlar tag‘in ham kuchayib, olomonni Xadraga qarab surishka muvaffaq bo‘ldilar. Xadra chipida qonliq urushlar boshlandi. O‘ttuz ikki tanga soliq xavfida olomon ham Beshyog‘och, Sebzor, Ko‘kcha dahalaridan o‘ziga har zamon yarog‘liq yordamlar olib turmoqda edi.
 
-Bu kun kechasi Toshkand qon ichida, mahallalarda bo‘lg‘an hukumat kishilari xalq tomonidan o‘ldi-riladirlar, uylariga o‘t qo‘yilib mollari talong‘a tushadir. Shaharning yuraklik yigitlari Xadra chipiga qarab chopadirlar, yuraksiz va keksalar guzar va mahallalarga to‘nkalardan gulxan solib, «o‘ttuz ikki tanga» qayg‘usida olomong‘a muzaffariyat tilaydirlar.
+Bu kun kechasi Toshkand qon ichida, mahallalarda bo‘lg‘an hukumat kishilari xalq tomonidan o‘ldiriladirlar, uylariga o‘t qo‘yilib mollari talong‘a tushadir. Shaharning yuraklik yigitlari Xadra chipiga qarab chopadirlar, yuraksiz va keksalar guzar va mahallalarga to‘nkalardan gulxan solib, «o‘ttuz ikki tanga» qayg‘usida olomong‘a muzaffariyat tilaydirlar.
 
 Yarim kechalar vaqti olomon Xadradan Eski Mis-karlikka qarab surilishka majbur bo‘ldi. Kutilmagan bu surilishlar Yusufbek hojini katta tashvishka solib qo‘ydi. Mundan so‘ng xalqning o‘ziga ishonib turolmay Toshkandni ololmay qaytqan Normuhammad qushbegiga yordamga yetib kelish uchun chopar yugurtirdi.
 
@@ -2356,41 +2356,41 @@ Ul o‘rdada o‘lturar ekan, bunday ulug‘ dushmanni qo‘lg‘a tushirishning
 
 — Jon janobining hamma maqsadi ham shunda. Chunki, biz Azizbek kabilardan xalqnig‘ina emas, balki, o‘zimizni ham qiynatdirmoqdamiz.
 
-Toshkand bekligi to‘g‘risida ko‘b muzokara va mu-solahadan keyin Yusufbek hoji o‘z yarasi ustida to‘xtaldi. Ul birinchi martaba o‘laroq o‘zining ichki kasalini hoziq deb Normuhammad qushbegiga ochdi. So‘zlar ekan, yuragi mash’um bir ehtimolning dahshatidan titrar, tili ham osonliq bilan harakatlanmas edi. Zero o‘zining bu o‘tinchini qush uchkan so‘ng otilmoqchi bo‘lg‘an sopqon qabilidan hisoblar va foydasiz bir iltimos deb cho‘chir edi.
+Toshkand bekligi to‘g‘risida ko‘b muzokara va musolahadan keyin Yusufbek hoji o‘z yarasi ustida to‘xtaldi. Ul birinchi martaba o‘laroq o‘zining ichki kasalini hoziq deb Normuhammad qushbegiga ochdi. So‘zlar ekan, yuragi mash’um bir ehtimolning dahshatidan titrar, tili ham osonliq bilan harakatlanmas edi. Zero o‘zining bu o‘tinchini qush uchkan so‘ng otilmoqchi bo‘lg‘an sopqon qabilidan hisoblar va foydasiz bir iltimos deb cho‘chir edi.
 
-— Agar manim bu xizmatim jon janobining marhamatiga loyiq ko‘rilur ekan, — dedi hoji, — menga eng manzur bo‘lg‘an mukofot — o‘g‘limning ozod qili-nishidir. Dunyo mojarosidan qo‘l yuvmoqchi bo‘lg‘an bir otag‘a keksaygan kunlarida farzand dog‘ini ko‘rmas-likning o‘zi ham ulug‘ mukofotdir, — dedi va ko‘ziga yosh oldi. Bundan qushbegi ham nasibasiz qolmay mu-taassir Yusufbek hojiga tasallo berdi:
+— Agar manim bu xizmatim jon janobining marhamatiga loyiq ko‘rilur ekan, — dedi hoji, — menga eng manzur bo‘lg‘an mukofot — o‘g‘limning ozod qilinishidir. Dunyo mojarosidan qo‘l yuvmoqchi bo‘lg‘an bir otag‘a keksaygan kunlarida farzand dog‘ini ko‘rmaslikning o‘zi ham ulug‘ mukofotdir, — dedi va ko‘ziga yosh oldi. Bundan qushbegi ham nasibasiz qolmay mutaassir Yusufbek hojiga tasallo berdi:
 
 — Qo‘rqmangiz hoji, — dedi, — Marg‘ilon hokimi o‘rinsiz qon to‘kuvchi kishi emasdir. Qo‘qonga borg‘ach, birinchi ishim o‘g‘lingizni qutqarish bo‘lsin, joysiz qayg‘ulanmangiz, hoji.
 
-— Qulluq, qushbegi, agar bu xizmatni o‘z zimman-gizga olur ekansiz, ustimga katta minnat qo‘yg‘an bo‘lasiz... Biroq men qo‘rqamankim, siz Qo‘qong‘a borib yetkuncha ish vaqtidan o‘tsin...
+— Qulluq, qushbegi, agar bu xizmatni o‘z zimmangizga olur ekansiz, ustimga katta minnat qo‘yg‘an bo‘lasiz... Biroq men qo‘rqamankim, siz Qo‘qong‘a borib yetkuncha ish vaqtidan o‘tsin...
 
 Qushbegi ham bu to‘g‘rida o‘ylab qoldi va hojining ehtimolidan cho‘chib, shu soatda bir maktub bilan Qo‘qong‘a chopar yubormoqchi bo‘ldilar, bu ishning muvofiq kishisi albatta Hasanali bo‘lg‘anliqdan chopar bo‘lib belgulandi. O‘n besh kunlardan beriga shunday xizmatni kutib yotqan Hasanali otning boshini Qo‘qon tomong‘a qarab qo‘ydida, daqiqa ichida ko‘zlarga ko‘rinmas bo‘lib ketdi.
 
-Bir kun keyin Normuhammad qushbegi ham bir muncha sipohni Toshkandda qoldirib, Qo‘qong‘a jo‘nash harakatiga tushdi. Toshkand olomonining ta-lablari bilan Azizbekning ikki oyog‘idan arqon bilan bog‘lab otning chovig‘a sudratma qildilar.
+Bir kun keyin Normuhammad qushbegi ham bir muncha sipohni Toshkandda qoldirib, Qo‘qong‘a jo‘nash harakatiga tushdi. Toshkand olomonining talablari bilan Azizbekning ikki oyog‘idan arqon bilan bog‘lab otning chovig‘a sudratma qildilar.
 
 Sipohlar Qo‘qong‘a qarab harakat qilar ekan, Qo‘qon darbozasiga to‘lg‘an xalq Azizbekning ot oyoqlari ostida sudralib ketishiga huzurlanib tomosha qilar edi.
 
 # 22. Bir g'aribi beshora
 
-Bu tarixdagi xon o‘rdasi Qo‘qonning bu kunda Xoda bozor atalg‘an o‘rnida edi. Ro‘monning o‘n uchunchi faslida Marg‘ilon o‘rdasining ta’rifi yozilg‘anliqdan va bu o‘rdaning ham tashqarig‘i aylanasi o‘sha o‘rda qabilidan bir tusda, bir uslub va bir vus’atda bo‘lg‘anliqdan bu o‘rinda yana qog‘oz qoralash ortiqchadir. O‘rda darbozasi, navbatchi qorovul, darboza sahnining kengligi — barchasi ham o‘shal o‘rda singari, ammo buning tashqarig‘i ko‘rinishidag‘i ortiqlig‘i to‘rt burchida qada-lib turg‘an navbatchilari edi. O‘rda darbozasidan ichkariga kirilgach, bundagi tuzilish Marg‘ilondag‘idan tamoman deyarlik boshqacha bo‘lib chiqar, shunga binoan bu yer bilan tanishmoq ehtiyoji tushar edi.
+Bu tarixdagi xon o‘rdasi Qo‘qonning bu kunda Xoda bozor atalg‘an o‘rnida edi. Ro‘monning o‘n uchunchi faslida Marg‘ilon o‘rdasining ta’rifi yozilg‘anliqdan va bu o‘rdaning ham tashqarig‘i aylanasi o‘sha o‘rda qabilidan bir tusda, bir uslub va bir vus’atda bo‘lg‘anliqdan bu o‘rinda yana qog‘oz qoralash ortiqchadir. O‘rda darbozasi, navbatchi qorovul, darboza sahnining kengligi — barchasi ham o‘shal o‘rda singari, ammo buning tashqarig‘i ko‘rinishidag‘i ortiqlig‘i to‘rt burchida qadalib turg‘an navbatchilari edi. O‘rda darbozasidan ichkariga kirilgach, bundagi tuzilish Marg‘ilondag‘idan tamoman deyarlik boshqacha bo‘lib chiqar, shunga binoan bu yer bilan tanishmoq ehtiyoji tushar edi.
 
-O‘rdaning ichkarigi o‘ng, chap biqinlari sipoh turish uchun soling‘an binolar va sahnida biz Toshkandda ko‘rib tanishqan ravishcha kiyimlik sipohlar (yigitlar) turkim-turkim bo‘lib, ponsad boshilar qaramog‘ida qilich urish mashqini ta’lim olmoqda edilar. O‘rdaning belidan, ya’ni shimoldan sharqqa qarab bir xatti mustaqim bilan devor va bul devorning ikki tarafini barobar— ling tashlanib, o‘rdaning ichkari qismig‘a xon saroyiga kiriladirgan darboza qurilg‘an edi. Bu darboza eskirgansumon ko‘rinsa ham asli yaratilishdag‘i nafislik, me’moriy san’atkorlik o‘chayozg‘an bo‘lsa ham, biroq undagi ivirjivir sirlar, o‘yma naqshlar hali ham kishini hayron qoldirarlik edilar. Ayniqsa darbozaning ikki biqinidag‘i «o‘girmagul» tarzi bilan ishlangan guldastalar, darboza ravoqidag‘i ganchdan qabartirilib yasalg‘an bo‘rtma naqshlar, gullar hali o‘zlarining nafosatlarini unchalik yo‘qotmag‘an edilar. Quyosh g‘arbga qarab og‘qan, uldastalar ustiga qo‘ndirilg‘an oltin hilol alomatlari quyosh nuri bilan ko‘zni elitarlik darajada yashnar edilar. Darbozaning ikki yonidag‘i maxsus ishlangan qorovulxona — sufachalarda ikki nafar navbatchi turar edi. Navbatchidan o‘tib, darbozaga kirilsa gunbaz ravi-shida yo‘lak, o‘ngg‘a yurilsa devonxonag‘a, so‘lg‘a ketilsa xon mahkamasiga chiqiladir-da, mahkama bo‘sag‘asida yana haligidek ikki nafar navbatchiga uchrashiladir.
+O‘rdaning ichkarigi o‘ng, chap biqinlari sipoh turish uchun soling‘an binolar va sahnida biz Toshkandda ko‘rib tanishqan ravishcha kiyimlik sipohlar (yigitlar) turkim-turkim bo‘lib, ponsad boshilar qaramog‘ida qilich urish mashqini ta’lim olmoqda edilar. O‘rdaning belidan, ya’ni shimoldan sharqqa qarab bir xatti mustaqim bilan devor va bul devorning ikki tarafini barobar— ling tashlanib, o‘rdaning ichkari qismig‘a xon saroyiga kiriladirgan darboza qurilg‘an edi. Bu darboza eskirgansumon ko‘rinsa ham asli yaratilishdag‘i nafislik, me’moriy san’atkorlik o‘chayozg‘an bo‘lsa ham, biroq undagi ivirjivir sirlar, o‘yma naqshlar hali ham kishini hayron qoldirarlik edilar. Ayniqsa darbozaning ikki biqinidag‘i «o‘girmagul» tarzi bilan ishlangan guldastalar, darboza ravoqidag‘i ganchdan qabartirilib yasalg‘an bo‘rtma naqshlar, gullar hali o‘zlarining nafosatlarini unchalik yo‘qotmag‘an edilar. Quyosh g‘arbga qarab og‘qan, uldastalar ustiga qo‘ndirilg‘an oltin hilol alomatlari quyosh nuri bilan ko‘zni elitarlik darajada yashnar edilar. Darbozaning ikki yonidag‘i maxsus ishlangan qorovulxona — sufachalarda ikki nafar navbatchi turar edi. Navbatchidan o‘tib, darbozaga kirilsa gunbaz ravishida yo‘lak, o‘ngg‘a yurilsa devonxonag‘a, so‘lg‘a ketilsa xon mahkamasiga chiqiladir-da, mahkama bo‘sag‘asida yana haligidek ikki nafar navbatchiga uchrashiladir.
 
 Marg‘ilon o‘rdasida ko‘rganimizdek bir dahliz, ammo bu o‘zining naqshlari, gullari, anvo’i sirlari, oliyliq va ko‘rkamligi bilan Marg‘ilonnikini ko‘lagada qoldirarliq edi ersa-da, eskirganligi uning ortiqlig‘ig‘a xalal bermakda edilar. Dahlizdan ichkariga qaralsa bir munaqqash va muzayyan zol, ikki tomonida xonning shog‘ovul boshilari, yasovul boshilari, dasturxonchi va oftobachilari, tunqator va parvonachilari otaliq va mehtarboshilari va tag‘i alla qancha vazir-vuzarolari qator tizilishib o‘lturmakda edilar. Zolning uchunchi darichasidan narig‘i tomon bir yupqa munaqqash devor bilan ajratilgan bo‘lib, ichkariga kiriladirgan eshiksiz bir yo‘l, bu yo‘l bilan haligi devor ikkiga ajralib, har bir bo‘lim devorning o‘rtasida kishi boshi sig‘arliq bir tuynuk, bu tuynuklar yonida qo‘lig‘a oybolta ushlagan ikki nafar jallod qotib turar edilar. Shu jallodlar orasidan o‘tib uchunchi bo‘limga kirilsa, qarshida yarim gazlar yuksaklikda to‘rt oyog‘liq oq marmardan yasalg‘an taxt ustida oltin kamarga taqilg‘an oltin sopliq qilichini tizasi ustiga ko‘ndalang qo‘yib, qizil duxobadan tikilgan po‘stun kamzul ustidan adras to‘n kiygan, boshig‘a simobi shohi salla o‘rag‘an o‘n sakkiz yoshlar chamaliq, cho‘ziqqina yuzlik, bug‘doy ranglik xon o‘lturar edi. Bu Xudoyor edi. Xonning so‘l tomonidag‘i oltin hallik kursi kishidan bo‘sh, o‘ngdagi — ichki saroyga kiradirgan eshikcha yonidag‘i kursi ustida O‘ratepa chakmani ustidan qayish kamar bog‘lab, soddag‘ina qilich taqing‘an, boshig‘a oq barra popoq kiyib, basharasidagi burni yuzi bilan bir qatorda deyarlik tekis yaratilg‘an, o‘rtacha soqol, qisiq ko‘z, bug‘doy rang, o‘rta yoshliq bir qirg‘iz— Musulmonqul o‘lturar va hozirg‘ina hudaychi tarafidan o‘ziga topshirilg‘an ariza va maktublardan ochib o‘qur edi. O‘qub turg‘an arizasi ahamiyatsiz bo‘lsa kerak qog‘ozni  ikkiga yirtdi-da, oyog‘ining ostig‘a tashladi va ikkinchi maktubni ochdi. Bunisi O‘sh hokimi tarafidan yozilgan edi:
 
-«Davlatimiz stuni, padari arus shahanshohi Musulmonqul bahodir huzurlariga nomai humoyun ba-robari O‘sh madorisotida tahsilda bo‘ling‘an faqir qirg‘iz tullobig‘a marhamat buyurg‘anlari hadoyo tullobning darajai ilmiyalarini imtiyozan taqsim qilindilar. Ashaddu faqir va ehtiyojda avqoti talx mururiga majbur va masbur o‘lg‘an qirg‘iz mullalari padari arus shahanshohining altofi0 shohonalaridan riqqatka kelib obidiyda qildilar va Haq taolo dargohi vasi’asidan aduvi badkirdorlariga zafaryob bo‘lmoqlarini va Zolona yashab Amir Temur Ko‘ragondek jahongir bo‘lmoqlarig‘a duo va niyoz etdilar. Ba’da xotiri otir oliylarig‘a maxfiy qolmag‘aykim, shahar va atrof ellarimiz davlati azimai qaviyalari soyai himoyatida nobob bid’ahdlar xavotir va xavfidan tinchdir. Noma oxirida yosh shohimiz janobi xoqoni xavoqin, sultoni salotin hazratlariga padari arus shahanshohining panohi himoyatlarida ko‘b yillar davru davron, ofiyat va salomatlik tilab navkarlari...»
+«Davlatimiz stuni, padari arus shahanshohi Musulmonqul bahodir huzurlariga nomai humoyun barobari O‘sh madorisotida tahsilda bo‘ling‘an faqir qirg‘iz tullobig‘a marhamat buyurg‘anlari hadoyo tullobning darajai ilmiyalarini imtiyozan taqsim qilindilar. Ashaddu faqir va ehtiyojda avqoti talx mururiga majbur va masbur o‘lg‘an qirg‘iz mullalari padari arus shahanshohining altofi0 shohonalaridan riqqatka kelib obidiyda qildilar va Haq taolo dargohi vasi’asidan aduvi badkirdorlariga zafaryob bo‘lmoqlarini va Zolona yashab Amir Temur Ko‘ragondek jahongir bo‘lmoqlarig‘a duo va niyoz etdilar. Ba’da xotiri otir oliylarig‘a maxfiy qolmag‘aykim, shahar va atrof ellarimiz davlati azimai qaviyalari soyai himoyatida nobob bid’ahdlar xavotir va xavfidan tinchdir. Noma oxirida yosh shohimiz janobi xoqoni xavoqin, sultoni salotin hazratlariga padari arus shahanshohining panohi himoyatlarida ko‘b yillar davru davron, ofiyat va salomatlik tilab navkarlari...»
 
 Musulmonqul Xudoyorga O‘sh ahvolini so‘zlab, uchunchi maktubni ochdi, bu maktub xususiy bir kishidan bo‘lsa kerak, muhr va o‘zga takalluflardan xoli edi:
 
-«Mazlumlar dodig‘a, maqhurlar faryodig‘a o‘zining adolatlik qilichi bilan yetishquchi Musulmonqul qipchoq xizmatlariga... ko‘zlarim zulm yoshi bilan jiq, ko‘nglim davlat xoinlari qo‘rqunchidan titragan bir holda qalam tebrataman. Davlatning sodiq bir fuqarosi, ixloslik bir yigi-ti davlat ustiga o‘zining mudhish zarbasini tashlab turg‘an bir bad’ahd o‘g‘lini o‘shandog‘ki otasining vakolati birlan ikkinchi bir tinch, ulug‘larg‘a mute’, farmonbardor bir shahar ahlini oyog‘landirmoq bo‘lg‘an edi. Uni isbotlari, shohidlari birlan dor ostig‘a tortquchi sodiq bir qulni ko‘klarga ko‘tarish o‘rniga qamamoq va oyog‘ig‘a zulm zanjirini urmoq bo‘ladirlar... Musul-monqul janobidek bir bahodirdan andisha qilmay uning dushmanlarini sarfaroz aylab do‘stlarini g‘amgin qiladirlar. Maktubning tumanlik ma’nosiga tushuna olmag‘an Musulmonqul bu o‘rinda to‘xtadida, maktubning oxirig‘a ko‘z tashlab oldi:
+«Mazlumlar dodig‘a, maqhurlar faryodig‘a o‘zining adolatlik qilichi bilan yetishquchi Musulmonqul qipchoq xizmatlariga... ko‘zlarim zulm yoshi bilan jiq, ko‘nglim davlat xoinlari qo‘rqunchidan titragan bir holda qalam tebrataman. Davlatning sodiq bir fuqarosi, ixloslik bir yigiti davlat ustiga o‘zining mudhish zarbasini tashlab turg‘an bir bad’ahd o‘g‘lini o‘shandog‘ki otasining vakolati birlan ikkinchi bir tinch, ulug‘larg‘a mute’, farmonbardor bir shahar ahlini oyog‘landirmoq bo‘lg‘an edi. Uni isbotlari, shohidlari birlan dor ostig‘a tortquchi sodiq bir qulni ko‘klarga ko‘tarish o‘rniga qamamoq va oyog‘ig‘a zulm zanjirini urmoq bo‘ladirlar... Musulmonqul janobidek bir bahodirdan andisha qilmay uning dushmanlarini sarfaroz aylab do‘stlarini g‘amgin qiladirlar. Maktubning tumanlik ma’nosiga tushuna olmag‘an Musulmonqul bu o‘rinda to‘xtadida, maktubning oxirig‘a ko‘z tashlab oldi:
 
-«Bungacha manim hayajon va qayg‘u orasida yozg‘an yo‘llarima balki tushunmagandirsiz, buning uchun g‘azablanmay bu gunohimni sizga sodiq bir qullig‘im yo‘lig‘a kechirursiz. Bu kundagi Toshkand isyonining boshliqlaridan bo‘lg‘an Yusufbek hoji Azizbek nonko‘rning mashvarati birlan marg‘ilonliqlarni ham janobingizga qarshi oyoqlandirmoq maqsadida o‘z o‘g‘lini munda yuborg‘an ekan. Faqir sodiq qulingiz bu e’vagar yigitning tevaragiga o‘z tarafdorlarini yig‘ib qurg‘an bir majlislariga rost kelib va uning Marg‘ilonga nima uchun kelganligini payqab, nihoyatsiz xavfka tushdim. Uning so‘zlari qipchoqlarni yo‘qotib, hukumatni shaharliklar qo‘lig‘a olish edi. Qipchoqlar xayrixohi kamina qulingiz bu sirni ichimga yutolmay, bir necha vositalar birlan Marg‘ilon hokimi O‘tabboyga bildirdim. O‘tabboy qushbegi Yusufbek hoji-ning o‘g‘li bo‘lg‘an mazkur Otabek bilan uning tarafdori va qayin otasi Mirzakarim otliq kishini qo‘lg‘a olib zindon qildi. Qushbegining chaqirishi bilan huzuriga hozir bo‘lib, Otabek og‘zidan nimaiki eshitkan bo‘lsam bir-bir so‘zlab berdim. Xolis shahodatim so‘ngida Otabek bilan qayin otasi Mirzakarimni qushbegi osib o‘ldirishka buyurdi. Ammo O‘tabboyning kisai xiyonatiga Mirzakarimning havlisidan kelib tushkan bir xalta oltinlar barobariga dor ostig‘a yetkan e’vogarlarni o‘limdan ozod qildi, davlatning sodiq qullaridan bo‘lg‘an kaminai xolisni muttahamlar yeriga zindon qilmoq va osib o‘ldirmoq bo‘ldi. Chunki kamina qulingizning sizga shikoyat qilishimdan benihoyat qo‘rqar erdi. Ammo davlatlari yori berib, sadoqatlik xizmatkorlaringizdan bo‘lg‘an Marg‘ilon qo‘rboshisining yordami birlan O‘ttaboyning changalidan arang qutilishg‘a muvaffaq bo‘ldim...»
+«Bungacha manim hayajon va qayg‘u orasida yozg‘an yo‘llarima balki tushunmagandirsiz, buning uchun g‘azablanmay bu gunohimni sizga sodiq bir qullig‘im yo‘lig‘a kechirursiz. Bu kundagi Toshkand isyonining boshliqlaridan bo‘lg‘an Yusufbek hoji Azizbek nonko‘rning mashvarati birlan marg‘ilonliqlarni ham janobingizga qarshi oyoqlandirmoq maqsadida o‘z o‘g‘lini munda yuborg‘an ekan. Faqir sodiq qulingiz bu e’vagar yigitning tevaragiga o‘z tarafdorlarini yig‘ib qurg‘an bir majlislariga rost kelib va uning Marg‘ilonga nima uchun kelganligini payqab, nihoyatsiz xavfka tushdim. Uning so‘zlari qipchoqlarni yo‘qotib, hukumatni shaharliklar qo‘lig‘a olish edi. Qipchoqlar xayrixohi kamina qulingiz bu sirni ichimga yutolmay, bir necha vositalar birlan Marg‘ilon hokimi O‘tabboyga bildirdim. O‘tabboy qushbegi Yusufbek hojining o‘g‘li bo‘lg‘an mazkur Otabek bilan uning tarafdori va qayin otasi Mirzakarim otliq kishini qo‘lg‘a olib zindon qildi. Qushbegining chaqirishi bilan huzuriga hozir bo‘lib, Otabek og‘zidan nimaiki eshitkan bo‘lsam bir-bir so‘zlab berdim. Xolis shahodatim so‘ngida Otabek bilan qayin otasi Mirzakarimni qushbegi osib o‘ldirishka buyurdi. Ammo O‘tabboyning kisai xiyonatiga Mirzakarimning havlisidan kelib tushkan bir xalta oltinlar barobariga dor ostig‘a yetkan e’vogarlarni o‘limdan ozod qildi, davlatning sodiq qullaridan bo‘lg‘an kaminai xolisni muttahamlar yeriga zindon qilmoq va osib o‘ldirmoq bo‘ldi. Chunki kamina qulingizning sizga shikoyat qilishimdan benihoyat qo‘rqar erdi. Ammo davlatlari yori berib, sadoqatlik xizmatkorlaringizdan bo‘lg‘an Marg‘ilon qo‘rboshisining yordami birlan O‘ttaboyning changalidan arang qutilishg‘a muvaffaq bo‘ldim...»
 
 Maktubning shu yeriga yetkanda Musulmonqul xatdan bosh ko‘tardi. Hozir uning kipriksiz qisiq ko‘zlariga o‘tlar yonmoqda edi. Qichqirdi:
 
 — Chilim!
 
-«Shundog‘ qilib sizning o‘z kishingiz bo‘lg‘an O‘tab-boy tuz haqingizni unutdi. Bir hamyon oltin deb dushman-laringiz tarafiga o‘tdi. Sizning xayrixoh qullaringizdan bo‘lg‘an biri o‘z shahrini tashlab Qo‘qon qochmoqqa va ulug‘ dargohingizga sig‘inmoqqa majbur bo‘ldi. Men, xolis qulingiz o‘zimning sadoqatim evaziga bunday mukofot olg‘anim uchun qayg‘irmayman va lekin O‘tabboy va Otabek kabi xoinlarni kundan-kunga kuch olib davlati shahriyorig‘a dahshatlik bir falokat tug‘dirishlaridan qayg‘iraman. Bu maktub sodiq bir qulning xolis sadoqatidan bir namunadir. Men shuning ila shoyad o‘z bo‘ynimdag‘i vazifani ado etkan bo‘lurman. Shoyad davlat dushmanlarini o‘z oyog‘laridan yitib ketishlariga sabab bo‘lg‘an bo‘lurman.
+«Shundog‘ qilib sizning o‘z kishingiz bo‘lg‘an O‘tabboy tuz haqingizni unutdi. Bir hamyon oltin deb dushman-laringiz tarafiga o‘tdi. Sizning xayrixoh qullaringizdan bo‘lg‘an biri o‘z shahrini tashlab Qo‘qon qochmoqqa va ulug‘ dargohingizga sig‘inmoqqa majbur bo‘ldi. Men, xolis qulingiz o‘zimning sadoqatim evaziga bunday mukofot olg‘anim uchun qayg‘irmayman va lekin O‘tabboy va Otabek kabi xoinlarni kundan-kunga kuch olib davlati shahriyorig‘a dahshatlik bir falokat tug‘dirishlaridan qayg‘iraman. Bu maktub sodiq bir qulning xolis sadoqatidan bir namunadir. Men shuning ila shoyad o‘z bo‘ynimdag‘i vazifani ado etkan bo‘lurman. Shoyad davlat dushmanlarini o‘z oyog‘laridan yitib ketishlariga sabab bo‘lg‘an bo‘lurman.
 
 O‘zimning bu xizmatim evaziga bir mukofot olish muddaosida bo‘lmag‘animdan va nimaiki janoblari yo‘lida mashaqqat chekkan bo‘lsam o‘zimning bir vijdoniy vazifam deb bilib, bu maktubda o‘z otimni yozishg‘a ham tilamadim. Yosh xonimizga tinch va shavkatlik davr, davlat xoinlariga o‘lim tilab bir g‘aribi bechora».
 
@@ -2402,7 +2402,7 @@ Musulmonqul nihoyatda tutoqqan edi. Hozirgi borliq alamini tamakudan oladirg‘a
 
 — Mirzani chaqir! — dedi Musulmonqul, so‘ngra qo‘lidagi maktubni taxig‘a solar ekan, Xudoyorg‘a dedi:— Eshitdingizmi, o‘g‘lim! Azizbek bilan Yusufbek bizga nimalar qilmoqchi bo‘ladirlar? O‘zimizning sodiq kishimiz, deb o‘g‘lag‘an O‘tabboy ham dushmanlarimiz bilan birgalashib boshlag‘an... Xayr qo‘llaridan kelganni qilib ko‘rsinlarchi, biz ham mundan keyin o‘shandoq ko‘rnamaklar bilan qiladirg‘an muomalamizni bilarmiz.
 
-O‘z saltanatiga raxna solishdan iborat bo‘lg‘an bu xabarlardan Xudoyorxonning mutaassir bo‘lg‘anlig‘i belgusiz, ul bu gapni eshitmasdan ilgari qanday bo‘lsa, hozirda ham shu holda o‘zgarishsiz edi. Musulmon-qulning yonib turg‘an, o‘tdek tutoqib so‘zlag‘an gapini sukut bilan kechirmaslik uchungina bo‘lsa kerak quruq va shirasiz qilib:
+O‘z saltanatiga raxna solishdan iborat bo‘lg‘an bu xabarlardan Xudoyorxonning mutaassir bo‘lg‘anlig‘i belgusiz, ul bu gapni eshitmasdan ilgari qanday bo‘lsa, hozirda ham shu holda o‘zgarishsiz edi. Musulmonqulning yonib turg‘an, o‘tdek tutoqib so‘zlag‘an gapini sukut bilan kechirmaslik uchungina bo‘lsa kerak quruq va shirasiz qilib:
 
 — Hammadan ham O‘ttaboyni aytingiz, ablah bir odam ekan, — dedi, — meni siylamag‘anda ham sizni rioya qilsa kerak edi.
 
@@ -2410,7 +2410,7 @@ O‘z saltanatiga raxna solishdan iborat bo‘lg‘an bu xabarlardan Xudoyorxonn
 
 — Jumladan, bittasi ko‘z o‘ngimizda — Azizbek. Men uni yoshlig‘idan boshlab o‘z qo‘limda o‘stirdim, Toshkand hokimligidan Salimsoqbekni olib uning o‘rniga hokim tayinladiq. Biroq shunchalik yaxshiliqlarimizg‘a qarshi natijada bizga yog‘iy bo‘ldi, bo‘lsin; ul Toshkandning o‘zigagina qanoatlanmay Marg‘ilon bilan ham ish qilmoqchi bo‘lsa, bunisini ham biz ko‘raylik.
 
-Mirzaboshi kirib xong‘a qulliq qildi va Musul-monqulg‘a qarab qo‘l bog‘ladi.
+Mirzaboshi kirib xong‘a qulliq qildi va Musulmonqulg‘a qarab qo‘l bog‘ladi.
 
 Musulmonqul yana xumori bo‘lg‘an edi — «Chilim!» deb tashqarig‘a qichqirdi, so‘ngra mirzoboshig‘a dedi:
 
@@ -2432,7 +2432,7 @@ Hamma fikri zikri O‘tabboy ustidagina qolg‘an Musulmonqul bu xabarni eshitis
 
 Yarog‘siz yana bir yigit ham ko‘rindi.
 
-— O‘tabboyning o‘zini huzurimizga kirgiz, — dedi Musulmonqul, qulliq qilib chiqa boshlag‘an hudaychini yana to‘xtatib so‘radi: — O‘tabboyning yigitlari o‘rda-ning tashqarisidami, ichkarisida?
+— O‘tabboyning o‘zini huzurimizga kirgiz, — dedi Musulmonqul, qulliq qilib chiqa boshlag‘an hudaychini yana to‘xtatib so‘radi: — O‘tabboyning yigitlari o‘rdaning tashqarisidami, ichkarisida?
 
 — Taqsir, ichkarisida.
 
@@ -2446,23 +2446,23 @@ Hudaychi qulliq qilib chiqdi. Uning ketidan Musulmonqul tovshig‘a muzaffariyat
 
 Qushbegi kirdi. Xong‘a ikki bukilib ta’zim qilg‘ach, kelib uning qo‘lini o‘pdi. O‘tabboyning muloqoti uchun Musulmonqul ham go‘yo hech narsa ko‘rmagandek o‘rnidan turib uning bilan quchoqlashib ko‘rishdi. O‘taboy Musulmonqulning ko‘rsatishi bilan xonning chap tomonidag‘i kursiga o‘lturdi. Ul Musulmonqulning samimiy muloqotidan qo‘rquvliq yuragini bir qadar to‘xtatib olg‘an edi. Kursidan yana turib xong‘a qulliq qilib boz o‘lturdi. Musulmonqul qushbegini yer tegidan kuzatar ekan so‘radi: — Yurtlaringiz tinchliqmi, o‘zingiz ham sog‘-misiz?
 
-— Alhamdullilloh, yosh shohimizning davlatlari va husni tavajjuhlari soyasida yurtimiz tinchliq, fuqaromiz javobi oliyning duoyi jonlari bilan mashg‘ullar. Xudoyor ozg‘ina ishorat bilan unga tashakkur bil-dirdi. Bunga qarshi qushbegi kursidan qo‘zg‘alib qulliq qildi. Musulmonqul murtini silab nimaningdir muloha-zasida edi. Uning bu holi birar daqiqag‘a cho‘zilg‘anliqdan Xudoyor bilan qushbegi uning og‘zig‘a tikilgan edilar.
+— Alhamdullilloh, yosh shohimizning davlatlari va husni tavajjuhlari soyasida yurtimiz tinchliq, fuqaromiz javobi oliyning duoyi jonlari bilan mashg‘ullar. Xudoyor ozg‘ina ishorat bilan unga tashakkur bildirdi. Bunga qarshi qushbegi kursidan qo‘zg‘alib qulliq qildi. Musulmonqul murtini silab nimaningdir mulohazasida edi. Uning bu holi birar daqiqag‘a cho‘zilg‘anliqdan Xudoyor bilan qushbegi uning og‘zig‘a tikilgan edilar.
 
-— Sizning xabaringiz bo‘ldimi, yo‘qmi biz Tosh-kand ustiga yuborg‘an Normuhammad qushbegidan juda yaramas bir xabar oldiq, — deb Musulmonqul O‘tabboyga qaradi, undan xabarsizlik javobini olg‘ach, so‘zida davom etti; — Normuhammad qushbegi uch ming sipoh bilan yetmish kun Toshkandni qamab yotib, nihoyat bir ish chiqara olmay odamlari bilan qaytmoqqa majbur bo‘libdir. Azizbek bilan Yusufbek hojilarning aztahidil qarshiliqlari bizning kishilarni quruq qaytarishg‘a majbur qilibdir. Mana shuning uchun mundan keyin bizning boshqa bir yo‘l bilan ish ko‘rmagimiz taqozo qiladir... Kecha biz kimdandir Yusufbek hojining o‘g‘li bo‘lg‘an Otabek deganni sizning Marg‘ilonda deb eshitdik. Mundan so‘ngg‘i Toshkand to‘g‘risida ko‘radirgan tadbirlarimiz uchun uning  keragi bo‘lur, deb o‘ylab siz bilan birga uni huzurimizga chaqirg‘an edik... — Bu joyda qushbegi Musulmonqulni to‘xtatdi-da, kuldi, so‘ngra Xudoyorg‘a dedi:
+— Sizning xabaringiz bo‘ldimi, yo‘qmi biz Toshkand ustiga yuborg‘an Normuhammad qushbegidan juda yaramas bir xabar oldiq, — deb Musulmonqul O‘tabboyga qaradi, undan xabarsizlik javobini olg‘ach, so‘zida davom etti; — Normuhammad qushbegi uch ming sipoh bilan yetmish kun Toshkandni qamab yotib, nihoyat bir ish chiqara olmay odamlari bilan qaytmoqqa majbur bo‘libdir. Azizbek bilan Yusufbek hojilarning aztahidil qarshiliqlari bizning kishilarni quruq qaytarishg‘a majbur qilibdir. Mana shuning uchun mundan keyin bizning boshqa bir yo‘l bilan ish ko‘rmagimiz taqozo qiladir... Kecha biz kimdandir Yusufbek hojining o‘g‘li bo‘lg‘an Otabek deganni sizning Marg‘ilonda deb eshitdik. Mundan so‘ngg‘i Toshkand to‘g‘risida ko‘radirgan tadbirlarimiz uchun uning  keragi bo‘lur, deb o‘ylab siz bilan birga uni huzurimizga chaqirg‘an edik... — Bu joyda qushbegi Musulmonqulni to‘xtatdi-da, kuldi, so‘ngra Xudoyorg‘a dedi:
 
 — Otabek ustida ancha mojarolar bo‘lib o‘tdi. Buning hikoyasi uzun, alhol mingboshining ra’ylarini eshitaylik... davom qilingizchi.
 
-— Otabek o‘zingiz bilan birgami? — deb so‘radi Mu-sulmonqul, birgalik javobini olib, tamom xotirjam’ bo‘lg‘an holda davom etdi: — Yuqorida aytkanimdek minba’d tadbir yo‘li bilan Azizbekni yo‘qotishdan boshqa choramiz yo‘qdir. Bizning bu keyingi rejamiz yo‘lida ish beradirgan kishi bo‘lsa ul ham menga qolsa shu Otabek bo‘lur. Chunki boshqalarg‘a qarag‘anda uning Toshkand borishi va Azizbekning yaqin odami-ning o‘g‘li bo‘lg‘ani uchun uning bilan aloqada bo‘lishi, zahar berish va yo boshqacha bir yo‘l bilan uni oradan ko‘tara olishi, unga eng qulay bir ishdir. Og‘riqning tuzalasi kelsa emchi o‘z oyog‘i bilan kelur, deganlaridek, Otabekni Marg‘ilonda bo‘lish xabarini eshitib xon bilan men juda quvonishdiq... mana sizni chaqirishdan bo‘lg‘an maqsadimiz shudir. Yana sizning bu haqdag‘i ra’yingiz nima bo‘lsa eshitamiz.
+— Otabek o‘zingiz bilan birgami? — deb so‘radi Musulmonqul, birgalik javobini olib, tamom xotirjam’ bo‘lg‘an holda davom etdi: — Yuqorida aytkanimdek minba’d tadbir yo‘li bilan Azizbekni yo‘qotishdan boshqa choramiz yo‘qdir. Bizning bu keyingi rejamiz yo‘lida ish beradirgan kishi bo‘lsa ul ham menga qolsa shu Otabek bo‘lur. Chunki boshqalarg‘a qarag‘anda uning Toshkand borishi va Azizbekning yaqin odamining o‘g‘li bo‘lg‘ani uchun uning bilan aloqada bo‘lishi, zahar berish va yo boshqacha bir yo‘l bilan uni oradan ko‘tara olishi, unga eng qulay bir ishdir. Og‘riqning tuzalasi kelsa emchi o‘z oyog‘i bilan kelur, deganlaridek, Otabekni Marg‘ilonda bo‘lish xabarini eshitib xon bilan men juda quvonishdiq... mana sizni chaqirishdan bo‘lg‘an maqsadimiz shudir. Yana sizning bu haqdag‘i ra’yingiz nima bo‘lsa eshitamiz.
 
-Musulmonqulning bu so‘zlariga O‘tabboy qushbegi tamom ishong‘an, ammo Xudoyor ersa uning ilgarigi maqsadini yaxshi bilganlikdan bu so‘ngg‘i gaplar bilan nihoyatda taraddudga tushkan edi. To‘g‘risi ham Musul-monqulning bu keyingi gapi kishini mutaraddid qilmay qo‘ymas edi.
+Musulmonqulning bu so‘zlariga O‘tabboy qushbegi tamom ishong‘an, ammo Xudoyor ersa uning ilgarigi maqsadini yaxshi bilganlikdan bu so‘ngg‘i gaplar bilan nihoyatda taraddudga tushkan edi. To‘g‘risi ham Musulmonqulning bu keyingi gapi kishini mutaraddid qilmay qo‘ymas edi.
 
-— Bu fikringiz menimcha ham ma’qul, — dedi qushbegi, — ammo bunda bir gap bor, ul ham: Otabek bu vazifani o‘z bo‘yniga oladimi, yo‘qmi masalasidir. Chunki Otabekning Azizbek tarafdori bo‘lg‘anlig‘iga shu o‘rtada o‘zim tegshirgan bir ish meni shubhaga tushuradir. Shundog‘ki, mundan yigirma besh kunlar ilgari, qo‘rboshimning xabar berishi bilan Azizbek tarafidan Marg‘ilonda to‘polon chiqarg‘ali kelgandir, deb o‘ylab, yonidag‘i bir necha kishilari bilan zindonga soldirdim. Uning Yusufbek hojining o‘g‘li bo‘lishi ham o‘sha mulohazamning to‘g‘rilig‘iga meni ishontirar edi. Yana qo‘rboshig‘a Otabek ustidan shikoyat qilg‘uchining shahodati bilan bu shubhamga ishonib, mundan besh kun ilgari Otabek bilan uning qayin otasi Mirzakarim degan marg‘ilonlikni o‘lim jazosiga hukm qildim. Gunoh-korlarni dor ostig‘a olib ketkanlariga bir muncha fursat o‘tkan edi, mahkamaga bir xotin hozir bo‘lib, qo‘limga bir maktub berdi. O‘qub qarasam, Azizbek Toshkandda Qo‘qong‘a qarshi isyon chiqarmog‘i bo‘lib yurgan fursatda Yusufbek hoji tomonidan o‘g‘li Otabekka yozilg‘an bir maktub bo‘lib manim qo‘l, oyog‘imni bo‘shashdirdi. Chunki bu maktub Yusufbek hojining Azizbekka tamomdan qarshi bir kishi bo‘lg‘anlig‘ini onglatar edi. Gunohkorlarni dor ostidan qaytarishg‘a majbur bo‘ldim. Men faqat shu maktub dalolatiga bovar qilib, gunohkor-larni bo‘shata bermay, qo‘limdan kelgancha yana tekshirib tergadim. Otabekning so‘zlari kishini tamom ishontirarliq darajada maktubga muvofiq edi. Shundog‘ bo‘lsa ham faqat Mirzakarimni ozod qilib, keyingi tergashlar tamom bo‘lg‘unchaliq Otabekni kafilga berdim. O‘zining biror adovati uchun bunday gaplarni qo‘zg‘atib yurgan bo‘lmasin, deb haligi menga shahodat berganni ushlab Otabek va boshqalar bilan yuzlashdirmoqchi bo‘lganimda nima sababdandir ul qochdi. Shu kungacha uni topib bo‘lmadi. Muning qochishi garchi bu shahodatning birar adovat yuzasidan bo‘lg‘an si’oyat ekanini onglatar edi ersa ham men yana hanuz Otabekni kafolatda saqlar edimki, janobi oliydan bu xabar yetdi. Darhol Otabekni yigitlardan o‘ratib saodatxonai shahanshohiga jo‘nadim. Otabekning Marg‘ilon mojarosi shundan iborat bo‘lib, manimcha Otabek ustida hali shunday tergovlar borayotqan bir vaqtda unga bundog‘ javobgarlik vazifani topshirish qalay bo‘larikin, deyman... Musulmonquldek makkor tulkining o‘ylag‘anlarini qushbegining to‘g‘ri so‘zlari ost-ust qilib, uning O‘tabboy to‘g‘risidag‘i sui zanlari bir muncha ozayib tushdi. Ammo Musulmonqulning ikki kishi ustiga yo‘nalgan qahru g‘azabi o‘zining borliq dahshati bilan  faqat Oybek ustiga tikildi va Toshkand qo‘rg‘onlari ostida qurbon bo‘lg‘an sipohlarining qonini Azizbekning o‘ng qo‘li bo‘lg‘anning o‘g‘lidan olmoqchi bo‘ldi.
+— Bu fikringiz menimcha ham ma’qul, — dedi qushbegi, — ammo bunda bir gap bor, ul ham: Otabek bu vazifani o‘z bo‘yniga oladimi, yo‘qmi masalasidir. Chunki Otabekning Azizbek tarafdori bo‘lg‘anlig‘iga shu o‘rtada o‘zim tegshirgan bir ish meni shubhaga tushuradir. Shundog‘ki, mundan yigirma besh kunlar ilgari, qo‘rboshimning xabar berishi bilan Azizbek tarafidan Marg‘ilonda to‘polon chiqarg‘ali kelgandir, deb o‘ylab, yonidag‘i bir necha kishilari bilan zindonga soldirdim. Uning Yusufbek hojining o‘g‘li bo‘lishi ham o‘sha mulohazamning to‘g‘rilig‘iga meni ishontirar edi. Yana qo‘rboshig‘a Otabek ustidan shikoyat qilg‘uchining shahodati bilan bu shubhamga ishonib, mundan besh kun ilgari Otabek bilan uning qayin otasi Mirzakarim degan marg‘ilonlikni o‘lim jazosiga hukm qildim. Gunohkorlarni dor ostig‘a olib ketkanlariga bir muncha fursat o‘tkan edi, mahkamaga bir xotin hozir bo‘lib, qo‘limga bir maktub berdi. O‘qub qarasam, Azizbek Toshkandda Qo‘qong‘a qarshi isyon chiqarmog‘i bo‘lib yurgan fursatda Yusufbek hoji tomonidan o‘g‘li Otabekka yozilg‘an bir maktub bo‘lib manim qo‘l, oyog‘imni bo‘shashdirdi. Chunki bu maktub Yusufbek hojining Azizbekka tamomdan qarshi bir kishi bo‘lg‘anlig‘ini onglatar edi. Gunohkorlarni dor ostidan qaytarishg‘a majbur bo‘ldim. Men faqat shu maktub dalolatiga bovar qilib, gunohkorlarni bo‘shata bermay, qo‘limdan kelgancha yana tekshirib tergadim. Otabekning so‘zlari kishini tamom ishontirarliq darajada maktubga muvofiq edi. Shundog‘ bo‘lsa ham faqat Mirzakarimni ozod qilib, keyingi tergashlar tamom bo‘lg‘unchaliq Otabekni kafilga berdim. O‘zining biror adovati uchun bunday gaplarni qo‘zg‘atib yurgan bo‘lmasin, deb haligi menga shahodat berganni ushlab Otabek va boshqalar bilan yuzlashdirmoqchi bo‘lganimda nima sababdandir ul qochdi. Shu kungacha uni topib bo‘lmadi. Muning qochishi garchi bu shahodatning birar adovat yuzasidan bo‘lg‘an si’oyat ekanini onglatar edi ersa ham men yana hanuz Otabekni kafolatda saqlar edimki, janobi oliydan bu xabar yetdi. Darhol Otabekni yigitlardan o‘ratib saodatxonai shahanshohiga jo‘nadim. Otabekning Marg‘ilon mojarosi shundan iborat bo‘lib, manimcha Otabek ustida hali shunday tergovlar borayotqan bir vaqtda unga bundog‘ javobgarlik vazifani topshirish qalay bo‘larikin, deyman... Musulmonquldek makkor tulkining o‘ylag‘anlarini qushbegining to‘g‘ri so‘zlari ost-ust qilib, uning O‘tabboy to‘g‘risidag‘i sui zanlari bir muncha ozayib tushdi. Ammo Musulmonqulning ikki kishi ustiga yo‘nalgan qahru g‘azabi o‘zining borliq dahshati bilan  faqat Oybek ustiga tikildi va Toshkand qo‘rg‘onlari ostida qurbon bo‘lg‘an sipohlarining qonini Azizbekning o‘ng qo‘li bo‘lg‘anning o‘g‘lidan olmoqchi bo‘ldi.
 
 — Yusufbek hojining maktubi yoningizdadir?
 
-— Taqsir, — dedi qushbegi, maktubni olib Musul-monqulg‘a uzatdi. Musulmonqul o‘nda-so‘nda maktubga ko‘z yugurtirib chiqdi-da, zaharxanda ichida O‘tabboyg‘a qaradi:
+— Taqsir, — dedi qushbegi, maktubni olib Musulmonqulg‘a uzatdi. Musulmonqul o‘nda-so‘nda maktubga ko‘z yugurtirib chiqdi-da, zaharxanda ichida O‘tabboyg‘a qaradi:
 
-— Yusufbek hojining qurg‘an hiylalariga tushun-maguchi ehtimol Marg‘ilondan topilmag‘andur! U tulki o‘z o‘g‘lini Marg‘ilonda to‘polon chiqarish uchun, deb yuborishidayoq har bir ehtimolga qarshi bu maktubni yozib bergan, bunga Marg‘ilon kalvaklari tushunmasalar ham biz tushuna olamiz! — dedi va mag‘rur bir tusda Xudoyorg‘a qarab qo‘ydi. Qushbegi uning bu istehzosini yutishka majbur edi. Chunki ozg‘ina tildan toysa o‘zi-ning ham Otabek qatoriga kiritilishini yaxshi onglar edi. Sukut qildi:
+— Yusufbek hojining qurg‘an hiylalariga tushunmaguchi ehtimol Marg‘ilondan topilmag‘andur! U tulki o‘z o‘g‘lini Marg‘ilonda to‘polon chiqarish uchun, deb yuborishidayoq har bir ehtimolga qarshi bu maktubni yozib bergan, bunga Marg‘ilon kalvaklari tushunmasalar ham biz tushuna olamiz! — dedi va mag‘rur bir tusda Xudoyorg‘a qarab qo‘ydi. Qushbegi uning bu istehzosini yutishka majbur edi. Chunki ozg‘ina tildan toysa o‘zining ham Otabek qatoriga kiritilishini yaxshi onglar edi. Sukut qildi:
 
 — Hudaychi!
 
@@ -2472,7 +2472,7 @@ Musulmonqulning bu so‘zlariga O‘tabboy qushbegi tamom ishong‘an, ammo Xudo
 
 Musulmonqulning apti ortiq dahshatlik bir holga kirgan, taxt ustiga qo‘ndirilg‘an jonlik Xudoyor haykal ham sukutda, o‘zining nima bo‘lishig‘a tushunmagan O‘tabboy ham borliq, yo‘qliq holatda...
 
-Otabek hudaychi orqasidan kirib xong‘a ta’zim qildi va qo‘l bog‘lab to‘xtadi. Otabek Musulmonqul otini, uning yirtqichlig‘ini yaxshi bilsa ham, ammo shaxsan o‘zini ko‘rmagan, shuning uchun xonning yonidag‘i xoqong‘a iltifot etmadi. Uning bu iltifotsizligi Musul-monqulg‘a asarsiz qolmadi-da, achchig‘i ustiga achchig‘, kek ustiga kek qo‘shildi va shular ichida yasalib chiqg‘an bir istehzo iljayishi va bir tovush bilan:
+Otabek hudaychi orqasidan kirib xong‘a ta’zim qildi va qo‘l bog‘lab to‘xtadi. Otabek Musulmonqul otini, uning yirtqichlig‘ini yaxshi bilsa ham, ammo shaxsan o‘zini ko‘rmagan, shuning uchun xonning yonidag‘i xoqong‘a iltifot etmadi. Uning bu iltifotsizligi Musulmonqulg‘a asarsiz qolmadi-da, achchig‘i ustiga achchig‘, kek ustiga kek qo‘shildi va shular ichida yasalib chiqg‘an bir istehzo iljayishi va bir tovush bilan:
 
 — Manga qarang, bek yigit, — dedi. Otabek o‘ziga qarag‘ach: — Siz kim bo‘lasiz? — deb so‘radi. Ul hanuz boyag‘i masxara holatda edi.
 
@@ -2484,7 +2484,7 @@ Otabek hudaychi orqasidan kirib xong‘a ta’zim qildi va qo‘l bog‘lab to�
 
 — Ha-a-a, shundog‘ deng-chi... Toshkandlik Yusufbek hojikim, Azizbegimizning gumashtasi bo‘lg‘an zoti sharifning o‘g‘illari?
 
-Otabek bu cho‘ltog‘ supurgini tanidi va uning isteh-zolarini payqadi. U bundan so‘ngg‘i ko‘rguligini tamom ma’nosi bilan onglab, ma’nosiz bu savollarga javob berib o‘lturishdan sukutni xayrlik topdi. Go‘yo o‘zining bu sukuti bilan Musulmonqulg‘a ma’nolik bir javobni ifoda qilar edi. Chindan ham Musulmonqul bu sukutdan tahqirlandi, tutuni ko‘kka ko‘tarilar ekan baqirdi:
+Otabek bu cho‘ltog‘ supurgini tanidi va uning istehzolarini payqadi. U bundan so‘ngg‘i ko‘rguligini tamom ma’nosi bilan onglab, ma’nosiz bu savollarga javob berib o‘lturishdan sukutni xayrlik topdi. Go‘yo o‘zining bu sukuti bilan Musulmonqulg‘a ma’nolik bir javobni ifoda qilar edi. Chindan ham Musulmonqul bu sukutdan tahqirlandi, tutuni ko‘kka ko‘tarilar ekan baqirdi:
 
 — Nega javob bermaysan?!
 
@@ -2506,9 +2506,9 @@ Jallodlarning oldida kirgan hudaychi xong‘a arz qildi:
 
 Xudoyor Musulmonqulg‘a qaradi. Musulmonqul ersa Otabekni jallodga topshirish uchun o‘nglang‘an tilini qisishg‘a majbur bo‘ldi. — Kirsin! — dedi va o‘zidan amr kutib turgan jallodlarga: — Bir ozdan so‘ng, — dedi, chiqib turmoqqa ishorat qildi. Negaki, choparning Toshkanddan bo‘lishi bu hukmda bir oz shoshmasliqni istar, chopar vositasi bilan ham bu hukm ehtimol haqlik bir hukm bo‘lib chiqar va Musulmonqul ham loaqal o‘z umrida bir martaba bo‘lsa-da, o‘rinliq qon to‘kkan bo‘lar edi.
 
-Otabek garangsigansumon devorga suyangan, mundagi allaqanday ma’nolarni onglatqan taxt, toj, xon, bek kabi lash-lushlar uning ko‘z o‘ngida qora pullik qadru qiymatsiz... To‘g‘risi ul ajib bir tabi’atka kirgan, uning vujudi quruq va hissiz... Yo‘q, ul sezsa-da, bilsa-da, go‘yo oyog‘, qo‘li bog‘lanib bo‘g‘izlanishga hozir-langan bir qo‘y kabi qayralayotgan pichoqqa butunlay parvosiz, qo‘rquvsiz tomosha qilar edi. Bu turmish, bu hokimiyat, cheki ko‘rinmagan bu qorong‘iliq... uning uchur sira qiziqarliq emaslar: ul yo‘q edi — tinch edi, ul keldi — tinchimadi, ul yana yo‘q bo‘lsa ehtimol yana tinchir edi. Mana shuning uchun ham ul bezraygan edi. Faqat... faqat shu turmishdagi biravgina uning ko‘nglidan tezroq yuvilmas va yuvilishi ham qiyindek... Nihoyat, bundan ham qutilg‘andek bo‘ldi. Ammo... ammo so‘ng nafasida uning bilan vido’lashsa, bo‘g‘zig‘a xanjar botar ekan, uning yuziga qarabqina ko‘zi nursiz-lansa... Uning hamma orzusi shu edi hozir.
+Otabek garangsigansumon devorga suyangan, mundagi allaqanday ma’nolarni onglatqan taxt, toj, xon, bek kabi lash-lushlar uning ko‘z o‘ngida qora pullik qadru qiymatsiz... To‘g‘risi ul ajib bir tabi’atka kirgan, uning vujudi quruq va hissiz... Yo‘q, ul sezsa-da, bilsa-da, go‘yo oyog‘, qo‘li bog‘lanib bo‘g‘izlanishga hozirlangan bir qo‘y kabi qayralayotgan pichoqqa butunlay parvosiz, qo‘rquvsiz tomosha qilar edi. Bu turmish, bu hokimiyat, cheki ko‘rinmagan bu qorong‘iliq... uning uchur sira qiziqarliq emaslar: ul yo‘q edi — tinch edi, ul keldi — tinchimadi, ul yana yo‘q bo‘lsa ehtimol yana tinchir edi. Mana shuning uchun ham ul bezraygan edi. Faqat... faqat shu turmishdagi biravgina uning ko‘nglidan tezroq yuvilmas va yuvilishi ham qiyindek... Nihoyat, bundan ham qutilg‘andek bo‘ldi. Ammo... ammo so‘ng nafasida uning bilan vido’lashsa, bo‘g‘zig‘a xanjar botar ekan, uning yuziga qarabqina ko‘zi nursizlansa... Uning hamma orzusi shu edi hozir.
 
-Hudaychi choparni boshlab kirdi. Chopar nomani tiz bukib Xudoyorg‘a topshirg‘ach, orqasiga qaytib, ko‘zini devordagi bezrayganga tashlamasunmi... Ul o‘zining xon huzurida bo‘lg‘anini ham unutdi-da, o‘zini Otabek ustiga tashladi, Toshkand choparining bu kutilmagan harakati xonni, Musulmonqulni, qushbegi ham hudaychini va ol-ding‘i zolda o‘lturgan a’yonni bir hayratda qoldirg‘an edi. Otabekning tasallo berishi bilan Hasanali undan qo‘l tortdi ersada, biroq undan hayajon, yig‘i hali arimagan edi.
+Hudaychi choparni boshlab kirdi. Chopar nomani tiz bukib Xudoyorg‘a topshirg‘ach, orqasiga qaytib, ko‘zini devordagi bezrayganga tashlamasunmi... Ul o‘zining xon huzurida bo‘lg‘anini ham unutdi-da, o‘zini Otabek ustiga tashladi, Toshkand choparining bu kutilmagan harakati xonni, Musulmonqulni, qushbegi ham hudaychini va olding‘i zolda o‘lturgan a’yonni bir hayratda qoldirg‘an edi. Otabekning tasallo berishi bilan Hasanali undan qo‘l tortdi ersada, biroq undan hayajon, yig‘i hali arimagan edi.
 
 — Adab! — deb qichqirdi Musulmonqul, so‘ngra o‘ziga qarab qo‘l bog‘lag‘an Hasanalidan so‘radi, — sen kimning chopari?
 
@@ -2518,9 +2518,9 @@ Hudaychi choparni boshlab kirdi. Chopar nomani tiz bukib Xudoyorg‘a topshirg�
 
 — Toshkanddan, taqsir.
 
-Musulmonqul taajjub ichida o‘ziga Xudoyor tomo-nidan uzatilg‘an nomani oldi. Ochib kishi eshitarlik qilib o‘qudi:
+Musulmonqul taajjub ichida o‘ziga Xudoyor tomonidan uzatilg‘an nomani oldi. Ochib kishi eshitarlik qilib o‘qudi:
 
-«Yosh xonimizg‘a va padari arus shahanshohi Musulmonqul bahodir huzurlariga. Yosh shohimizning baxt va tole’lari ruhsiz tanlarimizga qayta boshdan ruh, ma’yus ko‘ngillarimizga qaytib chiqmasliq umid bag‘ishladi. Faqir qullari mundan to‘rt kunlar ilgari Toshkanddan sipohlar bilan umidsiz qaytishga majbur bo‘lib, ul to‘g‘rida huzurlariga xabar ham yuborg‘an edim. Shu holda biz sipohlar bilan Kirovchi yaqinig‘a yetkan ham edik, orqamizdan bir chopar Toshkandda Azizbekka qarshi isyon boshlang‘anini, bizni ko‘mak uchun Yusufbek hoji-ning Toshkandga chaqirg‘anlig‘ini so‘zlab, uning ismidan bir maktub berdi. Men darhol sipohlarni Toshkand qaytishga buyurdim-da, xabar olg‘ani ikkinchi kuni Toshkandga yetdim. Biz Toshkandga kirganda Yusufbek hoji boshliq olomon Azizbekni o‘rda ichiga qamab yotar ekanlar. Olomon, ayniqsa, Yusufbek hoji bizni juda yaxshi qarshiladilar. Biz borg‘andan keyin o‘rdaga bosib kirdik-da, Azizbekni ushlab oldiq. Boshda men Yusufbek hojini balki, Toshkand bekligi uchun ta’malanur deb o‘ylag‘an edim. Ammo uning butun o‘rda va xazina, ashyo va yaroq-larini manim qo‘limg‘a topshirishi bu fikrimni bo‘shka chiqardi. Yusufbek hoji nihoyatda ta’masiz, xalq manfaatini kuzatkuchi bir odam ekan. Binoan alayhi uning to‘risidag‘i bizning sui zanlarimiz xato bo‘lib chiqadir. Uning Azizbekka qarshi xalqni oyoqlandirishi ham bizning Toshkanddan jo‘nashimizning ikkinchi kuni Azizbekning nechog‘liq siqilg‘an xalq ustiga o‘ttuz ikki tangadan chochkan solig‘i bo‘libdur. Toshkand  xalqi Azizbekning hiylasiga aldanib, bizga yog‘iyliq qilg‘ani uchun pushaymon va uning zulmidan qutilg‘ani vajdan xursanddir.
+«Yosh xonimizg‘a va padari arus shahanshohi Musulmonqul bahodir huzurlariga. Yosh shohimizning baxt va tole’lari ruhsiz tanlarimizga qayta boshdan ruh, ma’yus ko‘ngillarimizga qaytib chiqmasliq umid bag‘ishladi. Faqir qullari mundan to‘rt kunlar ilgari Toshkanddan sipohlar bilan umidsiz qaytishga majbur bo‘lib, ul to‘g‘rida huzurlariga xabar ham yuborg‘an edim. Shu holda biz sipohlar bilan Kirovchi yaqinig‘a yetkan ham edik, orqamizdan bir chopar Toshkandda Azizbekka qarshi isyon boshlang‘anini, bizni ko‘mak uchun Yusufbek hojining Toshkandga chaqirg‘anlig‘ini so‘zlab, uning ismidan bir maktub berdi. Men darhol sipohlarni Toshkand qaytishga buyurdim-da, xabar olg‘ani ikkinchi kuni Toshkandga yetdim. Biz Toshkandga kirganda Yusufbek hoji boshliq olomon Azizbekni o‘rda ichiga qamab yotar ekanlar. Olomon, ayniqsa, Yusufbek hoji bizni juda yaxshi qarshiladilar. Biz borg‘andan keyin o‘rdaga bosib kirdik-da, Azizbekni ushlab oldiq. Boshda men Yusufbek hojini balki, Toshkand bekligi uchun ta’malanur deb o‘ylag‘an edim. Ammo uning butun o‘rda va xazina, ashyo va yaroqlarini manim qo‘limg‘a topshirishi bu fikrimni bo‘shka chiqardi. Yusufbek hoji nihoyatda ta’masiz, xalq manfaatini kuzatkuchi bir odam ekan. Binoan alayhi uning to‘risidag‘i bizning sui zanlarimiz xato bo‘lib chiqadir. Uning Azizbekka qarshi xalqni oyoqlandirishi ham bizning Toshkanddan jo‘nashimizning ikkinchi kuni Azizbekning nechog‘liq siqilg‘an xalq ustiga o‘ttuz ikki tangadan chochkan solig‘i bo‘libdur. Toshkand  xalqi Azizbekning hiylasiga aldanib, bizga yog‘iyliq qilg‘ani uchun pushaymon va uning zulmidan qutilg‘ani vajdan xursanddir.
 
 Men Yusufbek hojining bunchalik katta xizmati evaziga xon hazratidan ulug‘ bir martaba olib berishka va’da bergan edim. Ul bunga qarshi uzr aytib, Toshkandga insoflik bir bek belgulansa, manim uchun kifoya, dedi. Uning xon janobidan kutkan bir marhamati bor ekankim, shu yaqinda savdo bila Marg‘ilonda yurgan yolg‘iz o‘g‘lini nomalum bir sabab ila O‘tabboy qushbegining qamag‘anlig‘ini eshitibdir. Uning bu xizmatini birar mukofotka arzigulik ko‘rsalar, o‘shal qamoqda bo‘lg‘an o‘g‘lini ozod etmas uchun xon hazratlarining iladirg‘an inoyatlari har bir narsadan ham unga azizroq bir mukofot bo‘lur. Faqat qulingizcha ham Yusufbek hojining davlatimiz ustiga qo‘yg‘an bu minnati kichkina gap emasdir. Binoan alayhi uning o‘g‘li garchi o‘lim jazosig‘a sazovor bo‘lsa ham, marhamati shohonaning jo‘shg‘a keltirilishi biz navqarlariga ham muvofiq ko‘riladir. Vaqtincha Toshkand bekligiga Qo‘shdodqoni belgulab, yoniga bir muncha sipohlar berdim. O‘zim Azizbekni olib tezda xizmatlariga yursam kerak, Normuhammad qushbegi, muhr”.
 
@@ -2528,7 +2528,7 @@ Musulmonqul maktubni tugatdi-da, uyatsiz ravishda Otabekka qarab iljaydi va huda
 
 — Ikkita zarrin to‘n keltir!
 
-Otabekning mo‘jiza qabilidan so‘ng daqiqalarida ikkinchi qayta qutilishni ko‘rgan O‘tabboy qushbegi beixtiyor yoqasini ushladi. Xudoyorxon ham yirtqich qayinotasining changalidan qutilg‘anini tabrik qil-g‘andek Otabekka kulib boqdi.
+Otabekning mo‘jiza qabilidan so‘ng daqiqalarida ikkinchi qayta qutilishni ko‘rgan O‘tabboy qushbegi beixtiyor yoqasini ushladi. Xudoyorxon ham yirtqich qayinotasining changalidan qutilg‘anini tabrik qilg‘andek Otabekka kulib boqdi.
 
 usulmonqul oqsoqlanib, o‘z qo‘li bilan Otabekka zarrin to‘n kiyguzar ekan:
 
@@ -2550,7 +2550,7 @@ Ro‘monning ikkinchi bo‘limini bunday xatolardan sof bo‘la olishig‘a va�
 
 *Azizbek Toshkanddan jo‘natildi. Uning yeriga Qo‘qondan Normuhammad qushbegi belgulanib keldi.*
 
-*Azizbekni qo‘lg‘a tushurib berish bilan qipchoqlar nazdida ham Yusufbek hojining qadru qiymati yuqorilang‘an edi. Ammo o‘zining mansab suymasligi vajhidan yana eskicha «Yusufbek hoji» bo‘lib qola berdi. Shuning bilan birga Azizbek yonida qanday mavqi’ tutkan bo‘lsa, Nor-muhammad qushbegi oldida undan ham yuqoriroq va ma’noliroq e’tibor qozondi. Uning har bir ra’yiga Normuhammad qushbegi qonunan majbur bo‘lmasa-da, ammo ma’nan bir majburiyat his etar edi: o‘rinsizga kishi o‘ldirishlar, vaqtsiz ham o‘rinsiz soliq solishlar, behuda o‘rda usrofotlari, bo‘lmag‘ur taqiqlar va ortiqcha diniy takallufotlar bir muncha ebka olindilar.*
+*Azizbekni qo‘lg‘a tushurib berish bilan qipchoqlar nazdida ham Yusufbek hojining qadru qiymati yuqorilang‘an edi. Ammo o‘zining mansab suymasligi vajhidan yana eskicha «Yusufbek hoji» bo‘lib qola berdi. Shuning bilan birga Azizbek yonida qanday mavqi’ tutkan bo‘lsa, Normuhammad qushbegi oldida undan ham yuqoriroq va ma’noliroq e’tibor qozondi. Uning har bir ra’yiga Normuhammad qushbegi qonunan majbur bo‘lmasa-da, ammo ma’nan bir majburiyat his etar edi: o‘rinsizga kishi o‘ldirishlar, vaqtsiz ham o‘rinsiz soliq solishlar, behuda o‘rda usrofotlari, bo‘lmag‘ur taqiqlar va ortiqcha diniy takallufotlar bir muncha ebka olindilar.*
 
 *Uch yillab Azizbek istibdodida ezilgan Toshkand xalqi erkin nafas oldi: savdo-sotiq, ekin-tikin va kasbikor ko‘tarilib boshladi. Odamlar jonlang‘andek bo‘lib bu holni:*
 
@@ -2560,15 +2560,15 @@ Ro‘monning ikkinchi bo‘limini bunday xatolardan sof bo‘la olishig‘a va�
 
 *deb boshlag‘an ularning ashulalari ham ifoda qilar edi.*
 
-O‘zbek oyim elli besh yoshlar chamaliq, chala-dumbul tabi’atlik bir xotin bo‘lsa ham, ammo eriga o‘tkirligi bilan mashhur edi. Uning o‘tkirligi yolg‘iz erigagina emas, Toshkand xotinlarig‘a ham om edi. O‘zga xotinlar uning soyasiga salom berib to‘ylarida, azalarida, qisqasi, tiq etgan yig‘inlaridag‘i uylarining to‘rini O‘zbek oyimg‘a atag‘an edilar. Bir bugina emas, qiz chiqaraturg‘an, o‘g‘ul uylantiradirg‘an, sunnat to‘yi qila-dirg‘an xotinlar o‘z to‘ylarini O‘zbek oyim kengashidan tashqari jo‘nata olmas edilar. O‘zbek oyim aralashqan to‘ylik xotinlarning ko‘ngillaridagi orzu havaslari ham erlari tomonidan kamchiliksiz bajarilar, chunki «O‘zbek oyim shundog‘ buyurdilar» degan so‘z erlar uchun ham farz kabi eshitilib, O‘zbek oyimning aytkanicha hozirlik ko‘rila boshlanar edi. Bu tomondan qarag‘anda O‘zbek oyimning o‘tkirligi erlar tomonidan ham tasdiq etilganligini iqror qilishg‘a to‘g‘ri keladir.
+O‘zbek oyim elli besh yoshlar chamaliq, chala-dumbul tabi’atlik bir xotin bo‘lsa ham, ammo eriga o‘tkirligi bilan mashhur edi. Uning o‘tkirligi yolg‘iz erigagina emas, Toshkand xotinlarig‘a ham om edi. O‘zga xotinlar uning soyasiga salom berib to‘ylarida, azalarida, qisqasi, tiq etgan yig‘inlaridag‘i uylarining to‘rini O‘zbek oyimg‘a atag‘an edilar. Bir bugina emas, qiz chiqaraturg‘an, o‘g‘ul uylantiradirg‘an, sunnat to‘yi qiladirg‘an xotinlar o‘z to‘ylarini O‘zbek oyim kengashidan tashqari jo‘nata olmas edilar. O‘zbek oyim aralashqan to‘ylik xotinlarning ko‘ngillaridagi orzu havaslari ham erlari tomonidan kamchiliksiz bajarilar, chunki «O‘zbek oyim shundog‘ buyurdilar» degan so‘z erlar uchun ham farz kabi eshitilib, O‘zbek oyimning aytkanicha hozirlik ko‘rila boshlanar edi. Bu tomondan qarag‘anda O‘zbek oyimning o‘tkirligi erlar tomonidan ham tasdiq etilganligini iqror qilishg‘a to‘g‘ri keladir.
 
-O‘zbek oyim uncha-muncha to‘yu azalarga «kavshim ko‘chada qolg‘an emas» deb bormas edi. Shuning uchun xotinlar o‘z to‘ylarini O‘zbek oyim ishtiroki bilan o‘tkazib olsalar, o‘zlarini shaharning eng baxtlik xotinlaridan sanab «maning to‘yimni bek oyim o‘z qo‘llari bilan o‘tkazdilar» degan jumlani majlislarda iftixor o‘rnida so‘zlab yurar edilar. O‘zbek oyimning obro‘si yolg‘iz shular bilangina cheklanib qolmas, uni o‘rda xonimlari ham ehtirom qilib o‘zlarining «onaxonlari» deb bilar edilar. Shunga ko‘ra qaysi bir vaqtlarda o‘rda yasovullari Yusufbek hojining eshigiga arava ko‘ndalang qilib «o‘rda begi oyim buyurdilar”, deb O‘zbek oyimning yasanib chiqishini kutar edilar. Bu tomon bilan qaysi bir majlislarda O‘zbek oyim xotinlarning eslarini ham chiqarib yuborar edi: «Kecha o‘rda bek oyimdan menga arava kelgan ekan, fe’lim aynab turg‘an edi, bormay aravadan bo‘sh qaytardim... Bo xudo, o‘rda bekachi bo‘lsa o‘ziga, dedim» der edi. Ikkinchi vaqtda: «O‘tkan kun o‘rdaga borg‘an edim; xonimlar yotib qolasiz deb qo‘ymadilar, noiloj bir kecha yotib keldim”, deb so‘z orasig‘a qistirib ketar edi. Bu so‘zlarni eshitkuchi xotinlar o‘zlarining qandog‘ bir xotinning suhbatiga noil bo‘lg‘anlarini o‘ylab, O‘zbek oyimning ehtiromini tag‘in ham kuchaytirar edilar. Ul o‘z uyida o‘lturg‘anida ham ustidagi atlas ko‘ynak bilan adras mursakni, oq shohi dakana bilan kahrabo tasbihni qo‘ymay, qish kunlari tanchadan par yostiqqa suyalib, yoz  kunlari ayvonning to‘riga yoslanib Hasan-alining xotini bo‘lg‘an Oybodoqqa, cho‘ri qiz Hanifaga xamirni achitmaslikni, palovni qirmoch oldirmasliqni tanbihlabkina o‘lturar edi. Otabekning Marg‘ilondan uylanib qo‘yishi otasi uchun uncha rizosizlikka mujib bo‘lmasa ham, ammo uning o‘g‘ul to‘yisidan boshlab, Toshkand qizlarini ost-ust qilib u «buning qizi yaxshi bo‘lsa ham, uy-joylari yaramas ekan; buning uy-joylari tuzik bo‘lsa ham, qizi ko‘rksiz ekan; buning qizida, uy-joylarida tuzik, biroq zoti pas ekan» deb qiz, quda, uy, joy, nasl va nasab tekshirib yurg‘uchi O‘zbek oyimning Otabekni uylandirib buning orqasidan ko‘raturgan orzu-havas, to‘yu tomoshalarini shartta kesib qo‘yg‘an bu uylanishka nima deyishi va qanday qarashi albatta ma’lum edi. Bittayu bitta o‘g‘li Marg‘ilon degan joyda, allakimlarning qo‘lida, asli noma’lum kishilarning qizig‘a uylansinda, bu kun-erta o‘g‘lumning orzu-havasini ko‘raman, deb entikib o‘ltirg‘an va o‘g‘ul boqib katta qilg‘an ona — O‘zbek oyim ikki qo‘lini burniga tiqib qarab qolabersin... Bu xabarni Hasanalidan eshitkan kunlari ul bu ishka chidab turolmadi: «Endi menga mundog‘ o‘g‘ul kerak emas... Oq sutimni oqqa, ko‘k sutimni ko‘kka sog‘dim... Endi Toshkandga kelmasin ul o‘zboshimcha betiyuq!” deb baqirib-chaqirib, yig‘lab-sixtab, dardu hasratni boshig‘a kiyib oldi. Oradan o‘n besh kun o‘tar-o‘tmas Marg‘ilondan Otabek keldi. Uch oylab ko‘rmagan o‘g‘lini quchog‘ig‘a olib ko‘rishmak o‘rniga undan yuzini o‘gurib, san kimsan, keldingmi, deb so‘ramadi va salomiga alik ham olmadi. Go‘yo uxlamoqchi bo‘lg‘an tovuqdek hurpayib oldi. Otabek onasining araziga al-laqachon tushungan, ham shu holni Marg‘ilondayoq kutkan edi. Bir-ikki qayta uzr aytib ko‘rgandan so‘ng O‘zbek oyimning epaqag‘a kelishiga ishonmay qoldi va shuning uchun ul ham go‘yo bilmagan, tushunmagan kishidek yuriy berdi.
+O‘zbek oyim uncha-muncha to‘yu azalarga «kavshim ko‘chada qolg‘an emas» deb bormas edi. Shuning uchun xotinlar o‘z to‘ylarini O‘zbek oyim ishtiroki bilan o‘tkazib olsalar, o‘zlarini shaharning eng baxtlik xotinlaridan sanab «maning to‘yimni bek oyim o‘z qo‘llari bilan o‘tkazdilar» degan jumlani majlislarda iftixor o‘rnida so‘zlab yurar edilar. O‘zbek oyimning obro‘si yolg‘iz shular bilangina cheklanib qolmas, uni o‘rda xonimlari ham ehtirom qilib o‘zlarining «onaxonlari» deb bilar edilar. Shunga ko‘ra qaysi bir vaqtlarda o‘rda yasovullari Yusufbek hojining eshigiga arava ko‘ndalang qilib «o‘rda begi oyim buyurdilar”, deb O‘zbek oyimning yasanib chiqishini kutar edilar. Bu tomon bilan qaysi bir majlislarda O‘zbek oyim xotinlarning eslarini ham chiqarib yuborar edi: «Kecha o‘rda bek oyimdan menga arava kelgan ekan, fe’lim aynab turg‘an edi, bormay aravadan bo‘sh qaytardim... Bo xudo, o‘rda bekachi bo‘lsa o‘ziga, dedim» der edi. Ikkinchi vaqtda: «O‘tkan kun o‘rdaga borg‘an edim; xonimlar yotib qolasiz deb qo‘ymadilar, noiloj bir kecha yotib keldim”, deb so‘z orasig‘a qistirib ketar edi. Bu so‘zlarni eshitkuchi xotinlar o‘zlarining qandog‘ bir xotinning suhbatiga noil bo‘lg‘anlarini o‘ylab, O‘zbek oyimning ehtiromini tag‘in ham kuchaytirar edilar. Ul o‘z uyida o‘lturg‘anida ham ustidagi atlas ko‘ynak bilan adras mursakni, oq shohi dakana bilan kahrabo tasbihni qo‘ymay, qish kunlari tanchadan par yostiqqa suyalib, yoz  kunlari ayvonning to‘riga yoslanib Hasanalining xotini bo‘lg‘an Oybodoqqa, cho‘ri qiz Hanifaga xamirni achitmaslikni, palovni qirmoch oldirmasliqni tanbihlabkina o‘lturar edi. Otabekning Marg‘ilondan uylanib qo‘yishi otasi uchun uncha rizosizlikka mujib bo‘lmasa ham, ammo uning o‘g‘ul to‘yisidan boshlab, Toshkand qizlarini ost-ust qilib u «buning qizi yaxshi bo‘lsa ham, uy-joylari yaramas ekan; buning uy-joylari tuzik bo‘lsa ham, qizi ko‘rksiz ekan; buning qizida, uy-joylarida tuzik, biroq zoti pas ekan» deb qiz, quda, uy, joy, nasl va nasab tekshirib yurg‘uchi O‘zbek oyimning Otabekni uylandirib buning orqasidan ko‘raturgan orzu-havas, to‘yu tomoshalarini shartta kesib qo‘yg‘an bu uylanishka nima deyishi va qanday qarashi albatta ma’lum edi. Bittayu bitta o‘g‘li Marg‘ilon degan joyda, allakimlarning qo‘lida, asli noma’lum kishilarning qizig‘a uylansinda, bu kun-erta o‘g‘lumning orzu-havasini ko‘raman, deb entikib o‘ltirg‘an va o‘g‘ul boqib katta qilg‘an ona — O‘zbek oyim ikki qo‘lini burniga tiqib qarab qolabersin... Bu xabarni Hasanalidan eshitkan kunlari ul bu ishka chidab turolmadi: «Endi menga mundog‘ o‘g‘ul kerak emas... Oq sutimni oqqa, ko‘k sutimni ko‘kka sog‘dim... Endi Toshkandga kelmasin ul o‘zboshimcha betiyuq!” deb baqirib-chaqirib, yig‘lab-sixtab, dardu hasratni boshig‘a kiyib oldi. Oradan o‘n besh kun o‘tar-o‘tmas Marg‘ilondan Otabek keldi. Uch oylab ko‘rmagan o‘g‘lini quchog‘ig‘a olib ko‘rishmak o‘rniga undan yuzini o‘gurib, san kimsan, keldingmi, deb so‘ramadi va salomiga alik ham olmadi. Go‘yo uxlamoqchi bo‘lg‘an tovuqdek hurpayib oldi. Otabek onasining araziga allaqachon tushungan, ham shu holni Marg‘ilondayoq kutkan edi. Bir-ikki qayta uzr aytib ko‘rgandan so‘ng O‘zbek oyimning epaqag‘a kelishiga ishonmay qoldi va shuning uchun ul ham go‘yo bilmagan, tushunmagan kishidek yuriy berdi.
 
-Turg‘an gap, Otabekning Marg‘ilong‘a uzoq bormay turishi mumkin emas edi. O‘rtadan ikki hafta o‘tar-o‘tmas otasig‘a allaqanday bahona ko‘rsatib, yo‘l hozir-lig‘ini ko‘ra boshlaydir va onasig‘a bildirmayoq Mar-g‘ilon jo‘naydir. O‘zbek oyim o‘g‘lining «o‘lganni ustiga chiqib tepish» qabilidan bo‘lg‘an bu harakatidan tutuni ko‘kka chiqib, borliq qahru g‘azabini eri ustiga to‘kadir: «Siz qarib esingizni yeb qolibsiz, o‘g‘lingizni marg‘ilonliqqa topshirib qo‘yib, yana el ichida boshingizni ko‘tarib yurmakchi bo‘lasizmi?..» deydir.
+Turg‘an gap, Otabekning Marg‘ilong‘a uzoq bormay turishi mumkin emas edi. O‘rtadan ikki hafta o‘tar-o‘tmas otasig‘a allaqanday bahona ko‘rsatib, yo‘l hozirlig‘ini ko‘ra boshlaydir va onasig‘a bildirmayoq Marg‘ilon jo‘naydir. O‘zbek oyim o‘g‘lining «o‘lganni ustiga chiqib tepish» qabilidan bo‘lg‘an bu harakatidan tutuni ko‘kka chiqib, borliq qahru g‘azabini eri ustiga to‘kadir: «Siz qarib esingizni yeb qolibsiz, o‘g‘lingizni marg‘ilonliqqa topshirib qo‘yib, yana el ichida boshingizni ko‘tarib yurmakchi bo‘lasizmi?..» deydir.
 
-Yusufbek hojining qiziq bir tabi’ati bor: xotin bilan-gina emas, umuman uy ichisi bilan har qanday masala ustida bo‘lsa bo‘lsin uzoq so‘zlashib o‘lturmaydir. Otabekmi, onasimi, Hasanalimi, ishqilib uy ichidan birartasining so‘zlari va yo kengashlari bo‘lsa, kelib hojining yuziga qaramasdan so‘zlab beradilar; maqsad aytib bitkandan so‘ng sekingina ko‘tarilib uning yuziga qaraydirlar. Hoji bir necha vaqt so‘zlag‘uchini o‘z og‘zig‘a tikiltirib o‘lturg‘andan so‘ng, agar ma’qul tushsa «xo‘b» deydir, gapka tushunmagan bo‘lsa «xo‘sh» deydir, noma’qul bo‘lsa «durust emas» deydir va juda ham o‘ziga noma’qul gap bo‘lsa bir iljayib qo‘yish bilan kifoyalanib, mundan boshqa so‘z aytmaydir va aytsa ham uch-to‘rt kalimadan nariga oshmaydir. Uy ichi uning bu fe’liga juda yaxshi tushunganliklaridan ko‘pincha bir og‘iz javob olish bilan kifoyalanadirlar. Ammo Otabek bilan birar to‘g‘rida so‘zlashmakchi bo‘lsa, uni aksar mehmonxonaga chaqirib yoki chaqirtirib oladir. O‘zbek oyim yuqoridag‘i o‘zining itob va xitobiga eridan bir iljayib qo‘yish javobini olib dami ichiga tushadilar va chor-nochor o‘ttuz kunlab bir zamonni o‘zicha marg‘ilonliqni qarg‘ash bilan kechiradir. Otabek Toshkandga qaytib kelib, «endi araz bitkandir» degan o‘yda onasig‘a salom beradir. Araz bitish qayerda, O‘z-bek oyimning o‘g‘lig‘a qarshi kinasi tag‘in bir necha qat ortqan, ammo bu gal salom berguchiga bir qaraydir-da, «O‘g‘lim, menga salom berib nima qilasan, marg‘ilonliq onangning duosini ol!» deb yuzini chetka o‘guradir. Ul onasining bu kinoyasini kulgulik bilan kechirib, yana eskicha arazda qolaveradirlar. Otabek yana o‘n besh kunni o‘tkazib, tag‘in bir nozik sababni o‘rtag‘a tashlab onasining ruxsatisiz Marg‘ilong‘a jo‘nab soladir.  Tag‘in O‘zbek oyimning rangi o‘chkan, qoni qochqan: tovoqni kosaga, cho‘michni piyolaga urib dodi faryod: «Siz otamisiz, nimasiz axir, o‘g‘lingizni tiyib olish sira esingizga keladimi? O‘g‘lingizning bu ishi bechiz emas: marg‘ilonliq sihr qildimi, jodu qildimi, haytovur siz shu yo‘sunda yuruy bersangiz, erta-indin o‘g‘uldan ajralasiz. Bu kalvak o‘g‘lingiz marg‘ilonliqning eshigida qul bo‘lib yotib oladir...» Ammo Yusufbek hoji xotinning so‘zini bu gal ham elamaydir, faqat: «Qo‘yaber, xotin, o‘zi sog‘ bo‘lsa, bir kun esini topar», deb qo‘yadir. Bir yarim oylar vaqtni Marg‘ilonda o‘tkazib, tag‘in Otabek Toshkandga keladir. Tag‘in ona-bola oralarida kina-kudurat... Tag‘in araz... O‘n besh kun o‘tmasdan yana Andijon safari, yana O‘zbek oyimning fig‘oni falakka... Marg‘ilonliqning sihrchi-joduchisiga o‘lim tilash; meni o‘g‘limdan ajratsa o‘zi ham suyganidan ajrasin, qarg‘ish...
+Yusufbek hojining qiziq bir tabi’ati bor: xotin bilangina emas, umuman uy ichisi bilan har qanday masala ustida bo‘lsa bo‘lsin uzoq so‘zlashib o‘lturmaydir. Otabekmi, onasimi, Hasanalimi, ishqilib uy ichidan birartasining so‘zlari va yo kengashlari bo‘lsa, kelib hojining yuziga qaramasdan so‘zlab beradilar; maqsad aytib bitkandan so‘ng sekingina ko‘tarilib uning yuziga qaraydirlar. Hoji bir necha vaqt so‘zlag‘uchini o‘z og‘zig‘a tikiltirib o‘lturg‘andan so‘ng, agar ma’qul tushsa «xo‘b» deydir, gapka tushunmagan bo‘lsa «xo‘sh» deydir, noma’qul bo‘lsa «durust emas» deydir va juda ham o‘ziga noma’qul gap bo‘lsa bir iljayib qo‘yish bilan kifoyalanib, mundan boshqa so‘z aytmaydir va aytsa ham uch-to‘rt kalimadan nariga oshmaydir. Uy ichi uning bu fe’liga juda yaxshi tushunganliklaridan ko‘pincha bir og‘iz javob olish bilan kifoyalanadirlar. Ammo Otabek bilan birar to‘g‘rida so‘zlashmakchi bo‘lsa, uni aksar mehmonxonaga chaqirib yoki chaqirtirib oladir. O‘zbek oyim yuqoridag‘i o‘zining itob va xitobiga eridan bir iljayib qo‘yish javobini olib dami ichiga tushadilar va chor-nochor o‘ttuz kunlab bir zamonni o‘zicha marg‘ilonliqni qarg‘ash bilan kechiradir. Otabek Toshkandga qaytib kelib, «endi araz bitkandir» degan o‘yda onasig‘a salom beradir. Araz bitish qayerda, O‘zbek oyimning o‘g‘lig‘a qarshi kinasi tag‘in bir necha qat ortqan, ammo bu gal salom berguchiga bir qaraydir-da, «O‘g‘lim, menga salom berib nima qilasan, marg‘ilonliq onangning duosini ol!» deb yuzini chetka o‘guradir. Ul onasining bu kinoyasini kulgulik bilan kechirib, yana eskicha arazda qolaveradirlar. Otabek yana o‘n besh kunni o‘tkazib, tag‘in bir nozik sababni o‘rtag‘a tashlab onasining ruxsatisiz Marg‘ilong‘a jo‘nab soladir.  Tag‘in O‘zbek oyimning rangi o‘chkan, qoni qochqan: tovoqni kosaga, cho‘michni piyolaga urib dodi faryod: «Siz otamisiz, nimasiz axir, o‘g‘lingizni tiyib olish sira esingizga keladimi? O‘g‘lingizning bu ishi bechiz emas: marg‘ilonliq sihr qildimi, jodu qildimi, haytovur siz shu yo‘sunda yuruy bersangiz, erta-indin o‘g‘uldan ajralasiz. Bu kalvak o‘g‘lingiz marg‘ilonliqning eshigida qul bo‘lib yotib oladir...» Ammo Yusufbek hoji xotinning so‘zini bu gal ham elamaydir, faqat: «Qo‘yaber, xotin, o‘zi sog‘ bo‘lsa, bir kun esini topar», deb qo‘yadir. Bir yarim oylar vaqtni Marg‘ilonda o‘tkazib, tag‘in Otabek Toshkandga keladir. Tag‘in ona-bola oralarida kina-kudurat... Tag‘in araz... O‘n besh kun o‘tmasdan yana Andijon safari, yana O‘zbek oyimning fig‘oni falakka... Marg‘ilonliqning sihrchi-joduchisiga o‘lim tilash; meni o‘g‘limdan ajratsa o‘zi ham suyganidan ajrasin, qarg‘ish...
 
-Nihoyat oradan bir yil chamasi vaqt o‘tib Marg‘i-long‘a qatnash yetti-sakkizga yetkach, O‘zbek oyimning g‘idi-g‘idisi bilan bo‘lsa kerak Yusufbek hojida ham bir o‘zgarish ko‘rila boshlaydir. Xotinining: «O‘g‘ul o‘sdirishni, o‘g‘ul tiyishni bilmaysiz» deb shiltalashiga: «Nima qil, deysan endi?» deb so‘raydir.
+Nihoyat oradan bir yil chamasi vaqt o‘tib Marg‘ilong‘a qatnash yetti-sakkizga yetkach, O‘zbek oyimning g‘idi-g‘idisi bilan bo‘lsa kerak Yusufbek hojida ham bir o‘zgarish ko‘rila boshlaydir. Xotinining: «O‘g‘ul o‘sdirishni, o‘g‘ul tiyishni bilmaysiz» deb shiltalashiga: «Nima qil, deysan endi?» deb so‘raydir.
 
 — Biz Otabekni Toshkanddan uylandirib boshini bog‘lamasaq, kun sayin uning Marg‘ilon yugirishidan qutila olmasmiz. Toshkanddan uylansa suv quyg‘andek tinarqolar;
 
@@ -2594,9 +2594,9 @@ Hojining bunchalik bo‘sh kelishi O‘zbek oyimg‘a qanot-quyruq bergandek bo�
 
 — Ma’qul.
 
-Shu o‘lturishdan so‘ng O‘zbek oyim juda ham jonlanib ketdi va ertasiga Olim ponsadnikiga qarab yana arava qo‘shdirdi. Bu ikkinchi sovchiliqda go‘yo qudachalardek qarshi olindi. Olim ponsadboshilar: Yusufbek hojig‘a quda bo‘lar ekanmiz, deb juda ham  tipirlashib qolg‘an va izzat-ikromni haddan oshirg‘an edilar. Yegan og‘iz uyalar qabilidan O‘zbek oyim ham muomalani qudalarcha qildi, hatto: «Bek otangiz bilan men so‘zni bir joyiga qo‘ydiq. Faqat ish Otabekning ke-lishiga qoldi» deb qo‘ydi. Kechqurun uyga qaytib bu aytkan so‘zini hikoya qilg‘an edi, hoji labini tishlab qoldi va: «Sanga sira aql bitmay ketar ekan-da», dedi.
+Shu o‘lturishdan so‘ng O‘zbek oyim juda ham jonlanib ketdi va ertasiga Olim ponsadnikiga qarab yana arava qo‘shdirdi. Bu ikkinchi sovchiliqda go‘yo qudachalardek qarshi olindi. Olim ponsadboshilar: Yusufbek hojig‘a quda bo‘lar ekanmiz, deb juda ham  tipirlashib qolg‘an va izzat-ikromni haddan oshirg‘an edilar. Yegan og‘iz uyalar qabilidan O‘zbek oyim ham muomalani qudalarcha qildi, hatto: «Bek otangiz bilan men so‘zni bir joyiga qo‘ydiq. Faqat ish Otabekning kelishiga qoldi» deb qo‘ydi. Kechqurun uyga qaytib bu aytkan so‘zini hikoya qilg‘an edi, hoji labini tishlab qoldi va: «Sanga sira aql bitmay ketar ekan-da», dedi.
 
-Bir oylab kechikkandan so‘ng Otabek qaytib keldi va bu kelishining vijdon azobi va tilamagan bir taklifni eshitish uchungina emas, balki qabul qilish uchun bo‘lg‘anlig‘ini payqadi. Ul bu gapni onasining ilgarigi achimsiq so‘zlarini va arazlarini tugalganidan va o‘rniga chuchuk so‘zlar, silliq muomalalar bitib «eson-sog‘ kel-dingmi, bolam»laridanoq sezgan edi. Bunday bo‘lmag‘ur taklifni eshitmas uchun o‘zini chetka olib, otasi, ayniqsa onasig‘a yo‘liqishdan qochib yurishka majbur bo‘ldi. Ikki oradag‘i bu qochish-quvish ishi uzoqqa cho‘zilmay, bir kun mehmonxonada ota-o‘g‘ul so‘zlashib o‘lturganning ustiga O‘zbek oyim kelib kirdi va o‘lturmasdanoq hojiga imlab qo‘ydi. Bu imqo‘qni Otabek payqamag‘an bo‘lsa ham lekin anuv gapni aniq shu majlisda ochilishig‘a ko‘zi yetib, chiqib ketishning ilojini qilolmadi. O‘zbek oyim kelib kirgandan so‘ng Yusufbek hoji bir necha vaqt o‘ylab qoldi. O‘zbek oyim depsinib-depsinib eriga qarab olar edi. Anchagina so‘zsiz o‘lturg‘andan so‘ng hoji muloyimona so‘z ochdi.
+Bir oylab kechikkandan so‘ng Otabek qaytib keldi va bu kelishining vijdon azobi va tilamagan bir taklifni eshitish uchungina emas, balki qabul qilish uchun bo‘lg‘anlig‘ini payqadi. Ul bu gapni onasining ilgarigi achimsiq so‘zlarini va arazlarini tugalganidan va o‘rniga chuchuk so‘zlar, silliq muomalalar bitib «eson-sog‘ keldingmi, bolam»laridanoq sezgan edi. Bunday bo‘lmag‘ur taklifni eshitmas uchun o‘zini chetka olib, otasi, ayniqsa onasig‘a yo‘liqishdan qochib yurishka majbur bo‘ldi. Ikki oradag‘i bu qochish-quvish ishi uzoqqa cho‘zilmay, bir kun mehmonxonada ota-o‘g‘ul so‘zlashib o‘lturganning ustiga O‘zbek oyim kelib kirdi va o‘lturmasdanoq hojiga imlab qo‘ydi. Bu imqo‘qni Otabek payqamag‘an bo‘lsa ham lekin anuv gapni aniq shu majlisda ochilishig‘a ko‘zi yetib, chiqib ketishning ilojini qilolmadi. O‘zbek oyim kelib kirgandan so‘ng Yusufbek hoji bir necha vaqt o‘ylab qoldi. O‘zbek oyim depsinib-depsinib eriga qarab olar edi. Anchagina so‘zsiz o‘lturg‘andan so‘ng hoji muloyimona so‘z ochdi.
 
 — O‘g‘lim, hali san eshitdingmi, yo‘qmi haytovur biz saning ustingdan bir ish qilib qo‘ydiq...
 
@@ -2604,7 +2604,7 @@ Otabek ma’lumki, ularning «qilib qo‘ygan yoki qilmoqchi bo‘lg‘an ishlar
 
 — Aqllik kishilarning o‘g‘ullari ustidan qilg‘an ishlari albatta noma’qul bo‘lmas, — dedi. Hoji o‘g‘lining bu javobidan yerga qaradi va nima deb davom qilishni bilmay qoldi. Istehzo aralash xotinig‘a qarab oldi. Yana orag‘a jimjitlik kirdi. Bu so‘zsizlik ma’nosig‘a O‘zbek oyim tushuna olmag‘an edi. Bir oz qarab o‘lturg‘ach, yuragi qaynab ketkandek bo‘ldi:
 
-— Biz saning uchun Olim ponsadboshining qizig‘a unashib qo‘ydiq... Endi san bilan to‘y maslahatini qi-lishmoqchi edik...
+— Biz saning uchun Olim ponsadboshining qizig‘a unashib qo‘ydiq... Endi san bilan to‘y maslahatini qilishmoqchi edik...
 
 Otabek onasig‘a bir og‘iz so‘z demay, ma’nolik qilib otasig‘a qarab oldi. Hoji uyatliksumon «shundog‘» deb qo‘ydi.
 
@@ -2648,27 +2648,27 @@ Tushunmagan bo‘lsang, lo‘lilarning bir toyifasi...
 
 Bu javobga Yusufbek hoji o‘zini xaxolab kulishdan to‘xtata olmag‘anidek, Otabek ham kulib yubordi. Xotinining tirnoq ostidan kir izlab va da’vosining isboti uchun g‘o‘ldirashidan ortiqcha kulib kayflangan Yusufbek hoji ko‘ziga chiqg‘an yoshlarni artar ekan, jiddiyat bilan o‘g‘lig‘a dedi:
 
-— O‘g‘lim, san onangning gapiga achchig‘lanma. Ul har narsa desa faqat Marg‘ilondan uylanganingga qarshilig‘idan aytadir. Ammo mendan so‘rasang, Marg‘ilondag‘i na qudamiz va na kelinimizni hech bir vajh bilan kamsita olmayman, balki bizga quda bo‘lmoq-qa eng muvofiq kishilar edi, balli o‘g‘lim, deyman. Saning tinib-tinchishing, o‘sib-unishing uchun quvonmag‘an ota-ona sog‘qa hisoblanmaydir. San bunga yaxshi ishon. Ammo bizning hozirgi ba’zi bir ra’ylari-miz sanga yotishib kelmas ekan, bunga haqqing ham bor, lekin ikkinchi tarafdan bizni ham haqsiz tashlab qo‘yma. O‘g‘lim, bizning sandan boshqa umid nishonimiz, hayot quvonchimiz yo‘q. Dunyoda ko‘rib o‘taturg‘an barcha orzumiz, havasimiz faqat sangagina qarab qolg‘an. Biz xudoi taolog‘a minglab shukur aytamizkim, san boshqalarning farzandidek eslik-hushlik bo‘lding; kishilardek sen bilan iftixor qilolmasaq-da, san orqalik xijolat chekmasimizga ishondik. Ayniqsa onangning saning tufayli kechiraturgan umidlari tobora ortib bordi. Bu kun onang saning oldingg‘a tiz cho‘kib va onang ko‘ngli uchun men ham orag‘a tushib sandan so‘raymiz: san o‘z xohishing yo‘lida uylangan ekansan, rafiqang sanga muborak bo‘lsin. Eslilik da’vosida yurgan ota-onang tilagi albatta shundan boshqa bo‘lmas. Shu bilan birga sa-ning sababi vujuding bo‘lg‘an bir kishi o‘z hayoti ichida bolasi orqaliq bir orzu-havas kechirmakchi... Uning bu orzusig‘a haq berasanmi, yo‘qmi yana ixtiyor o‘zingda...
+— O‘g‘lim, san onangning gapiga achchig‘lanma. Ul har narsa desa faqat Marg‘ilondan uylanganingga qarshilig‘idan aytadir. Ammo mendan so‘rasang, Marg‘ilondag‘i na qudamiz va na kelinimizni hech bir vajh bilan kamsita olmayman, balki bizga quda bo‘lmoqqa eng muvofiq kishilar edi, balli o‘g‘lim, deyman. Saning tinib-tinchishing, o‘sib-unishing uchun quvonmag‘an ota-ona sog‘qa hisoblanmaydir. San bunga yaxshi ishon. Ammo bizning hozirgi ba’zi bir ra’ylarimiz sanga yotishib kelmas ekan, bunga haqqing ham bor, lekin ikkinchi tarafdan bizni ham haqsiz tashlab qo‘yma. O‘g‘lim, bizning sandan boshqa umid nishonimiz, hayot quvonchimiz yo‘q. Dunyoda ko‘rib o‘taturg‘an barcha orzumiz, havasimiz faqat sangagina qarab qolg‘an. Biz xudoi taolog‘a minglab shukur aytamizkim, san boshqalarning farzandidek eslik-hushlik bo‘lding; kishilardek sen bilan iftixor qilolmasaq-da, san orqalik xijolat chekmasimizga ishondik. Ayniqsa onangning saning tufayli kechiraturgan umidlari tobora ortib bordi. Bu kun onang saning oldingg‘a tiz cho‘kib va onang ko‘ngli uchun men ham orag‘a tushib sandan so‘raymiz: san o‘z xohishing yo‘lida uylangan ekansan, rafiqang sanga muborak bo‘lsin. Eslilik da’vosida yurgan ota-onang tilagi albatta shundan boshqa bo‘lmas. Shu bilan birga saning sababi vujuding bo‘lg‘an bir kishi o‘z hayoti ichida bolasi orqaliq bir orzu-havas kechirmakchi... Uning bu orzusig‘a haq berasanmi, yo‘qmi yana ixtiyor o‘zingda...
 
 Hojining bu so‘zi O‘zbek oyimg‘a nechog‘liq yoqqan bo‘lsa, Otabekni shu qadar yerga qaratqan edi. Hoji o‘zidan oshirib so‘zlag‘an bu so‘zlarini shu gap bilan tamomladi:
 
-— Bilgan topib so‘zlar, bilmagan qopib, deganla-ridek, onangning aytmakchi bo‘lg‘an so‘zi faqat shu edi. Boyag‘i gaplari bo‘lsa o‘z haqqini himoya yo‘lida uning popisalarigina bo‘lib, mendan ham ko‘ra onangning fe’lini o‘zing yaxshi bilasan...
+— Bilgan topib so‘zlar, bilmagan qopib, deganlaridek, onangning aytmakchi bo‘lg‘an so‘zi faqat shu edi. Boyag‘i gaplari bo‘lsa o‘z haqqini himoya yo‘lida uning popisalarigina bo‘lib, mendan ham ko‘ra onangning fe’lini o‘zing yaxshi bilasan...
 
-Otabek hamon sukutda, O‘zbek oyim bo‘lsa boshi bilan «shundog‘» ishorasini berar edi. Yusufbek hoji yuqorida o‘tkan gaplarni quruq va asossiz so‘zlamag‘an, balki shu turmushning rukn va asosini bir daraja aytib o‘tkan, Otabek esa buni shu muhitning bir o‘g‘li bo‘lib eshitkan edi. To‘g‘risi ham ul dadasi tomonidan so‘zlangan haligi qonung‘a qarshi chiqish uchun lozim bo‘lg‘an kuchka molik emas; bas, kuchsizlikning natijasi esa sukut edi. Ul bir tomondan shunday orzu-havas uchun bola o‘sdirg‘an ota-onani mukofotlandirmakchi va otasi aytkan xijolat chekdirmayturg‘an o‘g‘ullardan bo‘lmoq-chi edi ersa ham, ikkinchi yoqdan o‘zini asir etkan shahlo ko‘zlar unga nafratlanib qarag‘andek bo‘lurlar, go‘yoki vafosiz, va’dasiz, deb qichqirarlar edi. To‘g‘risi ham uni ota-ona mukofotiga qarshi oyoqlandirmoqchi bo‘lg‘an narsa haligi ko‘zlargina, ammo uning bu isyonnamo harakatidan boshqa unsurlar qidirish va chiqarish o‘rinsiz tushar edi. Ota-ona orzusini ifo etishdan bir soniya ham o‘zining ko‘z o‘ngidan xayoli ketmagan anuv ilohiy muhabbat uchun hech bir turlik kamchilik kelmasiga ishonsa ham hozir uning yuragini boshqa bir haqiqat tirnay boshlag‘an va vijdonini faqat shu masala-gina o‘rab  olg‘an edi. Otabekcha eng nozik sanalg‘an bu masala qaroshidag‘i javob kutib o‘lturg‘uchilarni nihoyat zeriktirdi.
+Otabek hamon sukutda, O‘zbek oyim bo‘lsa boshi bilan «shundog‘» ishorasini berar edi. Yusufbek hoji yuqorida o‘tkan gaplarni quruq va asossiz so‘zlamag‘an, balki shu turmushning rukn va asosini bir daraja aytib o‘tkan, Otabek esa buni shu muhitning bir o‘g‘li bo‘lib eshitkan edi. To‘g‘risi ham ul dadasi tomonidan so‘zlangan haligi qonung‘a qarshi chiqish uchun lozim bo‘lg‘an kuchka molik emas; bas, kuchsizlikning natijasi esa sukut edi. Ul bir tomondan shunday orzu-havas uchun bola o‘sdirg‘an ota-onani mukofotlandirmakchi va otasi aytkan xijolat chekdirmayturg‘an o‘g‘ullardan bo‘lmoqchi edi ersa ham, ikkinchi yoqdan o‘zini asir etkan shahlo ko‘zlar unga nafratlanib qarag‘andek bo‘lurlar, go‘yoki vafosiz, va’dasiz, deb qichqirarlar edi. To‘g‘risi ham uni ota-ona mukofotiga qarshi oyoqlandirmoqchi bo‘lg‘an narsa haligi ko‘zlargina, ammo uning bu isyonnamo harakatidan boshqa unsurlar qidirish va chiqarish o‘rinsiz tushar edi. Ota-ona orzusini ifo etishdan bir soniya ham o‘zining ko‘z o‘ngidan xayoli ketmagan anuv ilohiy muhabbat uchun hech bir turlik kamchilik kelmasiga ishonsa ham hozir uning yuragini boshqa bir haqiqat tirnay boshlag‘an va vijdonini faqat shu masalagina o‘rab  olg‘an edi. Otabekcha eng nozik sanalg‘an bu masala qaroshidag‘i javob kutib o‘lturg‘uchilarni nihoyat zeriktirdi.
 
 — Bizni kutdirma, o‘g‘lim.
 
 Otabek mag‘lub bir boqish bilan bu so‘zni aytkuchi otasig‘a qaradi va yalinchoq bir ohangda javob berdi:
 
-— Men sizlarning orzularingizni bajarishka — agar xursandchilig‘ingiz shu bilan bo‘lsa — har vaqt hozirman. Ammo bir bechoraga ko‘ra-bila turib jabr ham xiyo-nat...
+— Men sizlarning orzularingizni bajarishka — agar xursandchilig‘ingiz shu bilan bo‘lsa — har vaqt hozirman. Ammo bir bechoraga ko‘rabila turib jabr ham xiyonat...
 
 Hoji o‘g‘lining maqsadig‘a darrov tushuna olmadi va so‘radi:
 
 — Kimga, xotiningg‘ami?
 
-— Yo‘q, sizning oladirg‘an keliningizga. O‘g‘lingiz-ning vujudi bilan orzuingizni qondirish oson bo‘lsa ham keliningiz qarshisida meni bir jonsiz haykal o‘rnida tasavvur qilingiz.
+— Yo‘q, sizning oladirg‘an keliningizga. O‘g‘lingizning vujudi bilan orzuingizni qondirish oson bo‘lsa ham keliningiz qarshisida meni bir jonsiz haykal o‘rnida tasavvur qilingiz.
 
-Yusufbek hoji yalt etib xotinig‘a qaradi. O‘zbek oyimning bo‘lsa oladirg‘an keliniga e’timodi yuqo-rilig‘idan o‘ylab-netib turmadi:
+Yusufbek hoji yalt etib xotinig‘a qaradi. O‘zbek oyimning bo‘lsa oladirg‘an keliniga e’timodi yuqorilig‘idan o‘ylab-netib turmadi:
 
 — Mayli, bolam; buyoqni hozir san o‘ylamay qo‘y,— dedi.
 
@@ -2676,13 +2676,13 @@ Otabek bir og‘iz so‘z aytmay sukut qildi, Yusufbek hojining esa o‘g‘lini
 
 — Juda to‘g‘ri aytasan, o‘g‘lim; biroq onangning bir mulohazasizligiga boshdayoq men labimni tishlab qolg‘an edim. Hozirda ham shu holda qolmoqqa majburman, — dedi va:
 
-— Biz hozir andi-shaning bandasi, men emas onang biravni ishondirib qo‘yg‘an: biz-ning oiladan lafsizlik chiqishi menga ma’qul ko‘rinmaydir.
+— Biz hozir andishaning bandasi, men emas onang biravni ishondirib qo‘yg‘an: bizning oiladan lafsizlik chiqishi menga ma’qul ko‘rinmaydir.
 
-Otabek ota-ona orzusig‘a o‘z ta’biricha jonsiz haykal bo‘lib rizoliq berdi. Ammo o‘z rizolig‘ining sharti qilib to‘ydan ilgari Marg‘ilon borib kelishni va bir daraja ularga aytib o‘tishni, shundan so‘ng to‘y boshlashni ahd qildi. Ishning yengil ko‘chishiga so‘yingan ona Otabek-ning bu shartiga lom demasdan ko‘ndi va orzuliq to‘yni tez boshlash uchun o‘g‘lini Marg‘ilon ketmakka qistay boshladi.
+Otabek ota-ona orzusig‘a o‘z ta’biricha jonsiz haykal bo‘lib rizoliq berdi. Ammo o‘z rizolig‘ining sharti qilib to‘ydan ilgari Marg‘ilon borib kelishni va bir daraja ularga aytib o‘tishni, shundan so‘ng to‘y boshlashni ahd qildi. Ishning yengil ko‘chishiga so‘yingan ona Otabekning bu shartiga lom demasdan ko‘ndi va orzuliq to‘yni tez boshlash uchun o‘g‘lini Marg‘ilon ketmakka qistay boshladi.
 
 # 25. Unutmaysizmi?..
 
-Uning bu galgi Marg‘ilon yo‘liga qo‘zg‘alishi ortiqcha bir og‘irliq bilan, ikkilanish bilan o‘ralg‘an edi. Kumushbibi uchun dunyoga sig‘masliq bir shodliqning, ko‘rguchi ko‘zlariga ishona olmasliq bir baxtning bu gal ko‘tarib bo‘lmayturg‘an bir qayg‘u, chidab bo‘lmayturg‘an bir hasrat bo‘lib borishini ul yaxshi tushunar edi. Har bir gal Marg‘ilon borg‘anida olib boraturg‘an nafis sovg‘alari bu gal juda zaharlik, ortiqcha alamlik bir sovg‘ag‘a aylangan, Kumushbibi bu sovuq kundash sov-g‘asini ko‘rganda ehtimol... nimalar bo‘lar va qandog‘ hollarga tushar edi. Bu mudhish sovg‘ani ehtimolki, uning otaonalari ham qabul qilmaslar: birdan-bir yolg‘iz qizlari uchun bunday gapning yarashmasini aytib: «Sovg‘ang ham kerak emas, o‘zing ham» degan javob bilan yuziga ham urarlar. Mana, uning bu galgi og‘ir harakati va qo‘zg‘alishig‘a nimalar sabab edi. Bu og‘riqqa orzu egalarining qistoqlari nihoyat berdi. Ya’ni chor-nochor bu tuturiqsiz sovg‘ani ko‘tarib yo‘lg‘a tushishka majbur bo‘ldi.
+Uning bu galgi Marg‘ilon yo‘liga qo‘zg‘alishi ortiqcha bir og‘irliq bilan, ikkilanish bilan o‘ralg‘an edi. Kumushbibi uchun dunyoga sig‘masliq bir shodliqning, ko‘rguchi ko‘zlariga ishona olmasliq bir baxtning bu gal ko‘tarib bo‘lmayturg‘an bir qayg‘u, chidab bo‘lmayturg‘an bir hasrat bo‘lib borishini ul yaxshi tushunar edi. Har bir gal Marg‘ilon borg‘anida olib boraturg‘an nafis sovg‘alari bu gal juda zaharlik, ortiqcha alamlik bir sovg‘ag‘a aylangan, Kumushbibi bu sovuq kundash sovg‘asini ko‘rganda ehtimol... nimalar bo‘lar va qandog‘ hollarga tushar edi. Bu mudhish sovg‘ani ehtimolki, uning otaonalari ham qabul qilmaslar: birdan-bir yolg‘iz qizlari uchun bunday gapning yarashmasini aytib: «Sovg‘ang ham kerak emas, o‘zing ham» degan javob bilan yuziga ham urarlar. Mana, uning bu galgi og‘ir harakati va qo‘zg‘alishig‘a nimalar sabab edi. Bu og‘riqqa orzu egalarining qistoqlari nihoyat berdi. Ya’ni chor-nochor bu tuturiqsiz sovg‘ani ko‘tarib yo‘lg‘a tushishka majbur bo‘ldi.
 
 Otning boshini o‘z ixtiyoriga qo‘yg‘an, ilgarigidek yurak oshiqishlari ichida otni tez yurishka qistamay suvga tushkan nondek bo‘kib-bo‘shashib, yuz xil sovuq, yaramas xayollar qo‘lida ezilib, o‘zining dunyoda bormi-yo‘qmilig‘ig‘a ham tushunmay keta beradir.
 
@@ -2692,13 +2692,13 @@ Uning fikri anuv qorong‘uliqlar ichida suzma ham ko‘zi chechak va sabzalar t
 
 — Hov ana bir qaldirg‘och, to‘g‘rig‘a qarab o‘qdek otilib boradir, uchkan yo‘lida vijirvijir sayrab ham qo‘yadir. Qaldirg‘ochning qayg‘usi yo‘q, suyganining oldig‘a tezroq yetish uchun shoshadirg‘andir: sayrog‘i ham suyganining ko‘rish shodlig‘i uchundir... Baxtlik qaldirg‘och: olg‘an sovg‘asi ham qo‘rqunch emasdir, ota-onasining ham orzuhavaslari yo‘qdir. Ularning turmush qonunlari juda yengil, ikav-ikav, suygan-suyganni oladirlar-da tog‘larda, yerlarda, ko‘klarda uchib yuruyberadirlar. Men ham shu qaldirg‘ochdek uning sari otilib, vijir-vijir sayrab uchar edim.
 
-Uning qaldirg‘ochliq qanoti ota-ona mukofoti bilan qayrilg‘an. Unga uchkali erk bermaydir-lar. Lekin hayvon uning qayrilg‘an qanotig‘a qaramasdan o‘zining eski adim tashlashida qirlar, tog‘lar oshib suvlar kechadir; yetti-sakkiz qayta borib kelgan tanish shahariga intilgandan intila beradir. Bu oshishlar, bu kechishlar o‘zga vaqtlarda Otabek uchun huzur va oshiqish bag‘ishlag‘an bo‘lsalar, bu gal uni nafratlandiradirlar, bormay qaytish fikri halidan-hali ko‘ngliga kelib turadir.
+Uning qaldirg‘ochliq qanoti ota-ona mukofoti bilan qayrilg‘an. Unga uchkali erk bermaydirlar. Lekin hayvon uning qayrilg‘an qanotig‘a qaramasdan o‘zining eski adim tashlashida qirlar, tog‘lar oshib suvlar kechadir; yetti-sakkiz qayta borib kelgan tanish shahariga intilgandan intila beradir. Bu oshishlar, bu kechishlar o‘zga vaqtlarda Otabek uchun huzur va oshiqish bag‘ishlag‘an bo‘lsalar, bu gal uni nafratlandiradirlar, bormay qaytish fikri halidan-hali ko‘ngliga kelib turadir.
 
-Uzoqda qo‘sh haydab yurgan yigitning ashulasi eshitiladir: «Ikki yorni ajratuvchi bu falakning gardishi!» Ruhlik, kuchlik ko‘krakdan chiqg‘an bu ashula tevarakni zir-r etdirib yuborg‘andek, Otabekka ham boshqacha bir ta’sir beradir. Go‘yo bu dehqon uning istiqbolidan hikoya qilg‘andek bo‘ladir. Bu bayt dehqonning og‘zidan yana takrorlanib tag‘in tevarakni yong‘iratadir. Endi Otabekning ko‘nglidan bir gap ham o‘tib ketadir: «Ikki yorni ajratquchi bu falakning gardishi emas, ota-onaning orzusi!» O‘zining sirlik ma’nosig‘a Otabekning istiqbolini olib ko‘ringan bu bayt nihoyat uni yig‘latadir. Ko‘z yoshlari yuzi orqaliq egarining qoshig‘a va otining yolig‘a toma boshlaydir...
+Uzoqda qo‘sh haydab yurgan yigitning ashulasi eshitiladir: «Ikki yorni ajratuvchi bu falakning gardishi!» Ruhlik, kuchlik ko‘krakdan chiqg‘an bu ashula tevarakni zirr etdirib yuborg‘andek, Otabekka ham boshqacha bir ta’sir beradir. Go‘yo bu dehqon uning istiqbolidan hikoya qilg‘andek bo‘ladir. Bu bayt dehqonning og‘zidan yana takrorlanib tag‘in tevarakni yong‘iratadir. Endi Otabekning ko‘nglidan bir gap ham o‘tib ketadir: «Ikki yorni ajratquchi bu falakning gardishi emas, ota-onaning orzusi!» O‘zining sirlik ma’nosig‘a Otabekning istiqbolini olib ko‘ringan bu bayt nihoyat uni yig‘latadir. Ko‘z yoshlari yuzi orqaliq egarining qoshig‘a va otining yolig‘a toma boshlaydir...
 
 * * *
 
-Marg‘ilong‘a to‘rt qo‘nib kirar edi, bu gal oltinchi qo‘nishda yetdi. Tevarakdan asr azoni eshitilgan vaqtda otdan qo‘ndi. Otini qutidorning yo‘lagiga yetaklar ekan, negadir yuragi o‘ynab ketdi. Bu gal o‘z odatidan o‘n kunlar chamasi kechikkani uchun «balki kutib o‘ltur-g‘andir» deb o‘ylab haligi yurak o‘ynog‘isi tag‘in ham kuchaydi va yo‘lakdan mehmonxona havlisig‘a chiqg‘ach, ixtiyorsiz otining bo‘ynig‘a suyalib to‘xta-moq-qa majbur bo‘ldi. Chindan ham ul ayvonning oldida kutib o‘lturgan edi. Xayolot ichida Otabekning kelib kirganini sezmay ham qoldi. Nihoyat, qora ohu ko‘zlarni to‘ldirib bunga qaratib olg‘ach, o‘rnidan turdi-da, ichkari havlisig‘a burilib keta berdi. Bu burilish ma’nosig‘a Otabek allaqachon tushunib qolg‘an, bu o‘zining kechikib uni zoriqdirg‘ani uchun... Kechikish uchun bunchalik araz qilg‘an bu go‘zalning kundash uchun qandog‘ holga tushmog‘i ma’lum edi. Otabek tamom bir esankirashda qoldi. Otini axtaxonag‘a bog‘lab, sovg‘a-salom to‘ldirib kelgan ipak xurjinni ko‘tarib ichkariga kirdi. Suyukli kuyavni yo‘lakda ko‘rgan Oftob oyim qilib turg‘an yumishini uloqtirib Otabekning oldig‘a yugurdi, jonini ming  tasadduq qilib ko‘rishkach, kechikkani uchun nechog‘liq tashvishlar tortib va qandog‘ tushlar ko‘rganini labi-labiga tegmay so‘zlay ketdi. Allaqayoqlarda yurgan To‘ybeka ham yugura kelib so‘rashmoqqa uyalsa ham, ammo «chiroylik yigit»ning qo‘lidag‘i xurjinni oldi.
+Marg‘ilong‘a to‘rt qo‘nib kirar edi, bu gal oltinchi qo‘nishda yetdi. Tevarakdan asr azoni eshitilgan vaqtda otdan qo‘ndi. Otini qutidorning yo‘lagiga yetaklar ekan, negadir yuragi o‘ynab ketdi. Bu gal o‘z odatidan o‘n kunlar chamasi kechikkani uchun «balki kutib o‘lturg‘andir» deb o‘ylab haligi yurak o‘ynog‘isi tag‘in ham kuchaydi va yo‘lakdan mehmonxona havlisig‘a chiqg‘ach, ixtiyorsiz otining bo‘ynig‘a suyalib to‘xta-moq-qa majbur bo‘ldi. Chindan ham ul ayvonning oldida kutib o‘lturgan edi. Xayolot ichida Otabekning kelib kirganini sezmay ham qoldi. Nihoyat, qora ohu ko‘zlarni to‘ldirib bunga qaratib olg‘ach, o‘rnidan turdi-da, ichkari havlisig‘a burilib keta berdi. Bu burilish ma’nosig‘a Otabek allaqachon tushunib qolg‘an, bu o‘zining kechikib uni zoriqdirg‘ani uchun... Kechikish uchun bunchalik araz qilg‘an bu go‘zalning kundash uchun qandog‘ holga tushmog‘i ma’lum edi. Otabek tamom bir esankirashda qoldi. Otini axtaxonag‘a bog‘lab, sovg‘a-salom to‘ldirib kelgan ipak xurjinni ko‘tarib ichkariga kirdi. Suyukli kuyavni yo‘lakda ko‘rgan Oftob oyim qilib turg‘an yumishini uloqtirib Otabekning oldig‘a yugurdi, jonini ming  tasadduq qilib ko‘rishkach, kechikkani uchun nechog‘liq tashvishlar tortib va qandog‘ tushlar ko‘rganini labi-labiga tegmay so‘zlay ketdi. Allaqayoqlarda yurgan To‘ybeka ham yugura kelib so‘rashmoqqa uyalsa ham, ammo «chiroylik yigit»ning qo‘lidag‘i xurjinni oldi.
 
 Oftob oyim yugura-yugura qat-qat ko‘rpachalar solib, kuyavni o‘lturishka taklif qildi va qarshilashni har galgidan ham oshirib yubordi. Lekin Otabek bu qarshi olinishlarg‘a juda ishonchsiz qarar, bu kun bo‘lmasa ertaga «ota-ona orzusi» bilan bu siylanishlarni birdan o‘zgarib ketmagiga imon kelturib, qaysi yo‘sunda o‘lturib olg‘anini ham payqamas edi. Oftob oyimning bir qancha yaxshi tilaklar bilan bo‘lg‘an duosiga ham ishonchsiz qo‘l ko‘tardi va mash’um «orzu»ning bundog‘ yaxshi duolarni ost-ust qilishini o‘yladi. Fotihadan keyin Oftob oyim tovoqni xurmaga, xurmani tovoqqa urushdirib kuyavga qatiq olib chiqdi va Otabekning ichmaganiga ham qo‘ymay «ichingiz, yo‘l g‘uborini oladir» deb qistay boshladi. So‘ngra To‘ybekani choy qaynatishg‘a buyurib o‘zi kuyavi bilan so‘rashdi:
 
@@ -2716,7 +2716,7 @@ Otabekning kirib o‘lturganiga bir necha daqiqa fursat o‘tkan bo‘lsa ham ha
 
 Oftob oyimning shu yo‘sun chaqirishi uch-to‘rt qaytalab bo‘lsa-da, Kumush eshitmaganga solinib arzimagan narsalar bilan shug‘ullang‘an bo‘lib chiqa bermadi. Otabekning yuzidagi o‘ychanliqqa razm qo‘yg‘an sayin Oftob oyimning haligi shubhasi ulg‘aya bordi, kuyavning ko‘zini shamg‘alat qilib qizining oldig‘a kirdi va shivirlab Kumushni urisha boshladi: «Esingni yedingmi qizim, ering sani deb Toshkand degan shahardan kelsayu, san kim keldi deb oldig‘a chiqmasang. Tur, chiqib so‘rash, arazlab ketib qolsa nima qilasan?» Oftob oyimning bu keyingi so‘zi chindan ham Kumushni o‘ylatib qo‘ydi: «...Ketib qolsa nima qilaman?» degan jumlani ko‘nglidan kechirdi-da, onasidan ilgariroq go‘yoki, ayvon toqchasidan bir narsa oladirg‘andek bo‘lib, o‘ziga termulib turg‘an Otabekka yer ostidan sekingina bir kulib boqdi va toqchadag‘i keraksiz bo‘lg‘an bir piyolani olib, yana uyga kirib ketdi.
 
-O‘zbek oyimning sihirchi-joduchi deb qarg‘ashi ham hikmatsiz bir gap emas. Kumushbibining bu kulib qarashi Otabekka ajib bir inqilob yasag‘an edi. Undagi oniy bu o‘zgarish juda qiziq va sira ishonmasliq edi. Ul bu yer tegidan bir kulib boqish ta’siri bilan ustidagi tog‘dek bosib yotqan «orzu»ni ag‘darib solg‘an va qushdek yengil tortqan edi. Uning oniy bu o‘zgarishi shundan iborat edi: «Ularning orzu va rizoliqlari, bu rizoliq sharofati bilan topiladirg‘an savob, yurtning yuqori-quyi gaplari — barchasi ham Kumushning yolg‘iz shu birgina kulib qarashi oldidan o‘tabersin!» Oniy bu o‘zgarishdan so‘ng taraddudsiz shu qarorni ko‘nglidan kechirdi: «Ularning orzularini bularga so‘zlamayman-da, Toshkandlariga ham bormayman». Undagi bu o‘zgarish oniy bo‘lg‘anidek juda jiddiy ham edi. Ko‘ngliga necha kunlardan beri uzala tushib yotqan bu chigil «bir kulib boqish» sihri bilan yeshilgan va Marg‘ilonda doimiy turg‘unliqqa deb tugilgan edi... Bu o‘zgarishdan keyin onadan tug‘ma bo‘lib yengil tortdi, go‘yoki mundan so‘ng o‘ziniki bo‘lg‘andek qilib ishonch va sokit ko‘zlari bilan uyga qaradi. Shu vaqt uy ichidagi sitamgar pari o‘zining sihirlik ko‘zlari bilan  Otabekka yana kulib qarab turar edi-da, go‘yoki shu ku-lish bilan o‘z sihrining qaysi darajalarda kuchlik bo‘lg‘anini so‘zlab faxrlanar edi.
+O‘zbek oyimning sihirchi-joduchi deb qarg‘ashi ham hikmatsiz bir gap emas. Kumushbibining bu kulib qarashi Otabekka ajib bir inqilob yasag‘an edi. Undagi oniy bu o‘zgarish juda qiziq va sira ishonmasliq edi. Ul bu yer tegidan bir kulib boqish ta’siri bilan ustidagi tog‘dek bosib yotqan «orzu»ni ag‘darib solg‘an va qushdek yengil tortqan edi. Uning oniy bu o‘zgarishi shundan iborat edi: «Ularning orzu va rizoliqlari, bu rizoliq sharofati bilan topiladirg‘an savob, yurtning yuqori-quyi gaplari — barchasi ham Kumushning yolg‘iz shu birgina kulib qarashi oldidan o‘tabersin!» Oniy bu o‘zgarishdan so‘ng taraddudsiz shu qarorni ko‘nglidan kechirdi: «Ularning orzularini bularga so‘zlamayman-da, Toshkandlariga ham bormayman». Undagi bu o‘zgarish oniy bo‘lg‘anidek juda jiddiy ham edi. Ko‘ngliga necha kunlardan beri uzala tushib yotqan bu chigil «bir kulib boqish» sihri bilan yeshilgan va Marg‘ilonda doimiy turg‘unliqqa deb tugilgan edi... Bu o‘zgarishdan keyin onadan tug‘ma bo‘lib yengil tortdi, go‘yoki mundan so‘ng o‘ziniki bo‘lg‘andek qilib ishonch va sokit ko‘zlari bilan uyga qaradi. Shu vaqt uy ichidagi sitamgar pari o‘zining sihirlik ko‘zlari bilan  Otabekka yana kulib qarab turar edi-da, go‘yoki shu kulish bilan o‘z sihrining qaysi darajalarda kuchlik bo‘lg‘anini so‘zlab faxrlanar edi.
 
 * * *
 
@@ -2768,9 +2768,9 @@ Toshkanddan qiziq bir xat oldim.
 
 — Eshitsang bilasan.
 
-«Qudamiz Mirzakarim qutidorg‘a va qudachamiz xo-nimg‘a yetub ma’lum bo‘lg‘aykim, bizlar munda sog‘-salomatdirmiz va ul jonibdagi siz hurmatlik va izzatliklarni parvardigori olamdin sihhatlaringizni saloti xamsa oldida so‘rab turmoqdamiz. Ba’da maxfiy qolmag‘aykim, kuyav o‘g‘lingiz xizmatlariga yuborilg‘an edi. Inshoolloh, salomat yetkan bo‘lsa kerak. Ammo siz hurmatlularga ma’lumdir, bizning shul Otabekdan o‘zga farzandimiz bo‘lmay, dun-yoda o‘zimizdan keyin qoldiraturg‘an tuyoqimiz va ko‘z tikkan orzu-havasimiz, umid hadafimiz faqat shul Otabekdir. Muhtaram siz burodarimizning shul yagona o‘g‘limizni farzandlikka qabul qilib, ammo bizning kelin bolamizni Toshkandga yubormag‘anlari bizning janobla-ridin bo‘lg‘an minnatdorlig‘imizni va yana o‘g‘limizg‘a bo‘lg‘an marhamatlarini bir oz tugallay olmadilar. Ammo kaminalari bu xususdagi aybni sizning ustingizga butunlay yuklay olmaymiz, zeroki, bizning boshimizda bo‘lg‘an «yolg‘iz tuyoqliq» savdosi sizning ham boshingizda bordir. Nachukkim, Otabekning ko‘p umri Marg‘ilonda o‘tib, bizlarni ham siz o‘ylag‘an og‘irliqqa  solmoqdadir. Birodari aziz, siz manim bu so‘zlarimdin xafa bo‘la ko‘rmangiz, zeroki, faqiringiz bu so‘zlarni bir yo‘sin kelish vajhidin yozib o‘tdimiz. Dunyo orzu-havas uyi derlar. Yuqorida bayon qiling‘anidek va o‘zlari bilganlaridek, ayniqsa qudachalarining dunyoga kelib kutkani shu yolg‘iz o‘g‘ulning orzu-havasidir. Janoblari bul ishka haq berurlarmi, yo‘qmi, ammo azizlarning ruxsatlarini olmasdanoq Otabekni Toshkanddan ham taalluqdor qilmoqchi bo‘lib, bul ma’niga ba’zi harakatlarini qilib qo‘ygan erdik. Ammo bizlarning bul ra’yimizga o‘g‘lingiz qarshi tushib harchand rad qilsa ham nihoyatida onasining so‘zini yerda qoldirmasliq uchun qabul qilg‘an erdi. Ammo bul to‘g‘risidag‘i siz janoblarining ruxsatlaringiz ba’dida javob bermakchi bo‘lib, xizmatlariga ketkan erdi. Siz hurmatlular bul ma’nini savob toparsizlarmi-yo‘qmi, bu jihati yana marhamatlaringizga bog‘liqdir. Bu maktubni yozishdan qasdimiz shulkim, Otabekning u ikkinchi taalluqqa aslo ra’yi bo‘lmay va yana sizlarga aytmay bul tarafda bizlarni xijolat chekdirib qo‘yarmi, deb o‘yladiq. Burodari kiromi, siz dunyo ko‘rgan bir kishisiz, onasining bu talabini xo‘b mulohaza qilib ko‘ringiz, bu to‘g‘ridag‘i ra’yi o‘g‘lingizga qarag‘anda ham faqirlaricha sizlarda bo‘lg‘ani vajhidin albatta ko‘ndirishka sa’y va ko‘shish qilursiz, deb ishonamiz. Otabekning ikkinchi taalluqi to‘g‘risida kelin bolamizg‘a bildirilmasa xo‘b erdi. Bizlarning xursandchiliklarimiz yo‘lida Otabek bilan birga Toshkand tushib, o‘z qo‘llari bilan to‘yimizni o‘tkazishingizga ishonib Yusufbek hoji va qudachalari. 17-nchi savr oyida 1265-inchi hijriyada yozildi».
+«Qudamiz Mirzakarim qutidorg‘a va qudachamiz xonimg‘a yetub ma’lum bo‘lg‘aykim, bizlar munda sog‘-salomatdirmiz va ul jonibdagi siz hurmatlik va izzatliklarni parvardigori olamdin sihhatlaringizni saloti xamsa oldida so‘rab turmoqdamiz. Ba’da maxfiy qolmag‘aykim, kuyav o‘g‘lingiz xizmatlariga yuborilg‘an edi. Inshoolloh, salomat yetkan bo‘lsa kerak. Ammo siz hurmatlularga ma’lumdir, bizning shul Otabekdan o‘zga farzandimiz bo‘lmay, dunyoda o‘zimizdan keyin qoldiraturg‘an tuyoqimiz va ko‘z tikkan orzu-havasimiz, umid hadafimiz faqat shul Otabekdir. Muhtaram siz burodarimizning shul yagona o‘g‘limizni farzandlikka qabul qilib, ammo bizning kelin bolamizni Toshkandga yubormag‘anlari bizning janoblaridin bo‘lg‘an minnatdorlig‘imizni va yana o‘g‘limizg‘a bo‘lg‘an marhamatlarini bir oz tugallay olmadilar. Ammo kaminalari bu xususdagi aybni sizning ustingizga butunlay yuklay olmaymiz, zeroki, bizning boshimizda bo‘lg‘an «yolg‘iz tuyoqliq» savdosi sizning ham boshingizda bordir. Nachukkim, Otabekning ko‘p umri Marg‘ilonda o‘tib, bizlarni ham siz o‘ylag‘an og‘irliqqa  solmoqdadir. Birodari aziz, siz manim bu so‘zlarimdin xafa bo‘la ko‘rmangiz, zeroki, faqiringiz bu so‘zlarni bir yo‘sin kelish vajhidin yozib o‘tdimiz. Dunyo orzu-havas uyi derlar. Yuqorida bayon qiling‘anidek va o‘zlari bilganlaridek, ayniqsa qudachalarining dunyoga kelib kutkani shu yolg‘iz o‘g‘ulning orzu-havasidir. Janoblari bul ishka haq berurlarmi, yo‘qmi, ammo azizlarning ruxsatlarini olmasdanoq Otabekni Toshkanddan ham taalluqdor qilmoqchi bo‘lib, bul ma’niga ba’zi harakatlarini qilib qo‘ygan erdik. Ammo bizlarning bul ra’yimizga o‘g‘lingiz qarshi tushib harchand rad qilsa ham nihoyatida onasining so‘zini yerda qoldirmasliq uchun qabul qilg‘an erdi. Ammo bul to‘g‘risidag‘i siz janoblarining ruxsatlaringiz ba’dida javob bermakchi bo‘lib, xizmatlariga ketkan erdi. Siz hurmatlular bul ma’nini savob toparsizlarmi-yo‘qmi, bu jihati yana marhamatlaringizga bog‘liqdir. Bu maktubni yozishdan qasdimiz shulkim, Otabekning u ikkinchi taalluqqa aslo ra’yi bo‘lmay va yana sizlarga aytmay bul tarafda bizlarni xijolat chekdirib qo‘yarmi, deb o‘yladiq. Burodari kiromi, siz dunyo ko‘rgan bir kishisiz, onasining bu talabini xo‘b mulohaza qilib ko‘ringiz, bu to‘g‘ridag‘i ra’yi o‘g‘lingizga qarag‘anda ham faqirlaricha sizlarda bo‘lg‘ani vajhidin albatta ko‘ndirishka sa’y va ko‘shish qilursiz, deb ishonamiz. Otabekning ikkinchi taalluqi to‘g‘risida kelin bolamizg‘a bildirilmasa xo‘b erdi. Bizlarning xursandchiliklarimiz yo‘lida Otabek bilan birga Toshkand tushib, o‘z qo‘llari bilan to‘yimizni o‘tkazishingizga ishonib Yusufbek hoji va qudachalari. 17-nchi savr oyida 1265-inchi hijriyada yozildi».
 
-Qutidor xatni o‘qub bitirdida, xotinig‘a qaradi. Oftob oyimg‘a bu xat muzlik suvga sho‘ng‘utib olish ta’sirini bergan va o‘lturgan yerida sirra bo‘lib qotib qolg‘an edi. Otalar uchun bundog‘ gaplar unchalik yomon ta’sir bermasa-da, xotinlarg‘a qanday asar qilishi bilgulukdir. Oftob oyim uchun go‘yoki qizining birar aybi uchun bu ishka majbur bo‘ling‘andek, Kumush esa endi eriga suyumsiz, ishdan chiqg‘an va burchakka tiqilg‘an uvadadek bo‘lib ko‘rina boshlag‘an edi. Maktubni eshit-kan quloqlari yanglish eshitkandek bo‘lar edi.
+Qutidor xatni o‘qub bitirdida, xotinig‘a qaradi. Oftob oyimg‘a bu xat muzlik suvga sho‘ng‘utib olish ta’sirini bergan va o‘lturgan yerida sirra bo‘lib qotib qolg‘an edi. Otalar uchun bundog‘ gaplar unchalik yomon ta’sir bermasa-da, xotinlarg‘a qanday asar qilishi bilgulukdir. Oftob oyim uchun go‘yoki qizining birar aybi uchun bu ishka majbur bo‘ling‘andek, Kumush esa endi eriga suyumsiz, ishdan chiqg‘an va burchakka tiqilg‘an uvadadek bo‘lib ko‘rina boshlag‘an edi. Maktubni eshitkan quloqlari yanglish eshitkandek bo‘lar edi.
 
 — Tag‘in o‘qub ko‘ringiz-chi...
 
@@ -2796,7 +2796,7 @@ Qutidor qafaska yangi soling‘an qushdek urinmakka olg‘an xotinini bosmoq bo�
 
 — Yolg‘onmi, chinmi, — dedi Oftob oyim tilar-tilamas, — eshitkandek bo‘lg‘an edim.
 
-— Eshitkandek bo‘lg‘an bo‘lsang ham bu so‘z chindir, — dedi qutidor, — nega desang, xatining mazmunidan ham onglashiladirkim, bu ikkinchi uylanishka Otabek butunlay qarshi bo‘lib, faqat bu gap qudala-ringninggina ishlaridir. Shuning uchun kuyavingning uylanishini qizing ustiga chin ma’nosi bilan kundash deb bo‘lmaydir. Oftob oyim kutmagan joyda qutidor tamoman Otabekni ikkinchi uylantirish tarafida turib so‘zlar va o‘lganning ustiga chiqib tepar edi.
+— Eshitkandek bo‘lg‘an bo‘lsang ham bu so‘z chindir, — dedi qutidor, — nega desang, xatining mazmunidan ham onglashiladirkim, bu ikkinchi uylanishka Otabek butunlay qarshi bo‘lib, faqat bu gap qudalaringninggina ishlaridir. Shuning uchun kuyavingning uylanishini qizing ustiga chin ma’nosi bilan kundash deb bo‘lmaydir. Oftob oyim kutmagan joyda qutidor tamoman Otabekni ikkinchi uylantirish tarafida turib so‘zlar va o‘lganning ustiga chiqib tepar edi.
 
  — Agar Otabek bu ikkinchi uylanishka rizo bo‘lsa edi, birinchidan ruxsat olish uchun Marg‘ilong‘a kelib yurmas...
 
@@ -2826,7 +2826,7 @@ Qutidor sovuqina qilib kulib qo‘ydi:
 
 Qutidor tamoman to‘nni teskari kiyib olg‘an xotinig‘a qarab boshini qashib oldi:
 
-— Xatda ikkinchi uylantirish uchun bo‘lg‘an sababni qizimizni Toshkand yubormag‘anlig‘imizda ko‘rsatila-dir, — dedi qutidor. — San aytkancha kuyaving Toshkanddan ikkinchi uylanmasin-da, Kumushni qudalaring oldig‘a turg‘un qilib yuborayliq, tuzikmi?
+— Xatda ikkinchi uylantirish uchun bo‘lg‘an sababni qizimizni Toshkand yubormag‘anlig‘imizda ko‘rsatiladir, — dedi qutidor. — San aytkancha kuyaving Toshkanddan ikkinchi uylanmasin-da, Kumushni qudalaring oldig‘a turg‘un qilib yuborayliq, tuzikmi?
 
 — Nega men yolg‘iz qizimni Toshkandga yuboray, — dedi ko‘zini olalandirib, — biz qizimizni berishda Marg‘ilondan tashqarig‘a olib ketmas va’dasi bilan berganmiz.
 
@@ -2946,7 +2946,7 @@ Otabek nima deb aytishdan ojiz qoldi va o‘zining bolaliq harakatidan seskandi 
 
 — Qancha o‘ylasangiz ham javobingiz birgina bo‘lishi kerak; ya’ni rizoliq.
 
-Qutidorning bu so‘zi juda ham qat’iy edi. Bu qat’i-yatni onglag‘uchi ko‘ngildan chiqarayozg‘an bu masalani chinlab o‘ylamoqqa majbur edi. Nima bo‘lg‘anda ham ko‘nglining bir chekkasini kirlatib yotqan bu «ota-ona orzusi» bir tomondan qaralg‘anda juda yengil ko‘chkan edi. Ammo ikkinchi tomondan masalaning yeshilmagan o‘rinlari ham bor edi.
+Qutidorning bu so‘zi juda ham qat’iy edi. Bu qat’iyatni onglag‘uchi ko‘ngildan chiqarayozg‘an bu masalani chinlab o‘ylamoqqa majbur edi. Nima bo‘lg‘anda ham ko‘nglining bir chekkasini kirlatib yotqan bu «ota-ona orzusi» bir tomondan qaralg‘anda juda yengil ko‘chkan edi. Ammo ikkinchi tomondan masalaning yeshilmagan o‘rinlari ham bor edi.
 
 — Yaxshi, — dedi, — men sizning taklifingizga ko‘nayin, ammo ko‘nishning va rizoliqning zaruri qizingizda emasmi?
 
@@ -3042,11 +3042,11 @@ Och qoring‘a salimsoq yeb, ko‘kchoy ichishdan zerikkan kishilar choyxonaga Q
 
 — Bor-bor, avliya, bitta bachcha bo‘lsangiz idishi bilan sizniki.
 
-Qovoq devona deganimiz o‘rta yosh, siyrak soqol, qotma, kun issig‘lig‘ig‘a qarshi o‘chakishkandek boshig‘a eski telpak, egniga paxtasidan boshqasi to‘zib ketkan guppi chopon kiyib, yangi bo‘z belboqni besh-olti aylandirib bog‘lag‘an va unga besh-oltita chilim qovoqdan tortib to suvqovoq, nosqovoq va tomosha qovoq-larg‘acha osqan; qovoqlarning og‘irlig‘idan arang harakat qiladirg‘an o‘z zamonasining mashhur bir devonasi edi. Bu devona Toshkandning barchasiga ma’lum; beklardan, boylardan; qisqasi, shaharning katta-kichigidan o‘ziga ixlosmandlar ortdirg‘an va ko‘blarning tarafidan qilg‘an karomatlari rivoyat etilgan bir majnun edi. Shahardagi har kim uning oshnasi, karomati bilan beparvo bo‘lg‘anlar ham uning qiziq harakatlariga va tutal so‘zlariga qiziqar edi. Bu choyxonadagilar ham shu keyingi sinfdan edilar. Birarta ixlosmand qo‘lidan boplab tomoq yegan bo‘lsa kerak, hozir o‘shaning chanqovini bosmoq fikrida edi.
+Qovoq devona deganimiz o‘rta yosh, siyrak soqol, qotma, kun issig‘lig‘ig‘a qarshi o‘chakishkandek boshig‘a eski telpak, egniga paxtasidan boshqasi to‘zib ketkan guppi chopon kiyib, yangi bo‘z belboqni besh-olti aylandirib bog‘lag‘an va unga besh-oltita chilim qovoqdan tortib to suvqovoq, nosqovoq va tomosha qovoqlarg‘acha osqan; qovoqlarning og‘irlig‘idan arang harakat qiladirg‘an o‘z zamonasining mashhur bir devonasi edi. Bu devona Toshkandning barchasiga ma’lum; beklardan, boylardan; qisqasi, shaharning katta-kichigidan o‘ziga ixlosmandlar ortdirg‘an va ko‘blarning tarafidan qilg‘an karomatlari rivoyat etilgan bir majnun edi. Shahardagi har kim uning oshnasi, karomati bilan beparvo bo‘lg‘anlar ham uning qiziq harakatlariga va tutal so‘zlariga qiziqar edi. Bu choyxonadagilar ham shu keyingi sinfdan edilar. Birarta ixlosmand qo‘lidan boplab tomoq yegan bo‘lsa kerak, hozir o‘shaning chanqovini bosmoq fikrida edi.
 
 — Bachchang kim, bachchang? Onam meni bachchalik uchun tug‘mag‘an...
 
-Choyingdan ber, cho-yingdan!
+Choyingdan ber, choyingdan!
 
 — Onangiz sizni nima uchun tuqqan?
 
@@ -3076,19 +3076,19 @@ Devona suyukli qovog‘ini so‘rida ko‘rib quvona ketdi:
 
 — So‘rag‘aningni ol, jinni... Oyim qishlog‘ig‘a bek bo‘l, tentak: tilla jabduqliq ot min, jinni...
 
-— Men Oyim qishlog‘ining bekligi uhdasidan chiqolmayman. Qovoqlaringizning kasbini aytib bersangiz bo‘ladi manga. Devona bu shartka ko‘ndi, qovoq tushi-rilib, devonaning qo‘lig‘a eson-omon tegdi. Mahbuba ortiqcha bir ehtiyot va e’tibor bilan belga — boshqa yo‘ldoshlari yonig‘a tugildi.
+— Men Oyim qishlog‘ining bekligi uhdasidan chiqolmayman. Qovoqlaringizning kasbini aytib bersangiz bo‘ladi manga. Devona bu shartka ko‘ndi, qovoq tushirilib, devonaning qo‘lig‘a eson-omon tegdi. Mahbuba ortiqcha bir ehtiyot va e’tibor bilan belga — boshqa yo‘ldoshlari yonig‘a tugildi.
 
 — Qani, endi bo‘lsin, devona!
 
-Qovoq devona belidagi qovoqlardan bitta egri maymog‘ini ko‘rsatib: — Manov Musulmon cho‘loq, — dedi, uning yonidag‘i kichkina tomosha qovoqni turtib: bunov, Xudoybachcha (Xudoyorbachcha), — dedi, suv qovog‘ini erkalab «Nor kalla» (Normuhammad qushbegi), — dedi. Qolg‘an ikkita silliq qovoqchalarni «nosqovoq, yupqa tomoq», deb qo‘ydi. Ermakchilar ku-lishdilar. Bu qovoq o‘g‘rilari ichidan tezroq qochib quti-lish uchun ketishka intilgan edi, biravi ushlab qoldi.
+Qovoq devona belidagi qovoqlardan bitta egri maymog‘ini ko‘rsatib: — Manov Musulmon cho‘loq, — dedi, uning yonidag‘i kichkina tomosha qovoqni turtib: bunov, Xudoybachcha (Xudoyorbachcha), — dedi, suv qovog‘ini erkalab «Nor kalla» (Normuhammad qushbegi), — dedi. Qolg‘an ikkita silliq qovoqchalarni «nosqovoq, yupqa tomoq», deb qo‘ydi. Ermakchilar kulishdilar. Bu qovoq o‘g‘rilari ichidan tezroq qochib qutilish uchun ketishka intilgan edi, biravi ushlab qoldi.
 
-— To‘xtang hali, gap bor! — devona so‘kinib to‘xta-di.— Manavi belingizdagi belboqni qayerdan o‘g‘irlab oldingiz?
+— To‘xtang hali, gap bor! — devona so‘kinib to‘xtadi.— Manavi belingizdagi belboqni qayerdan o‘g‘irlab oldingiz?
 
 — Qo‘y, juvonmarg bo‘g‘ur!
 
 — O‘tkan kuni o‘g‘irlatqan belbog‘ing shu emasmi, Karimqul? — deb yonidag‘ig‘a qaradi ermakchi.
 
-— Ha, ha, xudda o‘g‘irlatqan belbog‘im, tutdik o‘g‘-rini! Qovoq devona xudda belbog‘idan ajrayturg‘andek ikki qo‘li bilan beliga yopishdi.
+— Ha, ha, xudda o‘g‘irlatqan belbog‘im, tutdik o‘g‘rini! Qovoq devona xudda belbog‘idan ajrayturg‘andek ikki qo‘li bilan beliga yopishdi.
 
 — Saniki bu emas, tentak!
 
@@ -3208,7 +3208,7 @@ Shundan keyin ko‘z og‘rig‘i choyxonaga qaytdi...
 
 # 27. Jodugar hindi
 
-Qayin otasining og‘rig‘an kasalidan tuzala olmay va yo tezroq o‘lib tiriklarni qutultirmay «charlar» balosi bilan o‘zini ipsiz bog‘lang‘ani uchun so‘ng chekda si-qilg‘an, shunga ko‘ra onasig‘a achitib so‘zlamakda edi:
+Qayin otasining og‘rig‘an kasalidan tuzala olmay va yo tezroq o‘lib tiriklarni qutultirmay «charlar» balosi bilan o‘zini ipsiz bog‘lang‘ani uchun so‘ng chekda siqilg‘an, shunga ko‘ra onasig‘a achitib so‘zlamakda edi:
 
 — O‘ylab-boqing onajon! Bir bechora sizning orzuingizni deb, qizi ustiga kundash yukladi va birgalashib to‘yingizni o‘tquzishdi. Ish kuchidan qolib, o‘n kunlab Toshkandda yurdi. Nima bo‘lg‘anda ham biravning yaxshilig‘ini bilish kerak edi.
 
@@ -3222,7 +3222,7 @@ O‘zbek oyim o‘g‘lining ters so‘zidan qizishdi.
 
 — Juda hovliqa berma, o‘g‘lim. Charlar ham o‘tar, andining yuzini ham ko‘rarsan!..
 
-— Onajon, — dedi Otabek, — sizning zaharlik so‘zlaringizga nima deyishka ham hayronman... Billoki, maning hovliqishim siz aytkancha bo‘lsa... xoti-nimnig‘ina emas, uning ota-onalarini andishasida shoshaman. Ularning ko‘ngillariga gap kelmasin degan mulohazada hovliqaman. Men sizning orzungizga butunlay qarshi tushib, Toshkandingizni tilga olmasliqqacha borg‘animda o‘sha bechoralar sizning rioyangiz bilan meni bu yerga sudrag‘andek qilib olib keldilar... Uyatni bilsangiz, eng ozi shuning andishasi kerak emasmi?
+— Onajon, — dedi Otabek, — sizning zaharlik so‘zlaringizga nima deyishka ham hayronman... Billoki, maning hovliqishim siz aytkancha bo‘lsa... xotinimnig‘ina emas, uning ota-onalarini andishasida shoshaman. Ularning ko‘ngillariga gap kelmasin degan mulohazada hovliqaman. Men sizning orzungizga butunlay qarshi tushib, Toshkandingizni tilga olmasliqqacha borg‘animda o‘sha bechoralar sizning rioyangiz bilan meni bu yerga sudrag‘andek qilib olib keldilar... Uyatni bilsangiz, eng ozi shuning andishasi kerak emasmi?
 
 — Bo‘lmasa charlarni kutmagin-da, yugira qol, — dedi O‘zbek oyim, — marg‘ilonliqning o‘kchangdan urg‘anlig‘i aniq ekan.
 
@@ -3230,7 +3230,7 @@ Otabek kamoli bo‘g‘ilg‘anidan sukut qilishg‘a majbur bo‘ldi, chunki bu
 
 O‘zbek oyim marg‘ilonliqning domlasini kuchlik ekanida shubha qilmasa ham, ammo bir ishka juda hayron edi: juhudning qilg‘an jodusini — juhud, musulmon domlanikini — musulmon daf’ qila olur edi; nega bular asar qilmaydi sira? — Hozir O‘zbek oyim buning sirrini o‘ylab topolmas edi. Bu boshi berk ko‘chada ul uzoq qamalib qolmadi — buning sirrini daf’atan topdi, ham juda to‘g‘ri topdi: «Marg‘ilonliqning domlasi juhud ham emas, musulmon ham emas — hindi! Hindilarning ham hannosi: bas, hannosining sihrini na musulmon domlasi qaytarsinu, na juhud. O‘shal hindining o‘zi qaytarmasa, o‘zga iloj yo‘q!»
 
-Nima qilmoq kerak? Toshkandda birarta hindi dom-lasi yo‘qki, ilojini qilib bersa... Endi xotin boshi bilan marg‘ilong‘a murojaat qilsunmi?
+Nima qilmoq kerak? Toshkandda birarta hindi domlasi yo‘qki, ilojini qilib bersa... Endi xotin boshi bilan marg‘ilong‘a murojaat qilsunmi?
 
 Boshqa tushkanni ko‘z ko‘rar, degan so‘z bor. O‘zbek oyim ham boshig‘a tushkan bu kulfatni ko‘rishka majbur edi: «Shu galdan qoldirmay Otabekning yonig‘a Hasanalini qo‘shib Marg‘ilong‘a yuboraman, Hasanali u yerdagi hindi domlag‘a uchrashib, Otabek ustidagi sihr-jodularni yeshdirsin... Hindi har qancha olsa ham mayli, bisotdan u-buni sotib pul qilib beraman».
 
@@ -3238,7 +3238,7 @@ Otabek onasining qarshisida boyag‘i sukutka ketkanicha jim o‘lturar edi. O�
 
 — O‘g‘lim... yangi uylangan oting bor. Manim oldimda o‘lturib nima qilasan? Bechora yolg‘iz o‘lturibdir.
 
-Otabek onasig‘a bir qarab oldi-da, javob bermadi.
+Otabek onasig‘a bir qarab oldida, javob bermadi.
 
  — Bor, bolam, bor. Yaxshi emas bu ishing... — O‘zbek oyim so‘zini bo‘lib daricha yonig‘a kelib to‘xtag‘an Oybodoqqa qaradi.
 
@@ -3272,7 +3272,7 @@ Dasturxon yozilib, tushlik choy keldi. O‘zbek oyim kosasiga non tashlab ko‘z
 
 Zaynab ko‘zini eriga tikib qoldi. Otabek salqing‘ina onasig‘a javob berdi:
 
-— Ko‘rsam bo‘ladir... — dedi va kulimsiragansumon Zaynabka qaradi. Zaynab ham kulgan bo‘ldi. Shu kich-kinagina kulimsirash O‘zbek oyimni ancha tinchitdi. Ammo musohaba shuning bilan to‘xtalib, orag‘a yana boyag‘i jimjitlik kirdi. O‘g‘lining miridan sirini ajratib o‘lturg‘uchi ona yana olazarak og‘rig‘ig‘a yo‘liqdi. Zaynabning ko‘zi tez-tez Otabekka tushar, u bo‘lsa xo‘r-xo‘r choyni ichar edi. Bu holdan O‘zbek oyim ich-etini yeb, yutkan luqmasining mazasini ham bilmas, qisqasi o‘lturish so‘zsiz, go‘yo tuzsiz va ma’nosiz edi. Bu ma’nosizlik tadbirini ko‘rish yana O‘zbek oyim ustida:
+— Ko‘rsam bo‘ladir... — dedi va kulimsiragansumon Zaynabka qaradi. Zaynab ham kulgan bo‘ldi. Shu kichkinagina kulimsirash O‘zbek oyimni ancha tinchitdi. Ammo musohaba shuning bilan to‘xtalib, orag‘a yana boyag‘i jimjitlik kirdi. O‘g‘lining miridan sirini ajratib o‘lturg‘uchi ona yana olazarak og‘rig‘ig‘a yo‘liqdi. Zaynabning ko‘zi tez-tez Otabekka tushar, u bo‘lsa xo‘r-xo‘r choyni ichar edi. Bu holdan O‘zbek oyim ich-etini yeb, yutkan luqmasining mazasini ham bilmas, qisqasi o‘lturish so‘zsiz, go‘yo tuzsiz va ma’nosiz edi. Bu ma’nosizlik tadbirini ko‘rish yana O‘zbek oyim ustida:
 
 — Kelin poshshog‘a tilla uzuk buyurdingmi?
 
@@ -3284,7 +3284,7 @@ Zaynab eriga qaradi va iymanibgina javob berdi:
 
 — Yo‘q.
 
-— Yo‘q bo‘lsa olib beraman, — dedi Otabek. O‘zbek oyim anchagina jonlanib oldi. Tag‘in undan-mundan so‘z urintirmoqchi bo‘lg‘an edi, uncha muvaffaqiyatlik chiqmay boshladi. Sutchoydan so‘ng qumg‘onda choy keldi. Zaynab birinchi piyolaga quyib o‘rnidan turdi va qayin onasig‘a ikki qo‘llab uzatdi, ikkinchi piyolani to‘l-dirib o‘rnidan turmoqchi bo‘lg‘an edi, uni Otabek to‘xtatdi.
+— Yo‘q bo‘lsa olib beraman, — dedi Otabek. O‘zbek oyim anchagina jonlanib oldi. Tag‘in undan-mundan so‘z urintirmoqchi bo‘lg‘an edi, uncha muvaffaqiyatlik chiqmay boshladi. Sutchoydan so‘ng qumg‘onda choy keldi. Zaynab birinchi piyolaga quyib o‘rnidan turdi va qayin onasig‘a ikki qo‘llab uzatdi, ikkinchi piyolani to‘ldirib o‘rnidan turmoqchi bo‘lg‘an edi, uni Otabek to‘xtatdi.
 
 — Mundan keyin choy berishda o‘rningizdan turib o‘lturmang, — dedi. — O‘lturgan yeringizdan bersangiz ham bo‘ladir.
 
@@ -3294,7 +3294,7 @@ Lekin bu gap qayin onag‘a yoqmadi, e’tiroz qildi:
 
 — Sizning uchun ham o‘lturib choy bersin, demayman; ammo bu takallufning menga keragi yo‘q, — dedi va qo‘lidag‘i choyni tez-tez ichib bo‘shatdi. Fotiha o‘qub o‘rnidan turar ekan: — Albatta, sizga o‘rnidan turib choy berishi lozim... — dedi va chiqdi. Bu gapni Zaynab chinga hisoblag‘ani uchun boshqa narsa payqamag‘an, ammo O‘zbek oyim bo‘zarib qolib darav esiga hindining jodusi kelib tushkan edi.
 
-Shu o‘lturishdan bir soatcha keyin O‘zbek oyim uyni xolilatib Hasanalini o‘z oldig‘a chaqirtirib kirdi. Hasanali bu chaqirtiriqdan bir narsa ham sezmagan, chunki, xo‘jabekasining ichki sirriga uncha oshno emas; charlar maslahatidir, deb o‘ylamoqda edi. O‘zbek oyim uyning eshigini beklab keldi-da, Hasanalining yaqin-rog‘ig‘a o‘lturdi va yarim tovush bilan muddaoni ocha boshladi.
+Shu o‘lturishdan bir soatcha keyin O‘zbek oyim uyni xolilatib Hasanalini o‘z oldig‘a chaqirtirib kirdi. Hasanali bu chaqirtiriqdan bir narsa ham sezmagan, chunki, xo‘jabekasining ichki sirriga uncha oshno emas; charlar maslahatidir, deb o‘ylamoqda edi. O‘zbek oyim uyning eshigini beklab keldi-da, Hasanalining yaqinrog‘ig‘a o‘lturdi va yarim tovush bilan muddaoni ocha boshladi.
 
 — Endi ish Toshkand domlalari bilan bitaturg‘anga o‘xshamaydi... O‘ylab qarasam, Marg‘ilonliqning domlasi hindi ekan. Shuning uchun noiloj sani oldimg‘a chaqirtirdim. San ham odamsumon gapimga tushunib, bu to‘g‘rida aqling yetkancha zehningni yugirtirgin... O‘zingga ma’lumki, kundan-kunga marg‘ilonliqni unutish o‘rniga har soat unga esi boradir. Bu hollarning barchasi o‘sha hindining jodusidan bo‘lib, muakkillar Otabekning bo‘ynidan sirtmoq solib Marg‘ilong‘a tortadirlar...
 
@@ -3330,7 +3330,7 @@ Hasanali xo‘jabekasining ko‘bdan beri domlaxo‘ja bilan sargardon bo‘lib 
 
 — Xayr, endi nima qilmoqchisiz?
 
-— Nima qilishim kundan ham ravshan, — dedi O‘zbek oyim va tamom qanoat va ishonch bilan boyag‘i maqsadni takrorladi: — o‘zingga aytkanimdek, Mar-g‘ilondag‘i hindi domlaning o‘zidan bir martaba qaytariq qildirsaq marg‘ilonliqning sir-jodulari botil bo‘lib, Otabek o‘z-o‘zidan andini taloq qilib yuboradir...
+— Nima qilishim kundan ham ravshan, — dedi O‘zbek oyim va tamom qanoat va ishonch bilan boyag‘i maqsadni takrorladi: — o‘zingga aytkanimdek, Marg‘ilondag‘i hindi domlaning o‘zidan bir martaba qaytariq qildirsaq marg‘ilonliqning sir-jodulari botil bo‘lib, Otabek o‘z-o‘zidan andini taloq qilib yuboradir...
 
 — Siz marg‘ilonliq hindi domlaning o‘g‘lingizga qilgan jodusini qaerdan bildingiz? O‘zbek oyim bu savol bilan o‘zining kashfidan bir oz shubhalandi-da, ishonchsizroq qilib:
 
@@ -3350,7 +3350,7 @@ Hasanali o‘zini tutolmay kulib yubordi:
 
 Otabek ham sihirlangan emas.
 
-— Nega bo‘lmasa Otabek hadeb uylansa ham Mar-g‘ilonga oshiqaberadir?
+— Nega bo‘lmasa Otabek hadeb uylansa ham Marg‘ilonga oshiqaberadir?
 
 — Buning sababini hali ham bilmaysizmi?
 
@@ -3386,7 +3386,7 @@ Hasanali kuldi.
 
 — Undan keyin katta keliningiz o‘g‘lingizning ko‘z ochib ko‘rgani.
 
-— Ko‘z ochib ko‘rgani? — dedi O‘zbek oyim va isteh-zolanib kuldi. — Zaynab o‘sha marg‘ilonliqcha bo‘lmapti, degin?
+— Ko‘z ochib ko‘rgani? — dedi O‘zbek oyim va istehzolanib kuldi. — Zaynab o‘sha marg‘ilonliqcha bo‘lmapti, degin?
 
 — Men qayog‘dan bilay... Ehtimol o‘g‘lingizcha shundaydir...
 
@@ -3424,7 +3424,7 @@ yo‘lig‘a.
 
 * * *
 
-Shu gapdan bir hafta chamasi keyin va charlar kutishning o‘n beshinchi kunlari edi. Otabek meh-monxonada toqchadag‘i kitoblar orasidan qandaydir bir kitobni axtarar ekan, Hasanali uning yonig‘a kirdi.
+Shu gapdan bir hafta chamasi keyin va charlar kutishning o‘n beshinchi kunlari edi. Otabek mehmonxonada toqchadag‘i kitoblar orasidan qandaydir bir kitobni axtarar ekan, Hasanali uning yonig‘a kirdi.
 
 — Panjshanba kun charlar emish, xabarini berib ketdi.
 
@@ -3442,9 +3442,9 @@ Katta qog‘ozda tussizroq siyoh bilan yozilg‘an uzun bir xat. Uning ko‘zi y
 
 — Qo‘rtqutmoqchi, dedingiz-ku, xat kimdan?
 
-— Xatmi? — dedi va shuning ila bir oz esini o‘ziga yig‘ib olg‘andek bo‘ldi, — xat keliningizdan... Qo‘r-qutmoqchi bo‘lib ba’zi bir kinoyalarni yozibdir...
+— Xatmi? — dedi va shuning ila bir oz esini o‘ziga yig‘ib olg‘andek bo‘ldi, — xat keliningizdan... Qo‘rqutmoqchi bo‘lib ba’zi bir kinoyalarni yozibdir...
 
- Bu gapni aytkandan so‘ng xatni buklay berdi. Ha-sanali fotiha o‘qub Otabek yonig‘a keldi.
+ Bu gapni aytkandan so‘ng xatni buklay berdi. Hasanali fotiha o‘qub Otabek yonig‘a keldi.
 
 — Kinoyalar yozishi kechikkaningiz uchundir, — dedi. Otabek tasdiq ishorasini bergandek bosh silkib qo‘ydi.
 
@@ -3458,7 +3458,7 @@ Hasanali uni tinchitish uchun: — Agar ko‘nglingiz tinchimasa, — dedi kulib
 
 — Yaxshi, — deb kulimsiradi Otabek, — ertalab kelsa xat beraman.
 
-Hasanali mehmonxonadan chiqg‘ach, o‘zini to‘xta-tib olg‘ani holda ikkinchi qayta xatni ko‘zdan kechirdi:
+Hasanali mehmonxonadan chiqg‘ach, o‘zini to‘xtatib olg‘ani holda ikkinchi qayta xatni ko‘zdan kechirdi:
 
 «Vafosizga. Men o‘zimning bu maktubimni ko‘z yoshlarim bilan yozaman. Negaki hozirda manim yolg‘iz ko‘z yoshlarimgina emas, butun borlig‘im siyohdir. Men endi og‘izlardag‘i «vafo» so‘ziga ishonmayman. Chunki men o‘zimning vafosiga ishong‘anim bir yigitdan ulug‘ vafosizlik ko‘rdim. Uyatimdan ko‘zlarimni ocholmayman. Negaki yeru ko‘klar, tog‘u toshlar va dunyodagi barcha narsalar manim aldang‘anim uchun kulib masxara qilg‘andek qaraydirlar... Bu kunimdan, bu hasratimdan qutilish uchun o‘zimga ajal chaqiraman. Lekin ajal ham men sho‘rlikdan nafratlangandek, go‘yo ul ham menga vafosizlik qiladir.
 
@@ -3482,11 +3482,11 @@ Sizga yangi yor, menga uyatsizlikning qurboni bo‘lish muborak. Kumush emas, Tu
 
 # 28. Xiyonat
 
-Qutidorning Toshkanddan yolg‘iz qaytib kelishi Kumushni ancha entikdirgan edi. Ammo Otabekka voqi’ bo‘lg‘an uzr masalasi bir qadar uni tinchitdi. Ishonar-ishonmas shubha va vasvasalardan bir oz aridi: «Ul meni unutmagan, va’dalari chin, so‘zlari to‘g‘ri... Ul ham meni suyar ekan...» deb burung‘i odati bilan gohi eri-ning yo‘lig‘a chiqib kutmakka ham boshladi.
+Qutidorning Toshkanddan yolg‘iz qaytib kelishi Kumushni ancha entikdirgan edi. Ammo Otabekka voqi’ bo‘lg‘an uzr masalasi bir qadar uni tinchitdi. Ishonar-ishonmas shubha va vasvasalardan bir oz aridi: «Ul meni unutmagan, va’dalari chin, so‘zlari to‘g‘ri... Ul ham meni suyar ekan...» deb burung‘i odati bilan gohi erining yo‘lig‘a chiqib kutmakka ham boshladi.
 
-Otasining kelishining sakkizinchi kuni edi. Ul bu kechasi ko‘rgan ba’zi bir tushlarini uning bu kun ke-lishiga yo‘ydi-da, ertalabdan turib sochlarini yeshdi. Sochlari orasidag‘i chigillarini diqqat bilan tarab, jom yonig‘a o‘lturdi. Uning nafis qora sochlari orqa-o‘ngiga to‘zg‘ib ajib bir manzara berdilar. Sochini qatiqlab va sovunlab yuvgach, onasidan ikkita qilib o‘rdirdi. Oftob oyimning: «Nega qirq kokil qilmaysan?» deb so‘rashig‘a: «Qizingiz endi qizlik davridan o‘tib, kelinlik davriga kirdi. Qizingizning mundan so‘ng kuyavingizdan boshqa sovchilari ham yo‘q», deb kuldi. Ammo bu ikki o‘rim soch qirq kokiliga qarag‘anda juda ham o‘ziga kelishib tushib, unga yana bir qayta ulug‘vorliq va oliyliq bag‘ishladilar. Sochini o‘rdirg‘andan keyin uyiga kirdi-da, ki-yimlar taxlangan toqcha yonig‘a to‘xtadi. Ravoqliq toqchada uning o‘n besh chamaliq asl ko‘ynaklari uyulgan edi. Sariq rupoh atlasini kiyishka chog‘lab ko‘rgan bo‘lsada, biroq ko‘ynakni olg‘an yerida bu fikridan qaytdi. Qizilni... ko‘kni... olma gullini... qisqasi qaysi birisini kiyishka taraddudlandi. Ko‘ynaklar ichida o‘ziga yarashmaydirg‘ani yo‘q: oq olma uchun bargi ham, guli ham bir... Uning o‘ziga sariq atlas xush kelsada, biroq hozir o‘z xohishini bir yoqqa qo‘yaturib Otabek ko‘nglicha kiyinishka qaror berdi. Chunki Otabek ko‘pincha qora ko‘ynak kiyishka qistar edi. Sovsar guli qora atlas ko‘ynagini kiyib, boshig‘a zangor shohi ro‘ymolini soldi va marvarid ko‘zlik kichkina oltun halqani qutidan olib qulog‘ig‘a taqdi. Shu soddagina yasanishdan so‘ng, ikkinchi toqchada tirog‘liq turg‘an ko‘zgi yonig‘a bordi. Ko‘zgi ichidan to‘zg‘ib, chuvalib ko‘ringan soch tolala-rini to‘g‘rilab o‘zini kuzatdi. Ko‘zgi ichidan ko‘ringan malak o‘z egasini ham kayflandirib sekingina iljayib qo‘ygan edi, narigi yoqdag‘i fitnai davron ham sadafdek oq tishlarini yoqut kabi irinlari orasidan ko‘rsatkandek bo‘ldi. Bu husnga otaliq vazifasini o‘tag‘andek ko‘ringan latif burni yonidag‘i qora xolini tabiiylig‘ig‘a ishonmag‘andek qashib ko‘rdi va ko‘zgi yonidan jo‘nadi. Jo‘nar ekan, «...chiroylik bo‘lsa ham menikidek xoli yo‘qdir», deb ko‘nglidan kechirdi.
+Otasining kelishining sakkizinchi kuni edi. Ul bu kechasi ko‘rgan ba’zi bir tushlarini uning bu kun kelishiga yo‘ydi-da, ertalabdan turib sochlarini yeshdi. Sochlari orasidag‘i chigillarini diqqat bilan tarab, jom yonig‘a o‘lturdi. Uning nafis qora sochlari orqa-o‘ngiga to‘zg‘ib ajib bir manzara berdilar. Sochini qatiqlab va sovunlab yuvgach, onasidan ikkita qilib o‘rdirdi. Oftob oyimning: «Nega qirq kokil qilmaysan?» deb so‘rashig‘a: «Qizingiz endi qizlik davridan o‘tib, kelinlik davriga kirdi. Qizingizning mundan so‘ng kuyavingizdan boshqa sovchilari ham yo‘q», deb kuldi. Ammo bu ikki o‘rim soch qirq kokiliga qarag‘anda juda ham o‘ziga kelishib tushib, unga yana bir qayta ulug‘vorliq va oliyliq bag‘ishladilar. Sochini o‘rdirg‘andan keyin uyiga kirdi-da, kiyimlar taxlangan toqcha yonig‘a to‘xtadi. Ravoqliq toqchada uning o‘n besh chamaliq asl ko‘ynaklari uyulgan edi. Sariq rupoh atlasini kiyishka chog‘lab ko‘rgan bo‘lsada, biroq ko‘ynakni olg‘an yerida bu fikridan qaytdi. Qizilni... ko‘kni... olma gullini... qisqasi qaysi birisini kiyishka taraddudlandi. Ko‘ynaklar ichida o‘ziga yarashmaydirg‘ani yo‘q: oq olma uchun bargi ham, guli ham bir... Uning o‘ziga sariq atlas xush kelsada, biroq hozir o‘z xohishini bir yoqqa qo‘yaturib Otabek ko‘nglicha kiyinishka qaror berdi. Chunki Otabek ko‘pincha qora ko‘ynak kiyishka qistar edi. Sovsar guli qora atlas ko‘ynagini kiyib, boshig‘a zangor shohi ro‘ymolini soldi va marvarid ko‘zlik kichkina oltun halqani qutidan olib qulog‘ig‘a taqdi. Shu soddagina yasanishdan so‘ng, ikkinchi toqchada tirog‘liq turg‘an ko‘zgi yonig‘a bordi. Ko‘zgi ichidan to‘zg‘ib, chuvalib ko‘ringan soch tolalarini to‘g‘rilab o‘zini kuzatdi. Ko‘zgi ichidan ko‘ringan malak o‘z egasini ham kayflandirib sekingina iljayib qo‘ygan edi, narigi yoqdag‘i fitnai davron ham sadafdek oq tishlarini yoqut kabi irinlari orasidan ko‘rsatkandek bo‘ldi. Bu husnga otaliq vazifasini o‘tag‘andek ko‘ringan latif burni yonidag‘i qora xolini tabiiylig‘ig‘a ishonmag‘andek qashib ko‘rdi va ko‘zgi yonidan jo‘nadi. Jo‘nar ekan, «...chiroylik bo‘lsa ham menikidek xoli yo‘qdir», deb ko‘nglidan kechirdi.
 
-Kechki olov vaqtida tashqari hovlisida u-buga ovora bo‘lib yurar edi. Bu kungi ko‘rgan tushi uni ortiq ishontirgan, shuning uchun To‘ybekaning tashqari havli-da qiladirg‘an yumishini ham o‘zi bajarmoqda, To‘ybekadan suv sepdirib o‘zi yer supurar ekan, quloqlari yo‘lak tomondan eshitiladirgan oyoq tovushlarida edi.
+Kechki olov vaqtida tashqari hovlisida u-buga ovora bo‘lib yurar edi. Bu kungi ko‘rgan tushi uni ortiq ishontirgan, shuning uchun To‘ybekaning tashqari havlida qiladirg‘an yumishini ham o‘zi bajarmoqda, To‘ybekadan suv sepdirib o‘zi yer supurar ekan, quloqlari yo‘lak tomondan eshitiladirgan oyoq tovushlarida edi.
 
 Havlidagi ikir-chikir ishlarni tamomlag‘ach, ayvonning oldig‘a o‘lturib tuzatindi, tuzatinar ekan yo‘lakdan yurib kelmakda bo‘lg‘an bir oyoq tovshini eshitib yuragi nima uchundir oshiqinib-shopirinib ketdi. Oyoq tovshi ichkariga yaqinlag‘an sayin ul o‘zida titroq aralash bir hol sezar edi. Nihoyat, yo‘lakdagi oyoq tovshi tugalib, Kumush kutmagan joyda paranjilik bir xotin kelib chiqdi. Kumush uzoq bir entikib qo‘ydi. Xotin Kumushka qarab kelar edi. Ul yerdan bichib olg‘andek pak-pakana, burni yuzi bilan barobar deyarlik tep-tekis, ko‘zi qoqqan qoziq o‘rnidek chup-chuqur, og‘zi qulog‘i bilan qoshiq solishar darajada juda katta, yuzi qirq yillik og‘riqlarnikidek sap-sariq, qirq  besh yoshlar chamasida bir xotin edi. Kumushbibi o‘ziga tomon kelguchi bu dahshatlik xotinni umrida birinchi martaba ko‘rar edi. «Nima qilib yuribti bu och arvoh!» deb o‘yladi. Xotin o‘n adimlab uzoqdan yuziga sovuq va tushda qo‘rqarliq bir kulgi tusi berdi. Dimog‘i bilan «qix» etib qo‘ydi.
 
@@ -3514,7 +3514,7 @@ Havlidagi ikir-chikir ishlarni tamomlag‘ach, ayvonning oldig‘a o‘lturib tu
 
 Kumushbibi xotinni ortiqcha qistab o‘lturmadida, yo‘lakkacha kuzatib bordi. Xotin yo‘lakka burilar ekan qayrilib to‘xtadi:
 
-— Bu dunyoda shunaqa hojat chiqarishlardan topqanmiz, agar Toshkandgami, Qo‘qong‘ami otan-gizning xat-patlari bo‘lsa o‘g‘lim bajonudil olib ketadi. Shu o‘rtalarg‘a kelib qolsam xabar olib o‘taymi? — deb so‘radi. Kumushning «yo‘q» deyishka og‘zi bormay «maylingiz, og‘ir kelmasa» deb javob berdi. Xotin yo‘lakka burildi. Kumush ayvon tomong‘a qaytar ekan oshiqib xatni ochti. Xat kichikroq qog‘ozda o‘lchavlik so‘zlardan iborat edi.
+— Bu dunyoda shunaqa hojat chiqarishlardan topqanmiz, agar Toshkandgami, Qo‘qong‘ami otangizning xat-patlari bo‘lsa o‘g‘lim bajonudil olib ketadi. Shu o‘rtalarg‘a kelib qolsam xabar olib o‘taymi? — deb so‘radi. Kumushning «yo‘q» deyishka og‘zi bormay «maylingiz, og‘ir kelmasa» deb javob berdi. Xotin yo‘lakka burildi. Kumush ayvon tomong‘a qaytar ekan oshiqib xatni ochti. Xat kichikroq qog‘ozda o‘lchavlik so‘zlardan iborat edi.
 
 «Kumushbibi binti Mirzakarimboyga — zavji toshkandlik Otabek Yusufbek hoji o‘g‘lidan. Otangiz Toshkandda ekan vaqtida men bu ishni ochmoqqa og‘irsing‘an, to‘g‘risi uyalg‘an edim. Ma’lumingiz Toshkanddan uylanganimdan so‘ng yolg‘iz boshimg‘a ham Toshkanddan, ham Marg‘ilondan ikki xotin ushlab turish og‘irliq qila boshladi. Shuning uchun bu ikki xotinning birisidan kechishka to‘g‘ri kelib, nihoyat turmishim uchun yengil va orzumga muvofiq bo‘lg‘an bir narsaga qaror berdim. Ul ham toshkandlik xotinim bilangina qolib, sizni taloq qilish edi. Maktubni olg‘an kuningizdan boshlab o‘zingizni  mendan begona va nikohimdan tashqari hisoblasangiz bo‘ladir. Manim bu taloq xatimni albatta shariat peshvolari shar’iy hisoblab iddangiz bitish bilan sizga boshqa er qilmoqqa ixtiyor bersalar kerak. Otabek Yusufbek hoji o‘g‘li.
 
@@ -3524,7 +3524,7 @@ Kumushbibi xotinni ortiqcha qistab o‘lturmadida, yo‘lakkacha kuzatib bordi. 
 
 Bozordan qaytqan qutidor yerda hushsiz yotqan qizi ustiga dahshat ichida yugurib keldi. Chakkasini zax yerga berib yiqilg‘an va kesak kabi hissiz qizini jon holatda quchog‘ig‘a oldi. «Qizim... Kumush... ko‘zingni och!» Ammo Kumushdan javob yo‘q edi. Dahshati yuz daraja ortqan holda Kumushni ko‘tarib olib ichkariga yurdi. Uyda Oftob oyim bilan To‘ybeka qiychuv qo‘pordilar. Ayvong‘a yotqizg‘an bo‘lsalar ham Kumushni o‘ziga keltirish chorasini bilmay, to‘g‘risi nima chora ko‘rishni eslari topmas edi. Barakat bersinki, esi yarim bo‘lsa ham To‘ybeka umrida birinchi ish qildi: sovuq suv keltirib Kumushning manglay va ko‘ksiga sepkan edi, seskanib o‘ziga keldi. Hushdan ajralayozg‘an bechoralar bu holdan so‘ng bir oz jonlang‘andek bo‘ldilar. Kumushni sovuq ter bosib bir necha vaqt jim yotdi, shundan keyin ohistag‘ina o‘nglanib yotib olg‘ach, ko‘zini ochdi.
 
-— Nima bo‘ldi qizim, ko‘zingga bir narsa ko‘rin-dimi?
+— Nima bo‘ldi qizim, ko‘zingga bir narsa ko‘rindimi?
 
 Kumush ko‘zini yumdi-da, entikib qo‘ydi. Javob bermadi. Bu savol otasi tomonidan ham berilgandan so‘ng:
 
@@ -3552,7 +3552,7 @@ Eru xotin qizlarining yonig‘a kirdilar-da, uning oyoq tomonig‘a o‘tib seki
 
 Bu voqi’aning uchunchi kuni Kumushbibi yillab yotg‘uchi og‘riqlardek sarg‘ayib ozg‘an, endigina g‘unchadan chiqayozgan bu yosiman gulni xoin qo‘llarning zahri so‘litkan, fasod o‘chog‘ining uyatsiz mufsidlari husn bog‘ining bu yangi erkasini ishong‘an va ko‘z tikkan jihati ismidan tahqir qildirib umidsiz bir vujud yoki jonsiz bir haykal holig‘a qo‘yg‘an edilar. Uning ko‘zlarida doimiy bir ma’yusiyat, arimas bir huzn, har onda bir entikib chayqalish edi. Oftob oyim ham so‘ng chekda xo‘rlang‘an esa-da, lekin unga bu xo‘rliqdan burun u-bu bilan qizini ovitish, uning ko‘nglini ochib bu sovuq, uyat gapni unutdirish, har holda ko‘zining oqu qorasi bo‘lg‘an Kumushni birar kasalga chalinmaslig‘i yo‘lida tirishish muhimroq edi. Va ikki gapning birida «Ortiq o‘ylama, qizim... Esingdan chiqar, endi xafa bo‘lg‘aning bilan sira foydasi yo‘q», der edi. Kumush bo‘lsa hushsizlarcha onasining og‘zig‘a ag‘rayar va har qachon ma’yus edi. Kumushning bu holi bechora onaning yuragini uzar, yuz xil vasvasalarga solar edi.
 
-— Kumush, — dedi Oftob oyim tushlik choydan ke-yin, — qaytag‘a tog‘angnikiga borib kelmaymizmi?
+— Kumush, — dedi Oftob oyim tushlik choydan keyin, — qaytag‘a tog‘angnikiga borib kelmaymizmi?
 
 — Nima qilamiz tog‘amnikida?
 
@@ -3562,9 +3562,9 @@ Kumush onasining so‘ziga nima uchundir kuldi va «mayli» dedi.
 
 — Tur bo‘lmasa, yuz-qo‘lingni yuvib otlan, xudo o‘lim bersin uyatsiz eringga. Kumush muloyimg‘ina qilib onasig‘a qarab oldi. O‘rnidan turib To‘ybeka hozirlab bergan obdasta yonig‘a yuvinish uchun o‘lturdi.
 
-Ular tamoman yo‘lg‘a hozirlang‘an edilar, yo‘lak tomondan o‘tkan kun xat keltirgan xotin ko‘rindi. Kumushning ko‘ziga bu xotin ofat kabi ko‘rinsa ham, ammo ikkinchi tarafdan ul so‘yindi. Onasini kelguchi xotin bilan tanishdirib, kim bo‘lg‘anlig‘ini so‘zladi. — Xi-xi, aylanay boyvuchchalardan... Shundog‘ qi-zimnikiga o‘tkan edim, qix...
+Ular tamoman yo‘lg‘a hozirlang‘an edilar, yo‘lak tomondan o‘tkan kun xat keltirgan xotin ko‘rindi. Kumushning ko‘ziga bu xotin ofat kabi ko‘rinsa ham, ammo ikkinchi tarafdan ul so‘yindi. Onasini kelguchi xotin bilan tanishdirib, kim bo‘lg‘anlig‘ini so‘zladi. — Xi-xi, aylanay boyvuchchalardan... Shundog‘ qizimnikiga o‘tkan edim, qix...
 
-— Xi-xi, aylanay boyvuchchalardan... Shundog‘ qi-zimnikiga o‘tkan edim, qix... alva’ddayn, deb yo‘l ustidan burilib kirdim... deb puchuq xotin so‘zlanib kelar edi. Onabola qo‘lg‘a olg‘an paranjini yerga qo‘yishg‘a majbur bo‘ldilar. Xotin Kumush bilan ko‘rishkach, aching‘ansumon so‘radi: — Ha, aylanay, poshsha qiz, sizga nima bo‘ldi, juda o‘zingizni oldirib qo‘yibsiz?
+— Xi-xi, aylanay boyvuchchalardan... Shundog‘ qizimnikiga o‘tkan edim, qix... alva’ddayn, deb yo‘l ustidan burilib kirdim... deb puchuq xotin so‘zlanib kelar edi. Onabola qo‘lg‘a olg‘an paranjini yerga qo‘yishg‘a majbur bo‘ldilar. Xotin Kumush bilan ko‘rishkach, aching‘ansumon so‘radi: — Ha, aylanay, poshsha qiz, sizga nima bo‘ldi, juda o‘zingizni oldirib qo‘yibsiz?
 
 Puchuqqa joy ko‘rsatib, Oftob oyim javob berdi:
 
@@ -3592,9 +3592,9 @@ Yuqorida Otabek tomonidan oling‘an maktubning haqiqati mana shu yo‘sun xiyon
 
 Saratonning ikkinchi kuni... Marg‘ilonning shimolida bo‘lg‘an B... mahallasining kunchiqar tomonida janubga qarab burulg‘an tor ko‘chaning yuqorig‘i burchagida otining tizginini ushlagani holda bir yigit kiyimiga o‘lturgan chang-to‘zonlarini qoqar edi. Yigitning uzoqqina yo‘ldan kelganligi, uning kiprak va qoshlarig‘a, ham endigina chiqa boshlag‘an soqol-murtlariga o‘lturg‘an to‘zonlardan bilgulik edi. Yigirma ikki yoshlar chamasida bo‘lg‘an bu yigit sariq tanlik, ukkining ko‘zidek chaqchayib, o‘ynab va yonib turg‘an qizil ko‘zlik, yuziga parchinlangandek yuza (puchuq) burunlik, manglayi qancha tashqarig‘a o‘sib chiqg‘an bo‘lsa, yuzi o‘shancha ichkariga ketkan, qisqasi vaqtsizroq yaratilib qolg‘an bir maxluq edi. Burchakda yerdan ikki yarim gazlar yuksalikda kunbotishg‘a qaratib qurilg‘an ikkita ko‘rimsiz bir betlik eshiklar yuzlariga yopiq holda edilar.
 
-Ma’lum yigit boshidag‘i qalpog‘ini qo‘lig‘a oldida, haligi eshiklarning o‘ng tomonidag‘isini ochib, oti bilan ichkariga yurdi. Eshik ortiqcha tor bo‘lg‘ani uchun ot siqilibkina o‘tdi-da, endi uzung‘ina usti ochiq yo‘lak boshlandi. Yo‘lakdan so‘ng havli edi. Havlining sharq va janub tomonlari buzilib-yorilib yotqan eski xaroba imoratlar bo‘lib, havli yuzi turlik axlatlar bilan bulg‘anch, go‘yo yillardan beri tozalanmag‘an, supurgi ko‘rmagandek edi. Havlining o‘rta yerida pakanagina baliq tut o‘sib, ostig‘a kul va boshqa axlatlar to‘plang‘an edi. Havlining kunbotar tomonida xarobaliqdan ozg‘ina berida bo‘lg‘an, boyag‘i yo‘lakka tiraltirib soling‘an ikki darichalik bir uy, bu uy qatorida bir ayvon bo‘lib, shu-ning ila bu havlining tikkaygan binosining hisobi tamom edi. Bu xonadonning oshxonasi bo‘lmag‘ani uchun bo‘lsa kerak haligi ayvonning bir burchagiga o‘choq qurulg‘an. Tutunlar bilan ayvon deganimiz qob-qora is, go‘yo ayvon bo‘lg‘anig‘a ond ichmakda. Buning ustiga o‘choq boshidag‘i tovoq-qoshiqlar, tog‘ora va qozonlar tartibsiz ravishda iflos yotarlar, qozon tevaragida uymalashmakda bo‘lg‘an uch-to‘rtta tovuqlar mundagi ifloslikni yana bir qat oshirmoqda edilar. Ayvonning narigi yonidag‘i daricha orqaliq uyga kirilur edi. Uyning yarmisi quruq yer — qora shibdan iborat bo‘lsada, ammo to‘rida chaqich bog‘lab yiltiramakda bo‘lg‘an — kir, yulduz kabi ilmateshuk jafokash oq kiyiz, ham taxmondag‘i eski sandiq ustiga yig‘ib qo‘yulg‘an bir to‘da paxtasi chiqg‘an uvadalar ko‘rpa-yostiq otini o‘z ustila-riga olur edilar. Bitta toqchadag‘i cheti uchkan, qoni qochqan uch to‘rtta piyola va bir qora qumg‘onni, ikkinchi toqchadag‘i umrida yuvinib ko‘rmagan qora mis barkashni, bo‘sh qoziqlar ko‘ngli uchun osilg‘an bittagina kir dasturxonni tilga olish bilan bu havlining butun jihoz-amloki ro‘zg‘orini yozib chiqilg‘an bo‘linur, burchakdagi toqchada qattig‘ non mujib o‘lturg‘uchi sich-qonni ko‘rsatib o‘tilmasa, bu uyda boshqa jonliq zot ham ko‘rinmas edi. Qarshidag‘i bo‘g‘oti tushib o‘rtasi yemirilgan, devorlaridan baqa sallasi unib chiqg‘an xaroba binolarning o‘nda-so‘nda ko‘rilmada bo‘lg‘an eski naqshlaridan va sirlaridan bu oilaning ilgarida davlatlik bir xonadon bo‘lg‘anlig‘i, ammo bu kunda ortiqcha faqirlikda yashag‘anlig‘i onglashilur edi.
+Ma’lum yigit boshidag‘i qalpog‘ini qo‘lig‘a oldida, haligi eshiklarning o‘ng tomonidag‘isini ochib, oti bilan ichkariga yurdi. Eshik ortiqcha tor bo‘lg‘ani uchun ot siqilibkina o‘tdi-da, endi uzung‘ina usti ochiq yo‘lak boshlandi. Yo‘lakdan so‘ng havli edi. Havlining sharq va janub tomonlari buzilib-yorilib yotqan eski xaroba imoratlar bo‘lib, havli yuzi turlik axlatlar bilan bulg‘anch, go‘yo yillardan beri tozalanmag‘an, supurgi ko‘rmagandek edi. Havlining o‘rta yerida pakanagina baliq tut o‘sib, ostig‘a kul va boshqa axlatlar to‘plang‘an edi. Havlining kunbotar tomonida xarobaliqdan ozg‘ina berida bo‘lg‘an, boyag‘i yo‘lakka tiraltirib soling‘an ikki darichalik bir uy, bu uy qatorida bir ayvon bo‘lib, shuning ila bu havlining tikkaygan binosining hisobi tamom edi. Bu xonadonning oshxonasi bo‘lmag‘ani uchun bo‘lsa kerak haligi ayvonning bir burchagiga o‘choq qurulg‘an. Tutunlar bilan ayvon deganimiz qob-qora is, go‘yo ayvon bo‘lg‘anig‘a ond ichmakda. Buning ustiga o‘choq boshidag‘i tovoq-qoshiqlar, tog‘ora va qozonlar tartibsiz ravishda iflos yotarlar, qozon tevaragida uymalashmakda bo‘lg‘an uch-to‘rtta tovuqlar mundagi ifloslikni yana bir qat oshirmoqda edilar. Ayvonning narigi yonidag‘i daricha orqaliq uyga kirilur edi. Uyning yarmisi quruq yer — qora shibdan iborat bo‘lsada, ammo to‘rida chaqich bog‘lab yiltiramakda bo‘lg‘an — kir, yulduz kabi ilmateshuk jafokash oq kiyiz, ham taxmondag‘i eski sandiq ustiga yig‘ib qo‘yulg‘an bir to‘da paxtasi chiqg‘an uvadalar ko‘rpa-yostiq otini o‘z ustilariga olur edilar. Bitta toqchadag‘i cheti uchkan, qoni qochqan uch to‘rtta piyola va bir qora qumg‘onni, ikkinchi toqchadag‘i umrida yuvinib ko‘rmagan qora mis barkashni, bo‘sh qoziqlar ko‘ngli uchun osilg‘an bittagina kir dasturxonni tilga olish bilan bu havlining butun jihoz-amloki ro‘zg‘orini yozib chiqilg‘an bo‘linur, burchakdagi toqchada qattig‘ non mujib o‘lturg‘uchi sichqonni ko‘rsatib o‘tilmasa, bu uyda boshqa jonliq zot ham ko‘rinmas edi. Qarshidag‘i bo‘g‘oti tushib o‘rtasi yemirilgan, devorlaridan baqa sallasi unib chiqg‘an xaroba binolarning o‘nda-so‘nda ko‘rilmada bo‘lg‘an eski naqshlaridan va sirlaridan bu oilaning ilgarida davlatlik bir xonadon bo‘lg‘anlig‘i, ammo bu kunda ortiqcha faqirlikda yashag‘anlig‘i onglashilur edi.
 
-Yigit otini tut yog‘ochig‘a bog‘lab, uyga tomon yurgan ham edi, burchakdagi xaroba uydan o‘zini tuzatib o‘qug‘uchining qutidor havlisida ko‘rgani pakana xotin go‘yo onalarning «ziyondosh albasti»laridek xunuk qi-yofada yigitka qarab yugirib kela boshladi. Xotin yigit bilan eson-sog‘liq so‘rashqach, ikkisi uyga kirdilar. Yigit to‘nini yeshib uyning to‘riga irg‘itdi, boshidan qalpog‘ini olib qoziqqa ildi. Shundan so‘ng, ikkisi ham o‘lturishdilar.
+Yigit otini tut yog‘ochig‘a bog‘lab, uyga tomon yurgan ham edi, burchakdagi xaroba uydan o‘zini tuzatib o‘qug‘uchining qutidor havlisida ko‘rgani pakana xotin go‘yo onalarning «ziyondosh albasti»laridek xunuk qiyofada yigitka qarab yugirib kela boshladi. Xotin yigit bilan eson-sog‘liq so‘rashqach, ikkisi uyga kirdilar. Yigit to‘nini yeshib uyning to‘riga irg‘itdi, boshidan qalpog‘ini olib qoziqqa ildi. Shundan so‘ng, ikkisi ham o‘lturishdilar.
 
 — Qalay, — deb so‘radi xotin, — ishing o‘ngidanmi?
 
@@ -3646,13 +3646,13 @@ Ikkisi shu mojaroda edilar. Yo‘lakdan kirishdayoq tutka bog‘lang‘an o‘zi
 
 — Xatini ham ololdingizmi? — dedi va sabrsizlanib Sodiqning og‘zig‘a tikildi. Sodiq yuziga mag‘rur bir tus va ovozig‘a muzaffariyat ohangi berib «xatini ham oldim», javobini aytdi. Bu javobdan so‘ng Homidning og‘zining tanobi juda ham qochqan va Sodiqning yelkasiga qoqa boshlag‘an edi. Sodiq qo‘ynidag‘i xatni olur ekan, ishlatkan hiylasini hikoya qildi:
 
-— Xatni cholg‘a berdim-da, ertaga Marg‘ilon ketaman, xat bersalaringiz bemalol, dedim. Chol bir oz o‘ylab olg‘andan keyin, hozirg‘a xatimiz yo‘q, sizga malol kelmasa  erta bilan bir xabar olib ketmaysizmi, o‘zingiz hozirda qayerda turibsiz, deb so‘radi. Man og‘ir-sing‘ansumon o‘ylanib oldim va xo‘b, dedim, qo‘shxonam uzoq bo‘lsa ham bir xabar olib o‘tarman, dedim. Ishning o‘nglanishiga quvonib, bir kechani choyxonada kechirib, ertasiga va’da vaqtig‘a yana bordim, imon topkur otam xatni muzdek qilib tayyorlatib qo‘yg‘an ekan, Marg‘ilon qayerdasan, deb bir ot, bir qamchi jo‘nay soldim. Homid xatni olur ekan, Sodiqning yelkasiga qoqib «rahmat, rahmat», deb qo‘ydi va: «Biz ham sizning harakatingizda», degan so‘zni ham qo‘shib qo‘ydi. Xatni ochar ekan, Homidning yuzida quvonch aralash bir jiddiyat mushohada etilar edi.
+— Xatni cholg‘a berdim-da, ertaga Marg‘ilon ketaman, xat bersalaringiz bemalol, dedim. Chol bir oz o‘ylab olg‘andan keyin, hozirg‘a xatimiz yo‘q, sizga malol kelmasa  erta bilan bir xabar olib ketmaysizmi, o‘zingiz hozirda qayerda turibsiz, deb so‘radi. Man og‘irsing‘ansumon o‘ylanib oldim va xo‘b, dedim, qo‘shxonam uzoq bo‘lsa ham bir xabar olib o‘tarman, dedim. Ishning o‘nglanishiga quvonib, bir kechani choyxonada kechirib, ertasiga va’da vaqtig‘a yana bordim, imon topkur otam xatni muzdek qilib tayyorlatib qo‘yg‘an ekan, Marg‘ilon qayerdasan, deb bir ot, bir qamchi jo‘nay soldim. Homid xatni olur ekan, Sodiqning yelkasiga qoqib «rahmat, rahmat», deb qo‘ydi va: «Biz ham sizning harakatingizda», degan so‘zni ham qo‘shib qo‘ydi. Xatni ochar ekan, Homidning yuzida quvonch aralash bir jiddiyat mushohada etilar edi.
 
 «Umidim yulduzi, orzum chechagi, hayotim tiragi Kumushimga! Kinoya va achchig‘lar bilan to‘liq bo‘lg‘an maktubingizni oldim. Xatni yozg‘an chog‘ingizda tamom bir o‘t ichida, g‘azab dengizida suzg‘anlig‘ingiz gavdalanib ko‘z o‘ngimdan o‘tdilar. O‘tdilargina emas, hatto menga shunchaliq ta’sir etdilarkim, go‘yo malikasining g‘azabiga uchrag‘an qul qay darajada es-hushidan ayrilsa, qilar ishidan, o‘ylar o‘yidan yanglishsa, maning-da hozirgi holim buning yuz daraja yuqorisig‘a yetdi. To‘g‘risi zahar olud maktubingizga odamlarcha tushuna olmadim va tushunishka ham luzum ko‘rmadim, chunki g‘azab ustida aytilgan so‘zlar aqlli kishilarcha loyiqi muhokama va mutolaa bo‘lolmas, gulxandan so‘ng alanga hisobini hech bir vaqtda olinmas. Lekin maktubingizning bir o‘rniga nima ma’no berish uchun tamoman ojiz qoldim: «Ilgarigi so‘zingiz bilan o‘zingizning haqqingiz bitkanligini bilaturib ham yana uyalmay, qizarmay vijdonsizlar amrini berib qo‘yasiz-da, uyatsizlig‘ingizni yana bir qat oshirasiz...» va «Otam Toshkanda ekan kezda bu gapni aytishka uyalg‘an emishsiz», «go‘yo buning bilan nomuslik, uyatchan bir yigit bo‘lib ko‘rinmakchisiz shekillik?!»
 
 Bu so‘zlaringiz bilan nima demakchi bo‘lasiz, taningiz sog‘mi? Durust, man otangizga birga ketalmasligimni, charlarni uch-to‘rt kun kutib qolishimni bir necha vaqt aytalmay yurdim va nihoyat otangiz ketishka ruxsat so‘ray boshlag‘ach, otam orqaliq uzrimni aytirdim, bas, bunda qanday uyatsizlik bo‘lsin, gumonimcha isitmangiz qattig‘ ushlag‘an ko‘rinadir va bu telbalarcha maktubingizni isitma orasida yozg‘on o‘xshaysiz...» Homid maktubning bu o‘rniga yetkanda ixtiyorsiz xaxolab yubordi-da, «voy ahmoq» deb qo‘ydi. Puchuq xotin bilan Sodiq kulib unga qarasalar ham ul iltifotsiz o‘qushida davom etdi:
 
-«Maktubni isitma orasida yozg‘aningizg‘a tamoman qanoat qildim. Shuning uchun sizni ayblashka haqqim yo‘q, ham siz ma’zursiz. Bu kinoya va zaharlik maktubni yozishg‘a sizni majbur etkan, meni hiylakor tulki, og‘zi qon bo‘ri, uyatsiz yigit... va tag‘in alla qancha martabalarga mindirilishlarimning bosh omili albatta otangizdan ham eshitkan bo‘lsangiz kerak, shu kungacha charlar balosi bilan tutqun bo‘lishim orzu-havas qayin otasining og‘rib yotish shumligidir. Nihoyat sizning achchig‘ xatingiz barakasida bu kun charlar xabari ham kelib qoldi. Siz maning bu xatimni o‘qub, gunohlarimni yarlaqab turg‘an kezlaringizda, albatta man Marg‘ilon yo‘lida bo‘lsam kerak. Onangizning o‘quyturg‘an bayti maning sha’nimga tamoman teskari, chunki ota-ona orzusi hech bir vaqt yangi yorlik vazifasini o‘tay olmas va hamisha boshqalar-ning orzu-havasi bo‘lib qola berar. Siz o‘zingizni tuproq bilan tenglashdirmakchi bo‘lg‘ansiz, lekin man hozir Kumushka ham qanoatlanmay Oltinbibi deb atamoq fik-riga tushdim... Borlig‘im muhabbatingiz alangasi bilan tutashqani holda zavjingiz Otabek. 26 javzo, 1265-nchi yil. Toshkand».
+«Maktubni isitma orasida yozg‘aningizg‘a tamoman qanoat qildim. Shuning uchun sizni ayblashka haqqim yo‘q, ham siz ma’zursiz. Bu kinoya va zaharlik maktubni yozishg‘a sizni majbur etkan, meni hiylakor tulki, og‘zi qon bo‘ri, uyatsiz yigit... va tag‘in alla qancha martabalarga mindirilishlarimning bosh omili albatta otangizdan ham eshitkan bo‘lsangiz kerak, shu kungacha charlar balosi bilan tutqun bo‘lishim orzu-havas qayin otasining og‘rib yotish shumligidir. Nihoyat sizning achchig‘ xatingiz barakasida bu kun charlar xabari ham kelib qoldi. Siz maning bu xatimni o‘qub, gunohlarimni yarlaqab turg‘an kezlaringizda, albatta man Marg‘ilon yo‘lida bo‘lsam kerak. Onangizning o‘quyturg‘an bayti maning sha’nimga tamoman teskari, chunki ota-ona orzusi hech bir vaqt yangi yorlik vazifasini o‘tay olmas va hamisha boshqalarning orzu-havasi bo‘lib qola berar. Siz o‘zingizni tuproq bilan tenglashdirmakchi bo‘lg‘ansiz, lekin man hozir Kumushka ham qanoatlanmay Oltinbibi deb atamoq fikriga tushdim... Borlig‘im muhabbatingiz alangasi bilan tutashqani holda zavjingiz Otabek. 26 javzo, 1265-nchi yil. Toshkand».
 
 Maktubning bosh tomonini o‘qug‘anda Homidning yuzida ko‘rilgan shodlik o‘zgarishlari xatning oxiri bilan negadir yuvilg‘andek va shodliq o‘rnini chuqur bir mulohaza olg‘andek bo‘ldi. Bir-ikki daqiqaliq fikrdan so‘ng Otabekning «Siz maning bu xatimni o‘qub gunohlarimni yarlaqab turg‘an kezlaringizda, albatta man Marg‘ilon yo‘lida bo‘lsam kerak...» jumlasini ko‘zidan o‘tkazdi-da, Sodiqdan so‘radi:
 
@@ -3668,9 +3668,9 @@ Homid umidsizcha boshini chayqadi va salmoqqina qilib javob berdi:
 
 — Ishimiz hali u darajaga yetkan emas, biz hozir faqat sovchining yo‘lidag‘i birinchi g‘ovnig‘ina buzdiq.
 
-Homid puchuq xotin orqaliq Kumushning xatini oldirish bilan o‘zining birinchi martaba yuborg‘an xiyo-natnomasini favqulodda bir muvaffaqiyat bilan natijalanganligini sezib, Otabek ko‘kragiga ham qo‘l solib ko‘rmak va uning Kumushbibiga bo‘lg‘an munosabatini bilib, ham shunga qarab ish yuritmak uchun Kumushning maktubini Sodiq orqaliq Toshkandga yuborg‘an, Sodiq esa o‘qug‘uchig‘a ma’lum maktubni Otabekka topshirib, Otabekning Kumushka yozg‘an maktubini ham olib kelgan ediki, yuqorida bu xat Homid tomonidan o‘qulib o‘tdi.
+Homid puchuq xotin orqaliq Kumushning xatini oldirish bilan o‘zining birinchi martaba yuborg‘an xiyonatnomasini favqulodda bir muvaffaqiyat bilan natijalanganligini sezib, Otabek ko‘kragiga ham qo‘l solib ko‘rmak va uning Kumushbibiga bo‘lg‘an munosabatini bilib, ham shunga qarab ish yuritmak uchun Kumushning maktubini Sodiq orqaliq Toshkandga yuborg‘an, Sodiq esa o‘qug‘uchig‘a ma’lum maktubni Otabekka topshirib, Otabekning Kumushka yozg‘an maktubini ham olib kelgan ediki, yuqorida bu xat Homid tomonidan o‘qulib o‘tdi.
 
-Otabekning bu maktubi ortig‘i bilan o‘zining Kumushka bo‘lg‘an munosabatining hamon eski holida boqiylig‘ini e’lon qilar va o‘zining osonliq bilan raqibka berilmasligini so‘zlar edi. Bu yo‘lda birinchi qadamini muvaffaqiyat bilan bosqan Homid keyingilarini birin-chidek ketishi uchun qayg‘ulanar edi. Bu kun-erta Otabek kelar-da, Kumush bilan topishar. Xiyonat-nomaning o‘ziniki bo‘lmag‘anlig‘ini isbot etib, Homidning o‘ylag‘an ishini yana keyinga siltar yoki butunlayga Homidning umidini uzar — mana bu ochiq, ko‘rinib turgan ehtimol emas, haqiqat oldida ul hayron va bunga qarshi tadbir o‘ylash bilan garang edi. Ul bu to‘g‘rida uzoq o‘ylab turmadi, bir narsaga qaror qo‘yg‘an kabi fikrdan ko‘zini ochdi va puchuq xoting‘a dedi:
+Otabekning bu maktubi ortig‘i bilan o‘zining Kumushka bo‘lg‘an munosabatining hamon eski holida boqiylig‘ini e’lon qilar va o‘zining osonliq bilan raqibka berilmasligini so‘zlar edi. Bu yo‘lda birinchi qadamini muvaffaqiyat bilan bosqan Homid keyingilarini birinchidek ketishi uchun qayg‘ulanar edi. Bu kun-erta Otabek kelar-da, Kumush bilan topishar. Xiyonat-nomaning o‘ziniki bo‘lmag‘anlig‘ini isbot etib, Homidning o‘ylag‘an ishini yana keyinga siltar yoki butunlayga Homidning umidini uzar — mana bu ochiq, ko‘rinib turgan ehtimol emas, haqiqat oldida ul hayron va bunga qarshi tadbir o‘ylash bilan garang edi. Ul bu to‘g‘rida uzoq o‘ylab turmadi, bir narsaga qaror qo‘yg‘an kabi fikrdan ko‘zini ochdi va puchuq xoting‘a dedi:
 
 — Jannat opa, bir chilim beringiz-chi, — Jannat opa chilim solish uchun qo‘zg‘alg‘ach, Sodiqqa dedi: — Inim Sodiqboy, ishimiz juda xom hali.
 
@@ -3678,9 +3678,9 @@ Sodiqning qizil ukki ko‘zlari o‘ynab javob berdi:
 
 — G‘am yemang, aka, xom bo‘lsa o‘bdan pishitarmiz, o‘lmasak.
 
-Sodiqning bu javobi Homidning ishonchini moyla-g‘andek bo‘ldi, to‘ppisini boshidan olib namatka tashlag‘ach, minnatdorlik ohangi bilan:
+Sodiqning bu javobi Homidning ishonchini moylag‘andek bo‘ldi, to‘ppisini boshidan olib namatka tashlag‘ach, minnatdorlik ohangi bilan:
 
-— San bilan Jannat opam tirik bo‘lsalaringiz pishitarmiz, albatta! — dedi va Jannat opa qo‘lidag‘i chilimni olib takir-tukir qilib pishitdi va shi-g‘-g‘-g‘ etdirib sar-xonani sindirib yuborar darajada ichiga tortg‘ach, og‘zidan chiqg‘an pag‘a-pag‘a tutunlar orasida chilimni Sodiqqa uzatib, Jannat opag‘a dedi: — Opa, siz tag‘in bir martaba qutidorning uyiga xat olib boraturg‘an bo‘ldingiz...
+— San bilan Jannat opam tirik bo‘lsalaringiz pishitarmiz, albatta! — dedi va Jannat opa qo‘lidag‘i chilimni olib takir-tukir qilib pishitdi va shi-g‘-g‘-g‘ etdirib sarxonani sindirib yuborar darajada ichiga tortg‘ach, og‘zidan chiqg‘an pag‘a-pag‘a tutunlar orasida chilimni Sodiqqa uzatib, Jannat opag‘a dedi: — Opa, siz tag‘in bir martaba qutidorning uyiga xat olib boraturg‘an bo‘ldingiz...
 
 — Qix, jonim bilan aylanay. Sodiq olib kelgan xatnimi?
 
@@ -3690,7 +3690,7 @@ Homid kuldi.
 
 — Xi-xi-xi, aylanay, qix... Man bu ishlarni qayoqdan bilay, Homidjon.
 
-— Albatta bilmaysiz. Lekin mundan so‘ng yaxshi bilmog‘ingiz kerak, ozg‘ina yanglishib ketsangiz ham hamma qilg‘anlarimiz shamolg‘a uchadir, undan so‘ng...— to‘satdan bu o‘rinda Homidning esiga o‘zi-ning bir xatosi kelib tushdi: birinchi gal Otabek tilidan yozg‘an soxta xatini uning qo‘l yozuvini mulohaza qilmasdan yuborg‘an va bu kungacha bu sirni qutidor, Kumushbibilar tomonidan sezilib qolishidan qo‘rqib kelmakda edi. Endi  bu ikkinchi soxta xatni yozdirishda garchi hozir Otabekning qo‘lyozmasi o‘z qo‘lida bo‘lsa ham yana qo‘rqunchi yo‘q emas edi. Endigi xatni niho-yatda ehtiyot bilan nusxaga qarab yozdirishni ko‘nglidan o‘tkazdi-da, yana qaysi to‘g‘ridadir uzoq o‘ylab olg‘ach, Sodiqqa dedi:
+— Albatta bilmaysiz. Lekin mundan so‘ng yaxshi bilmog‘ingiz kerak, ozg‘ina yanglishib ketsangiz ham hamma qilg‘anlarimiz shamolg‘a uchadir, undan so‘ng...— to‘satdan bu o‘rinda Homidning esiga o‘zining bir xatosi kelib tushdi: birinchi gal Otabek tilidan yozg‘an soxta xatini uning qo‘l yozuvini mulohaza qilmasdan yuborg‘an va bu kungacha bu sirni qutidor, Kumushbibilar tomonidan sezilib qolishidan qo‘rqib kelmakda edi. Endi  bu ikkinchi soxta xatni yozdirishda garchi hozir Otabekning qo‘lyozmasi o‘z qo‘lida bo‘lsa ham yana qo‘rqunchi yo‘q emas edi. Endigi xatni nihoyatda ehtiyot bilan nusxaga qarab yozdirishni ko‘nglidan o‘tkazdi-da, yana qaysi to‘g‘ridadir uzoq o‘ylab olg‘ach, Sodiqqa dedi:
 
 — Inim Sodiqboy, sizga ham yana katta bir xizmat bor, basharti...
 
@@ -3720,7 +3720,7 @@ Sodiq o‘lturgan joydan qo‘lini Homidga uzatib «qaytmaysizmi?» deb so‘rad
 
 — Xotirjam’ bo‘ling, Sodiq deganingiz bunday xumsalikni jallodning qo‘lida ham qilmas, azbaroyi xudo.
 
-— Undan so‘ng ikkinchi shart: bu sir faqat ikkimiz-ning oramizdag‘ina qoladir, o‘zing ham sezgan bo‘lsang kerakkim, Jannat opani etka ovora qilishim uni ham bu sirdan tashqarida tutish uchun edi
+— Undan so‘ng ikkinchi shart: bu sir faqat ikkimizning oramizdag‘ina qoladir, o‘zing ham sezgan bo‘lsang kerakkim, Jannat opani etka ovora qilishim uni ham bu sirdan tashqarida tutish uchun edi
 
  — Ko‘nglingizni mendan juda to‘q tutabering, aka! Avg‘oni xanjaringizni beraman degan edingiz-a?
 
@@ -3730,7 +3730,7 @@ Sodiq o‘lturgan joydan qo‘lini Homidga uzatib «qaytmaysizmi?» deb so‘rad
 
 Uchinchi kundan buyoqqa qutidorning eshigi tevaragidan Sodiq ayrilmas edi... hozir kechki soat yettilar bo‘lib qolg‘ani uchun bu kun ham uning kelmasligiga qaror bergan va ketishni chog‘lar edi, lekin uzoqdan kelguchi birar otliqni ko‘rsa balki shu bo‘lmasin, deb yana kutib qolar edi. Ahvol bilish uchun bo‘lsa kerak, Homid ham otiga qiyshiq minib o‘tib ketdi. Savol nazari bilan qarag‘an edi, Sodiq boshini chayqab javob berdi. Nihoyat qutidor ham kundagi vaqtda bozordan qaytib uyiga kirdi. Vaqt shomg‘a yaqinlashib qolg‘anliqdan bitta-yarimta do‘konlar ham yopilib, o‘tkunchilar ham siyraksib qoldilar. Shuncha kutkanning o‘n daqiqasi deb bo‘lsa kerak, ul hamon shu o‘rtada aylanib yurar edi.
 
-Poyafzal rastasining sharqqa qarab tortilg‘an ko‘chasi boshidan bir to‘da yigitlar munga qarab kelar edilar. Boshda ul kelguchilarni tanimag‘an edi, yigitlar yaqinlashib kelgach, o‘zining o‘rtoqlari ekanini bilib o‘ngg‘aysizlana boshladi. O‘zini ulardan yashirish uchun qutidorning yo‘lagini jo‘blag‘an ham edi, yigitlardan bittasi: «Bu yerda Sodiq nima qilib yuribdir» deb yubordi, ikkinchi yigit «Sodiqboy, Sodiqboy!» bilan chaqirishg‘a tutinib, shuning ila Sodiq burilg‘an joyida to‘xtab qo-lishg‘a majbur bo‘ldi.
+Poyafzal rastasining sharqqa qarab tortilg‘an ko‘chasi boshidan bir to‘da yigitlar munga qarab kelar edilar. Boshda ul kelguchilarni tanimag‘an edi, yigitlar yaqinlashib kelgach, o‘zining o‘rtoqlari ekanini bilib o‘ngg‘aysizlana boshladi. O‘zini ulardan yashirish uchun qutidorning yo‘lagini jo‘blag‘an ham edi, yigitlardan bittasi: «Bu yerda Sodiq nima qilib yuribdir» deb yubordi, ikkinchi yigit «Sodiqboy, Sodiqboy!» bilan chaqirishg‘a tutinib, shuning ila Sodiq burilg‘an joyida to‘xtab qolishg‘a majbur bo‘ldi.
 
 — Nega bu yerda tegirmonchining ishsiz qolg‘an eshagidek junjayib o‘lturibsan, Sodiq? — dedi bir yigit. Boshqalar buning so‘ziga kulishdilar. Sodiq ham kulgiga ishtirok qilib, yigitlarning yaqinig‘a keldi.
 
@@ -3742,27 +3742,27 @@ Poyafzal rastasining sharqqa qarab tortilg‘an ko‘chasi boshidan bir to‘da 
 
 — Qanaqa bazmga?
 
-— Shamshodbekning bazmiga, hali Shamshodbek-ning to‘yidan xabaring yo‘qmi? Jur, Sodiq jiyanim, basharangmi, do‘lda qolg‘an tappimi?
+— Shamshodbekning bazmiga, hali Shamshodbekning to‘yidan xabaring yo‘qmi? Jur, Sodiq jiyanim, basharangmi, do‘lda qolg‘an tappimi?
 
 Sodiq ikkilanib javob berdi:
 
 — Man keyinroq boraman.
 
-— Eh xumsa, — dedi yigit va ariqdan sakrab So-diqning yonig‘a o‘tdi. Andijondagi Qaymoqxon ham kelibti, bazmi jamshid desang-chi, jur! — Yigit Sodiqni sudray boshladi. Boshqalar ham uning orqasidan itara ketdilar. Sodiq o‘rtoqlarining jabri ostida ilojsizgina borsa ham, lekin ikkinchi tomondan kutkanini bu kun ham kelmasligiga qarori ham yo‘q emas edi. O‘n-o‘n besh otlamdan so‘ng o‘rtoqlarig‘a itartirib o‘lturmasdan o‘z ixtiyoricha yuriy boshladi. Ko‘chaning janubiga qarab borar edilar. Oradag‘i g‘arbg‘a qarab tortilg‘an ko‘chani ham bosib to‘g‘rig‘a o‘ta boshlag‘an edilar, uzoq-dan ot yeldirib to‘g‘rig‘a kelguchi otliqni ko‘rgan Sodiq ko‘chaning o‘rtasida to‘xtadi. Haligi mushtumzo‘r yigit uni bir turtdi-da: — «Yur, yur, itbachcha, jinni-minni bo‘ldingmi?» deb sudray boshladi, boshqalar ham unga to‘rt tomondan chug‘urchiqdek yopishdilar. Shunday qilib «bechora» Sodiqni o‘z xolig‘a qo‘ymay ko‘chadan anchagina nariga surgab ketdilar. Ular bu ko‘chadan o‘ttuz-qirq adimlab uzoqlashg‘an ham edilar, haligi uzoqda ko‘rilgan otliq to‘riq yo‘rg‘asini qarsillatib katta ko‘chaga chiqdi va yigitlar kelgan tomong‘a — shimolga burildi. Sodiq ketar ekan, otliqqa burilib qaradi. Hasanalidan xat olg‘ani borg‘anida otxonada ko‘rgan qora to‘riq otni tanig‘ani on qo‘ltug‘ig‘a kirib olg‘an ro‘dapodan qutilishg‘a tirishib boqdi, lekin uhdasidan chiqolmag‘ach, ko‘zini yirtqichlarcha chaxchaytirib «it emgan da’yus!» dedi qo‘ltug‘idag‘i jonlik kishanga...
+— Eh xumsa, — dedi yigit va ariqdan sakrab Sodiqning yonig‘a o‘tdi. Andijondagi Qaymoqxon ham kelibti, bazmi jamshid desang-chi, jur! — Yigit Sodiqni sudray boshladi. Boshqalar ham uning orqasidan itara ketdilar. Sodiq o‘rtoqlarining jabri ostida ilojsizgina borsa ham, lekin ikkinchi tomondan kutkanini bu kun ham kelmasligiga qarori ham yo‘q emas edi. O‘n-o‘n besh otlamdan so‘ng o‘rtoqlarig‘a itartirib o‘lturmasdan o‘z ixtiyoricha yuriy boshladi. Ko‘chaning janubiga qarab borar edilar. Oradag‘i g‘arbg‘a qarab tortilg‘an ko‘chani ham bosib to‘g‘rig‘a o‘ta boshlag‘an edilar, uzoqdan ot yeldirib to‘g‘rig‘a kelguchi otliqni ko‘rgan Sodiq ko‘chaning o‘rtasida to‘xtadi. Haligi mushtumzo‘r yigit uni bir turtdi-da: — «Yur, yur, itbachcha, jinni-minni bo‘ldingmi?» deb sudray boshladi, boshqalar ham unga to‘rt tomondan chug‘urchiqdek yopishdilar. Shunday qilib «bechora» Sodiqni o‘z xolig‘a qo‘ymay ko‘chadan anchagina nariga surgab ketdilar. Ular bu ko‘chadan o‘ttuz-qirq adimlab uzoqlashg‘an ham edilar, haligi uzoqda ko‘rilgan otliq to‘riq yo‘rg‘asini qarsillatib katta ko‘chaga chiqdi va yigitlar kelgan tomong‘a — shimolga burildi. Sodiq ketar ekan, otliqqa burilib qaradi. Hasanalidan xat olg‘ani borg‘anida otxonada ko‘rgan qora to‘riq otni tanig‘ani on qo‘ltug‘ig‘a kirib olg‘an ro‘dapodan qutilishg‘a tirishib boqdi, lekin uhdasidan chiqolmag‘ach, ko‘zini yirtqichlarcha chaxchaytirib «it emgan da’yus!» dedi qo‘ltug‘idag‘i jonlik kishanga...
 
 * * *
 
-Uyoq-buyoqdan shom azoni eshitila boshlag‘an edi. Ma’lum otliq qutidorning darbozasida otini to‘xtatdida, o‘ng oyog‘ini uzangudan uzdi. Shu vaqtda shom namozidan qolmas uchun shoshilishib qutidor ham yo‘lakdan chiqib keldi. Otini ko‘chaning o‘rtasida qoldirib, qayin otasi bilan ko‘rishmak uchun yugirgan kuyavi oldida namozini ham unutkan qutidor dag‘-dag‘ titrab to‘xtag‘an edi. Ko‘rishmak uchun o‘ziga uzatilg‘an qo‘lni bo‘sh havoda qoldirib, darbozasi yonig‘a bordi. Bunday muomala oldida Otabekning qanday holda qo-lishi izohka uncha muhtoj bo‘lmasa kerak. Ul turgan joyida qoziqdek qoqilib qolg‘an edi. Qutidorning oldig‘a yurishnida bilmas, so‘zlashka ham tili kelmas edi.
+Uyoq-buyoqdan shom azoni eshitila boshlag‘an edi. Ma’lum otliq qutidorning darbozasida otini to‘xtatdida, o‘ng oyog‘ini uzangudan uzdi. Shu vaqtda shom namozidan qolmas uchun shoshilishib qutidor ham yo‘lakdan chiqib keldi. Otini ko‘chaning o‘rtasida qoldirib, qayin otasi bilan ko‘rishmak uchun yugirgan kuyavi oldida namozini ham unutkan qutidor dag‘-dag‘ titrab to‘xtag‘an edi. Ko‘rishmak uchun o‘ziga uzatilg‘an qo‘lni bo‘sh havoda qoldirib, darbozasi yonig‘a bordi. Bunday muomala oldida Otabekning qanday holda qolishi izohka uncha muhtoj bo‘lmasa kerak. Ul turgan joyida qoziqdek qoqilib qolg‘an edi. Qutidorning oldig‘a yurishnida bilmas, so‘zlashka ham tili kelmas edi.
 
 — Bu qanday harakat, ota?
 
 Qutidor titroq va hayajonli bir tovush bilan:
 
-— Uyatsizga maning uyimdan o‘rin yo‘q, uyatsiz bilan so‘zlashishka ham toqatim yo‘q... Boringiz, ma-ning eshigim yonida to‘xtamangiz! — dedi-da, o‘zini ichkariga oldi va darbozani yopib shildir-shildir zanjirini bog‘lay boshladi...
+— Uyatsizga maning uyimdan o‘rin yo‘q, uyatsiz bilan so‘zlashishka ham toqatim yo‘q... Boringiz, maning eshigim yonida to‘xtamangiz! — dedi-da, o‘zini ichkariga oldi va darbozani yopib shildir-shildir zanjirini bog‘lay boshladi...
 
 Otabek esini boshig‘a yig‘ib, mixlang‘an yeridan qo‘zg‘alg‘anda shom namozi o‘qulib bitkan, kishilar uylariga qayta boshlag‘anlar edi. Ul moshinavori kelib otig‘a mindi va «chuh» dedi, lekin ot qo‘zg‘almadi. Ikki-uch qamchidan so‘ng tolg‘a bog‘lang‘an tizgin shart etib uzilib ketkach, boya yurib ketkan otini o‘tkunchilardan bittasining bog‘lab turg‘anini esladi. «Chuh» dedi. Ot ko‘chaning sharqig‘a qarab ketdi.
 
-Bu ketishda uning hushi o‘zida deb aytish qiyin, shuning uchun otning boshini qayoqqa qarab solg‘ani ham belgulik emas, ehtimolki unga hozir ot yursa bas bo‘lg‘ay. Ot ko‘chaning ayrilishig‘a yetib «endi qayoqqa yuramiz» degandek to‘xtag‘an edi, egasi yana «chuh» deb javob berdi. Ot shimolga qarab burildi. Bu ko‘cha bilan uzoq yurgach, oltinchi faslda o‘qug‘uchi bilan ta-nishdirilg‘an B... mahallasiga chiqib, ot yana qay tomonga yurishni so‘rab to‘xtadi.
+Bu ketishda uning hushi o‘zida deb aytish qiyin, shuning uchun otning boshini qayoqqa qarab solg‘ani ham belgulik emas, ehtimolki unga hozir ot yursa bas bo‘lg‘ay. Ot ko‘chaning ayrilishig‘a yetib «endi qayoqqa yuramiz» degandek to‘xtag‘an edi, egasi yana «chuh» deb javob berdi. Ot shimolga qarab burildi. Bu ko‘cha bilan uzoq yurgach, oltinchi faslda o‘qug‘uchi bilan tanishdirilg‘an B... mahallasiga chiqib, ot yana qay tomonga yurishni so‘rab to‘xtadi.
 
 — Chuh.
 
@@ -3788,11 +3788,11 @@ Otabek kishi orqasidan ketdi, oldinma-keyin so‘zlashmasdangina ko‘chaning oy
 
 — Otdan qo‘ningiz, mehmon, — dedi otni Otabek qo‘lidan olg‘ach, — siz xurjiningizni olib yo‘lakdan to‘g‘rig‘a kiraberingiz, — dedi. Otabek xurjinni ko‘tarib eshikka kirdi, usti yopiq qop-qorong‘i yo‘lakdan o‘tib kattagina bir havliga chiqdi va xurjunni havlining o‘rtasig‘a eltib qo‘ydi. Kishi otni burchakdagi usti yopiq oxirg‘ami, sufagami bog‘lag‘ach, kelib xurjinini oldi.
 
-— Qani ayvong‘a, — deb yo‘l boshladi. Kishi Otabekni o‘tquzg‘ach, tokchadan sopol lagan bilan qovuqni olib chaqmoq surtdi. Sham’ yoqildi. Bu kishi qirq yoshlar chamaliq, qonsiz yuzlik, siyrakkina soqollik, qo‘y ko‘z, ko‘b vaqt madrasa riyozatini chekkannamo, qotma, uzun bo‘ylik bir odam edi. Ayvonning polos va asboblarida uncha boyliq ko‘rilmasa ham puxta, ozoda, chirk yuqturilmag‘an yo‘sunda yig‘ishtiril-g‘anlig‘idan egasining rind tabi’atlik ekaniga shahodat bermakda edi. Ayvonning so‘l tomonida ko‘rilgan bir eshik ila uymi, hujrami, borlig‘i bilinar edi.
+— Qani ayvong‘a, — deb yo‘l boshladi. Kishi Otabekni o‘tquzg‘ach, tokchadan sopol lagan bilan qovuqni olib chaqmoq surtdi. Sham’ yoqildi. Bu kishi qirq yoshlar chamaliq, qonsiz yuzlik, siyrakkina soqollik, qo‘y ko‘z, ko‘b vaqt madrasa riyozatini chekkannamo, qotma, uzun bo‘ylik bir odam edi. Ayvonning polos va asboblarida uncha boyliq ko‘rilmasa ham puxta, ozoda, chirk yuqturilmag‘an yo‘sunda yig‘ishtirilg‘anlig‘idan egasining rind tabi’atlik ekaniga shahodat bermakda edi. Ayvonning so‘l tomonida ko‘rilgan bir eshik ila uymi, hujrami, borlig‘i bilinar edi.
 
 Uy egasi Otabekni yaxshilab ko‘z ostidan o‘tquzg‘ach, so‘radi:
 
-— Qorningiz albatta ochdir, mehmon? — Otabekdan javob kutib turmay o‘zi hukum ham berib qo‘ydi. — Yo‘l bilan albatta ochiqqansiz, savzi-piyoz va go‘shtlarim hammasi tayyor, faqat o‘choqqa olov yoqsam, xolos, o‘zim ham hali xo‘rak qilg‘anim yo‘q, ko‘b emas ozg‘ina, bir chimdimgina qilaman. — Otabekning uzriga quloq bermay oshg‘a urnashka oldi. Otabek endi o‘tkan ishlarni ko‘z o‘ngidan o‘tkuza boshlag‘an edi. Bu kungi besh daqiqa orasida bo‘lib o‘tkan voqi’ani hech bir yo‘sun bilan miyasiga sig‘dira olmas, chindan bo‘lg‘an ish deb o‘ylashg‘a aqli bovar qilmas edi. Lekin quloqlari ostida hozirg‘ina aytilgan «Uyatsizga maning uyimdan o‘rin yo‘q... Boringiz, eshigim yonida to‘xtamangiz!» so‘zining sadosi qanday bo‘lsa ham unga bir haqiqatni ochiq so‘zlar va nafsida sezilgan xo‘rlanish va hayajon buni tasdiqlar, bugina emas yuziga yopilg‘an darboza-ning, shildir-shildir qilib bog‘langan zanjirning sadosi ham bu haqiqatni ta’kidlar edi. Bundan so‘ng Kumushning zaharlik muammo maktubi bir sidira ko‘z o‘ngidan o‘tib ketdi. Maktubdagi tushunishi qiyin bo‘lg‘an nukta va ishoratlar yana bir qayta zahar sochib o‘tkandek bo‘ldilar. Lekin bularning barchasini yig‘ib ochiq-oydin bir natija chiqarish kuchidan ojiz, go‘yo isitma vaqtida bo‘laturg‘an tuturiqsiz, bog‘lanishsiz alji-bilji holatni kechirib, ishni bir-birisiga bog‘lay bilmas edi. Ammo hozirgi daqiqada unga eng ochiq ta’sir etkan narsa: «Boringiz, eshigim yonida to‘xtamangiz!» jumlasi bo‘lib, to‘lqinlang‘an izzati nafsi hamisha «qora ohu ko‘zlarni» ko‘rishka o‘rganmish yurak ko‘zini xo‘rlik pardasi bilan yashirishg‘a tirishar edi. Voqia’n tug‘ilib erkalikdagina o‘skan, hayotning dag‘al muomalasidan begona, faqat uning chuchuk so‘zlarinigina tinglab kelgan Otabekka bu xo‘rlik turmishdan birinchi zarba edi. Shuning uchun Kumushka bag‘ishlang‘an yurak tugunini yeshilg‘an holda ko‘rar, go‘yo marvarid tugilgan harir ro‘ymol o‘g‘irliqdan so‘ng oyoq ostlarida bo‘m-bo‘sh yotqandek va egasi shu o‘g‘irlang‘an javohirotining alamini chekib turg‘andek edi.
+— Qorningiz albatta ochdir, mehmon? — Otabekdan javob kutib turmay o‘zi hukum ham berib qo‘ydi. — Yo‘l bilan albatta ochiqqansiz, savzi-piyoz va go‘shtlarim hammasi tayyor, faqat o‘choqqa olov yoqsam, xolos, o‘zim ham hali xo‘rak qilg‘anim yo‘q, ko‘b emas ozg‘ina, bir chimdimgina qilaman. — Otabekning uzriga quloq bermay oshg‘a urnashka oldi. Otabek endi o‘tkan ishlarni ko‘z o‘ngidan o‘tkuza boshlag‘an edi. Bu kungi besh daqiqa orasida bo‘lib o‘tkan voqi’ani hech bir yo‘sun bilan miyasiga sig‘dira olmas, chindan bo‘lg‘an ish deb o‘ylashg‘a aqli bovar qilmas edi. Lekin quloqlari ostida hozirg‘ina aytilgan «Uyatsizga maning uyimdan o‘rin yo‘q... Boringiz, eshigim yonida to‘xtamangiz!» so‘zining sadosi qanday bo‘lsa ham unga bir haqiqatni ochiq so‘zlar va nafsida sezilgan xo‘rlanish va hayajon buni tasdiqlar, bugina emas yuziga yopilg‘an darbozaning, shildir-shildir qilib bog‘langan zanjirning sadosi ham bu haqiqatni ta’kidlar edi. Bundan so‘ng Kumushning zaharlik muammo maktubi bir sidira ko‘z o‘ngidan o‘tib ketdi. Maktubdagi tushunishi qiyin bo‘lg‘an nukta va ishoratlar yana bir qayta zahar sochib o‘tkandek bo‘ldilar. Lekin bularning barchasini yig‘ib ochiq-oydin bir natija chiqarish kuchidan ojiz, go‘yo isitma vaqtida bo‘laturg‘an tuturiqsiz, bog‘lanishsiz alji-bilji holatni kechirib, ishni bir-birisiga bog‘lay bilmas edi. Ammo hozirgi daqiqada unga eng ochiq ta’sir etkan narsa: «Boringiz, eshigim yonida to‘xtamangiz!» jumlasi bo‘lib, to‘lqinlang‘an izzati nafsi hamisha «qora ohu ko‘zlarni» ko‘rishka o‘rganmish yurak ko‘zini xo‘rlik pardasi bilan yashirishg‘a tirishar edi. Voqia’n tug‘ilib erkalikdagina o‘skan, hayotning dag‘al muomalasidan begona, faqat uning chuchuk so‘zlarinigina tinglab kelgan Otabekka bu xo‘rlik turmishdan birinchi zarba edi. Shuning uchun Kumushka bag‘ishlang‘an yurak tugunini yeshilg‘an holda ko‘rar, go‘yo marvarid tugilgan harir ro‘ymol o‘g‘irliqdan so‘ng oyoq ostlarida bo‘m-bo‘sh yotqandek va egasi shu o‘g‘irlang‘an javohirotining alamini chekib turg‘andek edi.
 
 Uy egasi oshg‘a savzi bosib, Otabek yonig‘a keldi, ul boshqa hissiyot va fikrlarini vaqtinchag‘a unutib, o‘zini tetiklikka oldi. Uy egasi Otabek yonig‘a o‘lturar ekan, so‘radi:
 
@@ -3810,19 +3810,19 @@ Otabek manglayini qashib olg‘ach, javob berdi:
 
 — Birinchi kelishim...
 
-— Savdo vajhi bilan kelgandirsiz? — uy egasi Otabekning qiyofat va ust-boshidan savdogarga o‘xshat-qan edi.
+— Savdo vajhi bilan kelgandirsiz? — uy egasi Otabekning qiyofat va ust-boshidan savdogarga o‘xshatqan edi.
 
-— Yo‘q... Man asli Qo‘qong‘a kelgan edim, ammo Marg‘ilonda otam tanishlaridan bittasida ozroq olasimiz bo‘lib, shu kishiga uchrashib ketayin, deb Marg‘ilong‘a o‘tkan edim, — Otabek o‘zining yolg‘on-lashidan o‘ng‘aysizlanib bir oz to‘xtab oldi: — bu kishining qayer-da turishi manga ochiq ma’lum emas edi va Marg‘ilonda boshqa tanishim bo‘lmag‘anliqdan va vaqtning kechligidan adashib qoldim...
+— Yo‘q... Man asli Qo‘qong‘a kelgan edim, ammo Marg‘ilonda otam tanishlaridan bittasida ozroq olasimiz bo‘lib, shu kishiga uchrashib ketayin, deb Marg‘ilong‘a o‘tkan edim, — Otabek o‘zining yolg‘onlashidan o‘ng‘aysizlanib bir oz to‘xtab oldi: — bu kishining qayerda turishi manga ochiq ma’lum emas edi va Marg‘ilonda boshqa tanishim bo‘lmag‘anliqdan va vaqtning kechligidan adashib qoldim...
 
 Uy egasi kuldi:
 
-— Nasibdan qochib bo‘lmaydi, Shokirbek; bu kun kechasi menga mehmon bo‘lishingiz bor ekan. Uchra-shaturg‘an kishingizning oti nima?
+— Nasibdan qochib bo‘lmaydi, Shokirbek; bu kun kechasi menga mehmon bo‘lishingiz bor ekan. Uchrashaturg‘an kishingizning oti nima?
 
 — Komilboy...
 
 Uy egasi o‘ylab turdi-da:
 
-— Bizning bu yaqinlarda bunday kishi yo‘q, ehtimol nariga dahadadir, — dedi va turib oshig‘a qarab ketdi. Otabek o‘zining qip-qizil yolg‘onlashidan vijdoni oldida qizarindi. Ammo ul bir tomondan bunga majbur ham edi, chunki uning qutidor bilan qamalish va o‘lumga hukm etilish tarixi butun Marg‘ilong‘a mashhur bo‘lib, haqiqiy ismini yashirmay aytkanda, ehtimolki boshqa sirlarni ham ochmoqqa to‘g‘ri kelar edi. Uy egasi qozon yonig‘a ketkach, ul ham o‘rnidan turib havlig‘a tushdi. Ayvonning narigi yoni bilan sharqqa qarab kirilaturgan bir yo‘lak orqaliq bir boqchag‘ami, maydongami chiqi-lishini bilib shu yoqqa yurdi va kichikrak bir mevazorga chiqdi. Kechaning qorong‘ilig‘i ustiga mevalarning quyuq yaproqlari qo‘shilishib, bu maydon ayniqsa Ota-bekning hozirgi ko‘ngliga yaqinlashib kelar edi. Uning ko‘ngil mevasi bu kungi qora voqi’a bilan qanday o‘ralib, yo‘qolib ketgan bo‘lsa, bundagi daraxtlar ham o‘z mevalarini kecha rangi bilan bo‘yab, yashil yaproqlari ila ko‘mgan edilar, ya’ni bunda o‘skan daraxtlar qanday meva beradir — ajratish qiyin edi. Ul shu qorong‘izor bilan qo‘shilishib ketkandek va qorong‘iliqning quchog‘iga kira borg‘andek mevazorning ichkarisiga yuriy bordi. Va nihoyat butoqlari bag‘rig‘a solinib tush-kan bir daraxtning ostig‘a o‘lturdi va bu o‘lturishda uzoq fursat qotib qolg‘andek harakatsiz edi. O‘n besh daqiqalardan so‘ng ichiga yel qamalg‘an puvvakdek ufff etib yuborgach, o‘rnidan turdi. Boqchaning kunbotari bilan xarobazor imoratlarni yonlab yurdi.
+— Bizning bu yaqinlarda bunday kishi yo‘q, ehtimol nariga dahadadir, — dedi va turib oshig‘a qarab ketdi. Otabek o‘zining qip-qizil yolg‘onlashidan vijdoni oldida qizarindi. Ammo ul bir tomondan bunga majbur ham edi, chunki uning qutidor bilan qamalish va o‘lumga hukm etilish tarixi butun Marg‘ilong‘a mashhur bo‘lib, haqiqiy ismini yashirmay aytkanda, ehtimolki boshqa sirlarni ham ochmoqqa to‘g‘ri kelar edi. Uy egasi qozon yonig‘a ketkach, ul ham o‘rnidan turib havlig‘a tushdi. Ayvonning narigi yoni bilan sharqqa qarab kirilaturgan bir yo‘lak orqaliq bir boqchag‘ami, maydongami chiqilishini bilib shu yoqqa yurdi va kichikrak bir mevazorga chiqdi. Kechaning qorong‘ilig‘i ustiga mevalarning quyuq yaproqlari qo‘shilishib, bu maydon ayniqsa Otabekning hozirgi ko‘ngliga yaqinlashib kelar edi. Uning ko‘ngil mevasi bu kungi qora voqi’a bilan qanday o‘ralib, yo‘qolib ketgan bo‘lsa, bundagi daraxtlar ham o‘z mevalarini kecha rangi bilan bo‘yab, yashil yaproqlari ila ko‘mgan edilar, ya’ni bunda o‘skan daraxtlar qanday meva beradir — ajratish qiyin edi. Ul shu qorong‘izor bilan qo‘shilishib ketkandek va qorong‘iliqning quchog‘iga kira borg‘andek mevazorning ichkarisiga yuriy bordi. Va nihoyat butoqlari bag‘rig‘a solinib tushkan bir daraxtning ostig‘a o‘lturdi va bu o‘lturishda uzoq fursat qotib qolg‘andek harakatsiz edi. O‘n besh daqiqalardan so‘ng ichiga yel qamalg‘an puvvakdek ufff etib yuborgach, o‘rnidan turdi. Boqchaning kunbotari bilan xarobazor imoratlarni yonlab yurdi.
 
 Otabek ayvong‘a qaytib kelganda, uy egasi oshni damlab bo‘lib ayvonda kutib o‘ltirmakda edi.
 
@@ -3832,7 +3832,7 @@ Otabek ayvong‘a qaytib kelganda, uy egasi oshni damlab bo‘lib ayvonda kutib 
 
 — Kasbim to‘qug‘uchiliq, Shokirbek, — dedi uy egasi. Otabek so‘zni tugalmaganligini bilib, uning og‘zig‘a qarab turar edi:
 
-— Doim zaxda o‘lturib ishlaganimdanmi yoki o‘zimning tabi’atimda zaiflik bormi, ish qilib nima bo‘lsa ham ko‘p vaqtdan beri bedarmon tortib yuribman,— dedi va davom etdi, — goho ko‘krak ham og‘rib qo‘yadir. Yaqinlarda tabiblarga ko‘rsatkan edim,  qoningiz oz, qimiz iching, xo‘rak oldidan maviz isti’mol qiling, deb kengash berdilar. Ularning kengashi bo‘yun-cha uch-to‘rt kun qimiz va maviz iste’mol qilib boqqan edim, voqi’an bir muncha foydasi ham ma’lum bo‘ldi. Sizga buni so‘zlab shuni aytmakchimanki, osh oldidan bir-ikki piyola maviz ichib yuborsam, albatta bunga sizning qarshilig‘ingiz bo‘lmas-a? — dedi va kuldi.
+— Doim zaxda o‘lturib ishlaganimdanmi yoki o‘zimning tabi’atimda zaiflik bormi, ish qilib nima bo‘lsa ham ko‘p vaqtdan beri bedarmon tortib yuribman,— dedi va davom etdi, — goho ko‘krak ham og‘rib qo‘yadir. Yaqinlarda tabiblarga ko‘rsatkan edim,  qoningiz oz, qimiz iching, xo‘rak oldidan maviz isti’mol qiling, deb kengash berdilar. Ularning kengashi bo‘yuncha uch-to‘rt kun qimiz va maviz iste’mol qilib boqqan edim, voqi’an bir muncha foydasi ham ma’lum bo‘ldi. Sizga buni so‘zlab shuni aytmakchimanki, osh oldidan bir-ikki piyola maviz ichib yuborsam, albatta bunga sizning qarshilig‘ingiz bo‘lmasa? — dedi va kuldi.
 
 — Qanday qarshilig‘im bo‘lsin, siz ma’zursiz.
 
@@ -3846,7 +3846,7 @@ To‘g‘risi ham Otabek ichkulukdan qattig‘ hazar qilar va bu kungacha mayni 
 
 — Aniq ichmaganmisiz? — deb yana so‘rag‘an edi, Otabek boshni chayqash bilan kifoyalandi.
 
-— Qattig‘ uzr bo‘lmag‘anda ichmagan ham ma’-qul,— dedi va ikkinchi piyolani to‘ldirar ekan, davom qildi,— lekin bu narsa bir tomondan kishining salomatligiga foyda bersa, ikkinchi jihatdan tiriklikning qayg‘u va alamlarini-da unutdirib turar ekan. Boshimg‘a o‘lguncha unuta olmasliq qayg‘u-hasratlar tushdi, Shokirbek. Ayniqsa keyingi yillarda o‘zimga hech bir qayerdan ovinchoq topolmay, nihoyat shu achchig‘ suv bilan ovinaturg‘an xolg‘a kelib qoldim, — dedi va uzoq tin olib to‘lg‘izg‘an piyolasini oldig‘a qo‘ydi. Ikkisi ham bir necha vaqt sukutda qoldilar. Ul ikkinchi piyolani ichkach, Otabekni diqqat bilan kuzatib chiqdi.
+— Qattig‘ uzr bo‘lmag‘anda ichmagan ham ma’qul,— dedi va ikkinchi piyolani to‘ldirar ekan, davom qildi,— lekin bu narsa bir tomondan kishining salomatligiga foyda bersa, ikkinchi jihatdan tiriklikning qayg‘u va alamlarini-da unutdirib turar ekan. Boshimg‘a o‘lguncha unuta olmasliq qayg‘u-hasratlar tushdi, Shokirbek. Ayniqsa keyingi yillarda o‘zimga hech bir qayerdan ovinchoq topolmay, nihoyat shu achchig‘ suv bilan ovinaturg‘an xolg‘a kelib qoldim, — dedi va uzoq tin olib to‘lg‘izg‘an piyolasini oldig‘a qo‘ydi. Ikkisi ham bir necha vaqt sukutda qoldilar. Ul ikkinchi piyolani ichkach, Otabekni diqqat bilan kuzatib chiqdi.
 
 — Agar yanglishmasam, siz ham bir oz qayg‘uliroq ko‘rinasiz mehmon, bir piyolani ichib yubormaysizmi?
 
@@ -3856,11 +3856,11 @@ To‘g‘risi ham Otabek ichkulukdan qattig‘ hazar qilar va bu kungacha mayni 
 
 — Man mavizni tamom shar’iy qilib tayyorlayman, tunov kun mahallamizning oxunlari ham halollig‘iga fatvo berib ketdilar.
 
-Otabek piyolani olishg‘a majbur bo‘ldi. Uy egasining aytkanidek maviz juda ham tiniq, yaxshi chiqg‘an ko‘kchoy kabi musaffo edi. Piyolaga uzoq qarab turmay ichib ham yubordi. Och qoring‘a tushkan o‘tkir may vijj etdirib me’dani qaynatdi-da, tomoq ostini lovullatmoq-qa oldi. Otabekka birinchi piyolani ichirg‘andan so‘ng, uy egasi oshni suzishka ketdi.
+Otabek piyolani olishg‘a majbur bo‘ldi. Uy egasining aytkanidek maviz juda ham tiniq, yaxshi chiqg‘an ko‘kchoy kabi musaffo edi. Piyolaga uzoq qarab turmay ichib ham yubordi. Och qoring‘a tushkan o‘tkir may vijj etdirib me’dani qaynatdi-da, tomoq ostini lovullatmoqqa oldi. Otabekka birinchi piyolani ichirg‘andan so‘ng, uy egasi oshni suzishka ketdi.
 
 # 31. Baxt va baxtsizlik
 
-Oshni suzib keltirgach, mehmonni oshg‘a taklif qi-lishdan burun yana toqchadagi ko‘vachani olib bir pi-yolani to‘ldirdi va Otabekka uzatdi.
+Oshni suzib keltirgach, mehmonni oshg‘a taklif qilishdan burun yana toqchadagi ko‘vachani olib bir piyolani to‘ldirdi va Otabekka uzatdi.
 
 — Iching buni ham, so‘ngra oshni yeymiz, — dedi. Bu gal uncha qistatishqa to‘g‘ri kelmadi, birinchi piyola bilan uning ko‘z o‘nglari jimirlashmakka va o‘zida bir yengillik his etmakka boshlag‘an va bu ikkinchi piyola go‘yo «meni ichsang tag‘in ham yengil tortasan», der edi. Otabekning ikkinchi piyolasidan so‘ng oshg‘a o‘lturdilar. Bitta «don»  hazmini ham tasavvur qilmag‘an uning me’dasi ketma-ket tushib turg‘an luqmalarni e’tirozsiz qabul qilmoqda edi. Bunday ishtihoni, ehtimolki, ul o‘z umrida birinchi martaba ko‘rgandir. Tomoq orasida uy egasining bergan savollariga yaxshi javob berganidek, o‘zi ham ba’zi so‘zlarni to‘qib yubormoqda, boyag‘i oz so‘zliliklar o‘rnini ezmalik bo‘lmasa ham mo‘’tadil bir hol olg‘an edi.
 
@@ -3900,7 +3900,7 @@ Otabek so‘rag‘uchining qanday muddaosi borlig‘ig‘a tushunmay qoldi.
 
 — Onamning yoqtirishi bilan.
 
-— Barakalla, — dedi uy egasi va, — manimcha, hamma balo o‘zing ko‘rib, suyib uylanishda, — dedi va eshitkuchisi kutmagan joyda sukutka ketdi. Otabek bir ko‘ynakni o‘zidan burun yirtkan kishi to‘g‘risida go‘yo o‘z sarguzashtining eski tarixini mulohaza qila bosh-lag‘an, qarshisida o‘lturg‘uchini-da, qayin ota eshigidan quvlang‘an kishi deb bilgan edi. Qayin otang sani ham quvladimi, deb aytmasa ham shunga yaqin bo‘lg‘an «suygan xotiningiz sizni tashlab ketdimi?» degan savolni berdi. Uy egasi boshini chayqadi:
+— Barakalla, — dedi uy egasi va, — manimcha, hamma balo o‘zing ko‘rib, suyib uylanishda, — dedi va eshitkuchisi kutmagan joyda sukutka ketdi. Otabek bir ko‘ynakni o‘zidan burun yirtkan kishi to‘g‘risida go‘yo o‘z sarguzashtining eski tarixini mulohaza qila boshlag‘an, qarshisida o‘lturg‘uchini-da, qayin ota eshigidan quvlang‘an kishi deb bilgan edi. Qayin otang sani ham quvladimi, deb aytmasa ham shunga yaqin bo‘lg‘an «suygan xotiningiz sizni tashlab ketdimi?» degan savolni berdi. Uy egasi boshini chayqadi:
 
 — Tashlab ketishka — ketdi, lekin o‘z ixtiyoricha emas, — dedi. Otabek bu so‘zdan so‘ng buning ham qayin otasi yoki qayin onasi tomonidan zulm ko‘rganiga ishong‘an edi.
 
@@ -3918,9 +3918,9 @@ O‘z sarguzashti bilan farqsizg‘a o‘xshab ko‘ringan bu hikoyani eshitishk
 
 Kunlardan bir kun hali kishidan qochar darajaga yetmagan o‘n uch-o‘n to‘rt yoshlar chamaliq do‘ndiqqina bir qiz kelib, men chiqarg‘an yangi nusxa shohidan so‘radi. Qizning so‘rag‘an nusxasi to‘qilib va sotilib ketkan edi. Shuning uchun «yo‘q» deb javob berdim. Qiz ko‘zini jovdiratib turib, «maning uchun to‘qib berolmaysizmi?» deb so‘radi. Men qizning yuziga qarab, «mumkin emas opa, bir kiyimlik shohi deb nusxa bo‘yash og‘ir», dedim. Qiz so‘zni aylantirib mendan va’da olishg‘a tirishar edi. Men so‘z orasida yana unga qarab oldim. Yonimdag‘i xalfalardan bittasi qizg‘a o‘la, «to‘qib bering, usta, opani xafa qilmang!» deb qo‘ydi. Uchunchi qarashda o‘zimda qizg‘a qarshi bir yaqinliq his etkan, unga uzoqqina qarab qolishg‘a majbur bo‘lg‘an edim. Garchi qiz aytkan nusxani tayyorlash og‘ir bo‘lsa ham qandaydir bir kuch ta’sirida haligi qizg‘a va’da berib yuboribman. Ul chiqib ketkach, qanday va’da berganimni o‘ylab ko‘rib, va’da kuni kelsa to‘quy olmadim derman, degan so‘zni ko‘nglimdan o‘tquzdim, lekin qizning gunohsiz o‘ynab turg‘an qora ko‘zlari, qizil olmadek taram-taram yuzlari hamon ko‘z o‘ngimda ko‘rinib turar edilar va «maning uchun to‘qib berolmaysizmi?» so‘zi quloq ostimda takror aytilgandek bo‘lar edilar.
 
-Bir necha kun shu yo‘sun ikkilanib yurg‘ach, niho-yat o‘zimga tushunilmagan bir savq ostida va’damni ifoga ham boshlabman, bir kiyim shohi, deb o‘ttuz kiyim bo‘laturg‘an ipakni bo‘yash, tanda, arqoq, go‘la mashaq-qatlari ko‘zimga hech ko‘rinibdir. Va’damdan ikki kun ilgariyoq shohini to‘qib, uning kelar yo‘lini poylar edim, ul kelmas edi. Nihoyat va’da kuni ham kelib o‘tdi, kel-madi. Sizga shuni ham aytib qo‘yayki, bir ko‘rgan kishingizning tusini albatta uzoq fursat xotiringizda tutolmaysiz, lekin bu qiz to‘g‘risida man tamom boshqacha holatda bo‘ldim: shundoqki, uning qoshini, ko‘zini, tusini, qo‘g‘urchoqdek qaddini ko‘z o‘ngimda tuta-tuta tamom bir yillik bilishlardek bo‘lib qolibman. Uning tovush ohanglari qulog‘im xotirasida u daraja yaxshi saqlanmag‘an bo‘lsa-da, ammo «maning uchun to‘qib berolmaysizmi?» so‘zini hozirg‘ina eshitkandek bo‘lar edim.
+Bir necha kun shu yo‘sun ikkilanib yurg‘ach, nihoyat o‘zimga tushunilmagan bir savq ostida va’damni ifoga ham boshlabman, bir kiyim shohi, deb o‘ttuz kiyim bo‘laturg‘an ipakni bo‘yash, tanda, arqoq, go‘la mashaqqatlari ko‘zimga hech ko‘rinibdir. Va’damdan ikki kun ilgariyoq shohini to‘qib, uning kelar yo‘lini poylar edim, ul kelmas edi. Nihoyat va’da kuni ham kelib o‘tdi, kelmadi. Sizga shuni ham aytib qo‘yayki, bir ko‘rgan kishingizning tusini albatta uzoq fursat xotiringizda tutolmaysiz, lekin bu qiz to‘g‘risida man tamom boshqacha holatda bo‘ldim: shundoqki, uning qoshini, ko‘zini, tusini, qo‘g‘urchoqdek qaddini ko‘z o‘ngimda tuta-tuta tamom bir yillik bilishlardek bo‘lib qolibman. Uning tovush ohanglari qulog‘im xotirasida u daraja yaxshi saqlanmag‘an bo‘lsa-da, ammo «maning uchun to‘qib berolmaysizmi?» so‘zini hozirg‘ina eshitkandek bo‘lar edim.
 
-Va’da kunidan uch-to‘rt kun o‘tib ketkan bo‘lsa ham hanuz ul kelmas edi. Men uning ko‘chasini so‘rab qolmag‘animdan xafa bo‘lar edim. Chunki, shohini o‘zim eltib berishka ham endi hozirlanib qolg‘an edim. Bu kutish kunlarimda na uchundir yonimdag‘i xalfa shogirdlar bilan bo‘laturg‘an muomalalarim ham o‘zgara boshlag‘an, ya’ni so‘zlarim dag‘al va tundlikka aylangan, go‘yo buning ila Alining kekini Validan olar edim.  Nihoyat va’daning beshinchi kuni qiz keldi. Qizni ko‘rish bilan men borliq-yo‘qliq holatda qolg‘an, bir necha zamon maning uchun so‘z topish ham qiyinlashqan edi. Qiz shohini so‘ramay menga termulib turar edi. Uning minnatdorchiligini faqat shohi bilan olmoq-chi bo‘lg‘anim uchun bu hol menga og‘ir keldi. «Nega va’daga kelmadingiz?» dedim. Qiz o‘ng‘aysizlanib, gunohkorlarcha ko‘zini yerga tikkani holda so‘radi:
+Va’da kunidan uch-to‘rt kun o‘tib ketkan bo‘lsa ham hanuz ul kelmas edi. Men uning ko‘chasini so‘rab qolmag‘animdan xafa bo‘lar edim. Chunki, shohini o‘zim eltib berishka ham endi hozirlanib qolg‘an edim. Bu kutish kunlarimda na uchundir yonimdag‘i xalfa shogirdlar bilan bo‘laturg‘an muomalalarim ham o‘zgara boshlag‘an, ya’ni so‘zlarim dag‘al va tundlikka aylangan, go‘yo buning ila Alining kekini Validan olar edim.  Nihoyat va’daning beshinchi kuni qiz keldi. Qizni ko‘rish bilan men borliq-yo‘qliq holatda qolg‘an, bir necha zamon maning uchun so‘z topish ham qiyinlashqan edi. Qiz shohini so‘ramay menga termulib turar edi. Uning minnatdorchiligini faqat shohi bilan olmoqchi bo‘lg‘anim uchun bu hol menga og‘ir keldi. «Nega va’daga kelmadingiz?» dedim. Qiz o‘ng‘aysizlanib, gunohkorlarcha ko‘zini yerga tikkani holda so‘radi:
 
 — Shohini sotib yubordingizmi?
 
@@ -3974,7 +3974,7 @@ Otabek uni ortiqcha bir e’tibor bilan eshitar edi, sarxushchasiga:
 
 Usta Alim davom etdi:
 
-— Menga uch tanganing ahamiyati yo‘q edi. Ammo Saodat bilan bog‘lanib turishim uchun bu uch tanga ming tanganing ishini qilar edi. Oradan o‘n kunni o‘tkuzib, uch tanga bahonasi bilan Saodatning uyiga bordim. Saodat xolasining uyiga ketkan ekan, onasig‘a o‘zimni tanitib, devor orqaliq anchagina so‘zlashdik: eri o‘lib erkaksiz qolg‘andan, ip yigirib ovqat o‘tkarganidan va qizining kengashmasdan shohi buyurg‘anidan hasrat qilib ketdi; so‘zining oxirida yana bir hafta kutib tu-rishimni iltimos qildi. Bir haftadan so‘ng aloqani uzib qo‘yish maning tinkamni quritaturg‘an bo‘lg‘ani  uchun ishni boshqa rejada yurgizmakchi bo‘lib aytdim: — O‘zingiz ip yigirib, kun ko‘rib turgan bo‘lsangiz, sizga uch tanga emas, uch pul berish ham og‘ir ekan, agarda sizga ma’qul bo‘lsa ko‘nglimga bir gap keladir, shundoq-ki, siz erkaksiz bo‘lg‘aningizdak, men ota-onasiz yolg‘iz yigitman.. Ko‘pincha kir yuvdirish va yirtiq-yamoq vajhlaridan qiynalaman. O‘sha sizdagi pul evaziga bir necha vaqt kir-pirimga qarab, yirtiqyamog‘ imni yamab bersangiz, qandoq bo‘lar ekan... Kampir bu so‘zimni mamnuniyat bilan qabul qildi va ertasi kunga kirlarimni olib kelish uchun Saodatni yubormoqchi bo‘ldi. Shundoq qilib bu kun bog‘lanishni yaxshi asoska qurib qaytdim. Ertasiga Saodat kelib kirlarimni olib ketdi. Uch kundan so‘ng yuvilgan kirlarni keltirib, to‘quv do‘konimning yonida anchagina qarab o‘lturdi. Men uning kelishi uchun har hafta panjshanba kunini belguladim. Kundan-kun Saodatka qattig‘roq bog‘lana borg‘animni onglar edim, panjshanbani hayit singari qarshilar edim. Oradan uch-to‘rt hafta o‘tkandan so‘ng qo‘lig‘a «oyingga eltib ber» deb yigirma-o‘ttiz chaqa pul ham berdim. Saodat bilan aloqa qilg‘animning to‘rtinchi oyida ramazon hayiti keldi. Fitir ro‘za bahonasi bilan Saodat uchun sakkiz tepki xon atlas, onasi bilan ukasiga bo‘z ko‘ynak qilib, Saodatlarning uyiga o‘zim chaqirib bordim. Saodat meni yo‘lakdan qarshiladi va gunohsizcha qo‘limdan tutib ichkariga boshladi. Men: — Saodat, esingni ye-dingmi, onang mendan qochmaydimi?— dedim. Saodat tortishida davom etib:
+— Menga uch tanganing ahamiyati yo‘q edi. Ammo Saodat bilan bog‘lanib turishim uchun bu uch tanga ming tanganing ishini qilar edi. Oradan o‘n kunni o‘tkuzib, uch tanga bahonasi bilan Saodatning uyiga bordim. Saodat xolasining uyiga ketkan ekan, onasig‘a o‘zimni tanitib, devor orqaliq anchagina so‘zlashdik: eri o‘lib erkaksiz qolg‘andan, ip yigirib ovqat o‘tkarganidan va qizining kengashmasdan shohi buyurg‘anidan hasrat qilib ketdi; so‘zining oxirida yana bir hafta kutib turishimni iltimos qildi. Bir haftadan so‘ng aloqani uzib qo‘yish maning tinkamni quritaturg‘an bo‘lg‘ani  uchun ishni boshqa rejada yurgizmakchi bo‘lib aytdim: — O‘zingiz ip yigirib, kun ko‘rib turgan bo‘lsangiz, sizga uch tanga emas, uch pul berish ham og‘ir ekan, agarda sizga ma’qul bo‘lsa ko‘nglimga bir gap keladir, shundoqki, siz erkaksiz bo‘lg‘aningizdak, men ota-onasiz yolg‘iz yigitman.. Ko‘pincha kir yuvdirish va yirtiq-yamoq vajhlaridan qiynalaman. O‘sha sizdagi pul evaziga bir necha vaqt kir-pirimga qarab, yirtiqyamog‘ imni yamab bersangiz, qandoq bo‘lar ekan... Kampir bu so‘zimni mamnuniyat bilan qabul qildi va ertasi kunga kirlarimni olib kelish uchun Saodatni yubormoqchi bo‘ldi. Shundoq qilib bu kun bog‘lanishni yaxshi asoska qurib qaytdim. Ertasiga Saodat kelib kirlarimni olib ketdi. Uch kundan so‘ng yuvilgan kirlarni keltirib, to‘quv do‘konimning yonida anchagina qarab o‘lturdi. Men uning kelishi uchun har hafta panjshanba kunini belguladim. Kundan-kun Saodatka qattig‘roq bog‘lana borg‘animni onglar edim, panjshanbani hayit singari qarshilar edim. Oradan uch-to‘rt hafta o‘tkandan so‘ng qo‘lig‘a «oyingga eltib ber» deb yigirma-o‘ttiz chaqa pul ham berdim. Saodat bilan aloqa qilg‘animning to‘rtinchi oyida ramazon hayiti keldi. Fitir ro‘za bahonasi bilan Saodat uchun sakkiz tepki xon atlas, onasi bilan ukasiga bo‘z ko‘ynak qilib, Saodatlarning uyiga o‘zim chaqirib bordim. Saodat meni yo‘lakdan qarshiladi va gunohsizcha qo‘limdan tutib ichkariga boshladi. Men: — Saodat, esingni yedingmi, onang mendan qochmaydimi?— dedim. Saodat tortishida davom etib:
 
 — Qochmaydi, o‘zi menga ustakang kelsa qochmayman, degan.
 
@@ -3984,13 +3984,13 @@ Men Saodatning yo‘lboshchilig‘i bilan ichkariga kirdim. Ayvonning oldida Sao
 
 — Saodat sizni xudda o‘z akasidek yaxshi ko‘radir, tunov kun iroqi sobun olg‘il, deb o‘ttuz pul bergan ekansiz. Sobunni olib kelgach, yotib uyqusi kelmadi, voy ustakamdan aylanay, voy ustakamning umrini xudo baxtimga uzun qilsin, deb butun tongni tong otdirib duo qilib chiqdi.
 
-Bu so‘zni kampir so‘zlar ekan, men o‘ng‘aysizlanib ketib yer ostidan Saodatka qarab qo‘ydim. Saodat qizarib-bo‘zarib chetka burilib olg‘an edi. Kampir davom etdi: — Munchalik bizning holimizg‘a qayish-g‘aningiz uchun besh vaqt namozning oldida men ham haqqingizga duo qilishni unutmayman va hafta sayin qilib turg‘an marhamatingizni ko‘rib o‘ylayman: xudo bandasiga mehribon, holimizning rahmini yeb saxovatlik bu yigitni bizga uchratdi deb, ko‘nglingizdagi har na tilagingiz o‘ziga ayyondir. Siz yatimlarning rahmini yesangiz, sizning g‘amingizni o‘zi yesin. Kampir bir uflab olg‘ach, dedi: — Manglayim sho‘rlik ekan, bolam, Saodatning Qayumjon otliq bir akasi bor edi, yoshi yettiga chiqib, otasi rahmatlik endigina to‘y qilaman deb turg‘anda, qizamiq degan bir falakat kasal bilan og‘rib dunyodan o‘tdi, buning ustiga Saodatning otasi ham marhum bo‘lib bizlarni ora yo‘lda qoldirib ketdi. Loaqal shu bola bo‘lg‘anda ham edi, biz bu yo‘sun og‘ir kunlarga qolmasmi edik, deb o‘ylayman, — ko‘z yoshisini artib so‘zini bitirdi. — Bandasining qo‘lidan kelaturgani oh-vohdan nariga o‘ta olmas ekan, bolam!..
+Bu so‘zni kampir so‘zlar ekan, men o‘ng‘aysizlanib ketib yer ostidan Saodatka qarab qo‘ydim. Saodat qizarib-bo‘zarib chetka burilib olg‘an edi. Kampir davom etdi: — Munchalik bizning holimizg‘a qayishg‘aningiz uchun besh vaqt namozning oldida men ham haqqingizga duo qilishni unutmayman va hafta sayin qilib turg‘an marhamatingizni ko‘rib o‘ylayman: xudo bandasiga mehribon, holimizning rahmini yeb saxovatlik bu yigitni bizga uchratdi deb, ko‘nglingizdagi har na tilagingiz o‘ziga ayyondir. Siz yatimlarning rahmini yesangiz, sizning g‘amingizni o‘zi yesin. Kampir bir uflab olg‘ach, dedi: — Manglayim sho‘rlik ekan, bolam, Saodatning Qayumjon otliq bir akasi bor edi, yoshi yettiga chiqib, otasi rahmatlik endigina to‘y qilaman deb turg‘anda, qizamiq degan bir falakat kasal bilan og‘rib dunyodan o‘tdi, buning ustiga Saodatning otasi ham marhum bo‘lib bizlarni ora yo‘lda qoldirib ketdi. Loaqal shu bola bo‘lg‘anda ham edi, biz bu yo‘sun og‘ir kunlarga qolmasmi edik, deb o‘ylayman, — ko‘z yoshisini artib so‘zini bitirdi. — Bandasining qo‘lidan kelaturgani oh-vohdan nariga o‘ta olmas ekan, bolam!..
 
 Men ko‘ngil ko‘targan bo‘ldim:
 
-— Oldingizda yosh bo‘lsalar ham qizingiz va o‘g‘lingiz bor ekan, bu kun bo‘lmasa ertaga axir siz ham yorug‘liq kunga chiqib qolarsiz, ona, — dedim va kelturgan narsamni kampirning oldig‘a surib: — Shu arzi-mag‘an narsani Saodat bilan ukasiga hayitlikka olib kelgan edim, bu aybim uchun albatta mendan koyimassiz, dedim.
+— Oldingizda yosh bo‘lsalar ham qizingiz va o‘g‘lingiz bor ekan, bu kun bo‘lmasa ertaga axir siz ham yorug‘liq kunga chiqib qolarsiz, ona, — dedim va kelturgan narsamni kampirning oldig‘a surib: — Shu arzimag‘an narsani Saodat bilan ukasiga hayitlikka olib kelgan edim, bu aybim uchun albatta mendan koyimassiz, dedim.
 
-— Odamgarchilig‘ingizdan o‘rgulay, — dedi kampir va og‘zig‘a kelgan so‘zlar bilan duo minnatdorchilik qila boshladi. Boyag‘i so‘zdan keyin uyalg‘anicha bizdan uzoq-roqda o‘lturgan Saodat sekingina bizning yong‘a keldi va qog‘ozg‘a o‘ralg‘an kiyimlikni ochib atlasni oldi. «Bu mengami?» deb mendan so‘radi va javobimni kutib ham turmay yo‘llik bo‘zni oldi. «Bu Sayfiga», dedi. Uning orasidag‘i odimi bo‘zni ko‘rub: «Bu oyimga», dedi. Saodat bu narsalarni juda oddiy qilib ko‘rdi va soddacha haligi so‘zlarni aytib qo‘ydi. Go‘yo bu narsalarni ilgaridan kutkan edi. Atlasni yaxshilab ko‘rib chiqg‘ach, yoqtirg‘andek bo‘ldi, bir menga va bir atlaska qarab turib nimadir aytmakchi bo‘lsa ham aytalmadi. Men nima demakchi bo‘lg‘anlig‘ini sezgan edim. Bu orada biz kampir bilan hasratlashib turg‘an edik, ul kelib so‘zni bo‘ldi:
+— Odamgarchilig‘ingizdan o‘rgulay, — dedi kampir va og‘zig‘a kelgan so‘zlar bilan duo minnatdorchilik qila boshladi. Boyag‘i so‘zdan keyin uyalg‘anicha bizdan uzoqroqda o‘lturgan Saodat sekingina bizning yong‘a keldi va qog‘ozg‘a o‘ralg‘an kiyimlikni ochib atlasni oldi. «Bu mengami?» deb mendan so‘radi va javobimni kutib ham turmay yo‘llik bo‘zni oldi. «Bu Sayfiga», dedi. Uning orasidag‘i odimi bo‘zni ko‘rub: «Bu oyimga», dedi. Saodat bu narsalarni juda oddiy qilib ko‘rdi va soddacha haligi so‘zlarni aytib qo‘ydi. Go‘yo bu narsalarni ilgaridan kutkan edi. Atlasni yaxshilab ko‘rib chiqg‘ach, yoqtirg‘andek bo‘ldi, bir menga va bir atlaska qarab turib nimadir aytmakchi bo‘lsa ham aytalmadi. Men nima demakchi bo‘lg‘anlig‘ini sezgan edim. Bu orada biz kampir bilan hasratlashib turg‘an edik, ul kelib so‘zni bo‘ldi:
 
 — Ustaka, — dedi, men qaradim. — Ro‘zamisiz?
 
@@ -4004,15 +4004,15 @@ Men ko‘ngil ko‘targan bo‘ldim:
 
 — Akangga har narsa qilsang ham arziydir, qizim,— dedi kampir va na uchundir ko‘ziga yosh oldi, men ham arang ko‘z yoshimni to‘xtatib qoldim.
 
-— Bo‘lmasa bu kun iftor qilaqoling. — Saodatning bu so‘ziga onasi ham qo‘shilishdi. Men uzr aytdim. Lekin haqiqatda esa, Saodat bilan birga o‘lturib iftor qi-lishni ko‘ngil istay boshlag‘an edi. Uzoq so‘zlashib o‘lturdim, bu uydan chiqib ketkim kelmas, bir soat orasida tamoman ochilib-sochilib ketkan Saodatning bolalarcha qilig‘ini ko‘rib to‘ymas edim. Saodat goh men bilan, goh atlas bilan mashg‘ul, boyag‘i uyalib turishini bir yoqqa yig‘ishdirib qo‘yg‘an, onasi bilan meni kuldirib, ancha-gina ko‘tarilib qolg‘an latif ko‘kragi ustiga «senginadan aylaniy!» deb atlasni bosib quchoqlar edi. Men bo‘lsa go‘yo atlas emas, quchoqlang‘uchi o‘zim bo‘lg‘andek kayflanar edim.
+— Bo‘lmasa bu kun iftor qilaqoling. — Saodatning bu so‘ziga onasi ham qo‘shilishdi. Men uzr aytdim. Lekin haqiqatda esa, Saodat bilan birga o‘lturib iftor qilishni ko‘ngil istay boshlag‘an edi. Uzoq so‘zlashib o‘lturdim, bu uydan chiqib ketkim kelmas, bir soat orasida tamoman ochilib-sochilib ketkan Saodatning bolalarcha qilig‘ini ko‘rib to‘ymas edim. Saodat goh men bilan, goh atlas bilan mashg‘ul, boyag‘i uyalib turishini bir yoqqa yig‘ishdirib qo‘yg‘an, onasi bilan meni kuldirib, anchagina ko‘tarilib qolg‘an latif ko‘kragi ustiga «senginadan aylaniy!» deb atlasni bosib quchoqlar edi. Men bo‘lsa go‘yo atlas emas, quchoqlang‘uchi o‘zim bo‘lg‘andek kayflanar edim.
 
 Men kampir bilan xayrlashib chiqa boshlag‘an edim, Saodat «Panjshanba kun boraymi», deb so‘radi. Men kampirning oldig‘a qaytib bordim-da, aytdim:— Saodatingizning bo‘yi cho‘zilib qolg‘an ko‘rinadir, mundan so‘ng maktabdan bo‘shag‘an vaqtida Sayfini yuborsangiz qalay bo‘lar ekan va qo‘lim bo‘shag‘an kezlarda o‘zim ham kelib turarman, — dedim. Go‘yo kampir ham mendan shu so‘zni kutib turg‘an ekan, hamiyatimga va aqlimga tahsin o‘qudi va qizig‘a qaradi. «Ana, eshitdingmi ustakangning so‘zini, endi vaqt-bevaqt ko‘chaga ham chiqaberma!» dedi. Men chiqaturib Saodatka qarag‘an edim, mendan o‘pkalagansumon ko‘rindi. Ammo maning bu so‘zim bekorga emas, balki xalfa shogirdlardan ba’zilarining unga yomon ko‘z bilan qarag‘anlarini payqag‘anim uchun edi.
 
 Shu yo‘sunda Saodatning onasi ham mendan qochmay qo‘yib, aloqamiz tag‘in ham qattig‘lashdi. Kutmagan bu muvaffaqiyatim bir necha kungacha ko‘zimdagi uyquni ham qochirib qo‘ydi. Uch-to‘rt kun go‘yo bu kun-erta Saodatka uylanaturg‘an kabi hovliqib ham yurdim.
 
-Uncha-muncha narsani ayamag‘anim uchun bo‘lsa kerak, tez zamonda go‘yo Saodatlar oilasining boshlig‘i holini olib qoldim. Jum’a kunlari masallig‘ni ko‘tarib Saodatlarnikiga borar, Saodatning qo‘lidan osh qildirib yeb qaytar edim. Saodat kundankunga o‘sib borar, shu nusbatda husniga husn qo‘shilar va men battar uning maftuni kesilar edim. Shu holda oradan ikki yil chamasi fursat o‘tib ketib, Saodat ham o‘n olti yoshlarg‘a yetib qoldi. Endi maning oshiqona termulishlarim ma’nosini ongliy boshlag‘an, negadir «aka» deb qilaturg‘an xitob-larnida tark etkan edi. Ikki yildan beri kampirning oldig‘a sovchi kirguzishni o‘ylab kelgan bo‘lsam-da, ammo nima uchundir Saodatdek qizg‘a uylanish baxtiga erishmakni o‘zimga tasavvur qilolmas edim. Bu to‘g‘rida bo‘lgan hamma umidim Saodatning onasidan edi, balki o‘zi so‘z ochar va yokim orag‘a kishi  qo‘yar, deb kutar edi. Orag‘a boshlab o‘zim sovchi qo‘yishdan o‘ngg‘ay-siz-lanar, to‘g‘risi o‘zimga tushunilmagan bir xavf ostida bu jasoratdan mahrum edim. Bir kun odatimcha Saodatlar uyiga borg‘an edim. Osh-suvdan keyin kampir Saodatni o‘choqboshi yumishiga yuborib, menga qarab kuldi:
+Uncha-muncha narsani ayamag‘anim uchun bo‘lsa kerak, tez zamonda go‘yo Saodatlar oilasining boshlig‘i holini olib qoldim. Jum’a kunlari masallig‘ni ko‘tarib Saodatlarnikiga borar, Saodatning qo‘lidan osh qildirib yeb qaytar edim. Saodat kundankunga o‘sib borar, shu nusbatda husniga husn qo‘shilar va men battar uning maftuni kesilar edim. Shu holda oradan ikki yil chamasi fursat o‘tib ketib, Saodat ham o‘n olti yoshlarg‘a yetib qoldi. Endi maning oshiqona termulishlarim ma’nosini ongliy boshlag‘an, negadir «aka» deb qilaturg‘an xitoblarnida tark etkan edi. Ikki yildan beri kampirning oldig‘a sovchi kirguzishni o‘ylab kelgan bo‘lsam-da, ammo nima uchundir Saodatdek qizg‘a uylanish baxtiga erishmakni o‘zimga tasavvur qilolmas edim. Bu to‘g‘rida bo‘lgan hamma umidim Saodatning onasidan edi, balki o‘zi so‘z ochar va yokim orag‘a kishi  qo‘yar, deb kutar edi. Orag‘a boshlab o‘zim sovchi qo‘yishdan o‘ngg‘ay-siz-lanar, to‘g‘risi o‘zimga tushunilmagan bir xavf ostida bu jasoratdan mahrum edim. Bir kun odatimcha Saodatlar uyiga borg‘an edim. Osh-suvdan keyin kampir Saodatni o‘choqboshi yumishiga yuborib, menga qarab kuldi:
 
-— Saodatka bir yaxshi joydan kuyav chiqib qoldi. Kecha unashsak unashkundek ham bo‘lg‘an edik, biroq sizning maslahatingizni olayin, deb sovchilarni qay-tardim, — demasinmi, ustimdan bir chelak sovuq suv quyg‘andek entikdim, qanday javob berishka tilim kelmay qoldi. Uzoq vaqt kesak kabi harakatsiz qolg‘ach, kuch orqasida tilimni bazo‘r shu so‘zga harakatlantirdim:
+— Saodatka bir yaxshi joydan kuyav chiqib qoldi. Kecha unashsak unashkundek ham bo‘lg‘an edik, biroq sizning maslahatingizni olayin, deb sovchilarni qaytardim, — demasinmi, ustimdan bir chelak sovuq suv quyg‘andek entikdim, qanday javob berishka tilim kelmay qoldi. Uzoq vaqt kesak kabi harakatsiz qolg‘ach, kuch orqasida tilimni bazo‘r shu so‘zga harakatlantirdim:
 
 — Joyi yaxshi bo‘lsa, o‘ylab ko‘rish kerak...
 
@@ -4022,7 +4022,7 @@ Kuyavning kimning o‘g‘li bo‘lg‘anlig‘ini va qanday kasb qilishini shar
 
 — Kuyavning tegi-taxti menga ma’qul bo‘lishka bo‘ldi-ya, faqat endi ish sizning kengashingizga qarab qoldi, siz Saodatka ota bo‘lmasangiz ham lekin otaliqdan yuqori ishlarni qilib kelasiz. Endilikda Saodatni uzatishda ham otalig‘ingizni ayamangiz, — dedi. Bu so‘z bilan yana o‘lganning ustiga chiqib tepilgandek bo‘ldim.Chayon kabi meni zaharlamakda bo‘lg‘an kampirning to‘g‘ri so‘zini eshitib turishka ortiq to‘zalmadim-da, ertagacha o‘ylab javob berishni aytib kampirning oldidan chiqdim. Chiqg‘ach, oyog‘i kuygan tovuqdek to‘rt tomong‘a yugura boshladim. Epaqalik bir gap esimga kelmas edi. Nihoyat, aqlimni boshimg‘a yig‘ib, sirrimdan voqif bir oshnamg‘a kengash soldim. Ul uzoq o‘ylab turmay, ertasi kunga tomonimdan sovchi bo‘lib kampirning oldig‘a bormoqchi bo‘ldi. Lekin butun tuni bilan ko‘zimga uyqu kelmay, tikanga ag‘nag‘an kabi azoblanar edim va sustligim uchun o‘z-o‘zimni so‘kar edim...
 
-Usta Alim hikoyasini bu yerga yetkuzgach, sham’-ning so‘xtasini miqroziladi va og‘zini poylab turg‘uchi Otabekdan «zerikmadingizmi?» deb so‘rab olib, davom etdi:
+Usta Alim hikoyasini bu yerga yetkuzgach, sham’ning so‘xtasini miqroziladi va og‘zini poylab turg‘uchi Otabekdan «zerikmadingizmi?» deb so‘rab olib, davom etdi:
 
 — Sovchini yuborib tinchiy olmadim, ishka qo‘lim bormas va bir joyda to‘xtab turolmas, u yerdan turib bu yerga o‘lturar, ming turlik xayol bilan dovdir sifatiga kirgan edim. Yuborgan kishim tezda qayta bermagach, bir-ikki bora Saodatlar eshigi yonig‘a borib keldim. Nihoyat, miyam shishib Saodatning uyi yaqinida bo‘lg‘an bir yong‘oqning soyasida o‘lturg‘an edim, sovchim chiqib qoldi-ku: yuragim orqamg‘a tortib ketdi. Va olding‘a tushib yuriy berdim, chunki sovchig‘a uchrashib haqiqatni onglash ham menga dushvor mushkul kelgan edi.
 
@@ -4032,11 +4032,11 @@ Usta Alim hikoyasini bu yerga yetkuzgach, sham’-ning so‘xtasini miqroziladi 
 
 — Yuragim yorilishg‘a yetdi, hazillashma! — dedim.
 
-Haqiqatan so‘zi chin ekan, og‘zidan o‘pdim. Jiq to‘lg‘an ko‘z yoshimdan ham uyalib turmadim. Sov-chim yo‘l bo‘ylab kampir bilan bo‘lg‘an hikoyasini so‘zlab ketdi: Saodatka bir yildan beri har kun deyarlik sovchilar qatnar, kampir hammasiga ham boshi bog‘liq, deb javob berib kelar ekan. Shuning barobarida maning og‘zimni poylar yoki kishi qo‘yishimni kutar ekan. Nihoyat, bir tarafini chin va bir tarafini so‘z olish muddaosi bilan kechagi so‘zni menga aytgan va shunga qarab ish qilmoqchi bo‘lg‘an. Uzun so‘zning qisqasi kampir-ning javobi: bir qizim emas, yuz qizim bo‘lg‘anda ham usta Alimga nazir tortdim — bo‘libdir.
+Haqiqatan so‘zi chin ekan, og‘zidan o‘pdim. Jiq to‘lg‘an ko‘z yoshimdan ham uyalib turmadim. Sovchim yo‘l bo‘ylab kampir bilan bo‘lg‘an hikoyasini so‘zlab ketdi: Saodatka bir yildan beri har kun deyarlik sovchilar qatnar, kampir hammasiga ham boshi bog‘liq, deb javob berib kelar ekan. Shuning barobarida maning og‘zimni poylar yoki kishi qo‘yishimni kutar ekan. Nihoyat, bir tarafini chin va bir tarafini so‘z olish muddaosi bilan kechagi so‘zni menga aytgan va shunga qarab ish qilmoqchi bo‘lg‘an. Uzun so‘zning qisqasi kampirning javobi: bir qizim emas, yuz qizim bo‘lg‘anda ham usta Alimga nazir tortdim — bo‘libdir.
 
 Terimga sig‘mas edim; ikki yillik yurak dardim nihoyat hoziqini topqan edi. Bir necha kun uyalib kampirning oldig‘a bormay yurgan edim, o‘g‘li orqaliq yo‘qlatdi. Bordim. Lekin  borishimdag‘i sezgularimni sizga bu til bilan tushuntirolmayman. Men borliq yo‘qliq eshikdan kirganimda, Saodat kir yoyar edi. Meni ko‘rgach, qizarinib ketdi va yoyilg‘an kir ortig‘a yashirinar ekan, shahlo ko‘zlaridagi sezilar-sezilmas tabassumning farqig‘a bordim.
 
-Kampir bilan uyalishibkina to‘y to‘g‘rilarini so‘z-lashdik. Kampir ortiqcha takalluflar qilishg‘a yo‘l qo‘ymasa ham, ammo o‘zim Saodatning ko‘ngli o‘ksimasin uchun to‘yni katta qilishg‘a tarafdor edim. Kampir bilan to‘y va nikoh kunlarini muqim qilg‘ach, men ketishka turdim. Saodat kir yonida menga bir ko‘ringandan so‘ng, qaytib ko‘rinmagan edi. A, men bo‘lsam yana uni bir ko‘rmakchi va o‘ziga bir-ikki og‘iz so‘z aytmakchi edim. O‘choqboshida qozon yuvar ekan, to‘g‘ri oldig‘a yurib bordim. Ul meni sezmadimi yoki sezsa ham bilmaganga solindimi, haytovur orqasi o‘gurug‘liq engashkan holda ishka mashg‘ul edi. Bir o‘rim bo‘lib tushkan uzun qo‘ng‘ur sochi uning harakati bilan qo‘ltug‘i ostida o‘ynoqlar edi. Anchagina orqasidan tamosho qilib turg‘ach:
+Kampir bilan uyalishibkina to‘y to‘g‘rilarini so‘zlashdik. Kampir ortiqcha takalluflar qilishg‘a yo‘l qo‘ymasa ham, ammo o‘zim Saodatning ko‘ngli o‘ksimasin uchun to‘yni katta qilishg‘a tarafdor edim. Kampir bilan to‘y va nikoh kunlarini muqim qilg‘ach, men ketishka turdim. Saodat kir yonida menga bir ko‘ringandan so‘ng, qaytib ko‘rinmagan edi. A, men bo‘lsam yana uni bir ko‘rmakchi va o‘ziga bir-ikki og‘iz so‘z aytmakchi edim. O‘choqboshida qozon yuvar ekan, to‘g‘ri oldig‘a yurib bordim. Ul meni sezmadimi yoki sezsa ham bilmaganga solindimi, haytovur orqasi o‘gurug‘liq engashkan holda ishka mashg‘ul edi. Bir o‘rim bo‘lib tushkan uzun qo‘ng‘ur sochi uning harakati bilan qo‘ltug‘i ostida o‘ynoqlar edi. Anchagina orqasidan tamosho qilib turg‘ach:
 
 — Saodat, — dedim. Qaradi. O‘choqda yong‘an olov issig‘idanmi yoki uyatidanmi uning yuzi qip-qizil olma edi. Qo‘lidagi sochig‘i bilan oldimg‘a yaqin kelib to‘xtadi. — Eshitdingmi, — dedim. Yerga qaradi. Uni ortiqcha uyaltirmas uchun eshikka qarab yuriy boshladim-da: — Maylimi? — deb so‘radim.
 
@@ -4044,7 +4044,7 @@ Javob o‘rniga: — Osh yemay ketasizmi? — dedi. Bu uning ikkinchi turlik qil
 
 Usta Alim shu so‘ngg‘i so‘zlarini aytib bitirar ekan, Otabekning qoshlari chimirilib, go‘yo o‘zining ham shu yo‘sun xotiralarining abadiy qaytib kelmaslik — yo‘qliqg‘a chiqqanlig‘ini yana bir karra onglar edi. Usta Alim davom etdi:
 
-— O‘n kun orasida hozirlikni bitirib to‘y qildiq. Nihoyat, Saodat meniki bo‘lib, saodatlik kunlarim boshlandi. Saodatka bo‘lg‘an muhabbatim bir daraja sizga ma’lum bo‘lg‘anliqdan u kunlardagi mas’udiyatimni ham shu o‘lchavg‘a solib bila olasiz. Rafiqam Saodat chin sa’ida edi. Bu yil o‘zimga kutmagan darajada bir kuch va istiqomat ortdirib, to‘y bilan tugalgan boylig‘imni qaytarg‘an edim. Turishka Saodatlar uyi ortiq torliq qila boshlag‘anliqdan shu havlini (Jannat opa havlisig‘a ishora qilib) hozirg‘i qo‘shnimizdan sotib olishg‘a muvaffaq ham bo‘ldim. Qayin onam, qaynim va eru xotin shu havlig‘a ko‘chib kelib tura boshladiq. Kundan-kunga Saodatka bo‘lg‘an muhabbatim oshqandek kasbim ham unumlik bo‘la boshlag‘an, uylanishim-ning ikkinchi yili haligi qo‘shnimizdan o‘zingiz ko‘rgan boqchani ham sotib olg‘an edim. Uylanishimning uchunchi yili Saodat yuklik bo‘ldi. Eru xotin birimiz ota va birimiz ona bo‘lmog‘imizni o‘ylab quvonar edik. Kechalari yotib uyqumiz kelmas edi. Nihoyat, Saodatning oy-kuni yaqinlashdi... — Usta Alim uzoq tin olishdan so‘ng davom etdi: — ... yaqinlashdi... lekin abadiy baxtsizlik kunlarim, manhus soatlarim ham yaqinlashdi... — dedi va so‘zdan to‘xtadi.
+— O‘n kun orasida hozirlikni bitirib to‘y qildiq. Nihoyat, Saodat meniki bo‘lib, saodatlik kunlarim boshlandi. Saodatka bo‘lg‘an muhabbatim bir daraja sizga ma’lum bo‘lg‘anliqdan u kunlardagi mas’udiyatimni ham shu o‘lchavg‘a solib bila olasiz. Rafiqam Saodat chin sa’ida edi. Bu yil o‘zimga kutmagan darajada bir kuch va istiqomat ortdirib, to‘y bilan tugalgan boylig‘imni qaytarg‘an edim. Turishka Saodatlar uyi ortiq torliq qila boshlag‘anliqdan shu havlini (Jannat opa havlisig‘a ishora qilib) hozirg‘i qo‘shnimizdan sotib olishg‘a muvaffaq ham bo‘ldim. Qayin onam, qaynim va eru xotin shu havlig‘a ko‘chib kelib tura boshladiq. Kundan-kunga Saodatka bo‘lg‘an muhabbatim oshqandek kasbim ham unumlik bo‘la boshlag‘an, uylanishimning ikkinchi yili haligi qo‘shnimizdan o‘zingiz ko‘rgan boqchani ham sotib olg‘an edim. Uylanishimning uchunchi yili Saodat yuklik bo‘ldi. Eru xotin birimiz ota va birimiz ona bo‘lmog‘imizni o‘ylab quvonar edik. Kechalari yotib uyqumiz kelmas edi. Nihoyat, Saodatning oy-kuni yaqinlashdi... — Usta Alim uzoq tin olishdan so‘ng davom etdi: — ... yaqinlashdi... lekin abadiy baxtsizlik kunlarim, manhus soatlarim ham yaqinlashdi... — dedi va so‘zdan to‘xtadi.
 
 — Davom qilingiz, — dedi Otabek, usta Alim bir uflab olg‘ach:
 
@@ -4056,11 +4056,11 @@ Otabekning kayfi tarqag‘andek bo‘lib, ko‘zlarini zo‘raytirib ochdi va o�
 
 Usta Alim ko‘z yoshisini artib:
 
-— O‘ldi, — dedi va davom etdi: — dunyog‘a kelib ko‘rgan birdan-bir quvonchimdan ayrilg‘an edim. Hayotning hamma umrimga kifoya qilarliq mudhish zarbasini shodliq ichida qarshilag‘an edim. Oylar bo‘yincha ko‘z yoshimni yomg‘ur kabi to‘kdim. Chunki menga bundan boshqa bir ovinchoq qolmag‘an edi. Ko‘z yoshlarimning tiyilmag‘anini  ko‘rgan qayin onam Saodatning vafotining ikkinchi yili meni zo‘rlab uylantirdi. Lekin bu ikkinchi xotin menga Saodat bo‘lolmadi. Haqiqatan saodatim ko‘milgan edi. Keyingi yillarda futurdan keta boshlag‘an qayin onam qizidan yigirma oy so‘ng, o‘n bir yoshliq o‘g‘lini menga tashlab dunyodan o‘tdi. Qayin onamning vafotidan so‘ng, biylik o‘z qo‘lig‘a qolg‘an keyingi xotinim fahsh suratda ro‘zg‘orimni to‘zita bosh-ladi. O‘g‘riliqcha va to‘g‘riliqcha qimorboz akasiga in’om qilishg‘a kirishdi. Kundan-kunga ishim keyin ketib, ishlaganim ro‘zg‘orga uchurvoq ham bo‘lmay boshladi. Yomon xotinning shum qadami bilan uyimdan baraka ko‘tarilganligini va barcha barakalarimni rafiqam Saodat bilan birga ko‘milganligini onglab, keyingi xoti-nimni taloq qildim. Endi uchunchi yildirki, xotinsiz yashayman va uylanishni ham o‘ylab ko‘rmayman. Chunki marhuma Saodat bilan kechirgan kunlarimning totli xotiralari menga abadiy lazzat bag‘ishlag‘anlaridek, ham achchig‘-achchig‘ yig‘latadirlar. Uylanishimga kengash berguchi o‘rtoqlarimg‘a: — Men endi dunyodan o‘tkan kishi, bu kun bo‘lmasa ertaga yor qabri ustida yong‘an sham’da o‘zini halok qilg‘uchi bir parvona, — deyman.
+— O‘ldi, — dedi va davom etdi: — dunyog‘a kelib ko‘rgan birdan-bir quvonchimdan ayrilg‘an edim. Hayotning hamma umrimga kifoya qilarliq mudhish zarbasini shodliq ichida qarshilag‘an edim. Oylar bo‘yincha ko‘z yoshimni yomg‘ur kabi to‘kdim. Chunki menga bundan boshqa bir ovinchoq qolmag‘an edi. Ko‘z yoshlarimning tiyilmag‘anini  ko‘rgan qayin onam Saodatning vafotining ikkinchi yili meni zo‘rlab uylantirdi. Lekin bu ikkinchi xotin menga Saodat bo‘lolmadi. Haqiqatan saodatim ko‘milgan edi. Keyingi yillarda futurdan keta boshlag‘an qayin onam qizidan yigirma oy so‘ng, o‘n bir yoshliq o‘g‘lini menga tashlab dunyodan o‘tdi. Qayin onamning vafotidan so‘ng, biylik o‘z qo‘lig‘a qolg‘an keyingi xotinim fahsh suratda ro‘zg‘orimni to‘zita boshladi. O‘g‘riliqcha va to‘g‘riliqcha qimorboz akasiga in’om qilishg‘a kirishdi. Kundan-kunga ishim keyin ketib, ishlaganim ro‘zg‘orga uchurvoq ham bo‘lmay boshladi. Yomon xotinning shum qadami bilan uyimdan baraka ko‘tarilganligini va barcha barakalarimni rafiqam Saodat bilan birga ko‘milganligini onglab, keyingi xotinimni taloq qildim. Endi uchunchi yildirki, xotinsiz yashayman va uylanishni ham o‘ylab ko‘rmayman. Chunki marhuma Saodat bilan kechirgan kunlarimning totli xotiralari menga abadiy lazzat bag‘ishlag‘anlaridek, ham achchig‘-achchig‘ yig‘latadirlar. Uylanishimga kengash berguchi o‘rtoqlarimg‘a: — Men endi dunyodan o‘tkan kishi, bu kun bo‘lmasa ertaga yor qabri ustida yong‘an sham’da o‘zini halok qilg‘uchi bir parvona, — deyman.
 
 Endigi o‘ylag‘anim faqat qaynimni uylantirish, so‘ngra... so‘ngra yuzni yoruq qilib Saodat quchog‘iga kirish... — dedi va darmonsizlang‘an kabi yostiqqa yonboshladi. Ustaning bu so‘ngg‘i so‘zi Otabekni ortiq asarlantirgan, ko‘z chuquri bir-ikki qayta yosh suvi bilan to‘lib chiqg‘an edi.
 
-Ikkisi ham uzoq jim qoldilar. Otabek o‘z qayg‘usini butunlay deyarlik unutib qo‘yg‘an, qarshisidag‘i yerga singibkina yotqan mujassam ishqdan ko‘z uzolmay boshladi. Ustaning moziysida emas, holida ulug‘ bir ma’no ko‘rar edi. Ammo uning istiqbolida bir bo‘shliqdan o‘zga hech gap uchrata olmasa-da, yana ulug‘ bir ma’no ko‘rgandek bo‘lar edi. O‘z istiqbolini ham shu ustaniki qabilidan ko‘rmakchi bo‘lsa-da, buning uchun bir narsa kamdek, yetishmag‘andek kelar, ikkinchi usta Alim bo‘lish uchun bir «o‘ldi» so‘zigina oradan topolmas edi. Keyinroq bu «o‘ldi» so‘zini qo‘shqan bilan ham usta Alim bo‘lish qiyinlig‘ini onglay boshladi, chunki Otabek Kumush tomonidan so‘kilgan va tashlang‘an edi. Holbuki, Saodat so‘kmagan va tashlamag‘an, balki eri-ning bir gunohi sababidan yosh umrini xazon qilg‘an va usta Alim qayin otasi tomonidan hayvoncha quvlanmag‘an... va qayin ota tomonidan kuyav yo‘lig‘a tuzoq qo‘yilib, Saodatni chiqarib olish fikriga tushilmagan, ya’ni orag‘a shaytanat oralamag‘an... Bu so‘ngg‘i fikrni ul o‘ylamag‘an joydan ilhom qabilidan to‘qib olg‘an edi, ya’ni o‘zining Toshkanddan uylanishiga qutidor tomonidan rizoliq berilishini, hatto uning to‘yni o‘z qo‘li bilan o‘tkazib kelishini ilgaridan hozirlanib kelingan tuzoq, deb tushungan edi. Muhokamasi shu yergacha kelib yetkach, usta Alim darajasiga yetish uchun o‘zida hech bir munosabat ko‘rmadi... Usta Alim yozib bergan o‘ringa kirib yotar ekan, o‘z-o‘ziga aytar edi: «Quvlanishg‘a, tahqir etilishka loyiq ko‘rilgan Otabek usta Alim bo‘lishg‘a ham sazovor emas!» Ul uyqug‘a ketar ekan, yuragi bolalarini uchurib ketkan karrukning uyasidek bo‘m-bo‘sh edi.
+Ikkisi ham uzoq jim qoldilar. Otabek o‘z qayg‘usini butunlay deyarlik unutib qo‘yg‘an, qarshisidag‘i yerga singibkina yotqan mujassam ishqdan ko‘z uzolmay boshladi. Ustaning moziysida emas, holida ulug‘ bir ma’no ko‘rar edi. Ammo uning istiqbolida bir bo‘shliqdan o‘zga hech gap uchrata olmasa-da, yana ulug‘ bir ma’no ko‘rgandek bo‘lar edi. O‘z istiqbolini ham shu ustaniki qabilidan ko‘rmakchi bo‘lsa-da, buning uchun bir narsa kamdek, yetishmag‘andek kelar, ikkinchi usta Alim bo‘lish uchun bir «o‘ldi» so‘zigina oradan topolmas edi. Keyinroq bu «o‘ldi» so‘zini qo‘shqan bilan ham usta Alim bo‘lish qiyinlig‘ini onglay boshladi, chunki Otabek Kumush tomonidan so‘kilgan va tashlang‘an edi. Holbuki, Saodat so‘kmagan va tashlamag‘an, balki erining bir gunohi sababidan yosh umrini xazon qilg‘an va usta Alim qayin otasi tomonidan hayvoncha quvlanmag‘an... va qayin ota tomonidan kuyav yo‘lig‘a tuzoq qo‘yilib, Saodatni chiqarib olish fikriga tushilmagan, ya’ni orag‘a shaytanat oralamag‘an... Bu so‘ngg‘i fikrni ul o‘ylamag‘an joydan ilhom qabilidan to‘qib olg‘an edi, ya’ni o‘zining Toshkanddan uylanishiga qutidor tomonidan rizoliq berilishini, hatto uning to‘yni o‘z qo‘li bilan o‘tkazib kelishini ilgaridan hozirlanib kelingan tuzoq, deb tushungan edi. Muhokamasi shu yergacha kelib yetkach, usta Alim darajasiga yetish uchun o‘zida hech bir munosabat ko‘rmadi... Usta Alim yozib bergan o‘ringa kirib yotar ekan, o‘z-o‘ziga aytar edi: «Quvlanishg‘a, tahqir etilishka loyiq ko‘rilgan Otabek usta Alim bo‘lishg‘a ham sazovor emas!» Ul uyqug‘a ketar ekan, yuragi bolalarini uchurib ketkan karrukning uyasidek bo‘m-bo‘sh edi.
 
 * * *
 
@@ -4070,7 +4070,7 @@ Bir-ikki piyola choy ichkan bo‘ldi-da, usta Alim bilan xayrlashdi.
 
 # 32. Unutolmasa nima qilsin
 
-Bu gal Otabekning kutilmagan ravishda Marg‘ilon-dan tez qaytib kelishini O‘zbek oyim o‘zining juhud domladan qildirg‘an jodusining hind sihrini yengganligi, deb so‘yingan edi.  Biroq Otabekning ko‘pisincha mehmonxonada yotib qolishi uni bu to‘g‘rida shubhaga tushurib qo‘yg‘an va bunda qanday hikmat borlig‘ini bevosita bilib olish uchun birarta romchi domlag‘a bo-rish fikriga tushkan edi. Yusufbek hojining bo‘lsa bunday mayda ishlarni tekshirib yurish uchun fursati ham yo‘q, uning Normuhammad qushbegi yonidan bo‘shag‘an vaqti ponsad va beklarnikida kengash va ziyofatlar bilan tugalar edi. Uning diqqatini jalb etkan narsa bo‘lsa, ul ham Otabekning tadbirsiz siyosat va ahmoq boshliqlar mavzu’idan olib qilaturg‘an shikoyat va hasratini keyingi kunlarda jim-jit bo‘lib ketkanligi edi. Bu kunlarda Otabekka eng yaqin turg‘an kishi Hasanali ota edi. Chunki Otabek bu keyingi kunlarini mehmonxonada o‘tkazganlikdan Hasanaliga ham uning yonig‘a kirishka va bir muncha so‘zlashib o‘lturishka to‘g‘ri kela boshlag‘an edi. Shuning uchun Otabekning qayg‘ulik hollari, uyqusiz mutolaada o‘tkan tunlari va umuman undagi o‘zgarishlar bu to‘g‘rida Hasanalini o‘ylatsa-da, sababini so‘rashg‘a botirlig‘i yetmas va so‘rashni ham foydasiz deb bilar edi. Chunki ul Otabekdagi bu hollarning sirrini bilgandek, muhabbati orasig‘a cho‘b bo‘lib tushkan keyingi uylanishi alamidan deb qaror qo‘yg‘an edi.
+Bu gal Otabekning kutilmagan ravishda Marg‘ilondan tez qaytib kelishini O‘zbek oyim o‘zining juhud domladan qildirg‘an jodusining hind sihrini yengganligi, deb so‘yingan edi.  Biroq Otabekning ko‘pisincha mehmonxonada yotib qolishi uni bu to‘g‘rida shubhaga tushurib qo‘yg‘an va bunda qanday hikmat borlig‘ini bevosita bilib olish uchun birarta romchi domlag‘a borish fikriga tushkan edi. Yusufbek hojining bo‘lsa bunday mayda ishlarni tekshirib yurish uchun fursati ham yo‘q, uning Normuhammad qushbegi yonidan bo‘shag‘an vaqti ponsad va beklarnikida kengash va ziyofatlar bilan tugalar edi. Uning diqqatini jalb etkan narsa bo‘lsa, ul ham Otabekning tadbirsiz siyosat va ahmoq boshliqlar mavzu’idan olib qilaturg‘an shikoyat va hasratini keyingi kunlarda jim-jit bo‘lib ketkanligi edi. Bu kunlarda Otabekka eng yaqin turg‘an kishi Hasanali ota edi. Chunki Otabek bu keyingi kunlarini mehmonxonada o‘tkazganlikdan Hasanaliga ham uning yonig‘a kirishka va bir muncha so‘zlashib o‘lturishka to‘g‘ri kela boshlag‘an edi. Shuning uchun Otabekning qayg‘ulik hollari, uyqusiz mutolaada o‘tkan tunlari va umuman undagi o‘zgarishlar bu to‘g‘rida Hasanalini o‘ylatsa-da, sababini so‘rashg‘a botirlig‘i yetmas va so‘rashni ham foydasiz deb bilar edi. Chunki ul Otabekdagi bu hollarning sirrini bilgandek, muhabbati orasig‘a cho‘b bo‘lib tushkan keyingi uylanishi alamidan deb qaror qo‘yg‘an edi.
 
 Otabekning orzuliq kelin oldig‘a kirmasligi vajhidan O‘zbek oyim achchig‘landi, nihoyat achchig‘ig‘a chiday olmag‘an bir kuni mehmonxonada Otabek yotar o‘rnini yozib turg‘an choqda kirib keldi va yozilg‘an o‘rinni buzib yig‘ib tashladi va:
 
@@ -4092,11 +4092,11 @@ Otabek zaharxanda bilan so‘radi:
 
 — Keliningiz mendan yaxshiliq ko‘rmas, demaganmi edim? Siz bilan otam bunga ko‘nmaganmi edingiz, siz buni inkor qilasizmi?
 
-— Ota-onamdan va’da olg‘anman, deb shunday xo-ting‘a jabr qilib yura berasanmi?
+— Ota-onamdan va’da olg‘anman, deb shunday xoting‘a jabr qilib yura berasanmi?
 
 — Keliningizga jabrni xohlamasangiz va o‘zingiz aytkan insofka qaytsangiz, eng oson bir yo‘l bor, — dedi va onasidan ma’lum «nima?» deb bilaturgan savolni kutib to‘xtadi. Ammo O‘zbek oyim so‘roq o‘rniga labini tishlab boshini ikki yelkasiga tebratdi. — Siz so‘rashni tilamasan-giz-da, men aytay: keliningizga jabrni xohlamasangiz mendan taloq qildiringiz va bir bechoraga bu yo‘sun azob berib yurmangiz! — dedi va bir oz to‘xtab davom etdi. — Siz bilgan insofni men ham bilaman. Bir bechorani faqat sizning kayfingiz uchun azob emas, chekkan xo‘rlig‘ini o‘ylab har kuni bir qat etdan tushaman... Agar o‘z kayfingizdan kechsangiz, yaxshi bilingizkim, bir emas ikki jonni azobdan qutqarg‘an bo‘lasiz, onajon! — dedi.
 
-O‘zbek oyim o‘g‘lining bunchalik qat’iy ketishini kutmagan edi va bu yo‘sun qattig‘ muomalani-da Otabekdan birinchi martaba ko‘rar edi. So‘z qaytarishg‘a o‘rin topolmadimi va yo janjalning ulg‘ayishidan qo‘rqdimi, haytovur uzoqqina istehzolanib qarab turg‘ach, «esingni yebsan, bolam», dedi-da, mehmon-xonadan chiqdi. Otabek yolg‘iz mehmonxonada yotib kun kechirish bilangina qolmadi. Kechalari allaqayoqlarg‘a ketib, yo‘qolaturg‘an odatlar ham chiqardi va bir-ikki qayta ortiqcha mast bo‘lg‘an holda qaytib, Hasanalini tamom hayratda qoldirdi. Ul Otabekka nasihat qilishni ham bilmas va bu sirni biravga aytish uchun ham hayron edi.  Bir kun kechasi ul yangi odati bo‘yicha allaqayoqqa ketkan edi. Hasanalining ko‘ngli bu kun ham bir ishka guvohlik bergandek bo‘lib, ichkarida yotkusi kelmadi, o‘rinni mehmonxonag‘a yozib, darbozani zanjirlab keldi. Agar bu kun ham ul o‘sha holda qaytsa, bir narsa demakchi, ya’ni qo‘lidan kelgan nasihatni qilmoqchi edi. Uxlamay kutib o‘lturdi. Ammo ul tungi soat o‘n bir bo‘lsa ham kelmas, o‘n ikkida ham daraksiz edi. Nihoyat, kuta-kuta uyqusi tang qilg‘ach, o‘rniga cho‘zilib kipragini kipragiga ulab yotdi va uxlab ketganini o‘zi ham sezmay qoldi. Oradan noma’lum bir muddat o‘tib darbozaning so‘naqasiz taqillashidan cho‘chib uyg‘ondi va yo‘lakka yugurdi. Qorong‘uda zanjirni timiskilar ekan, «kim?» deb so‘radi va javobig‘a «mmmman» degan sarxush tovushni eshitdi. Bu tovush uning yuragini uyushdirib yuborg‘an va «bu kun ham shunaqa» degan so‘zni ko‘nglidan o‘tquzg‘an edi. Zanjirni tushurib, darbozaning bir tabaqasini ochishi hamono shu tabaqag‘a suyalib turgan Otabek Hasanalining oyog‘i ostig‘a yiqilib tushdi. Hasanali bu kungi kayfning o‘tacha ketkanligini payqag‘an, yo‘lakni tutib ketgan ichkulik isidan o‘qchiyozg‘an edi. Otabekni suyab mehmon-xonag‘a kelturar ekan, ikki ko‘zi ichkari havlining eshigida, chunki Yusufbek hojining tunlari tashqarig‘a chiqaturg‘an odatining shu vaqtg‘a to‘g‘ri kelib qolishidan yuragi taka-puka edi. Otabekni yeshintirar ekan, rizosiz bir ohangda dedi:
+O‘zbek oyim o‘g‘lining bunchalik qat’iy ketishini kutmagan edi va bu yo‘sun qattig‘ muomalani-da Otabekdan birinchi martaba ko‘rar edi. So‘z qaytarishg‘a o‘rin topolmadimi va yo janjalning ulg‘ayishidan qo‘rqdimi, haytovur uzoqqina istehzolanib qarab turg‘ach, «esingni yebsan, bolam», dedi-da, mehmonxonadan chiqdi. Otabek yolg‘iz mehmonxonada yotib kun kechirish bilangina qolmadi. Kechalari allaqayoqlarg‘a ketib, yo‘qolaturg‘an odatlar ham chiqardi va bir-ikki qayta ortiqcha mast bo‘lg‘an holda qaytib, Hasanalini tamom hayratda qoldirdi. Ul Otabekka nasihat qilishni ham bilmas va bu sirni biravga aytish uchun ham hayron edi.  Bir kun kechasi ul yangi odati bo‘yicha allaqayoqqa ketkan edi. Hasanalining ko‘ngli bu kun ham bir ishka guvohlik bergandek bo‘lib, ichkarida yotkusi kelmadi, o‘rinni mehmonxonag‘a yozib, darbozani zanjirlab keldi. Agar bu kun ham ul o‘sha holda qaytsa, bir narsa demakchi, ya’ni qo‘lidan kelgan nasihatni qilmoqchi edi. Uxlamay kutib o‘lturdi. Ammo ul tungi soat o‘n bir bo‘lsa ham kelmas, o‘n ikkida ham daraksiz edi. Nihoyat, kuta-kuta uyqusi tang qilg‘ach, o‘rniga cho‘zilib kipragini kipragiga ulab yotdi va uxlab ketganini o‘zi ham sezmay qoldi. Oradan noma’lum bir muddat o‘tib darbozaning so‘naqasiz taqillashidan cho‘chib uyg‘ondi va yo‘lakka yugurdi. Qorong‘uda zanjirni timiskilar ekan, «kim?» deb so‘radi va javobig‘a «mmmman» degan sarxush tovushni eshitdi. Bu tovush uning yuragini uyushdirib yuborg‘an va «bu kun ham shunaqa» degan so‘zni ko‘nglidan o‘tquzg‘an edi. Zanjirni tushurib, darbozaning bir tabaqasini ochishi hamono shu tabaqag‘a suyalib turgan Otabek Hasanalining oyog‘i ostig‘a yiqilib tushdi. Hasanali bu kungi kayfning o‘tacha ketkanligini payqag‘an, yo‘lakni tutib ketgan ichkulik isidan o‘qchiyozg‘an edi. Otabekni suyab mehmonxonag‘a kelturar ekan, ikki ko‘zi ichkari havlining eshigida, chunki Yusufbek hojining tunlari tashqarig‘a chiqaturg‘an odatining shu vaqtg‘a to‘g‘ri kelib qolishidan yuragi taka-puka edi. Otabekni yeshintirar ekan, rizosiz bir ohangda dedi:
 
 — O‘g‘lim, sizga shu shaytoni ishning nima zarurati bor?
 
@@ -4132,9 +4132,9 @@ Ota-otaning kutkanlari shunday tegu taxtlik kuyav bo‘lg‘ani uchun birinchi m
 
 * * *
 
-Kuz kunlarining oyog‘i va qish kunlarining boshi edi. Daraxtlardagi sariq barglar to‘kilib tugalgan, yer yuzi o‘zining qishqi sariq kiyimini kiygan edi. To‘rt tomoni-ning o‘ralg‘anlig‘i soyasida yaproqlarini to‘kilishdan saqlab qolg‘an bu gilos yog‘ochlari ham bu kun tungi qora sovuqqa chidalmay, yelning ozg‘ina harakati bilan-da barglarini shirtshirt uzib tashlamoqda edilar. Havo ochiq bo‘lib, quyosh tuzukkina ko‘tarilgan, ammo  uning o‘zi ham bu kun uncha ta’siri yo‘q, bu kungi qora sovuq quyosh kuchini-da keskan edi.
+Kuz kunlarining oyog‘i va qish kunlarining boshi edi. Daraxtlardagi sariq barglar to‘kilib tugalgan, yer yuzi o‘zining qishqi sariq kiyimini kiygan edi. To‘rt tomonining o‘ralg‘anlig‘i soyasida yaproqlarini to‘kilishdan saqlab qolg‘an bu gilos yog‘ochlari ham bu kun tungi qora sovuqqa chidalmay, yelning ozg‘ina harakati bilan-da barglarini shirtshirt uzib tashlamoqda edilar. Havo ochiq bo‘lib, quyosh tuzukkina ko‘tarilgan, ammo  uning o‘zi ham bu kun uncha ta’siri yo‘q, bu kungi qora sovuq quyosh kuchini-da keskan edi.
 
-O‘rta eshikdan Kumushbibi ko‘rindi. Burung‘i to‘la-lig‘i ketib ozg‘inlang‘an va lekin bu ozg‘inliq uning husniga kamchilik bermay, bil’aks yuqorilatqanlar. Kamon qoshlari ortiq mavj urib o‘zini ko‘rsatkan, bir oz bota tushkan shahlo ko‘zlar tag‘in ham tim qoraliq, tag‘in ham nurlilik kasb etkan edilar. Bu kungi sovuqqa qarshi kiyib olg‘an sovsar po‘stinining yoqalig‘i kishining hasadini ortdirib, nafis bag‘baqalarni o‘pib yotar edilar. Biroq unda bir kamchilik bordek ko‘rinar edi: shahlo ko‘zlar burung‘idek o‘ynab turmas va so‘ng chekdagi bir og‘irliq bilan harakatlanar edi. Bir tomondan qarag‘anda bu og‘irliq-da unga bir oliylik, ulug‘vorliq bag‘ishlag‘andek. Kelib ayvon muyishig‘a o‘lturdida, ko‘zlarini og‘irg‘ina harakatlandirib, ketma-ket chip-chip etib to‘kilmakda bo‘lg‘an hazonlarg‘a qaradi va har bir yaproqni yuqoridan kuzatib yerga qo‘ya bordi. Ul yerga tushkan har bir yaproqda o‘zining tarjumai holini o‘qur, o‘zini-da mavqi’idan ayrilib, hechka chiqib turg‘an shu xazonlardan ayira bilmas edi. Ayira bilmadi-da, latif ko‘kragini to‘rt enlik ko‘tarib tin oldi va ko‘zlari jiq yoshg‘a to‘ldi. Yeng ichidan bir-birisiga o‘tquzilg‘an ikki qo‘lini barobar ko‘tarib ko‘z yoshini artar ekan, ichkari havlidan Oftob oyim chiqib kelar edi. Ul yer ostidan qizig‘a ko‘z qirini tashlab mehmonxona eshigini ochishg‘a tutindi. Oftob oyimning orqasidan Oyshabibi ham ko‘rindi, kelib Kumush yonida to‘xtab so‘radi:
+O‘rta eshikdan Kumushbibi ko‘rindi. Burung‘i to‘lalig‘i ketib ozg‘inlang‘an va lekin bu ozg‘inliq uning husniga kamchilik bermay, bil’aks yuqorilatqanlar. Kamon qoshlari ortiq mavj urib o‘zini ko‘rsatkan, bir oz bota tushkan shahlo ko‘zlar tag‘in ham tim qoraliq, tag‘in ham nurlilik kasb etkan edilar. Bu kungi sovuqqa qarshi kiyib olg‘an sovsar po‘stinining yoqalig‘i kishining hasadini ortdirib, nafis bag‘baqalarni o‘pib yotar edilar. Biroq unda bir kamchilik bordek ko‘rinar edi: shahlo ko‘zlar burung‘idek o‘ynab turmas va so‘ng chekdagi bir og‘irliq bilan harakatlanar edi. Bir tomondan qarag‘anda bu og‘irliq-da unga bir oliylik, ulug‘vorliq bag‘ishlag‘andek. Kelib ayvon muyishig‘a o‘lturdida, ko‘zlarini og‘irg‘ina harakatlandirib, ketma-ket chip-chip etib to‘kilmakda bo‘lg‘an hazonlarg‘a qaradi va har bir yaproqni yuqoridan kuzatib yerga qo‘ya bordi. Ul yerga tushkan har bir yaproqda o‘zining tarjumai holini o‘qur, o‘zini-da mavqi’idan ayrilib, hechka chiqib turg‘an shu xazonlardan ayira bilmas edi. Ayira bilmadi-da, latif ko‘kragini to‘rt enlik ko‘tarib tin oldi va ko‘zlari jiq yoshg‘a to‘ldi. Yeng ichidan bir-birisiga o‘tquzilg‘an ikki qo‘lini barobar ko‘tarib ko‘z yoshini artar ekan, ichkari havlidan Oftob oyim chiqib kelar edi. Ul yer ostidan qizig‘a ko‘z qirini tashlab mehmonxona eshigini ochishg‘a tutindi. Oftob oyimning orqasidan Oyshabibi ham ko‘rindi, kelib Kumush yonida to‘xtab so‘radi:
 
 — Nima qilib tashqarida o‘lturibsan?
 
@@ -4144,11 +4144,11 @@ O‘rta eshikdan Kumushbibi ko‘rindi. Burung‘i to‘la-lig‘i ketib ozg‘i
 
 — Nima maslahatingiz bor?
 
-— Oldin kir, bolam, — dedi kampir va Kumushning yelkasiga qoqib turg‘izdi. Ular ichkaridagi sovchi xotinlarni yolg‘iz qoldirib, Kumushning so‘zini olish uchun tashqarig‘a chiqg‘an edilar. Ammo Kumush bo‘lsa sov-chilarning oldidan rizosizlig‘ini onglatqandek bir namoyish bilan ketkan edi. Ul mehmonxonag‘a kirgandan so‘ng ham tersayib tokchalardan nedir axtarg‘andek yurina boshladi.
+— Oldin kir, bolam, — dedi kampir va Kumushning yelkasiga qoqib turg‘izdi. Ular ichkaridagi sovchi xotinlarni yolg‘iz qoldirib, Kumushning so‘zini olish uchun tashqarig‘a chiqg‘an edilar. Ammo Kumush bo‘lsa sovchilarning oldidan rizosizlig‘ini onglatqandek bir namoyish bilan ketkan edi. Ul mehmonxonag‘a kirgandan so‘ng ham tersayib tokchalardan nedir axtarg‘andek yurina boshladi.
 
 — Tokchada san qidirg‘an narsa yo‘q, kelib yonimizg‘a o‘ltur, — dedi Oftob oyim.
 
-— O‘lturganimdan sizga bir pullik foyda yo‘q, sov-chingizga o‘zingiz bilgan javobni beravering!
+— O‘lturganimdan sizga bir pullik foyda yo‘q, sovchingizga o‘zingiz bilgan javobni beravering!
 
 Oyshabibi qizig‘a ma’nolik qilib bir qarab oldi:
 
@@ -4180,13 +4180,13 @@ Bu so‘zdan so‘ng Oftob oyimning onaliq ko‘ngli erib ketkan, ichkarida javo
 
 * * *
 
-Salim sharbatdorniki qutidorg‘a nihoyatda ma’qul tushib qolg‘an edi. Shuning uchun xotini va qizidan so‘rab o‘lturmay bir kun do‘konidan erkak sovchilar bilan bitishib ham keldi va xotinig‘a «men bu kun fotiha qilib keldim, nima bo‘lg‘anda ham endi qizingni ko‘ndirmasang bo‘lmaydir», dedi. Ammo Oftob oyim-ning er otini eshitkanda titray boshlayturg‘an qizi bilan uchrashmoqqa aslo toqati yo‘q, erining bu so‘zini eshitkanda tamom o‘zini yo‘qotqan edi. Ul qizini ko‘ndirish uchun qutidorg‘a va’da berganda o‘z holini ikki yoqdan o‘qtanilg‘an xanjar orasida qolg‘uchig‘a o‘xshatar, qaysi tomong‘a qimirlasa ham muhlik yara olishini aniq bilar edi. Shu kundan so‘ng bechora ona-ning og‘ir kunlari boshlandi. Eriga bergan va’dasini aslo bajara bilmas, bul haqda qizig‘a og‘iz ochib so‘zlay olmas edi. Har kun bozordan qaytib kelib birinchi so‘zi «ko‘ndirdingmi?» bo‘lib qolg‘an eridan tuni bilan koyish eshitar va kunduzlari Kumushka og‘iz ochishg‘a yuraksina olmay azoblanar edi.
+Salim sharbatdorniki qutidorg‘a nihoyatda ma’qul tushib qolg‘an edi. Shuning uchun xotini va qizidan so‘rab o‘lturmay bir kun do‘konidan erkak sovchilar bilan bitishib ham keldi va xotinig‘a «men bu kun fotiha qilib keldim, nima bo‘lg‘anda ham endi qizingni ko‘ndirmasang bo‘lmaydir», dedi. Ammo Oftob oyimning er otini eshitkanda titray boshlayturg‘an qizi bilan uchrashmoqqa aslo toqati yo‘q, erining bu so‘zini eshitkanda tamom o‘zini yo‘qotqan edi. Ul qizini ko‘ndirish uchun qutidorg‘a va’da berganda o‘z holini ikki yoqdan o‘qtanilg‘an xanjar orasida qolg‘uchig‘a o‘xshatar, qaysi tomong‘a qimirlasa ham muhlik yara olishini aniq bilar edi. Shu kundan so‘ng bechora onaning og‘ir kunlari boshlandi. Eriga bergan va’dasini aslo bajara bilmas, bul haqda qizig‘a og‘iz ochib so‘zlay olmas edi. Har kun bozordan qaytib kelib birinchi so‘zi «ko‘ndirdingmi?» bo‘lib qolg‘an eridan tuni bilan koyish eshitar va kunduzlari Kumushka og‘iz ochishg‘a yuraksina olmay azoblanar edi.
 
-Bir necha kundan so‘ng qutidor ham endi o‘z xatosini onglag‘an, chunki har kun deyarlik Salim sharbatdornikidan kelib to‘y kunini so‘rag‘uchi kishiga turlik-turlik bahonalar ayta berib zerikkan va uyatidan do‘konga tushishni-da tark qilish fikriga kelayozgan edi. Bir kun do‘kondan nihoyatda achchig‘lanib qaytdi va Oftob oyimni umrida eshitmagan so‘kishlar bilan so‘kdi: «Qizingni deb shaharda bosh ko‘tarib yurolmayturg‘an bo‘ldim. Ko‘ndirsang ko‘ndir, bo‘lmasa mendan umi-dingni uz, men endi sanlarning dastingdan shahardan qochib ketmasam bo‘lmaydirg‘an darajaga yetdim!» dedi. Ertasi kun bechora ona qizig‘a mash’um mavzu’dan so‘z ochishg‘a majbur bo‘ldi. Qizining yonig‘a o‘lturib so‘zlash o‘rniga yum-yum yig‘lay boshladi. Kumush esa onasini bu holg‘a solg‘an sirdan voqif, shuning uchun yig‘i sababini so‘rab o‘lturmay, ul ham ko‘z yoshisi bilan yuzini yuvmakka tutindi. Ona-bola uzoq yig‘lashdilar, ko‘z yoshlari bitkuncha bo‘zlashdilar.
+Bir necha kundan so‘ng qutidor ham endi o‘z xatosini onglag‘an, chunki har kun deyarlik Salim sharbatdornikidan kelib to‘y kunini so‘rag‘uchi kishiga turlik-turlik bahonalar ayta berib zerikkan va uyatidan do‘konga tushishni-da tark qilish fikriga kelayozgan edi. Bir kun do‘kondan nihoyatda achchig‘lanib qaytdi va Oftob oyimni umrida eshitmagan so‘kishlar bilan so‘kdi: «Qizingni deb shaharda bosh ko‘tarib yurolmayturg‘an bo‘ldim. Ko‘ndirsang ko‘ndir, bo‘lmasa mendan umidingni uz, men endi sanlarning dastingdan shahardan qochib ketmasam bo‘lmaydirg‘an darajaga yetdim!» dedi. Ertasi kun bechora ona qizig‘a mash’um mavzu’dan so‘z ochishg‘a majbur bo‘ldi. Qizining yonig‘a o‘lturib so‘zlash o‘rniga yum-yum yig‘lay boshladi. Kumush esa onasini bu holg‘a solg‘an sirdan voqif, shuning uchun yig‘i sababini so‘rab o‘lturmay, ul ham ko‘z yoshisi bilan yuzini yuvmakka tutindi. Ona-bola uzoq yig‘lashdilar, ko‘z yoshlari bitkuncha bo‘zlashdilar.
 
 — Bu kunlardan ko‘ra dunyog‘a kelmagan bo‘lsam edi. Bu tirikligimdan ko‘ra, o‘lib ketkan bo‘lsam edi! — dedi oxirda Oftob oyim.
 
-— Yanglish so‘zlaysiz, onajon! — dedi Kumush va: — Siz dunyoda turishka loyiq edingiz, lekin sizning dunyo-dan to‘yishingizga va qon-qon yig‘lashingizga sababchi men bo‘ldim. Men siyoh baxt dunyog‘a kelmagan bo‘lsam edi, sizga munchalik kulfatlar,  munchalik an-duhlar ham yo‘q edi. Shuning uchun siz tangridan so‘rangkim, tezroq men mash’umani mahv etib, sizga uch-to‘rt kun tinchlik bersin, onajon! Sizni bu holda ko‘rishka va o‘z tilagim yo‘lida sizni qurbon etishka ortiq toqatim bitdi. Tashlandiq bu qizingiz, qo‘lma-qo‘l yurg‘uchi bu o‘yinchiq qizingiz kimu, sizdek bir mehribon onani qon yig‘latish kim? Yig‘lamangiz, ona. Sizning to‘kib kelgan ko‘z yoshlaringizning bir tomchisig‘ a ham bu tashlandiq qizingiz arzimas, siz otamg‘a maning rizolig‘imni tashvishlanmay bildiraveringiz. Ul ham kishilar oldida bu baxtsiz qizining ta’nasiga qolmasin. Siz manim yuzimga ezilib qaramangiz, o‘ylamay-netmay rizolig‘imni bildiraveringiz! — dedi va yuziga to‘zg‘ib tushkan sochini to‘g‘rilab olg‘ach, davom etdi:
+— Yanglish so‘zlaysiz, onajon! — dedi Kumush va: — Siz dunyoda turishka loyiq edingiz, lekin sizning dunyodan to‘yishingizga va qon-qon yig‘lashingizga sababchi men bo‘ldim. Men siyoh baxt dunyog‘a kelmagan bo‘lsam edi, sizga munchalik kulfatlar,  munchalik anduhlar ham yo‘q edi. Shuning uchun siz tangridan so‘rangkim, tezroq men mash’umani mahv etib, sizga uch-to‘rt kun tinchlik bersin, onajon! Sizni bu holda ko‘rishka va o‘z tilagim yo‘lida sizni qurbon etishka ortiq toqatim bitdi. Tashlandiq bu qizingiz, qo‘lma-qo‘l yurg‘uchi bu o‘yinchiq qizingiz kimu, sizdek bir mehribon onani qon yig‘latish kim? Yig‘lamangiz, ona. Sizning to‘kib kelgan ko‘z yoshlaringizning bir tomchisig‘ a ham bu tashlandiq qizingiz arzimas, siz otamg‘a maning rizolig‘imni tashvishlanmay bildiraveringiz. Ul ham kishilar oldida bu baxtsiz qizining ta’nasiga qolmasin. Siz manim yuzimga ezilib qaramangiz, o‘ylamay-netmay rizolig‘imni bildiraveringiz! — dedi va yuziga to‘zg‘ib tushkan sochini to‘g‘rilab olg‘ach, davom etdi:
 
 — Agar siz menga ortiq achinsangiz, rizolig‘imning bir sharti qilib to‘yni kelasi kuzga bo‘lishini aytib o‘tingiz, agarda otam baxtsiz qizining bu tilagini qabul etsa-etsun, bo‘lmasa manim bu tilagim ham sizning bir tomchi ko‘z yoshingizga arzimas, onajon, sizning shodlig‘ingiz yo‘lida har bir og‘irliqlarg‘a bu baxti qaro qizingiz rozidir, onajon! Oftob oyim Kumushning bu so‘zlariga to‘zib turolmay, qizini bag‘rig‘a bosib quchoqladi, ona-bola tag‘in shiddatlik ravishda ko‘z yoshig‘a ko‘mildilar...
 
@@ -4198,11 +4198,11 @@ Komilbekni almashdirar edi.
 
 # 34. "Navo" kuyi
 
-Xalqimiz ta’biricha, bu zamonlar «musulmonobod» bo‘lsa-da, biroq bu tantanalik ta’birni buzib qo‘ya-turg‘an ishlar ham yo‘q emas edi. Xon musulmon, bek musulmon, xalq musulmon, buning ustiga yurish-turish ham musulmoncha, hukmlar ham shari’atcha edi. O‘g‘irliq qilg‘an uchun qo‘l kesiladir va yo dorg‘a osiladir. Zoni bilan zoniyalar ham peshtoqdan tashlanadirlar, ichkulik ichkan uchun qirq darra uriladir. Rais afandi mulozimlariga darra ko‘tartirib, namoz-sizlarni tekshiradir, farzi ayn bilmaganlarni urdiradir edi. Ish shunchalik nozik bo‘laturib ham o‘g‘rilar o‘z tirikliklari orqasidan qolmaydirlar. Esh aka bilan Tosh aka-ning uylari orqasidan teshilib mollari o‘g‘irlana beradir, peshtoqdan qopqa bo‘g‘ilib tashlanmoq uchun fohishalar ham yetishib turadirlar.
+Xalqimiz ta’biricha, bu zamonlar «musulmonobod» bo‘lsa-da, biroq bu tantanalik ta’birni buzib qo‘ya-turg‘an ishlar ham yo‘q emas edi. Xon musulmon, bek musulmon, xalq musulmon, buning ustiga yurish-turish ham musulmoncha, hukmlar ham shari’atcha edi. O‘g‘irliq qilg‘an uchun qo‘l kesiladir va yo dorg‘a osiladir. Zoni bilan zoniyalar ham peshtoqdan tashlanadirlar, ichkulik ichkan uchun qirq darra uriladir. Rais afandi mulozimlariga darra ko‘tartirib, namoz-sizlarni tekshiradir, farzi ayn bilmaganlarni urdiradir edi. Ish shunchalik nozik bo‘laturib ham o‘g‘rilar o‘z tirikliklari orqasidan qolmaydirlar. Esh aka bilan Tosh akaning uylari orqasidan teshilib mollari o‘g‘irlana beradir, peshtoqdan qopqa bo‘g‘ilib tashlanmoq uchun fohishalar ham yetishib turadirlar.
 
 Butun umrida peshonasi sajda ko‘rmaganlar ham ko‘b, ammo farzi aynning bosh tomonidan to‘rt-besh jumlani har kim qiynalmasdan sayriy olar edi. Ko‘b kishilarning uylarida musallas bilan bo‘zalar xumlab qaynab yotsa, ikkinchi tomonda rasmiy suratda ichkulik sotish bilan tiriklik qilg‘uchilar ham yo‘q emas edilar. Toshkandning Chuqur qishloq degan yerida qozoqlar tomonidan ochilg‘an va hamisha rustamnamo kishilar bilan ayqirib yotqan bo‘zaxonalar ham yo‘q emas edi.
 
-Besh oylab Oq masjid safarida yurib ketkach, Otabek to‘g‘ri shu Chuqur qishloq bo‘zaxonalaridan biriga kelib tushkandek bo‘ldi. Uni kunduz kunlari bo‘zaxonada uchratib bo‘lmasa-da, ammo bo‘zaxonag‘a kelmagan kechasi juda oz edi. Bo‘zagar Otabekning kim bolasi ekanligini yaxshi bilgani uchun hamma ishni uning tilagiga qarab qilar, ul keldi deguncha oddiy bo‘zaxo‘rlar yonig‘a o‘tquzmay o‘zining maxsus hujrasiga olib kirar, boshqalarg‘a berilaturgan loyqa bo‘zadan bermay, bo‘za-ning guli bilan mehmon qilar edi.
+Besh oylab Oq masjid safarida yurib ketkach, Otabek to‘g‘ri shu Chuqur qishloq bo‘zaxonalaridan biriga kelib tushkandek bo‘ldi. Uni kunduz kunlari bo‘zaxonada uchratib bo‘lmasa-da, ammo bo‘zaxonag‘a kelmagan kechasi juda oz edi. Bo‘zagar Otabekning kim bolasi ekanligini yaxshi bilgani uchun hamma ishni uning tilagiga qarab qilar, ul keldi deguncha oddiy bo‘zaxo‘rlar yonig‘a o‘tquzmay o‘zining maxsus hujrasiga olib kirar, boshqalarg‘a berilaturgan loyqa bo‘zadan bermay, bo‘zaning guli bilan mehmon qilar edi.
 
 Hozir ham ul shu bo‘zaxonada edi. Endi uchunchi kuvachani tugatib, to‘rtinchini chaqirg‘an edi. Bo‘zagar kirdi:
 
@@ -4220,7 +4220,7 @@ Otabek sarxush tovush bilan jiddiygina qilib javob berdi:
 
 Mashshoq ajabsing‘an edi:
 
-— Dunyoda bunday kuylar borlig‘ini umrimda bi-rinchi martaba eshitaman, bek aka!
+— Dunyoda bunday kuylar borlig‘ini umrimda birinchi martaba eshitaman, bek aka!
 
 — Dunyoda bunday kuy yo‘q deb o‘ylaysizmi, siz eshitmagan bo‘lsangiz maning eshitkanim bor... Bilmasangiz, bilgan kuyingizni chalingiz!
 
@@ -4248,9 +4248,9 @@ Bu o‘lturishdan so‘ng ul bir oylab bo‘zaxonag‘a kelmay ketdi. Marg‘ilo
 
 Otabekning o‘sha voqi’adan so‘ngg‘i Marg‘ilon qatnashlari faqat natijasiz quruqqina bir qatnash edi. Bu qatnashning har birisida usta Alimnikiga tushar, ammo hanuz undan o‘zining sirrini yashirib, Andijondan qaytib kelishini va yo borishini va yo‘l ustidan ko‘rib ketish uchun kirganini aytib usta Alimni minnatdor qilar edi. Ul Marg‘ilonda ko‘b to‘xtamas, bir kun, uzoqqa tortilsa ikki-uch kun turib qaytar, ba’zi vaqtlarda yo‘l ustidan «Xo‘ja Ma’oz» mozorini ham tunab ketar edi. Uning o‘n kunlab yo‘l mashaqqatini o‘z ustiga olib, Marg‘ilonda qilaturg‘an ishi shu mashaqqatlar evaziga arzug‘uliq edimi, yo‘qmi, o‘qug‘uchi buni quyidan onglar:
 
-Marg‘ilondan natijasiz, tamoman bo‘shka qaytib Toshkand kelgach, Kumushni unutkandek bo‘lib uch-to‘rt kun u-bu bilan ovinib yurar, so‘ngra hafta, o‘n kundan so‘ng yana Marg‘ilon to‘g‘risida o‘ylab boshlar, o‘ylab o‘yining tegiga yeta olmag‘ach, o‘zini qayoqqa urishini bilmay qolar, shundan so‘ng hamma alamini Chuqur qishloqqa havola qilib, o‘n-o‘n besh kun bosim ichkanidan so‘ng ichkulukdan ham lazzatlanmay qolar va shuning yonida uning ko‘ngli bir narsaning bo‘yini olg‘andek sezinar, go‘yo Marg‘ilon borsa bir gap bo‘laturg‘andek, bormay qolsa keyinchalikda o‘zi o‘kinaturg‘andek... Shundan so‘ng to‘satdan Marg‘ilon yo‘lig‘a tushib qolar, yo‘lda borar ekan, o‘zini to‘rt ko‘z bilan kutib turg‘andek sezilgan Marg‘ilong‘a har nimadir, bir soat ilgariroq yetish uchun oshiqar edi. Le-kin... lekin Marg‘ilon darbozasidan kirishi ila uning holi o‘zgarib boshlar, yuragi qinidan chiqar darajada o‘ynamoqqa olur, ayniqsa poyafzal rastasiga yaqinlashgach, uning bu iztirobi shiddatlanur, poyafzal rastasining yaqini bilan bunchalik o‘zgarishda qolg‘an Otabek rastaning o‘zida qanday holg‘a tushmog‘ini tasavvurdan ojiz kelur va rasta ko‘rindi deguncha otining boshini chapka burib yuborar va orqasidan kimningdir «...boringiz, eshigim yonida to‘xtamangiz... uyatsiz!» tovshi eshitilgandek bo‘lar edi... O‘z-o‘ziga «haqiqatan men uyatsiz», deb qo‘yar va shuning ila hamma kutilgan-kuzatilgan gaplar, besh kunlik yo‘l mashaqqatlari havog‘a ketar, hatto xayolda emas, haqiqatda o‘ylab qo‘yg‘an qayin otasi bilan xotinini shari’atka chaqirish fikri ham unutilar va yo‘qolur, «hiylagarning yuzini qozixonada ko‘raymi, o‘zi ham qursin, yuzi ham!» der edi-da, otini to‘g‘ri usta Alimnikiga qarab solar edi.
+Marg‘ilondan natijasiz, tamoman bo‘shka qaytib Toshkand kelgach, Kumushni unutkandek bo‘lib uch-to‘rt kun u-bu bilan ovinib yurar, so‘ngra hafta, o‘n kundan so‘ng yana Marg‘ilon to‘g‘risida o‘ylab boshlar, o‘ylab o‘yining tegiga yeta olmag‘ach, o‘zini qayoqqa urishini bilmay qolar, shundan so‘ng hamma alamini Chuqur qishloqqa havola qilib, o‘n-o‘n besh kun bosim ichkanidan so‘ng ichkulukdan ham lazzatlanmay qolar va shuning yonida uning ko‘ngli bir narsaning bo‘yini olg‘andek sezinar, go‘yo Marg‘ilon borsa bir gap bo‘laturg‘andek, bormay qolsa keyinchalikda o‘zi o‘kinaturg‘andek... Shundan so‘ng to‘satdan Marg‘ilon yo‘lig‘a tushib qolar, yo‘lda borar ekan, o‘zini to‘rt ko‘z bilan kutib turg‘andek sezilgan Marg‘ilong‘a har nimadir, bir soat ilgariroq yetish uchun oshiqar edi. Lekin... lekin Marg‘ilon darbozasidan kirishi ila uning holi o‘zgarib boshlar, yuragi qinidan chiqar darajada o‘ynamoqqa olur, ayniqsa poyafzal rastasiga yaqinlashgach, uning bu iztirobi shiddatlanur, poyafzal rastasining yaqini bilan bunchalik o‘zgarishda qolg‘an Otabek rastaning o‘zida qanday holg‘a tushmog‘ini tasavvurdan ojiz kelur va rasta ko‘rindi deguncha otining boshini chapka burib yuborar va orqasidan kimningdir «...boringiz, eshigim yonida to‘xtamangiz... uyatsiz!» tovshi eshitilgandek bo‘lar edi... O‘z-o‘ziga «haqiqatan men uyatsiz», deb qo‘yar va shuning ila hamma kutilgan-kuzatilgan gaplar, besh kunlik yo‘l mashaqqatlari havog‘a ketar, hatto xayolda emas, haqiqatda o‘ylab qo‘yg‘an qayin otasi bilan xotinini shari’atka chaqirish fikri ham unutilar va yo‘qolur, «hiylagarning yuzini qozixonada ko‘raymi, o‘zi ham qursin, yuzi ham!» der edi-da, otini to‘g‘ri usta Alimnikiga qarab solar edi.
 
-Otabek usta Alimni juda yuqori darajaga qo‘yg‘a-nidek, uning majlisi bilan ham ancha yengillashar, o‘n yillardin beri usta Alim yuragida saqlang‘an va qabrg‘a ham birga ketishi kutilgan ishq tarixini qayta-qayta eshitkusi kelaberar, usta Alim ham o‘zining o‘lgan Saodati to‘g‘risidag‘i ipidan-ignasigacha bo‘lg‘an xotiralarini takror-takror hikoya qilib, hikoyasi oxirida: «Peshonamga sig‘madi-da, o‘ldi», deb qo‘yar, bu so‘z Otabekning ham yuragiga sovuq suv sepkan ta’sirini berib, ul ham ko‘nglidan: «Manim ham peshonamga sig‘madi-da, tiriklayin o‘ldi» degan so‘zni o‘tquzar edi. Shu holda ikki-uch kun usta Alimnikida turg‘ach, eng so‘ngg‘i martaba Marg‘ilon bilan xayrlashkan kabi shaharning har bir narsasiga alvido nazari bilan boqar va boshi og‘qan tomong‘a ketkandek Marg‘ilonning o‘ng‘ay kelgan darbozasig‘a qarab yo‘l olur edi. Qo‘qonda birikki kun, Kirovchida uch-to‘rt kun, Qurama, Telov va shuningdek, qishloqlarda ham bir necha kunlab qo‘na-qo‘na nihoyat, Toshkandga kelib yetar yana... yana...
+Otabek usta Alimni juda yuqori darajaga qo‘yg‘anidek, uning majlisi bilan ham ancha yengillashar, o‘n yillardin beri usta Alim yuragida saqlang‘an va qabrg‘a ham birga ketishi kutilgan ishq tarixini qayta-qayta eshitkusi kelaberar, usta Alim ham o‘zining o‘lgan Saodati to‘g‘risidag‘i ipidan-ignasigacha bo‘lg‘an xotiralarini takror-takror hikoya qilib, hikoyasi oxirida: «Peshonamga sig‘madi-da, o‘ldi», deb qo‘yar, bu so‘z Otabekning ham yuragiga sovuq suv sepkan ta’sirini berib, ul ham ko‘nglidan: «Manim ham peshonamga sig‘madi-da, tiriklayin o‘ldi» degan so‘zni o‘tquzar edi. Shu holda ikki-uch kun usta Alimnikida turg‘ach, eng so‘ngg‘i martaba Marg‘ilon bilan xayrlashkan kabi shaharning har bir narsasiga alvido nazari bilan boqar va boshi og‘qan tomong‘a ketkandek Marg‘ilonning o‘ng‘ay kelgan darbozasig‘a qarab yo‘l olur edi. Qo‘qonda birikki kun, Kirovchida uch-to‘rt kun, Qurama, Telov va shuningdek, qishloqlarda ham bir necha kunlab qo‘na-qo‘na nihoyat, Toshkandga kelib yetar yana... yana...
 
 Otabekning Marg‘ilong‘a borib kelishi shu yo‘sunda edi. Uning sirri o‘zidan boshqa hech kimga ma’lum bo‘lmag‘anliqdan, orada uning holig‘a kulguchi va undan hisob olg‘uchi birav ham yo‘q, faqat ul hamma hisobni o‘z yuragidan olib, o‘z yuragiga berar edi. Shu yo‘sun oromsizlik va besaranjomlik ichida uning oy-kunlari o‘tib turar edi.
 
@@ -4268,7 +4268,7 @@ Otabek yo‘lak yonidan javob berdi:
 
 — Juda yaxshi, — dedi usta va: — ammo peshindan kechka qolmang, men oshni damlab sizni kutib o‘lturaman, tuzikmi?
 
-— Tuzik, — dedi Otabek va yo‘lakdan o‘tib eshik oldig‘a — ko‘chaga chiqdi. Chiqishi bilan narigi eshikdan Sodiq ham ko‘rinib qoldi-da, Otabek bilan to‘qnash keldi. Sodiq iltifotsizgina unga qarab olg‘ach, shosha-shosha o‘ngdagi tor ko‘chaga yurib ketdi. A Otabek to‘g‘rig‘a, katta ko‘chaga qarab yurdi. Havo bulut edi.Oq bulutlar bo‘lg‘anliqdan quyoshning nuri uncha kesilmagan, quyosh to‘r ro‘ymol ichida o‘lturg‘an kelinlar kabi yer yuziga suzilib qarar edi. Bulutlarning ohistagina say-ridan sezilar-sezilmas hafif bir shamol yurib, yengilgina bir izg‘iriq ham yuzga kelib to‘qunar, bu izg‘iriq kishiga uncha rohatsizlik bermasa-da, lekin qayerdadir dog‘ qi-lin--moqda bo‘lg‘an zig‘ir moyining achchig‘ isini dimog‘qa kelturib urishidan kishiga bir behuzurlik hosil bo‘lar edi. Otabek yo‘lning ayrilishig‘a borib to‘xtag‘an edi. Yuzidan ikkilanish holati sezilar edi. Bu holat ikki yo‘l ustida voqi’ bo‘lg‘anliqdan onglanmog‘i yengil, chunki bir tomonda poyafzal rastasining yo‘li, ikkinchi yoqda to‘g‘ri ko‘cha edi. Uzoq to‘xtab turmay sobit va kuchlik adimlar bilan poyafzal rastasiga yurdi. Garchi bu ko‘cha uning yuziga qizarib-oqarish va bo‘zarib-sar-g‘ayish tuslari berar edi, yana har holda ul sobitqadam edi, o‘sha voqi’adan so‘ng, onalar ta’biricha, «ilon chiqg‘an» bu ko‘chaga birinchi kirishi, birinchi jasorati edi. Ko‘chaning burilishida yana bir oz uning adimlari sekinlashsa ham, lekin oldinlashini qo‘ymay boraverdi. Uzoqdan qutidorning tilsimlik darbozasi ko‘rinib turar edi... Darboza yonidag‘i mash’um tol daraxti ham nomuborak bir ishka guvohlik bergan kabi bo‘lar edi. Borliq kuchini asabiyat markaziga yig‘ib, tag‘in bir qayta darbozaga qarab oldi. Bu qarashida butun o‘tkan kunla-rini yana bir qayta xotirlag‘andek bo‘ldi va ihtizozot orasida uflab yubordi. Ko‘ringan gilos yog‘ochlarining ostida bir vaqtlarda kimdir birav uni kutib olar edi, endi-chi... Endi kimni kutar ekan?— degan savol miyasini shipirib ketdi... Ul Kumushni tamoman o‘z muhabbatida boqiy deb bilar va otasining zulmiga mahkum, deb tushunar edi. Shuning uchun ko‘ringan gilos yog‘ochi-ning kuz bilan sarg‘ayg‘an bargidek Kumushning za’faron yuzini ko‘rdi, o‘zi uchun emas, uning qalbi parchalang‘andek bo‘ldi. Hozir ul kutilmagan bir jasoratka molik bo‘lg‘an kabi edi. Kiraymi, deb o‘yladi, bevosita o‘zi bilan onglashaymi, deb jasoratlandi... Lekin... lekin darbozaning qarshisidag‘i mash’um tol yog‘ochi unga qarab kulgandek bo‘lar edi:
+— Tuzik, — dedi Otabek va yo‘lakdan o‘tib eshik oldig‘a — ko‘chaga chiqdi. Chiqishi bilan narigi eshikdan Sodiq ham ko‘rinib qoldi-da, Otabek bilan to‘qnash keldi. Sodiq iltifotsizgina unga qarab olg‘ach, shosha-shosha o‘ngdagi tor ko‘chaga yurib ketdi. A Otabek to‘g‘rig‘a, katta ko‘chaga qarab yurdi. Havo bulut edi.Oq bulutlar bo‘lg‘anliqdan quyoshning nuri uncha kesilmagan, quyosh to‘r ro‘ymol ichida o‘lturg‘an kelinlar kabi yer yuziga suzilib qarar edi. Bulutlarning ohistagina sayridan sezilar-sezilmas hafif bir shamol yurib, yengilgina bir izg‘iriq ham yuzga kelib to‘qunar, bu izg‘iriq kishiga uncha rohatsizlik bermasa-da, lekin qayerdadir dog‘ qi-lin--moqda bo‘lg‘an zig‘ir moyining achchig‘ isini dimog‘qa kelturib urishidan kishiga bir behuzurlik hosil bo‘lar edi. Otabek yo‘lning ayrilishig‘a borib to‘xtag‘an edi. Yuzidan ikkilanish holati sezilar edi. Bu holat ikki yo‘l ustida voqi’ bo‘lg‘anliqdan onglanmog‘i yengil, chunki bir tomonda poyafzal rastasining yo‘li, ikkinchi yoqda to‘g‘ri ko‘cha edi. Uzoq to‘xtab turmay sobit va kuchlik adimlar bilan poyafzal rastasiga yurdi. Garchi bu ko‘cha uning yuziga qizarib-oqarish va bo‘zarib-sar-g‘ayish tuslari berar edi, yana har holda ul sobitqadam edi, o‘sha voqi’adan so‘ng, onalar ta’biricha, «ilon chiqg‘an» bu ko‘chaga birinchi kirishi, birinchi jasorati edi. Ko‘chaning burilishida yana bir oz uning adimlari sekinlashsa ham, lekin oldinlashini qo‘ymay boraverdi. Uzoqdan qutidorning tilsimlik darbozasi ko‘rinib turar edi... Darboza yonidag‘i mash’um tol daraxti ham nomuborak bir ishka guvohlik bergan kabi bo‘lar edi. Borliq kuchini asabiyat markaziga yig‘ib, tag‘in bir qayta darbozaga qarab oldi. Bu qarashida butun o‘tkan kunlarini yana bir qayta xotirlag‘andek bo‘ldi va ihtizozot orasida uflab yubordi. Ko‘ringan gilos yog‘ochlarining ostida bir vaqtlarda kimdir birav uni kutib olar edi, endi-chi... Endi kimni kutar ekan?— degan savol miyasini shipirib ketdi... Ul Kumushni tamoman o‘z muhabbatida boqiy deb bilar va otasining zulmiga mahkum, deb tushunar edi. Shuning uchun ko‘ringan gilos yog‘ochining kuz bilan sarg‘ayg‘an bargidek Kumushning za’faron yuzini ko‘rdi, o‘zi uchun emas, uning qalbi parchalang‘andek bo‘ldi. Hozir ul kutilmagan bir jasoratka molik bo‘lg‘an kabi edi. Kiraymi, deb o‘yladi, bevosita o‘zi bilan onglashaymi, deb jasoratlandi... Lekin... lekin darbozaning qarshisidag‘i mash’um tol yog‘ochi unga qarab kulgandek bo‘lar edi:
 
 «Boringiz, eshigim yonida to‘xtamangiz, orsiz...»
 
@@ -4278,13 +4278,13 @@ Ul darbozaga yaqinlashayozgan edi, nimadandir cho‘chib chetka burildi. Chunki 
 
 — Nima, juvonga ham to‘y boshqa, nikoh boshqa bo‘larmidi? Bordi-keldi bitta juvon qizi bor-ku, munga to‘yni boshqa, nikohni boshqa qilamiz deganiga hayronman.
 
-— Axir qutidor ham boobro‘ odam-da, — dedi bi-rinchi kishi.
+— Axir qutidor ham boobro‘ odam-da, — dedi birinchi kishi.
 
 Jonso‘z bu xabarni eshitkan Otabeknnig hushi boshidan uchkan kabi bo‘ldi-da, adim uzgan joyida mixlangandek qotib qoldi. Go‘yo ustidan bir chelak qaynag‘an suvni ag‘darg‘an edilar-da, butun terisi oyog‘iga sidirilib tushkan edi... Besh daqiqalab yo‘l ustida esankiragan, hushsizlangan ko‘yi qotib turg‘ach, moshinavori birdan yurib ketdi... «Kishining xotinini taloqsiz chiqarib ol-da, bu kun erga ber», dedi va telbalarcha nima uchundir kulib qo‘ydi, o‘z-o‘ziga so‘zlanib Marg‘ilon ko‘chalarida tentaklarcha yugura boshladi. Uning bu kungi holig‘a qarash yuraklarni yorg‘anidek tasvirga ham qalam kuchi ojizdir...
 
 * * *
 
-Oyning o‘n beshlari bo‘lsa-da, havoning bulutlig‘i bilan oy ko‘rinmas, chin ma’nosi bilan qorong‘i kuzning qorong‘i bir tuni edi. Bir necha yuz yillardan beri yashab favqulodda zo‘rayib ketkan «Xo‘ja Ma’oz» mozorining chakalagi bu qorong‘iliqqa bir manba’ kabi edi. Kuchlik bir yel turg‘an, qandaydir bir ishka hozirlang‘an kabi to‘rt tomong‘a yugurib yurar edi. Mozor chakalagining bir burchagida tutab yotg‘an to‘nka yonida sochlari o‘sib soqolig‘a qo‘shilib ketkan bir devona bu mudhish qorong‘iliqqa qarshi kurashkan kabi gulxanni yondirishg‘a tirishar, gulxan tavaragidan aylanib qo‘lidag‘i kasavi bilan to‘rt tomonidan kovlar edi. Yel borg‘an sayin kuchlana bordi, chakalak tartibsiz holg‘a kirib ketdi, bitta-yarimta to‘kilmay qolg‘an yaproqlar shitir-shitir to‘kilishka oldilar, qarg‘a va zog‘chalar ayni uyqu zamonida tinchsizlagani uchun yelga qarshi na-moyish qilg‘andek g‘o-g‘u bilan chakalak ustidan aylana boshladilar. Yel kuchaygandan kuchayib borar va shu nusbatda mozor ichi ham yana bir qat qo‘rqunch holg‘a kirar edi, yel ketma-ket bo‘kurar, bunga chiday olmag‘an shox-shabbalar qarsqurs sinar, keksa yog‘ochlar g‘iyq-g‘iyq etib yolborish tovshi chiqarar edilar. Yel ortiqcha bir g‘azab ustida edi, yer yuzidagi tikkaygan narsani bukib-yanchib tashlamoqchi bo‘lg‘andek pishqirar edi. Chinorlardan birisini yerni titratib yiqitdi, devonaning gulxanini ham to‘nka-po‘nkasi bilan ko‘tarib chakalakning ichiga otdi. Butun mozor ichini o‘t uchquni ila to‘ldirib, yana ko‘rinishka boshqacha bir tus berdi. Mozorni bu holg‘a solg‘andan so‘ng go‘yo shuning uchun g‘ayratlangandek bir oz pasaya tushdi, och qolg‘an sher kabi pishqirib bo‘kirishlari bosilg‘andek bo‘ldi. Yarim soat chamasi jonsarakka uchrab uchib yurishka majbur bo‘lg‘an qarg‘alar yelning g‘azabi bosilg‘anini bir-birlariga xabar bergandek g‘o-g‘u bilan eski o‘rinlariga qo‘na boshladilar. Ko‘kni o‘rab olg‘an qora bulutlar ham to‘s-to‘ska bo‘linib, oy ham qora parda ichidan yarim yuzini ochib yer yuziga mo‘ralab qo‘ydi. Gumbazning qarshisidag‘i ikki tup keksa chinorning iskelet kabi quruq shoxlarig‘a yel bilan allaqayoqlarg‘a uchub ketkan boyqushlar to‘pi ham kelib qo‘na boshladilar. Oy parchalang‘an qora bulutlar bilan bekinmachoq o‘ynag‘an kabi hali ko‘rinib, hali yashirinar edi. Ul yer yuziga kulib qarag‘anda mozorning chakalak qismiga aytarlik o‘zgarish bera olmasa-da go‘riston qismidagi do‘mboq qabrlarni va ularning ustidagi marmar qabr toshlarini chuqur bir sukut ichida ekan,  taqdim qilar edi. Boyqushlar uyasi bo‘lg‘an ikki tup chinorning qarshisida gunbazga ro‘baro‘ qilib so-ling‘an ayvon-ziyoratxona bor, ammo oy tik ko‘tarilganlikdan ziyoratxona ichi qop-qorong‘i edi. Chinor shoxlari tasbeh kabi chizilg‘an boyqushlar bilan to‘lg‘an. Ular oy nuridan uncha xursand emaslar, chunki oy yer yuziga kulib qaray boshlasa, ular boshlarini kaftlari ichiga oladirlarda, dum-dumaloq bo‘lib siqilib ketadirlar. Oy bulutlar ostig‘a kirsa, ular rohatlang‘an kabi chig‘-chig‘-chig‘, ki-ki-ki qilib sayrab ham yuboradirlar. Bu vaqt shu boyqushlar sayrog‘i ichidan ingranish kabi bir tovish ham eshitilgandek bo‘ladir.
+Oyning o‘n beshlari bo‘lsa-da, havoning bulutlig‘i bilan oy ko‘rinmas, chin ma’nosi bilan qorong‘i kuzning qorong‘i bir tuni edi. Bir necha yuz yillardan beri yashab favqulodda zo‘rayib ketkan «Xo‘ja Ma’oz» mozorining chakalagi bu qorong‘iliqqa bir manba’ kabi edi. Kuchlik bir yel turg‘an, qandaydir bir ishka hozirlang‘an kabi to‘rt tomong‘a yugurib yurar edi. Mozor chakalagining bir burchagida tutab yotg‘an to‘nka yonida sochlari o‘sib soqolig‘a qo‘shilib ketkan bir devona bu mudhish qorong‘iliqqa qarshi kurashkan kabi gulxanni yondirishg‘a tirishar, gulxan tavaragidan aylanib qo‘lidag‘i kasavi bilan to‘rt tomonidan kovlar edi. Yel borg‘an sayin kuchlana bordi, chakalak tartibsiz holg‘a kirib ketdi, bitta-yarimta to‘kilmay qolg‘an yaproqlar shitir-shitir to‘kilishka oldilar, qarg‘a va zog‘chalar ayni uyqu zamonida tinchsizlagani uchun yelga qarshi namoyish qilg‘andek g‘o-g‘u bilan chakalak ustidan aylana boshladilar. Yel kuchaygandan kuchayib borar va shu nusbatda mozor ichi ham yana bir qat qo‘rqunch holg‘a kirar edi, yel ketma-ket bo‘kurar, bunga chiday olmag‘an shox-shabbalar qarsqurs sinar, keksa yog‘ochlar g‘iyq-g‘iyq etib yolborish tovshi chiqarar edilar. Yel ortiqcha bir g‘azab ustida edi, yer yuzidagi tikkaygan narsani bukib-yanchib tashlamoqchi bo‘lg‘andek pishqirar edi. Chinorlardan birisini yerni titratib yiqitdi, devonaning gulxanini ham to‘nka-po‘nkasi bilan ko‘tarib chakalakning ichiga otdi. Butun mozor ichini o‘t uchquni ila to‘ldirib, yana ko‘rinishka boshqacha bir tus berdi. Mozorni bu holg‘a solg‘andan so‘ng go‘yo shuning uchun g‘ayratlangandek bir oz pasaya tushdi, och qolg‘an sher kabi pishqirib bo‘kirishlari bosilg‘andek bo‘ldi. Yarim soat chamasi jonsarakka uchrab uchib yurishka majbur bo‘lg‘an qarg‘alar yelning g‘azabi bosilg‘anini bir-birlariga xabar bergandek g‘o-g‘u bilan eski o‘rinlariga qo‘na boshladilar. Ko‘kni o‘rab olg‘an qora bulutlar ham to‘s-to‘ska bo‘linib, oy ham qora parda ichidan yarim yuzini ochib yer yuziga mo‘ralab qo‘ydi. Gumbazning qarshisidag‘i ikki tup keksa chinorning iskelet kabi quruq shoxlarig‘a yel bilan allaqayoqlarg‘a uchub ketkan boyqushlar to‘pi ham kelib qo‘na boshladilar. Oy parchalang‘an qora bulutlar bilan bekinmachoq o‘ynag‘an kabi hali ko‘rinib, hali yashirinar edi. Ul yer yuziga kulib qarag‘anda mozorning chakalak qismiga aytarlik o‘zgarish bera olmasa-da go‘riston qismidagi do‘mboq qabrlarni va ularning ustidagi marmar qabr toshlarini chuqur bir sukut ichida ekan,  taqdim qilar edi. Boyqushlar uyasi bo‘lg‘an ikki tup chinorning qarshisida gunbazga ro‘baro‘ qilib soling‘an ayvon-ziyoratxona bor, ammo oy tik ko‘tarilganlikdan ziyoratxona ichi qop-qorong‘i edi. Chinor shoxlari tasbeh kabi chizilg‘an boyqushlar bilan to‘lg‘an. Ular oy nuridan uncha xursand emaslar, chunki oy yer yuziga kulib qaray boshlasa, ular boshlarini kaftlari ichiga oladirlarda, dum-dumaloq bo‘lib siqilib ketadirlar. Oy bulutlar ostig‘a kirsa, ular rohatlang‘an kabi chig‘-chig‘-chig‘, ki-ki-ki qilib sayrab ham yuboradirlar. Bu vaqt shu boyqushlar sayrog‘i ichidan ingranish kabi bir tovish ham eshitilgandek bo‘ladir.
 
 Masjid manorasidan ruhoniyyat yog‘dirib munglik azon tovshi eshitildi-da, uyqu quchog‘ida yotqan tabi’at uyg‘onib javob bergan kabi jong‘irab ketdi. «Ollohu akbar»ning so‘ngg‘i takrorida Otabek ziyoratxona ayvonidan tushdi-da, shildirab oqib turg‘an ariq yonida tahorat olishka o‘lturdi...
 
@@ -4300,7 +4300,7 @@ Shokirbekning kecha ertalab chiqg‘anidan beri daraksiz ketishiga tashvishlanib
 
 — Eyyy, barakalla sizga, Shokirbek, qayog‘larda qolib ketdingiz? Juda ham tashvishlandim-da o‘zim... Nega bir kunda bunchalik o‘zingizni oldirib qo‘ydingiz?
 
-Chindan ham ul o‘zini tanilmaslik darajada oldir-g‘an, o‘lat tekkan kishilardek ko‘zlari ichiga cho‘kib ketkan edi. Kirtaygan ko‘ziga kuch bilan kulgi tusi berdi.
+Chindan ham ul o‘zini tanilmaslik darajada oldirg‘an, o‘lat tekkan kishilardek ko‘zlari ichiga cho‘kib ketkan edi. Kirtaygan ko‘ziga kuch bilan kulgi tusi berdi.
 
 — «Xo‘ja Ma’oz»ga borg‘an edim...
 
@@ -4318,7 +4318,7 @@ Otabek ayvon peshonasiga o‘lturar ekan, ustani shubhada qoldirmas uchun dedi:
 
 — Buzrukdan so‘rayturg‘an tilaklaringiz bor ekanda,— dedi usta Alim va kuldi. Bu vaqt ikkisi ham yo‘lakda yurib kelgan oyoq tovishig‘a qaradilar. Qo‘pol qilib boshig‘a salla o‘ragan, ustag‘a o‘xshash rangsizgina bir yigit kirib kelar edi. Usta Alim kelg‘uchining  istiqboli uchun o‘rnidan turdi: «Eyy, usta Farfi, keling-keling, bormisiz!» dedi. Usta Farfi salom berib, usta Alim bilan ko‘rishdi. Otabek ko‘rishishga hozirlanmagan ham edi, ammo kelguchining o‘zi qo‘l uzatdida, «salomatmisiz, mehmon» deb ko‘rishib oldi. Ayvong‘a o‘lturgach, fotiha o‘quldi. Usta Alim kelguchini xush omadi qilar ekan:
 
-— Siz ham kelar ekansiz-a, usta Farfi, — deb pi-ching otib qo‘ydi. Sog‘u salomatlik so‘ralib bo‘ling‘andan so‘ng usta Farfi qarshidag‘i yangi qurilg‘an to‘quv do‘konlariga ishorat qilib dedi:
+— Siz ham kelar ekansiz-a, usta Farfi, — deb piching otib qo‘ydi. Sog‘u salomatlik so‘ralib bo‘ling‘andan so‘ng usta Farfi qarshidag‘i yangi qurilg‘an to‘quv do‘konlariga ishorat qilib dedi:
 
 — Ishlar katta-ku, usta. Do‘konlarni ham qurib yuboribsiz.
 
@@ -4336,9 +4336,9 @@ Usta Alim dasturxon yozish uchun hujrasiga kirganda usta Farfi Otabekka qaradi.
 
 — Toshkanddan.
 
-— Juda yaxshi, qani yuqoriga chiqing, mehmon, — dedi. Otabek rahmat aytib joyidan qo‘zg‘almadi. Usta Farfi uni yana bir qat ko‘zdan kechirib olg‘ach, cho‘k-kalashini buzib chordana qurib oldi. Dasturxon yozilib, ertangi nonishta uchun damlab qo‘yilg‘an choy olinib kelindi. Usta Alim Shokirbekni yuqorig‘a chiqishg‘a qistasa ham ul kavshini yeshmay eskicha o‘ltura berdi. Un-dan-bundan so‘zlashib choy ichishka boshladilar.
+— Juda yaxshi, qani yuqoriga chiqing, mehmon, — dedi. Otabek rahmat aytib joyidan qo‘zg‘almadi. Usta Farfi uni yana bir qat ko‘zdan kechirib olg‘ach, cho‘kkalashini buzib chordana qurib oldi. Dasturxon yozilib, ertangi nonishta uchun damlab qo‘yilg‘an choy olinib kelindi. Usta Alim Shokirbekni yuqorig‘a chiqishg‘a qistasa ham ul kavshini yeshmay eskicha o‘ltura berdi. Un-dan-bundan so‘zlashib choy ichishka boshladilar.
 
-Usta Alim bilan usta Farfining so‘zlaridan ilgarida bir ustakor-nikida ishlaganliklari, mundan yigirma kunlar burun usta Alimning ustakor bilan nima uchundir urishkanligi va shundan so‘ng o‘z uyiga do‘kon qurib o‘zicha ishlay boshlag‘anlig‘i onglashilar edi. Usta Farfi undan achchig‘lanish sababini so‘rasa ham ul qanoatlandirarlik javob bermas, faqat «yomon odam ekan, to‘ng‘iz» bilan kifoyalanar edi. Shu vaqt Otabek qo‘lidag‘i piyolasini bo‘shatdi-da, usta Alimga dedi:
+Usta Alim bilan usta Farfining so‘zlaridan ilgarida bir ustakornikida ishlaganliklari, mundan yigirma kunlar burun usta Alimning ustakor bilan nima uchundir urishkanligi va shundan so‘ng o‘z uyiga do‘kon qurib o‘zicha ishlay boshlag‘anlig‘i onglashilar edi. Usta Farfi undan achchig‘lanish sababini so‘rasa ham ul qanoatlandirarlik javob bermas, faqat «yomon odam ekan, to‘ng‘iz» bilan kifoyalanar edi. Shu vaqt Otabek qo‘lidag‘i piyolasini bo‘shatdi-da, usta Alimga dedi:
 
 — Endi menga ruxsat berasiz, usta. Men jo‘nayman.
 
@@ -4354,13 +4354,13 @@ Usta Alim ajabsinib unga qaradi va:
 
 — U sizga aniq aytmadimi?
 
-— Aytmadi. So‘rasam, gapni boshqa tarafka chalg‘i-tadi.
+— Aytmadi. So‘rasam, gapni boshqa tarafka chalg‘itadi.
 
 — Imonsiz, aytishka uyalg‘an, — dedi usta Alim va kimgadir nafratlanib qarag‘andek bujmayib qo‘ydi.
 
-— Haytovur siz bilan achchig‘lashqan sababini so‘ra-sam, gapni chetka buradi. Usta Alim qo‘lidag‘i piyolasini qult etib bo‘shatdi-da, ustakori bilan achchig‘lashish sababini so‘zlab berdi:
+— Haytovur siz bilan achchig‘lashqan sababini so‘rasam, gapni chetka buradi. Usta Alim qo‘lidag‘i piyolasini qult etib bo‘shatdi-da, ustakori bilan achchig‘lashish sababini so‘zlab berdi:
 
-— Men Homidning qaynim Sayfiga yomon ko‘z bilan qarab yurganini sal-pal sezib yurar edim... Urisha-turg‘on kunimizning ertalabida Sayfini ilgariroq ishka jo‘natdim-da,  o‘zim nimagadir urinib kechroq qolib bordim. Darbozadan kirishim bilan ishxona ichidan kim-ningdir yig‘lab-yolborg‘an tovshini eshitib ajabsindim va ishxona eshigini ochib kirsam, imonsiz Homid qay-nimg‘a zo‘rliq qilib turg‘an ekan. Eshik ochilish bilan cho‘chib Sayfini bo‘shatdi-da, menga qaradi. Men achchig‘imdan nima deyishni bilmay qolg‘an edim. To‘ng‘uz ishxonadan chiqib boshlag‘an edi: «Sen bilan otangg‘a yigirma yillab xizmat qilib, nihoyat sendan ko‘rgan yaxshilig‘im shu bo‘ldimi?» dedim. Churq etmay chiqib ketdi. Nimagadir, siz, Karim va Ortiqboylar ham ishxonaga kelmagan ekansizlar. To‘ng‘uz vaqtdan foydalanib Sayfiga yopishqan ekan. Mana, oramizdan o‘tkani shul. Uning orqasidan men ham Sayfini olib chiqib keldim-da, ikkinchi uchrashmay uyga do‘kon qurish harakatiga tushdim, — dedi. Usta Farfi ham ustakorning bu qilig‘idan nafratlangan edi:
+— Men Homidning qaynim Sayfiga yomon ko‘z bilan qarab yurganini sal-pal sezib yurar edim... Urishaturg‘on kunimizning ertalabida Sayfini ilgariroq ishka jo‘natdim-da,  o‘zim nimagadir urinib kechroq qolib bordim. Darbozadan kirishim bilan ishxona ichidan kimningdir yig‘lab-yolborg‘an tovshini eshitib ajabsindim va ishxona eshigini ochib kirsam, imonsiz Homid qaynimg‘a zo‘rliq qilib turg‘an ekan. Eshik ochilish bilan cho‘chib Sayfini bo‘shatdi-da, menga qaradi. Men achchig‘imdan nima deyishni bilmay qolg‘an edim. To‘ng‘uz ishxonadan chiqib boshlag‘an edi: «Sen bilan otangg‘a yigirma yillab xizmat qilib, nihoyat sendan ko‘rgan yaxshilig‘im shu bo‘ldimi?» dedim. Churq etmay chiqib ketdi. Nimagadir, siz, Karim va Ortiqboylar ham ishxonaga kelmagan ekansizlar. To‘ng‘uz vaqtdan foydalanib Sayfiga yopishqan ekan. Mana, oramizdan o‘tkani shul. Uning orqasidan men ham Sayfini olib chiqib keldim-da, ikkinchi uchrashmay uyga do‘kon qurish harakatiga tushdim, — dedi. Usta Farfi ham ustakorning bu qilig‘idan nafratlangan edi:
 
 — O‘bba padarla’nati, hali shunaqa ish qildi deng-chi? O‘zi odam emas, hali bu uning hunarlarining eng pachog‘i, — dedi va tovshini sekinlatib davom etdi: — badbaxt, aqllar ishonmasliq darajada bo‘lgan har bir yomonliqlarni qilar ekanki, biz bilmas ekanmiz. Otabek usta Alimning hikoyasini iltifot bilan eshitkan edi. Shuning uchun undan so‘radi:
 
@@ -4374,7 +4374,7 @@ Usta Alim ajabsinib Otabekka qaradi:
 
 Usta Farfi Otabekka kulgi aralash qarab olib dedi:
 
-— Bo‘lmasa, uning qo‘lansa so‘zlariga xo‘b zavqlan-g‘andirsiz.
+— Bo‘lmasa, uning qo‘lansa so‘zlariga xo‘b zavqlang‘andirsiz.
 
 Otabek ma’nolik qilib iljaydi. Ularning so‘zi shu yerga yetkanda ro‘ymolda tugiglik bir narsa ko‘targani holda Sayfi kirib keldi, salomdan so‘ng usta Farfi bilan ko‘rishdi va Otabekka qarab dedi:
 
@@ -4400,13 +4400,13 @@ Usta Farfi javob berdi:
 
 — Gumondor bormi? — dedi usta.
 
-— Gumondor-ku yo‘q, ammo bechoraning o‘lumi juda qiziq kunga to‘g‘ri kelishi ajib, — dedi usta Farfi va davom etdi: — Kecha Komilbekning Mirzakarim aka-ning qizi bilan nikohlari bo‘lmoqchi ekan. Bechora nikohdan ikki soat chamasi ilgariroq yonig‘a bir o‘rtog‘ini olib hammomga borg‘an va bir onda hammom ichidan yo‘qolg‘an, hatto uning yonidag‘i kishi ham qayoqqa ketkanini sezmay qolg‘an. Qiznikida hamma tajammulni tayyorlab, Komilbekning otasidan tortib nikoh qila-turg‘an qoziyu quzzotlarg‘acha kuyavni kutib o‘lturar ekanlar. Bir vaqtda haligi birgalashib hammomga tushkan yigit hovliqib qiznikiga kelgan, kuyav kutib o‘ltirganlar kuyavdan darak so‘rasalar, ul ulardan kuyavni so‘rag‘an va voqi’ani aytib, hammomda kiyimlarini ham qoldirib bir onda  yo‘qolg‘anini xabar bergan. Shundan so‘ng nikoh-nikohda, osh-oshda qolib kuyavni qidirib ketkanlar. Nihoyat, yarim kechada hammomning tahoratxonasi yonidag‘i bir og‘ilning oxiridan qonig‘a belashib yotqani holda topqanlar. Bechora tahorat uchun og‘ilg‘a kirganda tovush chiqarmasliq yeriga xanjar urib, oxirg‘a tiqib ketkan ekanlar. Juda qiziq gap... Kim o‘ldirg‘an va nima uchun o‘ldirilgan hech kim bilmaydir,— dedi. Otabek tamom onglashilmag‘an bir holatda qolg‘an edi. Bu xabardan quvonishg‘a-da bilmas va xafalanishg‘a ham yo‘l topmas edi. Raqibning o‘ldirilishi uning tamom so‘nib bitkan umidini yana qaytarg‘andek bo‘lsa ham, nima uchundir ul bu ishdan o‘ziga tinchlik ortdira olmag‘an, aksincha tinchsizlana boshlag‘an edi. Bu foji’adan ortiqcha asarlangan usta Alim «voy bechora-bechora», der edi.
+— Gumondor-ku yo‘q, ammo bechoraning o‘lumi juda qiziq kunga to‘g‘ri kelishi ajib, — dedi usta Farfi va davom etdi: — Kecha Komilbekning Mirzakarim akaning qizi bilan nikohlari bo‘lmoqchi ekan. Bechora nikohdan ikki soat chamasi ilgariroq yonig‘a bir o‘rtog‘ini olib hammomga borg‘an va bir onda hammom ichidan yo‘qolg‘an, hatto uning yonidag‘i kishi ham qayoqqa ketkanini sezmay qolg‘an. Qiznikida hamma tajammulni tayyorlab, Komilbekning otasidan tortib nikoh qilaturg‘an qoziyu quzzotlarg‘acha kuyavni kutib o‘lturar ekanlar. Bir vaqtda haligi birgalashib hammomga tushkan yigit hovliqib qiznikiga kelgan, kuyav kutib o‘ltirganlar kuyavdan darak so‘rasalar, ul ulardan kuyavni so‘rag‘an va voqi’ani aytib, hammomda kiyimlarini ham qoldirib bir onda  yo‘qolg‘anini xabar bergan. Shundan so‘ng nikoh-nikohda, osh-oshda qolib kuyavni qidirib ketkanlar. Nihoyat, yarim kechada hammomning tahoratxonasi yonidag‘i bir og‘ilning oxiridan qonig‘a belashib yotqani holda topqanlar. Bechora tahorat uchun og‘ilg‘a kirganda tovush chiqarmasliq yeriga xanjar urib, oxirg‘a tiqib ketkan ekanlar. Juda qiziq gap... Kim o‘ldirg‘an va nima uchun o‘ldirilgan hech kim bilmaydir,— dedi. Otabek tamom onglashilmag‘an bir holatda qolg‘an edi. Bu xabardan quvonishg‘a-da bilmas va xafalanishg‘a ham yo‘l topmas edi. Raqibning o‘ldirilishi uning tamom so‘nib bitkan umidini yana qaytarg‘andek bo‘lsa ham, nima uchundir ul bu ishdan o‘ziga tinchlik ortdira olmag‘an, aksincha tinchsizlana boshlag‘an edi. Bu foji’adan ortiqcha asarlangan usta Alim «voy bechora-bechora», der edi.
 
 — Birarta dushmani borlig‘i ma’lumdir, axir? — deb so‘rab qo‘ydi.
 
 — Albatta bordir, — dedi usta Farfi va Otabekka qarab qo‘ydi. Bu qarashdan Otabek borliq-yo‘qliq holg‘a kirgan edi. Usta Farfi davom etdi: — Dunyoda qanday odam yo‘q, deb o‘ylaysiz, kishining rizqig‘a tupurganlar, oxiratini o‘ylamag‘anlar hamma yoqda ham to‘lib yotibdir, — dedi, yana Otabekka qarab oldi... Otabek yorilish darajasiga borib qaytdi... Usta Farfining bu keyingi qarashini usta Alim payqag‘an edi va usta Farfining bu to‘g‘rida bir narsa bilib-da, so‘zlashka Otabekdan mulohaza qilib to‘xtadimi, deb o‘ylag‘an edi:
 
-— So‘zlay beringiz Farfiboy, bu kishi o‘zimizniki-dir,— dedi.
+— So‘zlay beringiz Farfiboy, bu kishi o‘zimiznikidir,— dedi.
 
 — Nimani so‘zlay berayin?
 
@@ -4424,13 +4424,13 @@ Bu so‘z bilan Otabek bir oz yengillashdi.
 
 — Quruq tuhmat emas, bilib tuhmat, — dedi usta va:— Shokirbek siz o‘ylagan kishilardan emas, aslo tap tortmay so‘zlay bering, — dedi.
 
-— Astag‘firulloh, — deb kulib qo‘ydi usta Farfi va bir oz o‘ylab olg‘ach dedi: — Siz bilan menga shu narsa-ning nima zarurati bor, usta!
+— Astag‘firulloh, — deb kulib qo‘ydi usta Farfi va bir oz o‘ylab olg‘ach dedi: — Siz bilan menga shu narsaning nima zarurati bor, usta!
 
 — Avvalo so‘zlamayturg‘an bo‘lg‘andan so‘ng puk berish kerak emas, tildan ilingandan keyin bizga zarurati bo‘lmasa ham bilganni aytish kerak, — dedi usta Alim.
 
 Ayniqsa ustadan ko‘ra ham Otabek sabrsizlana boshlag‘an edi. Hozirgina o‘ylab turg‘an jo‘nash masalasi ham uning esidan chiqg‘an, chunki raqibining qotili kim ekanligini bilib olish hammadan ham unga qiziq va ahamiyatli edi.
 
-Usta Farfi endi aytmasa bo‘lmaslig‘ini ongladi, shu-ning uchun Sayfiga ishonmag‘ansumon qaradi:
+Usta Farfi endi aytmasa bo‘lmaslig‘ini ongladi, shuning uchun Sayfiga ishonmag‘ansumon qaradi:
 
 — Jiyan, sen yoshsan hali, sening og‘zingga ishonch yo‘q, — dedi va: — bir oz do‘koningga borib tur, achchig‘ing chiqsa ham.
 
@@ -4454,7 +4454,7 @@ Bu so‘z Otabekni ajabsintirg‘andek, usta Alimga ham g‘arib eshitilgan edi.
 
 Usta Farfi yarim-yarim tovishda davom etdi:
 
-— Ana shu yigitning olg‘an xotini juda ham nozanin bir qiz bo‘lib, bu qizg‘a bizning Homid ham xaridor ekan. Halig‘i Otabek qizg‘a uylanib qo‘yg‘ach, bizning Homid tikanga ag‘nab, oradan Otabek bilan Mirzakarim akani ko‘tarish fikriga tushkan va bo‘lmag‘an chaqimchiliqlar bilan ularni dor ostig‘acha tortishg‘a muvaffaq bo‘lg‘an... (So‘z bu yerga yetkanda, Otabek bilintirmaslik qilib bir entikib qo‘ydi). Usta Farfi davom etib dedi: — Ammo xudoning haqini nohaq qilmaslig‘i so-yasida bir maktub sababi bilan kutmagan joyda dor ostidan najotka chiqg‘anlar. Bular oqlang‘ach, Homidning o‘zi qamalaturg‘on bo‘lib ammo qo‘rboshining yordami orqasida Qo‘qong‘a qochib qutilg‘an va ul yerda ham tinch yotmay O‘tabboy qushbegini poraxo‘rlikda ayblab, Musulmon cho‘loqqa ariza bergan, — dedi va so‘zini bu yerda to‘xtatib ustadan so‘radi: — O‘zingiz ham bilsan-giz kerak, Homid bir kecha yo‘qolib, uch oylab bedarak ketkan va uni qo‘rboshi yigitlari qidirib yurgan edilar.
+— Ana shu yigitning olg‘an xotini juda ham nozanin bir qiz bo‘lib, bu qizg‘a bizning Homid ham xaridor ekan. Halig‘i Otabek qizg‘a uylanib qo‘yg‘ach, bizning Homid tikanga ag‘nab, oradan Otabek bilan Mirzakarim akani ko‘tarish fikriga tushkan va bo‘lmag‘an chaqimchiliqlar bilan ularni dor ostig‘acha tortishg‘a muvaffaq bo‘lg‘an... (So‘z bu yerga yetkanda, Otabek bilintirmaslik qilib bir entikib qo‘ydi). Usta Farfi davom etib dedi: — Ammo xudoning haqini nohaq qilmaslig‘i soyasida bir maktub sababi bilan kutmagan joyda dor ostidan najotka chiqg‘anlar. Bular oqlang‘ach, Homidning o‘zi qamalaturg‘on bo‘lib ammo qo‘rboshining yordami orqasida Qo‘qong‘a qochib qutilg‘an va ul yerda ham tinch yotmay O‘tabboy qushbegini poraxo‘rlikda ayblab, Musulmon cho‘loqqa ariza bergan, — dedi va so‘zini bu yerda to‘xtatib ustadan so‘radi: — O‘zingiz ham bilsangiz kerak, Homid bir kecha yo‘qolib, uch oylab bedarak ketkan va uni qo‘rboshi yigitlari qidirib yurgan edilar.
 
 Usta Alim tasdiq ishorasini berib:
 
@@ -4462,7 +4462,7 @@ Usta Alim tasdiq ishorasini berib:
 
 — Homidning Musulmon cho‘loqqa bergan arizasidan so‘ng Otabek bilan O‘tabboy qushbegi Qo‘qong‘a chaqiriladirlar-da, so‘roqdan so‘ng yana oqliqqa chiqadirlar. Ammo Homid uch oylab Marg‘ilon kelalmay yurgach, nihoyat yana qo‘rboshining yordami bilan kelishka ham muvaffaq bo‘ladir. Biroq Homid hanuz tinch yotolmaydir. Fursati kelishi bilan yana bir yomonliq qilmoqqa, qutidorning qizini o‘ziniki etishka o‘ylab yuradir. To‘ng‘izning baxtiga bu fursat ham to‘g‘ri kelib, yana yomonliqqa yuz qo‘yadir. Shundoqki, Otabekning Toshkanddan ham uylanganini bilib, uning tilidan bir taloq xati yozdiradi-da, Mirzakarim akanikiga kirguzadir.
 
-Otabek o‘zini nechog‘liq bosib ushlab kelgan bo‘lsa ham, lekin endi ichidan qaynab toshib ketkan hissiyo-tini bosolmadi — «vijdonsiz, to‘ng‘uz!» dedi-da, ixti-yorsiz o‘rnidan turib ketdi. Usta Alim ham o‘zini tinch tutolmadi, «Badbaxt, kofir!» deb qo‘ydi. Otabekning o‘zgarishidan usta Farfi shubhaga tushayozg‘an bo‘lsa-da, lekin usta Alimning ham unga qo‘shilishi uni o‘yla-tib turmadi, Otabek qaytib o‘rniga o‘lturg‘ach, ul davom etdi:
+Otabek o‘zini nechog‘liq bosib ushlab kelgan bo‘lsa ham, lekin endi ichidan qaynab toshib ketkan hissiyotini bosolmadi — «vijdonsiz, to‘ng‘uz!» dedi-da, ixtiyorsiz o‘rnidan turib ketdi. Usta Alim ham o‘zini tinch tutolmadi, «Badbaxt, kofir!» deb qo‘ydi. Otabekning o‘zgarishidan usta Farfi shubhaga tushayozg‘an bo‘lsa-da, lekin usta Alimning ham unga qo‘shilishi uni o‘ylatib turmadi, Otabek qaytib o‘rniga o‘lturg‘ach, ul davom etdi:
 
 — Bu soxta taloq xati to‘g‘risida Otabekning nima qilg‘anlig‘i Homidga ham ma’lum bo‘lmaydir. Lekin ish Homidning o‘ylag‘anicha natijalanib, bir necha vaqtdan so‘ng Mirzakarim akaning qizini taloq qilinishi xabari chiqib qoladir. Oradan uch-to‘rt oyni o‘tkazub, bizning Homid Mirzakarim akanikiga sovchi kirguzadir. Ammo Mirzakarim aka  uning sovchilarini quruq qaytaradir. Bir necha vaqtdan so‘ng, Homidning soxta taloq xatisi bilan eridan chiqg‘an qiz Komilbekka beriladir va nima uchundir to‘ylari bir necha vaqtka kechikib qoladir-da, oradan birar yilni o‘tkazib, nihoyat, kecha ularning to‘y va nikoh kunlari ekanki, Komilbekning hammomda o‘ldirilgan xabarini eshitib turibmiz. Mana men yuqoridag‘i sabablarga binoan Komilbekni o‘ldirguchi aniq Homid, deb o‘ylayman, — dedi.
 
@@ -4490,7 +4490,7 @@ Usta Alim oshxonag‘a borib osh qilish harakatiga tushkan edi. Otabekning to‘
 
 Otabek qaytib o‘lturmadi va havlining o‘rtasidan turib uzr aytdi:
 
-— Rahmat, usta, men bu kun oshig‘ich yurib, erta-lab jo‘nab ketgan yuklarning ketidan yetib olmasam bo‘l-maydir.
+— Rahmat, usta, men bu kun oshig‘ich yurib, ertalab jo‘nab ketgan yuklarning ketidan yetib olmasam bo‘lmaydir.
 
 — Oshni tashlab ketsangiz xafa bo‘laman, qirqqa chidagan qirq biriga ham chiday oladir.
 
@@ -4510,7 +4510,7 @@ Otabek egarga o‘lturib olg‘ach so‘radi:
 
 — Xafa bo‘ldingizmi?
 
-— Nega xafa bo‘layin, ammo yo‘lda ochiqib qo-lishingiz uchun sizga achinayotibman.
+— Nega xafa bo‘layin, ammo yo‘lda ochiqib qolishingiz uchun sizga achinayotibman.
 
 — Tayyor oshni tashlab ketib, yo‘lda ochliqdan qiynalishimni o‘zim ham tushunib turibman, usta, — dedi Otabek va, — biroq tuyakashlar bilan Andijonda bu kunga uchrashish uchun va’dalashkan edim, ularga yetib olib yo‘l xarajatlar uchun bir oz aqcha bermasam, ya’ni o‘z rohatimni ko‘zlab sizni oshingizni kutib qolsam, besh kishini ko‘rabila turib och qo‘yg‘an bo‘laman.
 
@@ -4578,7 +4578,7 @@ Oshni yeb bo‘lg‘anlarida u yoq-bu yoqdan jum’a tovshi kela boshlag‘an ed
 
 # 37. Raqib izidan
 
-O‘n olti-o‘n yetti kunlik oy oq bulut ichidan qo‘toslanib ko‘rinar edi. Hamma xuftan namoziga kirib ketkan, ko‘chalar suv quyg‘andek tinch edi. Ko‘chaning bu tinch paytidan foydalang‘an kabi usta Alimning eshigi yonig‘a kelib to‘xtag‘an kimsaning kim ekanligini bi-lish uchun oy yoruqlig‘ig‘a qarshi tushkan bo‘g‘ot xalal berar edi. Bo‘g‘ot panasida va eshik halqasida qadalib bir muncha vaqt nimanidir kutib turg‘an bu kishi nihoyat, avaylabgina eshikni ochib o‘zini yo‘lakka oldi. Tag‘in anchagina eshikning ichkarigi qismida turg‘ach, ochishidag‘i ehtiyot bilan eshikni yopdi.
+O‘n olti-o‘n yetti kunlik oy oq bulut ichidan qo‘toslanib ko‘rinar edi. Hamma xuftan namoziga kirib ketkan, ko‘chalar suv quyg‘andek tinch edi. Ko‘chaning bu tinch paytidan foydalang‘an kabi usta Alimning eshigi yonig‘a kelib to‘xtag‘an kimsaning kim ekanligini bilish uchun oy yoruqlig‘ig‘a qarshi tushkan bo‘g‘ot xalal berar edi. Bo‘g‘ot panasida va eshik halqasida qadalib bir muncha vaqt nimanidir kutib turg‘an bu kishi nihoyat, avaylabgina eshikni ochib o‘zini yo‘lakka oldi. Tag‘in anchagina eshikning ichkarigi qismida turg‘ach, ochishidag‘i ehtiyot bilan eshikni yopdi.
 
 Oy yoruqlig‘i uch burchak ravishda yo‘lakka tushib turar edi. Bu noma’lum kimsa oyoq uchi bilan yurib keldi-da, mo‘ralab ayvong‘a qaradi. Ayvonning tokchasida sham’ yonib, Sayfi o‘rin yozish bilan ovora edi. Noma’lum kimsa yo‘lakning qorong‘i qismig‘a o‘zini olib, ko‘zini Sayfidan uzmay tura boshladi, Sayfi o‘rnini to‘shab bo‘lg‘andan so‘ng ayvonning peshonasida yozilib yotqan dasturxon va laganni ko‘tarib hujraga kirdi.  Yo‘lakdagi majhul kimarsa go‘yo shuni kutib turg‘andek oyog‘ uchini onda-sonda tashlab o‘zini maydon ichiga oldi...
 
@@ -4586,7 +4586,7 @@ Bargi to‘kilib quruq shoxlari bilan qolg‘an maydon ichi tumanlik oydin, majh
 
 Vaqt juda sekin harakat qilar edi. Ul o‘zining har bir yurak tepishini sanag‘andek o‘tkuzar edi. Kuzning yoqimsiz shamoli o‘pkani qichitib, yo‘talni qistatar, ul chalqancha yotqan ko‘yi og‘zini o‘ramlab ko‘mak kutkan kabi ko‘kka ko‘zini tikkan edi.
 
-Oradan bir-bir yarim soatlar chamasi vaqt o‘tib ketdi. Tevarakdan «jannat qushlari»ning birinchi tovshi qichqirilib o‘tdi, shu kezda xaroba havli tomondan bir necha oyoq tovushlari eshitildi-da, ul o‘rnidan turib quloq solishg‘a majbur bo‘ldi. Bir muncha vaqt onglashilmag‘an so‘zlashish tovushlari kelib turgach, darichaning g‘iyq etib ochilishidan so‘ng, bu tovushlar yana ham uzoqlashdilar. Otabek devorg‘a intildi va sekingina yuqorig‘a ko‘tarildi. Buzuq uyning darichasi-dan narigi qatordag‘i ayvon va undagi o‘choqda yonib turg‘an o‘t ko‘rindi. Ammo ochiqqina bo‘lib uy ichidan kishilar tovshi kelar edi. Ul o‘marilmasliq etib devor ustiga mindi va osong‘ina xaroba uy ichiga o‘zini oldi. Chunki uy tomi o‘pirilib ostig‘a bosqanliqdan uyning sahni juda ham yuza edi. Avaylab uch-to‘rt adim bosdi-da, uyning buzuq darichasi yonig‘a kelib to‘xtadi va mo‘ralabqina havli yuziga qaradi. Qarshidag‘i uyning har ikki darichasi ham yopiq, ammo tirqishlaridan sham’ yoruqlig‘i ko‘rinar va boyag‘ig‘a qarag‘anda sekinroq bir tovushda g‘o‘ng‘ir-g‘o‘ng‘ir so‘zlashish eshitilar edi. Oradan o‘n besh daqiqa chamasi fursat o‘tib tovushlar bir oz yuqorilashib kelmakka boshladi. Bu orada uydan qo‘lig‘a lagan ushlagan bir xotin chiqdi-da, qozondan laganga bir narsani ko‘tara berdi. Otabek go‘yo shuni kutib turg‘andek uzoq bir tin oldi va o‘zini chetka burdi. Xotin lagan bilan uyga kirib ketkach, ichidan taqing‘an xanjarini qinidan sug‘urib oldi-da, damini oyding‘a solib boqdi va xanjarining uchini yonboshidan orqasig‘a o‘tquzib ushladi, yana uyni kutib to‘xtadi. Xotin yana chiqg‘an va toboqlarg‘a sho‘rba suza boshlag‘an edi. Uyga bir-ikki qatnab suzilgan sho‘rbalarni tashib bitirgan, uyning eshigini bekladi-da, kirib ketdi.
+Oradan bir-bir yarim soatlar chamasi vaqt o‘tib ketdi. Tevarakdan «jannat qushlari»ning birinchi tovshi qichqirilib o‘tdi, shu kezda xaroba havli tomondan bir necha oyoq tovushlari eshitildi-da, ul o‘rnidan turib quloq solishg‘a majbur bo‘ldi. Bir muncha vaqt onglashilmag‘an so‘zlashish tovushlari kelib turgach, darichaning g‘iyq etib ochilishidan so‘ng, bu tovushlar yana ham uzoqlashdilar. Otabek devorg‘a intildi va sekingina yuqorig‘a ko‘tarildi. Buzuq uyning darichasidan narigi qatordag‘i ayvon va undagi o‘choqda yonib turg‘an o‘t ko‘rindi. Ammo ochiqqina bo‘lib uy ichidan kishilar tovshi kelar edi. Ul o‘marilmasliq etib devor ustiga mindi va osong‘ina xaroba uy ichiga o‘zini oldi. Chunki uy tomi o‘pirilib ostig‘a bosqanliqdan uyning sahni juda ham yuza edi. Avaylab uch-to‘rt adim bosdi-da, uyning buzuq darichasi yonig‘a kelib to‘xtadi va mo‘ralabqina havli yuziga qaradi. Qarshidag‘i uyning har ikki darichasi ham yopiq, ammo tirqishlaridan sham’ yoruqlig‘i ko‘rinar va boyag‘ig‘a qarag‘anda sekinroq bir tovushda g‘o‘ng‘ir-g‘o‘ng‘ir so‘zlashish eshitilar edi. Oradan o‘n besh daqiqa chamasi fursat o‘tib tovushlar bir oz yuqorilashib kelmakka boshladi. Bu orada uydan qo‘lig‘a lagan ushlagan bir xotin chiqdi-da, qozondan laganga bir narsani ko‘tara berdi. Otabek go‘yo shuni kutib turg‘andek uzoq bir tin oldi va o‘zini chetka burdi. Xotin lagan bilan uyga kirib ketkach, ichidan taqing‘an xanjarini qinidan sug‘urib oldida, damini oyding‘a solib boqdi va xanjarining uchini yonboshidan orqasig‘a o‘tquzib ushladi, yana uyni kutib to‘xtadi. Xotin yana chiqg‘an va toboqlarg‘a sho‘rba suza boshlag‘an edi. Uyga bir-ikki qatnab suzilgan sho‘rbalarni tashib bitirgan, uyning eshigini bekladi-da, kirib ketdi.
 
 Otabek havlining o‘rtasig‘a, tut yog‘ochining yonig‘a kelib to‘xtag‘an va janubda kishi yo‘qmi, deb alang‘lar edi. Ul bu to‘g‘rida bir qanoat hosil etkach, bitta-bitta bosib kishilik uyning yo‘lak tomonidag‘i darichasi yonig‘a yetdi va o‘zini so‘ng chekda ehtiyotlab daricha ostig‘a o‘lturdi. O‘lturishi hamono dimog‘ig‘a ichkulik bilan sho‘rba isi kelib urdi. Uydagilarning so‘zlarinigina emas, hatto tomoq chaynashlarini ham eshitsa bo‘lar edi.
 
@@ -4620,7 +4620,7 @@ Bu so‘zni eshitkan Otabek ixtiyorsiz o‘rnidan turib ketdi. Jannat opaning xi
 
 — Xa-xa-xa, nozik joydan ushladimmi?
 
-Otabek bu so‘zlarni eshitar ekan, zo‘rg‘a-zo‘rg‘a o‘zini darichaga hujum qilishdan bosib qolg‘an edi. Orada bir muncha mayda so‘zlar so‘zlangach, kim-ningdir ufff, deb yuborg‘ani eshitildi.
+Otabek bu so‘zlarni eshitar ekan, zo‘rg‘a-zo‘rg‘a o‘zini darichaga hujum qilishdan bosib qolg‘an edi. Orada bir muncha mayda so‘zlar so‘zlangach, kimningdir ufff, deb yuborg‘ani eshitildi.
 
 — Tag‘in nima bo‘ldi, Homid aka?
 
@@ -4642,7 +4642,7 @@ Otabek bu so‘zlarni eshitar ekan, zo‘rg‘a-zo‘rg‘a o‘zini darichaga h
 
 — Men uning Toshkand ketishini ko‘z bo‘yash uchun bo‘lg‘an hiylami, deb qo‘rqaman.
 
-— Xayr, ketmagan ham bo‘lsun: ul holda o‘zingiz aytkandek qilib to‘ppa-to‘g‘ri ertaga Salim sharbatdor-ning oldig‘a boraman-da, o‘g‘lingni Mirzakarim akaning ilgarigi toshkandlik kuyavi o‘ldirdi, men o‘z ko‘zim bilan ko‘rdim, deyman. Ana undan so‘ng xumsaning holig‘a maymunlar yig‘lasin! Agar ul sirringizni bilgan bo‘lg‘anda ham allaqachon kelaturgan ishka tushunib olib, Marg‘ilondan dumini xoda qildi, desangiz-chi!
+— Xayr, ketmagan ham bo‘lsun: ul holda o‘zingiz aytkandek qilib to‘ppa-to‘g‘ri ertaga Salim sharbatdorning oldig‘a boraman-da, o‘g‘lingni Mirzakarim akaning ilgarigi toshkandlik kuyavi o‘ldirdi, men o‘z ko‘zim bilan ko‘rdim, deyman. Ana undan so‘ng xumsaning holig‘a maymunlar yig‘lasin! Agar ul sirringizni bilgan bo‘lg‘anda ham allaqachon kelaturgan ishka tushunib olib, Marg‘ilondan dumini xoda qildi, desangiz-chi!
 
 — Qix... Sodiqning gapi jo‘yalik, — deb qo‘ydi Jannat opa.
 
@@ -4668,7 +4668,7 @@ Mutal (sarxush):
 
 Homid:
 
-— Oshnaliq degan uch-to‘rt tanga bilan bog‘lana olmaydir, Mutalboy! Men sizga hali aytib qo‘ydim: ma-ning oshnalig‘im oshnadan jonni ham ayamasliq bilan bo‘ladir. Uchto‘ rt tanga emas, muhtoj bo‘lsangiz o‘ttuz-qirq tanga ham so‘ray bering!
+— Oshnaliq degan uch-to‘rt tanga bilan bog‘lana olmaydir, Mutalboy! Men sizga hali aytib qo‘ydim: maning oshnalig‘im oshnadan jonni ham ayamasliq bilan bo‘ladir. Uchto‘ rt tanga emas, muhtoj bo‘lsangiz o‘ttuz-qirq tanga ham so‘ray bering!
 
 Jannat opa:
 
@@ -4676,7 +4676,7 @@ Jannat opa:
 
 Bir oz vaqt tanga tovshi eshitilib turg‘ach, Homidning ovozi keldi:
 
-— Mana, Mutal polvon, hozirga oz bo‘lsa ham shuni olib turarsiz, ammo xizmat haqingiz o‘z yo‘lig‘a bo‘-ladir.
+— Mana, Mutal polvon, hozirga oz bo‘lsa ham shuni olib turarsiz, ammo xizmat haqingiz o‘z yo‘lig‘a bo‘ladir.
 
 Sarxush:
 
@@ -4700,11 +4700,11 @@ Sodiq:
 
 Homid:
 
-— San hali yoshsan, inim Sodiqboy, siz chiqabe-ringiz, Jannat opa!
+— San hali yoshsan, inim Sodiqboy, siz chiqaberingiz, Jannat opa!
 
-Otabek uchun vaqt ortiq tang va qo‘rqunch edi. Xaroba uyga boray desa, Jannat opaning ko‘rib qolishi aniq edi. Eshikni ochib chiqib ketay desa, o‘lturishning maqsadi hali ochilmag‘an bo‘lib, butun mashaqqati shamolg‘a ketar edi. Joni halqumig‘a tiqilib tevaragiga alang‘ladi va yo‘lakdan nariroqda usta Alimning devorig‘a suyog‘liq turg‘an zanbilga ko‘zi tushdi. Zanbilning ostig‘a yashirinish juda ham xavfli edi esa-da, ammo o‘lturishning maqsadig‘a qonmay ketish undan ham xatarlik edi. Sir fosh bo‘la qolsa, uch dushmanga barobar hujum qilishni bo‘yniga olib qo‘ydi. Uy eshigi ochila boshlag‘anda zanbilning ostig‘a kirib olg‘an edi. O‘zini nechog‘liq siqib g‘ujanak qilg‘an bo‘lsa ham, ammo bir qarash bilan zanbil ostida kishi borlig‘ini bi-lish uncha qiyin emas edi. Zanbil ostida xanjarini qisimlab, go‘yo sichqonni poylag‘an mushukdek hujumga hozirlanib yotar edi.
+Otabek uchun vaqt ortiq tang va qo‘rqunch edi. Xaroba uyga boray desa, Jannat opaning ko‘rib qolishi aniq edi. Eshikni ochib chiqib ketay desa, o‘lturishning maqsadi hali ochilmag‘an bo‘lib, butun mashaqqati shamolg‘a ketar edi. Joni halqumig‘a tiqilib tevaragiga alang‘ladi va yo‘lakdan nariroqda usta Alimning devorig‘a suyog‘liq turg‘an zanbilga ko‘zi tushdi. Zanbilning ostig‘a yashirinish juda ham xavfli edi esa-da, ammo o‘lturishning maqsadig‘a qonmay ketish undan ham xatarlik edi. Sir fosh bo‘la qolsa, uch dushmanga barobar hujum qilishni bo‘yniga olib qo‘ydi. Uy eshigi ochila boshlag‘anda zanbilning ostig‘a kirib olg‘an edi. O‘zini nechog‘liq siqib g‘ujanak qilg‘an bo‘lsa ham, ammo bir qarash bilan zanbil ostida kishi borlig‘ini bilish uncha qiyin emas edi. Zanbil ostida xanjarini qisimlab, go‘yo sichqonni poylag‘an mushukdek hujumga hozirlanib yotar edi.
 
-Jannat opa yo‘lakka tomon yurib keldi-da, zanbil ostidag‘ini payqamay yo‘lakka burildi. Oydindan eshik-ning zanjirligi aniq ko‘rinib turar edi. Shuning uchun eshik  yonig‘a borib o‘lturmay yo‘lakning yarmidan qaytdi. Qaytishi hamono yuqoridan uchib o‘tkan bir-ikki moshak qushning chev-chev-chev degan tovshini eshitib ko‘kka qaradi. Shimol-sharqig‘a to‘g‘ri otilib o‘qdek uchib borg‘an moshak qushlarg‘a qarag‘anicha yo‘lak-dan uy tomonig‘a qayrilib ketkanini o‘zi ham sezmay qoldi. Jannat opa ayvong‘a chiqqanda, Otabek ustidagi zanbil to‘rt enlik yuqorig‘a ko‘tarilib, tag‘in sekingina uni bosib tushkan edi. Jannat opa eshikni ochib, uyga kirganda, ul ohistagina zanbil ostidan chiqdi, uning yurak tepishi hali ham shiddatlik edi. Daricha yonig‘a yurib keldi-da, hamon hujumga hozirlang‘andek ichkariga quloq solib turdi. Jannat opaning «eshik zanjir» degan tovshini eshitkach, rohat tin oldi va daricha yonig‘a cho‘nqaydi.
+Jannat opa yo‘lakka tomon yurib keldi-da, zanbil ostidag‘ini payqamay yo‘lakka burildi. Oydindan eshikning zanjirligi aniq ko‘rinib turar edi. Shuning uchun eshik  yonig‘a borib o‘lturmay yo‘lakning yarmidan qaytdi. Qaytishi hamono yuqoridan uchib o‘tkan bir-ikki moshak qushning chev-chev-chev degan tovshini eshitib ko‘kka qaradi. Shimol-sharqig‘a to‘g‘ri otilib o‘qdek uchib borg‘an moshak qushlarg‘a qarag‘anicha yo‘lakdan uy tomonig‘a qayrilib ketkanini o‘zi ham sezmay qoldi. Jannat opa ayvong‘a chiqqanda, Otabek ustidagi zanbil to‘rt enlik yuqorig‘a ko‘tarilib, tag‘in sekingina uni bosib tushkan edi. Jannat opa eshikni ochib, uyga kirganda, ul ohistagina zanbil ostidan chiqdi, uning yurak tepishi hali ham shiddatlik edi. Daricha yonig‘a yurib keldi-da, hamon hujumga hozirlang‘andek ichkariga quloq solib turdi. Jannat opaning «eshik zanjir» degan tovshini eshitkach, rohat tin oldi va daricha yonig‘a cho‘nqaydi.
 
 Homid:
 
@@ -4754,13 +4754,13 @@ Mutal:
 
 — Kulishingni bejo qilma, hez Abdikarim! San hali dunyog‘a kelib nimani ko‘rding-ku, sanga kulish tushib qoldi! Bu bosh dunyoga kelib nimalarni ko‘rmadi-a? Bunaqanggi qochiriq ishlarni endi qilib turipti, deb o‘ylaysanmi? Eyxa-x-x, Mutal akang nimalarni qilmadi? Xa-xa-xa... Musulmonsan otangning arvoyi, Homid aka! Bir kuni Jonkeldiboy hasratini qilib Hotam to‘raning o‘g‘lini yaxshi ko‘rganligini, diydoriga to‘yolmay besar bo‘lg‘anini arz qilib qoldi-ku, yonimda Qalandar polvon bor edi, Jonkeldiga, bo‘lmasa o‘n oqta ber bizga, biz Qalandar bilan birga do‘ndiqchangni muhayyo qilib beraylik, dedim.
 
-Jonkeldi o‘lib turg‘an ekan, quloq qoqmay xo‘b, dedi. Biz qalandar bilan tunni yarim qildiq-da, Hotam to‘raning havlisiga keldik. Ishning ebini jo‘blab qarasaq juda kashal, devor — tosh hamin! Oshib tushishning sira o‘nqovi yo‘q. Bu ishkalni ko‘rgan Qalandarning tarbuzi qo‘ltug‘idan tushib «besh oqtani qaytarish uvol-ku?!» dedi.  O‘zimning sal shunaqanggi kayfim balandroq edi, xanjarchamni qinidan sug‘urib oldimda, to‘g‘ri Hotam to‘raning darbozasig‘a borib chaqira boshladim. Bu ishimdan jon-poni chiqib ketkan Qalandar yonimg‘a kelib turta boshladi: «Hoy, Mutal, sanga nima bo‘ldi?» Men Hotam to‘rani chaqira berib «tovshingni chiqarma, xoting‘a o‘xshag‘an yigit», dedim. Qalandar yonimda turolmadi, meni yolg‘uz qoldirib ura qochdi. Bir vaqtda haligi Hotam to‘ra darboza orqasig‘a kelib «kim» dedi. Men tovshimga shoshilishqan tus berib «Men, men, oching tezroq!» dedim. Bechora go‘l to‘ra darbozani ochib yuborishi bormi, lip etib o‘zimni ichkariga oldim va Hotam to‘rani qo‘lidan ushlab havlig‘a boshladim. Bechora endi meni tanig‘an, avzog‘imning buzuqlig‘ini ham payqag‘an edi. Ke-kirdagiga xanjarimni tirab: «Joningdan umiding bormi, yo‘qmi, noinsof!» dedim. Juda tili shishib qolg‘an edi xumsaning — «bovv-bovv» deb g‘o‘ldirab javob berardi... «Bir bechora o‘g‘lingni deb ko‘kragini zaxka berib yotsin-da, san tinchkina o‘g‘lingni olib yot!.. Qani o‘g‘ling, yotqan joyini ko‘rsat!» dedim. Hotam to‘ra dir-dir qaltirar edi, shu ko‘yi uni ayvong‘a o‘zim yetaklab bordim-da, o‘g‘lini ko‘rsatdi. Bolani uyqu aralash turg‘uzib kiyintira boshlag‘an edim, bir tomondan ona-si dodlab qoldi-ku, xanjarimni olib unga yugirdim. «Tovshingni o‘chir, mochaxar... o‘g‘lingni o‘limg‘a olib borayotqanim yo‘q, nihoyati bir piyola choy ichadi-ku keladi!» dedim. Qisqasi, ilgari dahshat berib, keyinidan yaxshi gaplar bilan ularni ishontirib, bolani olib chiqdim va Jonkeldiga topshirib ketdim...
+Jonkeldi o‘lib turg‘an ekan, quloq qoqmay xo‘b, dedi. Biz qalandar bilan tunni yarim qildiq-da, Hotam to‘raning havlisiga keldik. Ishning ebini jo‘blab qarasaq juda kashal, devor — tosh hamin! Oshib tushishning sira o‘nqovi yo‘q. Bu ishkalni ko‘rgan Qalandarning tarbuzi qo‘ltug‘idan tushib «besh oqtani qaytarish uvol-ku?!» dedi.  O‘zimning sal shunaqanggi kayfim balandroq edi, xanjarchamni qinidan sug‘urib oldimda, to‘g‘ri Hotam to‘raning darbozasig‘a borib chaqira boshladim. Bu ishimdan jon-poni chiqib ketkan Qalandar yonimg‘a kelib turta boshladi: «Hoy, Mutal, sanga nima bo‘ldi?» Men Hotam to‘rani chaqira berib «tovshingni chiqarma, xoting‘a o‘xshag‘an yigit», dedim. Qalandar yonimda turolmadi, meni yolg‘uz qoldirib ura qochdi. Bir vaqtda haligi Hotam to‘ra darboza orqasig‘a kelib «kim» dedi. Men tovshimga shoshilishqan tus berib «Men, men, oching tezroq!» dedim. Bechora go‘l to‘ra darbozani ochib yuborishi bormi, lip etib o‘zimni ichkariga oldim va Hotam to‘rani qo‘lidan ushlab havlig‘a boshladim. Bechora endi meni tanig‘an, avzog‘imning buzuqlig‘ini ham payqag‘an edi. Kekirdagiga xanjarimni tirab: «Joningdan umiding bormi, yo‘qmi, noinsof!» dedim. Juda tili shishib qolg‘an edi xumsaning — «bovv-bovv» deb g‘o‘ldirab javob berardi... «Bir bechora o‘g‘lingni deb ko‘kragini zaxka berib yotsin-da, san tinchkina o‘g‘lingni olib yot!.. Qani o‘g‘ling, yotqan joyini ko‘rsat!» dedim. Hotam to‘ra dir-dir qaltirar edi, shu ko‘yi uni ayvong‘a o‘zim yetaklab bordim-da, o‘g‘lini ko‘rsatdi. Bolani uyqu aralash turg‘uzib kiyintira boshlag‘an edim, bir tomondan onasi dodlab qoldi-ku, xanjarimni olib unga yugirdim. «Tovshingni o‘chir, mochaxar... o‘g‘lingni o‘limg‘a olib borayotqanim yo‘q, nihoyati bir piyola choy ichadi-ku keladi!» dedim. Qisqasi, ilgari dahshat berib, keyinidan yaxshi gaplar bilan ularni ishontirib, bolani olib chiqdim va Jonkeldiga topshirib ketdim...
 
-Baxtimga o‘sha kuni bitta ham mirshab yo‘liqmadi. Ey-y, Sodiqcha, san hali nimani ko‘rding-ku, nimangga ishonding, buzoq bo‘g‘uzlag‘andek qilib bir-ikkitani so‘ygan bilan odam bo‘lding-qo‘ydingmi? Gap bilan bo‘lib zang‘ar kayf ham tarqab ketdi, qani, quy-chi bir-ikkini!
+Baxtimga o‘sha kuni bitta ham mirshab yo‘liqmadi. Eyy, Sodiqcha, san hali nimani ko‘rding-ku, nimangga ishonding, buzoq bo‘g‘uzlag‘andek qilib bir-ikkitani so‘ygan bilan odam bo‘lding-qo‘ydingmi? Gap bilan bo‘lib zang‘ar kayf ham tarqab ketdi, qani, quy-chi bir-ikkini!
 
 Homid:
 
-— Sizga qoyilman, Mutal polvon, sizning shuna-qangi ishlaringizni bilib yurganim uchun bu yerga chaqirtirib keldim-da!
+— Sizga qoyilman, Mutal polvon, sizning shunaqangi ishlaringizni bilib yurganim uchun bu yerga chaqirtirib keldim-da!
 
 Mutal:
 
@@ -4836,13 +4836,13 @@ Majlisning so‘zi shu yerga yetkanda Otabek o‘rnidan turib yo‘lakka keldi. 
 
 O‘z og‘zidan eshitkanimizdek Sodiq uni, Homidning ta’limoticha Qo‘qon darbozasidan chiqarib to karvonlarga qo‘shilib olg‘uncha ta’qib etib borgan edi. Otabek bu ta’qibni juda yaxshi sezganlikdan Sodiq yo‘lda qolg‘andan so‘ng ham yana bir bekat olding‘a borg‘an va ikkinchi bekatdan yo‘lni chaplab, Toshloq darbozasi orqaliq yana qaytib Marg‘ilong‘a kirgan edi.
 
-Usta Farfining Homid va o‘zi to‘g‘rilaridag‘i mudhish hikoyasini eshitkach, Marg‘ilonda qolish va qayin otasining uyiga borib onglashish o‘rniga juda oshig‘ichliq bilan Marg‘ilondan jo‘nab ketkan bo‘lib ko‘rinishi albatta o‘rinsizga emas edi. Chunki Komilbek o‘ldirilgan bir kunda Homidning ko‘z o‘ngida qolishi, bilaturib, o‘z-o‘ziga qabr qazish, qabrg‘ina emas nomusni barbod berish va qotilliq ismini olib xalq oldida sharmanda bo‘lish bo‘lur edi, nuchukkim, biz yuqorida Sodiq og‘zidan eshitkanimizdek Homid bu tuhmatdan ham qaytmas va o‘z tuhmatini mahkama oldida mantiqiy ra-vishda isbot ham qila olur edi. Mana ul shu mudhish, boshqa tushmog‘i aniq turg‘an halokatning daf’i uchun Marg‘ilondan oshig‘ich chiqib jo‘nag‘an edi. Orqasidan qiling‘an ta’qibni payqashi esa avvalo bu uning bir mulohazasi bo‘lg‘an edi, ikkinchi, otini egarlar ekan, devordan o‘zig‘a qarag‘an bosh bilan bu mulohazasini chinga chiqishini bilgan edi. Uchunchi, ko‘chada usta Alim bilan xayrlashar ekan, qo‘shnining yo‘lagida ko‘ringan kishi ko‘lagasi yana ta’qib etilishini ta’kidlagan edi.
+Usta Farfining Homid va o‘zi to‘g‘rilaridag‘i mudhish hikoyasini eshitkach, Marg‘ilonda qolish va qayin otasining uyiga borib onglashish o‘rniga juda oshig‘ichliq bilan Marg‘ilondan jo‘nab ketkan bo‘lib ko‘rinishi albatta o‘rinsizga emas edi. Chunki Komilbek o‘ldirilgan bir kunda Homidning ko‘z o‘ngida qolishi, bilaturib, o‘z-o‘ziga qabr qazish, qabrg‘ina emas nomusni barbod berish va qotilliq ismini olib xalq oldida sharmanda bo‘lish bo‘lur edi, nuchukkim, biz yuqorida Sodiq og‘zidan eshitkanimizdek Homid bu tuhmatdan ham qaytmas va o‘z tuhmatini mahkama oldida mantiqiy ravishda isbot ham qila olur edi. Mana ul shu mudhish, boshqa tushmog‘i aniq turg‘an halokatning daf’i uchun Marg‘ilondan oshig‘ich chiqib jo‘nag‘an edi. Orqasidan qiling‘an ta’qibni payqashi esa avvalo bu uning bir mulohazasi bo‘lg‘an edi, ikkinchi, otini egarlar ekan, devordan o‘zig‘a qarag‘an bosh bilan bu mulohazasini chinga chiqishini bilgan edi. Uchunchi, ko‘chada usta Alim bilan xayrlashar ekan, qo‘shnining yo‘lagida ko‘ringan kishi ko‘lagasi yana ta’qib etilishini ta’kidlagan edi.
 
-Marg‘ilondan ikkinchi bekatka qo‘nib, choyxonada bir-ikki choydish choy ichib uzoq o‘ylag‘an va Marg‘i-long‘a qaytish quruq tuhmatka qolish bilan farqsiz ekanligini yana bir qat tushungan edi esa-da, Homidni maydonda muzaffar holda qoldirib ketishni hech bir turlik yuragiga sig‘dira olmag‘an, g‘ayri rasmiy yashirinib bo‘lsa ham Marg‘ilonda turishka va turib Homidning mundan so‘nggi rejalarini o‘rganishka va shunga qarab kurash boshlashg‘a qaror bergan, shom bilan asr orala-rida Marg‘ilong‘a kirgan edi.
+Marg‘ilondan ikkinchi bekatka qo‘nib, choyxonada bir-ikki choydish choy ichib uzoq o‘ylag‘an va Marg‘ilong‘a qaytish quruq tuhmatka qolish bilan farqsiz ekanligini yana bir qat tushungan edi esa-da, Homidni maydonda muzaffar holda qoldirib ketishni hech bir turlik yuragiga sig‘dira olmag‘an, g‘ayri rasmiy yashirinib bo‘lsa ham Marg‘ilonda turishka va turib Homidning mundan so‘nggi rejalarini o‘rganishka va shunga qarab kurash boshlashg‘a qaror bergan, shom bilan asr oralarida Marg‘ilong‘a kirgan edi.
 
 Kelib birinchi kelishida tushkan saroyga joylashqan va joylashib tinchiy olmag‘an, ya’ni ta’qibini bu kundanoq boshlashg‘a qaror bergan. Homidning yomonliq korxonasi usta Alimning qo‘shnisinikida bo‘lg‘anlig‘i uchun hech bir taraddudsiz yo‘lni to‘g‘rilab Sodiqnikiga solg‘an ediki, biz mundan keyingi gaplarni yuqorida ko‘rib o‘tdik. Usta Alimning eshigini ochib chiqg‘ach, Sodiqning yo‘lagiga quloq solib g‘o‘ng‘irg‘ o‘ng‘ir kelgan tovushni eshitdi va sekin-sekin yo‘lg‘a tushdi.
 
-Dushman bilan betma-bet uchrashmoq kuni belgulanganlikdan o‘zining bu kungi kutilmagan muvaffaqi-yati to‘g‘risida hech bir taajjublanmas, faqat dushanba kun kechasi bilan miyasi mashg‘ul edi. Dushanba kun kechasi bir emas, uch dushman bilan kurash to‘g‘risidag‘ina o‘ylar edi. Bu birga uch masalasi bir oz uning miyasini qotirg‘an; kishilar yollash, hukumatka bildirish, qutidorni xabardor qilib qo‘yish mulohazala-rigacha kelib yetkan bo‘lsa ham, ammo izzati nafsi bu qo‘rqoqliqqa tamoman zid turar edi. Borabora bu mulohazasini tamoman ko‘nglidan chiqarib tashladi; na kishilar yollayturg‘an, na hukumatka bildiraturgan va na qutidorni xabardor qilaturg‘an bo‘ldi. Chunki raqib bilan dildorning uyi orqasida tanho olishmoq, yor oyog‘i ostida qonlik tuproqqa qorishmoq — uning uchun juda lazzatlik va shoirona tuyila boshlag‘an edi. Saroyga kirar ekan o‘zicha:
+Dushman bilan betma-bet uchrashmoq kuni belgulanganlikdan o‘zining bu kungi kutilmagan muvaffaqiyati to‘g‘risida hech bir taajjublanmas, faqat dushanba kun kechasi bilan miyasi mashg‘ul edi. Dushanba kun kechasi bir emas, uch dushman bilan kurash to‘g‘risidag‘ina o‘ylar edi. Bu birga uch masalasi bir oz uning miyasini qotirg‘an; kishilar yollash, hukumatka bildirish, qutidorni xabardor qilib qo‘yish mulohazalarigacha kelib yetkan bo‘lsa ham, ammo izzati nafsi bu qo‘rqoqliqqa tamoman zid turar edi. Borabora bu mulohazasini tamoman ko‘nglidan chiqarib tashladi; na kishilar yollayturg‘an, na hukumatka bildiraturgan va na qutidorni xabardor qilaturg‘an bo‘ldi. Chunki raqib bilan dildorning uyi orqasida tanho olishmoq, yor oyog‘i ostida qonlik tuproqqa qorishmoq — uning uchun juda lazzatlik va shoirona tuyila boshlag‘an edi. Saroyga kirar ekan o‘zicha:
 
 — Shirin o‘lim, — deb qo‘ydi.
 
@@ -4852,7 +4852,7 @@ Garchi kechagi tun «Xo‘ja Ma’oz»ni tunab uyqudan qolg‘an edi, ammo uzoq 
 
 Bu kungi kech Otabek bilan Homidning hayot va mamot masalalarini o‘zining qora quchog‘ig‘a olg‘an qorong‘i bir tun edi va bulardan qaysi birlarining so‘ng soatlari yetkanligi shu qorong‘i tun kabi qorong‘i edi. Otabek bu ikki holdan tabi’iy birisini bu soat o‘zining ko‘z o‘ngida ko‘rar va shunga hozirlanar edi esa-da, ammo Homidning xayoli faqat gulgina iskar, gul sayriga oshiqinar edi...
 
-Olti qarich kenglikda uzundan-uzoq tor ko‘cha, tor ko‘cha boshida kichkinagina bir eshikcha edi. Shom bilan xuftan o‘rtasida bu ko‘cha boshig‘a bir yigit kelib to‘xtadi-da, tevaragiga kishi bilmas qilib razm soldi. Ko‘chada hech kim qolmag‘an, yo‘l oyog‘i bosilg‘an edi esa-da, ul uzoqqina qarshisidag‘i darboza ichlarini, tom ustlarini, devor raxnalarini kuzatdi va qanoat hosil etib tor ko‘chaga ohista-ohista yo‘l oldi. Tor ko‘chaning yarmisig‘a yetkach, to‘satdan orqasig‘a qayrilib qaradi... Uning harakati bir narsadan shubhalanib emas, ammo orqadan dushman ta’qibi bo‘lmadimi uchun edi. Kichkina eshikcha yonig‘a yetkanda tag‘in haligidek orqasig‘a qarab qo‘ydi. Bir oz o‘ylab to‘xtag‘ach, eshik-ning o‘ng tomonidag‘i devorning buzuq yeridan sekin-gina ko‘tarilib maydong‘a mo‘raladi. Eshikning qulf va zanjiri bo‘lmay yuziga yopiq holda turg‘an bo‘lsa ham ul eshikka taqilmadi, mashaqqatlanib devorga mindi. Oy shom yeb yaxshig‘ina qorong‘i tushkan bo‘lsa ham maydon ichining daraxtsizligi uchun tikkaygan cho‘b ham ajraturliq edi. Maydonni kishidan xoli bilgach, sekingina devordan o‘zini maydonga oldi. Maydon ikki tanob kenglikda bo‘lib, janubi qutidor va qo‘shnisining imoratlari orqasidan va boshqa uch jihati ham shunga o‘xshash binolardan iborat edi. Maydonga yozda nimadir ekilgan, chuqur-chuqur jo‘yaklar tortilg‘an va yer yomg‘ur bilan ivib, bo‘kib oyoq ko‘tarib bosishg‘a imkon bermas, har bir oyoq uzg‘anda uch chorak loy barobar ko‘tarilur edi. Qiynala-qiynala maydonning janubiga o‘tdi. Uning chap qo‘li tomonida bir uyning orqa devori bir bo‘yra eni kesib tushirilgan bo‘lib qorayib ko‘rinar edi. Ul bu kesilgan o‘rinni o‘tkan kun kechasi kelib ko‘rib ketkani uchun qaytadan qarab turmadi esa-da, lekin uning bu binog‘a iltifotsiz qarashi mumkin emas edi. Bu tegi kesilgan bino Kumushning o‘z uyi bo‘lib, bu uy ichida Otabekning saodatlik kunlarining shirin xotiralari saqlanar va shu daqiqada ham uning hayot tiragi bo‘lg‘an Kumushbibi o‘lturar edi. Otabek ko‘zini to‘ldirib binog‘a qaradi, go‘yo bu qarashda ul dunyo malaki bilan vidolashar edi. Uzoqqina binog‘a qarab olg‘ach, qo‘ynig‘a qo‘l solib bir qog‘oz oldi, xayol ichida qog‘ozning taxlarini tuzikladi-da, qaytarib yana qo‘ynig‘a tiqdi. Shundan so‘ng binog‘a yana bir ko‘z tashlag‘ach, maydonning kunbotarig‘a yurib, o‘n besh  adimlab haligi joydan yiroqlashdi. Tom shuvog‘ig‘a loy oling‘an zovur shekillik o‘rinni kechagi kelishida biqinish uchun belgulab ketkan edi, kelib shunga tushdi-da, qo‘lini chakkasiga qo‘yib yoni bilan yotib oldi. Garchi osti kesilgan bino bilan Otabek tushib yotqan loyxona bir-birisiga ro‘baro‘ edi. Ammo imoratlarning ko‘lagasi va kechaning o‘tacha qorong‘ilig‘i orqasida loyxonada kishi bo‘lg‘anlig‘ini payqash qiyin edi.
+Olti qarich kenglikda uzundan-uzoq tor ko‘cha, tor ko‘cha boshida kichkinagina bir eshikcha edi. Shom bilan xuftan o‘rtasida bu ko‘cha boshig‘a bir yigit kelib to‘xtadi-da, tevaragiga kishi bilmas qilib razm soldi. Ko‘chada hech kim qolmag‘an, yo‘l oyog‘i bosilg‘an edi esa-da, ul uzoqqina qarshisidag‘i darboza ichlarini, tom ustlarini, devor raxnalarini kuzatdi va qanoat hosil etib tor ko‘chaga ohista-ohista yo‘l oldi. Tor ko‘chaning yarmisig‘a yetkach, to‘satdan orqasig‘a qayrilib qaradi... Uning harakati bir narsadan shubhalanib emas, ammo orqadan dushman ta’qibi bo‘lmadimi uchun edi. Kichkina eshikcha yonig‘a yetkanda tag‘in haligidek orqasig‘a qarab qo‘ydi. Bir oz o‘ylab to‘xtag‘ach, eshikning o‘ng tomonidag‘i devorning buzuq yeridan sekingina ko‘tarilib maydong‘a mo‘raladi. Eshikning qulf va zanjiri bo‘lmay yuziga yopiq holda turg‘an bo‘lsa ham ul eshikka taqilmadi, mashaqqatlanib devorga mindi. Oy shom yeb yaxshig‘ina qorong‘i tushkan bo‘lsa ham maydon ichining daraxtsizligi uchun tikkaygan cho‘b ham ajraturliq edi. Maydonni kishidan xoli bilgach, sekingina devordan o‘zini maydonga oldi. Maydon ikki tanob kenglikda bo‘lib, janubi qutidor va qo‘shnisining imoratlari orqasidan va boshqa uch jihati ham shunga o‘xshash binolardan iborat edi. Maydonga yozda nimadir ekilgan, chuqur-chuqur jo‘yaklar tortilg‘an va yer yomg‘ur bilan ivib, bo‘kib oyoq ko‘tarib bosishg‘a imkon bermas, har bir oyoq uzg‘anda uch chorak loy barobar ko‘tarilur edi. Qiynala-qiynala maydonning janubiga o‘tdi. Uning chap qo‘li tomonida bir uyning orqa devori bir bo‘yra eni kesib tushirilgan bo‘lib qorayib ko‘rinar edi. Ul bu kesilgan o‘rinni o‘tkan kun kechasi kelib ko‘rib ketkani uchun qaytadan qarab turmadi esa-da, lekin uning bu binog‘a iltifotsiz qarashi mumkin emas edi. Bu tegi kesilgan bino Kumushning o‘z uyi bo‘lib, bu uy ichida Otabekning saodatlik kunlarining shirin xotiralari saqlanar va shu daqiqada ham uning hayot tiragi bo‘lg‘an Kumushbibi o‘lturar edi. Otabek ko‘zini to‘ldirib binog‘a qaradi, go‘yo bu qarashda ul dunyo malaki bilan vidolashar edi. Uzoqqina binog‘a qarab olg‘ach, qo‘ynig‘a qo‘l solib bir qog‘oz oldi, xayol ichida qog‘ozning taxlarini tuzikladi-da, qaytarib yana qo‘ynig‘a tiqdi. Shundan so‘ng binog‘a yana bir ko‘z tashlag‘ach, maydonning kunbotarig‘a yurib, o‘n besh  adimlab haligi joydan yiroqlashdi. Tom shuvog‘ig‘a loy oling‘an zovur shekillik o‘rinni kechagi kelishida biqinish uchun belgulab ketkan edi, kelib shunga tushdi-da, qo‘lini chakkasiga qo‘yib yoni bilan yotib oldi. Garchi osti kesilgan bino bilan Otabek tushib yotqan loyxona bir-birisiga ro‘baro‘ edi. Ammo imoratlarning ko‘lagasi va kechaning o‘tacha qorong‘ilig‘i orqasida loyxonada kishi bo‘lg‘anlig‘ini payqash qiyin edi.
 
 * * *
 
@@ -4888,7 +4888,7 @@ Sodiq Mutalning ehtiyotsizligidan qo‘rqdi shekillik, bir oz Mutalning ishiga q
 
 — Tuzik, hali Homid kuyaving qayog‘da qoldi?
 
-— Ko‘chaning boshida poylab o‘lturgandir. Hush-tagingni eshitkach, uni ham chaqiraymi?
+— Ko‘chaning boshida poylab o‘lturgandir. Hushtagingni eshitkach, uni ham chaqiraymi?
 
 — Chaqir, — dedi Mutal va shitir-shitir kesak tushira berdi.
 
@@ -4898,9 +4898,9 @@ Sodiq eshikdan chiqg‘an ham edi, Otabek sekingina boshini ko‘tardi-da, Mutal
 
 — Teshdim, beri kel.
 
-Sodiq kesma yonig‘a kelib engashdi. Engashishi hamono qo‘l hiqildoqqa to‘g‘ri kelgan edi va xanjar qornig‘a botirilgan edi... Sodiq qo‘lidag‘i xanjarini bir-ikki qayta solib ko‘rsa ham tegdirish uchun kesmaning tubanlig‘i xalal berdi, lekin o‘zi tetuk edi. Otabek sapchib kesmadan chiqdi va bor kuchi bilan Sodiqni bosib tushdi... Bosib tushishi hamono allaqaysi yeri achishkandek sezildi... So‘l qo‘li Sodiqning hiqil-dog‘ida, xanjarlik qo‘li Sodiqning xanjarlik qo‘lida edi... Bir oz kuchini yig‘ib olg‘ach, hiqildoqni bor kuchi bilan siqa boshladi. Sodiq xirillar, shunday bo‘lsa ham qo‘lidag‘i xanjarni bo‘shatmas edi. Eshik tomondan Homid ham ko‘rinib qoldi... Vaqt tang kelgan edi... Sodiqning ko‘kragini qochirib xanjarlik qo‘lini bo‘shatdi va Sodiqning ko‘kragiga soldi. Sodiqning xanjari birikki qayta uning orqasiga kuchsiz-kuchsiz kelib tekkan edi. Xanjarini ikkinchi urishda Sodiq bo‘shashdi va qo‘lidan xanjari tushdi.
+Sodiq kesma yonig‘a kelib engashdi. Engashishi hamono qo‘l hiqildoqqa to‘g‘ri kelgan edi va xanjar qornig‘a botirilgan edi... Sodiq qo‘lidag‘i xanjarini bir-ikki qayta solib ko‘rsa ham tegdirish uchun kesmaning tubanlig‘i xalal berdi, lekin o‘zi tetuk edi. Otabek sapchib kesmadan chiqdi va bor kuchi bilan Sodiqni bosib tushdi... Bosib tushishi hamono allaqaysi yeri achishkandek sezildi... So‘l qo‘li Sodiqning hiqildog‘ida, xanjarlik qo‘li Sodiqning xanjarlik qo‘lida edi... Bir oz kuchini yig‘ib olg‘ach, hiqildoqni bor kuchi bilan siqa boshladi. Sodiq xirillar, shunday bo‘lsa ham qo‘lidag‘i xanjarni bo‘shatmas edi. Eshik tomondan Homid ham ko‘rinib qoldi... Vaqt tang kelgan edi... Sodiqning ko‘kragini qochirib xanjarlik qo‘lini bo‘shatdi va Sodiqning ko‘kragiga soldi. Sodiqning xanjari birikki qayta uning orqasiga kuchsiz-kuchsiz kelib tekkan edi. Xanjarini ikkinchi urishda Sodiq bo‘shashdi va qo‘lidan xanjari tushdi.
 
-— Homid akangga juda ham mehribon ekansan, Sodiq! — dedi bosib yotqan joyidan Otabek. — Joning-ni ham unga qurbon qilding!
+— Homid akangga juda ham mehribon ekansan, Sodiq! — dedi bosib yotqan joyidan Otabek. — Joningni ham unga qurbon qilding!
 
 Sodiq ingranib qo‘ydi.
 
@@ -4926,9 +4926,9 @@ Homid hanuz qo‘lini bo‘shatishg‘a kuchanar edi.
 
 — Mard yigit bo‘lsang, qo‘limni qo‘y!
 
-— Oshiqma, qo‘yaman, — dedi Otabek. Shu choqda oyog‘ ostida yotqan Sodiq ko‘tarilib-ko‘tarilib o‘zini ot-moqda edi. Otabek Sodiqdan nariroqqa Homidni boshladi. Homid tig‘izliq bilan surildi. Xanjarlik qo‘li bilan tuynukka ishorat qilib, Otabek so‘z boshladi:
+— Oshiqma, qo‘yaman, — dedi Otabek. Shu choqda oyog‘ ostida yotqan Sodiq ko‘tarilib-ko‘tarilib o‘zini otmoqda edi. Otabek Sodiqdan nariroqqa Homidni boshladi. Homid tig‘izliq bilan surildi. Xanjarlik qo‘li bilan tuynukka ishorat qilib, Otabek so‘z boshladi:
 
-— Siz mendan ham yaxshiroq bilasizki, shu uyda sizni allaqancha mashaqqatlarg‘a solg‘an, cheksiz joni-vorliqlar ishlatkan va hisobsiz tillalar to‘kdirgan, niho-yat, shu daqiqag‘a keltirib to‘xtatqan birav uxlaydir. Agarda sizning manim tilimdan yozib bergan taloq xatingiz durust hisoblanmasa, bu uxlag‘uchi manim halol rafiqam bo‘lib, ikki yildan beri men ham uning ko‘yida sargardonman. Demak, siz bilan maning oramizda shu birav uchun kurash boradir. Lekin siz shu choqqacha manim ustimdan muvaffaqiyat qozonib keldingiz: qora choponchi, deb dor ostilarig‘acha olib bordingiz, Musulmonqul qo‘lig‘a topshirdingiz, bu ishlaringiz foydasiz chiqg‘ach, ismimdan taloqnoma yozib, ikki yillab rafiqamdan ayirib turishka muvaffaq bo‘ldingiz, bu orada gunohsiz bir yigitni ham o‘ldirdingiz. Nihoyat, o‘g‘riliq yo‘lig‘a tushib ikki yigitingizni manim qo‘limda halok qildingiz... Endi menga javob beringiz-chi: bu yomonliqlaringizda siz haqlimi edingiz?
+— Siz mendan ham yaxshiroq bilasizki, shu uyda sizni allaqancha mashaqqatlarg‘a solg‘an, cheksiz jonivorliqlar ishlatkan va hisobsiz tillalar to‘kdirgan, nihoyat, shu daqiqag‘a keltirib to‘xtatqan birav uxlaydir. Agarda sizning manim tilimdan yozib bergan taloq xatingiz durust hisoblanmasa, bu uxlag‘uchi manim halol rafiqam bo‘lib, ikki yildan beri men ham uning ko‘yida sargardonman. Demak, siz bilan maning oramizda shu birav uchun kurash boradir. Lekin siz shu choqqacha manim ustimdan muvaffaqiyat qozonib keldingiz: qora choponchi, deb dor ostilarig‘acha olib bordingiz, Musulmonqul qo‘lig‘a topshirdingiz, bu ishlaringiz foydasiz chiqg‘ach, ismimdan taloqnoma yozib, ikki yillab rafiqamdan ayirib turishka muvaffaq bo‘ldingiz, bu orada gunohsiz bir yigitni ham o‘ldirdingiz. Nihoyat, o‘g‘riliq yo‘lig‘a tushib ikki yigitingizni manim qo‘limda halok qildingiz... Endi menga javob beringiz-chi: bu yomonliqlaringizda siz haqlimi edingiz?
 
 — Haqli edim! — dedi Homid va siltab xanjarlik qo‘lini bo‘shatib chalqancha yiqildi. Ul qo‘lini bo‘shatqan choqdayoq Otabek ishini to‘g‘rilag‘an, ya’ni Homidning qornini shir etdirib yorib yuborg‘an edi. Homid holsizlanib yotar ekan, uni besh qadam naridan kuzatib tek turg‘uchi Otabek zaharxanda ichida «haqlimi eding?» deb so‘radi. Kuchanib «haqli edim!» dedi Homid va qo‘lidag‘i xanjarni Otabekka otdi, xanjar Otabekning yonig‘a kelib tushdi...
 
@@ -4944,7 +4944,7 @@ Ertasi kun butun Marg‘ilon deyarlik Malikboyning maydonida voqi’ bo‘lg‘a
 
 Kuch choshkohga yetkanda Otabek saroy darbozasidan chiqdi. Ul o‘zining so‘l qo‘lini doka bilan o‘rab bog‘lag‘an va ko‘kragiga ko‘tarib ushlagan edi. Kecha Homid xanjarlik qo‘lini siltab tortqanda, xanjar uning bosh barmog‘i orasini suyakka yetkuncha shipirib ketkan edi. Uning oyog‘ olishida ham bir oz oqsoqlanish sezilar edi.
 
-Saroydan ancha uzoqlashqan edi, qarshidan o‘ziga qarab kelguchi Rahmatni ko‘rdi va chor-nochor so‘rash-moqqa to‘g‘ri keldi:
+Saroydan ancha uzoqlashqan edi, qarshidan o‘ziga qarab kelguchi Rahmatni ko‘rdi va chor-nochor so‘rashmoqqa to‘g‘ri keldi:
 
 — Ha, mulla Rahmat, salomatmisiz?
 
@@ -4974,7 +4974,7 @@ Rahmat voqi’ani qayerda bo‘lg‘anlig‘ini so‘zlab turmadi:
 
 — Chavog‘lag‘uchini aytmadimi?
 
-— Til bo‘lsa aytadi-da, — dedi Rahmat, — ul yiqi-lib yotqan joyda yana ikki yigitning o‘lugi bor ekan... Shulardan zarb olg‘anmi deb o‘ylayman.
+— Til bo‘lsa aytadi-da, — dedi Rahmat, — ul yiqilib yotqan joyda yana ikki yigitning o‘lugi bor ekan... Shulardan zarb olg‘anmi deb o‘ylayman.
 
 — Xudo shifo bersin! — dedi Otabek.
 
@@ -4982,7 +4982,7 @@ Ajralishdilar.
 
 Otabek usta Alimning ko‘chasiga burilg‘ach, Sodiq eshigida uch-to‘rtta bel bog‘lag‘an kishilarni tobut yasash bilan mashg‘ul ko‘rib tinchsizlanib ketdi. Usta Alimning yo‘lagiga kirar ekan, Jannat opa bilan yana bir xotinning yig‘i tovushlarini eshitdi... Janozaga tahorat olish uchun obdasta yonig‘a o‘lturgan usta Alim Toshkand jo‘nab ketkan Shokirbekni oradan uch-to‘rt kun o‘tmay qaytib kelishiga ajabsingan edi:
 
-— Keling-keling, Shokirbek... Toshkand jo‘na-mag‘anmi edingiz?!
+— Keling-keling, Shokirbek... Toshkand jo‘namag‘anmi edingiz?!
 
 Otabek ayvonning oldig‘a o‘lturar ekan, kuldi:
 
@@ -4990,7 +4990,7 @@ Otabek ayvonning oldig‘a o‘lturar ekan, kuldi:
 
  Usta Alim uning hazilini fahmladi-da, tahorat ola-ola qiziq voqi’adan so‘z ochdi:
 
-— Marg‘ilondan ketmagan bo‘lsangiz, o‘zingiz ham eshitkandirsiz Shokirbek, siz bilan menga tarjimai hollari ma’lum bo‘lg‘an Homid bilan Sodiqni va tag‘in Mutal degan yana bir yigitni Mirzakarim akaning havlisi orqasida o‘ldirib ketibdirlar. Yomonlar o‘z jazalarini to-pibdirlar.
+— Marg‘ilondan ketmagan bo‘lsangiz, o‘zingiz ham eshitkandirsiz Shokirbek, siz bilan menga tarjimai hollari ma’lum bo‘lg‘an Homid bilan Sodiqni va tag‘in Mutal degan yana bir yigitni Mirzakarim akaning havlisi orqasida o‘ldirib ketibdirlar. Yomonlar o‘z jazalarini topibdirlar.
 
 — Eshitdim, — dedi Otabek va tag‘in kulib qo‘ydi.
 
@@ -5000,7 +5000,7 @@ Usta Alim uning bu kulgisiga e’tibor qilmag‘an edi, so‘zida davom etib so�
 
 — Siz-chi? — dedi Otabek va tag‘in iljayib qo‘ydi.
 
-— Menga qolsa, — dedi usta Alim, — o‘ldirguchi albatta Mirzakarim akaning kuyavi Otabekdir... zap ish qilg‘an-da, men unga qoyilman. Men uning O‘tabboy qushbegiga qilg‘an muomalasini eshitib, yuragiga bali degan edim... zap yigit ekan-da! Otabek o‘ng‘aysizlanib ketdi. Usta Alim yuz-ko‘zini artib Otabekning qo‘lini olib ko‘rishmakchi bo‘lg‘an edi, ko‘zi o‘ralg‘an dokaga tushdi:
+— Menga qolsa, — dedi usta Alim, — o‘ldirguchi albatta Mirzakarim akaning kuyavi Otabekdir... zap ish qilg‘anda, men unga qoyilman. Men uning O‘tabboy qushbegiga qilg‘an muomalasini eshitib, yuragiga bali degan edim... zap yigit ekan-da! Otabek o‘ng‘aysizlanib ketdi. Usta Alim yuz-ko‘zini artib Otabekning qo‘lini olib ko‘rishmakchi bo‘lg‘an edi, ko‘zi o‘ralg‘an dokaga tushdi:
 
 — Qo‘lingizga nima qildi, Shokirbek?
 
@@ -5102,15 +5102,15 @@ Otabek kuldi.
 
 — Ko‘tarilgani yo‘q, Otabek, yomonning janozasidan yaxshining hikoyasi foydalik ko‘rinadir... Qani, so‘zdan keling!
 
-Otabek o‘zining chin do‘stig‘a birinchi marta Marg‘i-lon kelishidan tortib hikoyasini so‘zlab ketdi. Uning uch yil ichida boshidan o‘tkanlarini bir soatlik vaqtga cho‘zilib, Sayfi oshni suzib kelganda yo‘lda uchrashqan Rahmat bilan hikoyasini tugatdi. Usta Alim Otabekning yelkasiga qoqib der erdi: — Sizda chin yurak bor, do‘stim. Bu yurakingiz bilan hech vaqt dard qolmaysiz, Otabek! Ammo mendan chin ismingizni yashirib kelganingiz uchun sizni ayblay olmayman. Biroq jum’a kun kechasi Homid izidan manim havlimga kirib, menga o‘zingizni bildirmay ketkaningizga xafa bo‘laman, xudoy ko‘rsatmasin bir falokat yuz berganda nima bo‘lar edi?
+Otabek o‘zining chin do‘stig‘a birinchi marta Marg‘ilon kelishidan tortib hikoyasini so‘zlab ketdi. Uning uch yil ichida boshidan o‘tkanlarini bir soatlik vaqtga cho‘zilib, Sayfi oshni suzib kelganda yo‘lda uchrashqan Rahmat bilan hikoyasini tugatdi. Usta Alim Otabekning yelkasiga qoqib der erdi: — Sizda chin yurak bor, do‘stim. Bu yurakingiz bilan hech vaqt dard qolmaysiz, Otabek! Ammo mendan chin ismingizni yashirib kelganingiz uchun sizni ayblay olmayman. Biroq jum’a kun kechasi Homid izidan manim havlimga kirib, menga o‘zingizni bildirmay ketkaningizga xafa bo‘laman, xudoy ko‘rsatmasin bir falokat yuz berganda nima bo‘lar edi?
 
 Oshdan so‘ng usta Alim shunday fotiha o‘qudi:
 
-— Dushmanlaringizning yo‘q bo‘lg‘anlari chin bo‘l-sin, suyganingiz bilan endi mas’ud yashang!
+— Dushmanlaringizning yo‘q bo‘lg‘anlari chin bo‘lsin, suyganingiz bilan endi mas’ud yashang!
 
-Otabek tashakkur etdi. Tag‘in bir oz choy ichib so‘z-lashqandan so‘ng, Otabek daftaridan ikkita xat chiqarib dedi:
+Otabek tashakkur etdi. Tag‘in bir oz choy ichib so‘zlashqandan so‘ng, Otabek daftaridan ikkita xat chiqarib dedi:
 
-— Sizga og‘ir kelmasa, bir xizmat topshirmoqchi-man, usta!
+— Sizga og‘ir kelmasa, bir xizmat topshirmoqchiman, usta!
 
 — Buyuringiz!
 
@@ -5146,7 +5146,7 @@ Otabek eshikdan chiqg‘anda Sodiqni ko‘mib kelgan kishilar qur’on o‘qub t
 
 # 40. Xayrixon qotil
 
-Mirshablar tomonidan qo‘rboshi mahkamasiga so‘-roqqa olib ketilgan qutidor qaytib yo‘lakdan kirishi bilan ming xil tashvishda o‘lturg‘uchi Oftob oyim bilan Kumushka qaytib jon kirgan kabi bo‘ldi. Kumush otasining oldig‘a qanot yozg‘an kabi yugirib, uning soqolini silar ekan, so‘radi:
+Mirshablar tomonidan qo‘rboshi mahkamasiga so‘roqqa olib ketilgan qutidor qaytib yo‘lakdan kirishi bilan ming xil tashvishda o‘lturg‘uchi Oftob oyim bilan Kumushka qaytib jon kirgan kabi bo‘ldi. Kumush otasining oldig‘a qanot yozg‘an kabi yugirib, uning soqolini silar ekan, so‘radi:
 
 — Sizga zarar bermadilarmi, otajon?
 
@@ -5162,7 +5162,7 @@ Oftob oyim javob berdi:
 
 — Qattig‘ og‘rib qolibdir, — va so‘radi: — kimlar o‘ldirib ketkanini bila olmadingizmi? Qutidor ajabsinib xotinig‘a qaradi:
 
-— Qiziq so‘z aytasan-a! — dedi. — Bu ishka butun shahar hayron. Qilni qirqqa yoradirg‘an donolar ham bir narsa to‘quy olmaydirlar... Ammo manim ko‘nglimga keladirgani shulki, bizning molimizg‘a ko‘z olayturg‘an o‘g‘rilar besh-olti kishi bo‘lib, uyni teshayozg‘an vaqtla-rida oralarig‘a nizo tushib, bir-birlari bilan pichoq-lashqan bo‘lsalar kerak.
+— Qiziq so‘z aytasan-a! — dedi. — Bu ishka butun shahar hayron. Qilni qirqqa yoradirg‘an donolar ham bir narsa to‘quy olmaydirlar... Ammo manim ko‘nglimga keladirgani shulki, bizning molimizg‘a ko‘z olayturg‘an o‘g‘rilar besh-olti kishi bo‘lib, uyni teshayozg‘an vaqtlarida oralarig‘a nizo tushib, bir-birlari bilan pichoqlashqan bo‘lsalar kerak.
 
 Kumush otasining bu kashfiga qarshi tushdi.
 
@@ -5170,7 +5170,7 @@ Kumush otasining bu kashfiga qarshi tushdi.
 
 — Nega to‘g‘ri emas?
 
-— Negaki, bir-biravlarini o‘ldirishib, bizga zarar ber-masdan quruqqina ketmas edilar.
+— Negaki, bir-biravlarini o‘ldirishib, bizga zarar bermasdan quruqqina ketmas edilar.
 
 — Tong otib qolg‘andir yoki ular ham holdan toyg‘andirlar, — deb javob berdi qutidor.
 
@@ -5194,7 +5194,7 @@ Qutidor:
 
 Kumush o‘zining qo‘ng‘uroqdek tovshi bilan davom etdi:
 
-— Bu maqtullar kimlar bo‘lsa bo‘lsin, bizning uyi-miz orqasig‘a yaxshi niyat bilan kelguchi kishilar emas va bularni tuproqqa qorishdirg‘uchi ham bizga xayrixoh bo‘lg‘an qotil va yo qotillardir... Bizga muncha yaxshiliq qilg‘an kishi kim bo‘lsa ham xudo ajrini bersin! — dedi.
+— Bu maqtullar kimlar bo‘lsa bo‘lsin, bizning uyimiz orqasig‘a yaxshi niyat bilan kelguchi kishilar emas va bularni tuproqqa qorishdirg‘uchi ham bizga xayrixoh bo‘lg‘an qotil va yo qotillardir... Bizga muncha yaxshiliq qilg‘an kishi kim bo‘lsa ham xudo ajrini bersin! — dedi.
 
 Qutidor qizining so‘zini kuchlab tushdi.
 
@@ -5204,7 +5204,7 @@ Kumushbibi bu qo‘rqunch uyda yota olmaslig‘ini bildirgani uchun Oftob oyim T
 
 * * *
 
-Shomdan so‘ng qutidor endigina mehmonlardan bo‘-shab ichkariga kirgan edi, mehmonxona yig‘ishtirib qolg‘an To‘ybeka qutidor yonig‘a kelib dedi:
+Shomdan so‘ng qutidor endigina mehmonlardan bo‘shab ichkariga kirgan edi, mehmonxona yig‘ishtirib qolg‘an To‘ybeka qutidor yonig‘a kelib dedi:
 
 — Sizni bir kishi chaqiradir.
 
@@ -5212,7 +5212,7 @@ Shomdan so‘ng qutidor endigina mehmonlardan bo‘-shab ichkariga kirgan edi, m
 
 — Tanimadim.
 
-Qutidor erinibgina tashqariga chiqdi-da, mehmon-xonada o‘lturg‘uchi tanish bo‘lmag‘an kishi bilan sovuqqina ko‘rishib so‘radi:
+Qutidor erinibgina tashqariga chiqdi-da, mehmonxonada o‘lturg‘uchi tanish bo‘lmag‘an kishi bilan sovuqqina ko‘rishib so‘radi:
 
 — Xizmat?
 
@@ -5222,7 +5222,7 @@ Usta Alim qutidorg‘a kulimsirab olg‘ach:
 
 — Aybi yo‘q, mulla, — dedi qutidor va qarshima-qarshi ulturishdilar.
 
-— Yomonlar suiqasdidan salomat qutilishingiz mubo-rak bo‘lsin!
+— Yomonlar suiqasdidan salomat qutilishingiz muborak bo‘lsin!
 
 — Tangriga qulluq bo‘lsin! — dedi qutidor. Mehmonxona qorong‘ilanib ketkani uchun havli supirib turg‘uchi To‘ybekaga darichadan turib buyurdi: — Sham’ yoqib chiq, To‘ybeka!
 
@@ -5254,7 +5254,7 @@ Ammo qutidor «haydalg‘an» so‘zini tashlab o‘qudi. Maktub o‘qulib bitka
 
 Qutidor o‘z tomonidan ham izoh berib chiqdi:
 
-— Men bilan Otabekni qamatib dor ostig‘a yubor-g‘uchi, Otabek tilidan soxta taloq xati yozib bir-birimizdan judo etkuchi, Komilbekni o‘ldirguchi, uyimiz orqasini teshib Kumush qasdida bo‘lg‘uchi — hammasi ham shu battol Homid ekan... Ammo badbaxtni ikki kishisi bilan tuproqqa qorishdirib ketkuchi Otabek ekan!
+— Men bilan Otabekni qamatib dor ostig‘a yuborg‘uchi, Otabek tilidan soxta taloq xati yozib bir-birimizdan judo etkuchi, Komilbekni o‘ldirguchi, uyimiz orqasini teshib Kumush qasdida bo‘lg‘uchi — hammasi ham shu battol Homid ekan... Ammo badbaxtni ikki kishisi bilan tuproqqa qorishdirib ketkuchi Otabek ekan!
 
 Oftob oyim titrag‘an tovush bilan:
 
@@ -5274,7 +5274,7 @@ Oftob oyim so‘radi:
 
 — O‘zi qayerda emish, xatni sizga kim kelturdi?
 
-Bu savoldan qutidorning esiga mehmonxonada o‘l-turgan usta Alim tushkan edi. O‘rnidan irg‘ib turdi-da, xotinig‘a javob bermasdan tashqarisig‘a chiqdi. Ul usta Alimning qarshisig‘a o‘lturganda, mehmonxonaning yuqori darichasi ostig‘a Oftob oyim bilan Kumush xat keltirguchining so‘zini eshitish uchun kelib to‘xtag‘an edilar.
+Bu savoldan qutidorning esiga mehmonxonada o‘lturgan usta Alim tushkan edi. O‘rnidan irg‘ib turdi-da, xotinig‘a javob bermasdan tashqarisig‘a chiqdi. Ul usta Alimning qarshisig‘a o‘lturganda, mehmonxonaning yuqori darichasi ostig‘a Oftob oyim bilan Kumush xat keltirguchining so‘zini eshitish uchun kelib to‘xtag‘an edilar.
 
 Qutidor uzr aytdi:
 
@@ -5384,7 +5384,7 @@ Kumushbibi uyalib-netib turmadi va kimdan, deb ham so‘rab o‘lturmadi, darrov
 
 Shayton ustasi bo‘lg‘an Homidning manim otimdan sizga yozg‘an taloq xatisi ila menga qarshi yonib ketkan yurakingizning nafrat o‘ti ehtimol endi o‘cha tushkandir. Soxta taloq xatini olg‘an so‘ngingizda menga xitob qilib yozg‘an fikrlaringizdan ehtimol endi qaytayozg‘andirsiz... Bu xatni yozar ekan, muhabbatingiz bilan to‘luq bo‘lg‘an yurakim mudhish bir haqiqat ehtimolidan yafroq kabi titrar va o‘zining to‘lib-toshqan hasratlarini, faryodlarini ifodasidan adashar edi... Sizga ochib so‘zlay, go‘zal rafiqam: go‘yo manim bu maktubim sizning Komilbek uchun hasratlik yoshlar to‘kkan, o‘tlik ohlar tortqan chog‘ingizda erishar-da unutilg‘an, eskirgan bir yurakning arzini tinglay olmassiz va yonib turg‘an yurak o‘tingiz bilan kuydirarsiz...
 
-Ammo xatimni o‘qumasangiz-da va marhumingiz uchun tortqan ohingiz o‘tida kuydirsangiz-da, manim uchun farqsizdir. Nega deysizmi? Chunki siz manim shar’iy rafiqamsiz — yaxshiliq bilan-da va yomonliq bilan-da men buni isbot qilishg‘a hozirman! Uyingiz orqasida qilg‘an adabsizliklarim, xunxo‘rlik-larim uchun meni kechiringiz... Chunki men bu vahshiylikni ishlashda ixtiyorsiz edim: hayotingizning, nomusingizning saqlanishi buni taqozo etar edi... Albatta men ishonamankim, siz manim bu yaxshilig‘im uchun minnatdorlik qilarsiz. Lekin men bu minnatdorlikka o‘zimni sazovor hisoblay olmayman.
+Ammo xatimni o‘qumasangiz-da va marhumingiz uchun tortqan ohingiz o‘tida kuydirsangiz-da, manim uchun farqsizdir. Nega deysizmi? Chunki siz manim shar’iy rafiqamsiz — yaxshiliq bilan-da va yomonliq bilan-da men buni isbot qilishg‘a hozirman! Uyingiz orqasida qilg‘an adabsizliklarim, xunxo‘rliklarim uchun meni kechiringiz... Chunki men bu vahshiylikni ishlashda ixtiyorsiz edim: hayotingizning, nomusingizning saqlanishi buni taqozo etar edi... Albatta men ishonamankim, siz manim bu yaxshilig‘im uchun minnatdorlik qilarsiz. Lekin men bu minnatdorlikka o‘zimni sazovor hisoblay olmayman.
 
 Men o‘shal kuni kechasi dushmanlardan birini o‘ldirdim-da, so‘ng darajada zaiflandim, ikkinchi dushmandan yengilishimni va ko‘yingizda jon berishimni aniq bilib rohatlanib ketdim... Manim uchun ko‘yingizda va oyog‘ingiz uchida jon berish juda shirin edi va ko‘bdan beri g‘oyam edi. Shuning uchun yaqinrog‘ingizda o‘lmak uchun, o‘lar ekanman,  so‘ng daqiqamda yana bir martaba bo‘yingizni olib o‘lish uchun dushman tomonidan uyingizga ochilg‘an tuynukchaga kirdim. Kirdim-da, sizni bo‘yingizni oldim, xafif tin olg‘andag‘i latif uxlag‘an tovshingizni eshitdim... Shu vaqt subhonolloh... o‘zimda kutilmagan bir kuch sezgan edim, ikki emas, ikki yuz dushmanga muqobala etishka o‘zimda qudrat ko‘rgan edim... Men o‘zimga bag‘ishlang‘an kuch manba’ini juda yaxshi onglar edim, mendagi bu o‘zgarish manba’i uy ichida uxlag‘uchi bir malak edi... Siz edingiz!»
 
@@ -5396,9 +5396,9 @@ Esingizda bormi, meni dor ostidan qutqarib, menga yangi hayot bag‘ishlag‘ani
 
 Sizdan emas, otangizdan bir o‘pkalashim bor: soxta taloq xatini manim o‘z qo‘lim bo‘lib, bo‘lmag‘anini ajrata olmag‘an. Gumonimcha bu soxta xat sizga ham ko‘rsatilmagan o‘xshaydir, chunki, ayniqsa, sizning ko‘z o‘ngingizdan bu haqiqat qutila olmas edi... Har holda taqdirning bunchalik o‘yinlari turg‘an bir zamonda biz nima ham qila olur edik? Bu to‘g‘rida mendan ham o‘tkan joylari bordirkim, sizning birinchi martaba menga yozg‘an xatingiz ma’nosidan dahshatlik suratda o‘zimni tag‘ofilg‘a solg‘an va xat kelturguchini surishtirmasdan javob xati berib yuborgan edim. Shuning ila sizni-da, o‘zimni-da Homid qo‘lida o‘yin bo‘lmog‘imizg‘a katta yo‘l ochqan edim. Ba’zi ehtimollarga qarshi siz bilan ko‘rishmak menga muyassar bo‘lmadi. Umrimda birinchi martaba ko‘ngil orzusig‘a qarshi bordim. Chunki manimcha oradag‘i qora tikon supirilgan edi. Mundan so‘ng hamisha meniki edingiz. Men Toshkandda yurarman, ammo ko‘zim o‘ngida sizning haykalingiz! Ajabo, busiz menga mumkinmi?! Zavjingiz Otabek».
 
-Kumushbibi xatni o‘qub tugatdi-da, yugirgilagancha uyiga kirib ketdi. Uning bu harakatidan qutidor bilan Oftob oyim ajabsinishib bir-birlariga qarashg‘an edilar. Kumushbibi qo‘lida ikkinchi bir maktub ko‘targanicha uydan chiqdi-da, sham’ yonida ikki xatni bir-birisiga solishtirib ko‘rdi. Bu xat Homidning Otabek tilidan yozg‘an taloqnomasi edi. Bu ikki xat birinchi qarashda-yoq ikki kishi tomonidan yozilg‘anliqlarini o‘z og‘izlaridan so‘zlab turar edilar.
+Kumushbibi xatni o‘qub tugatdi-da, yugirgilagancha uyiga kirib ketdi. Uning bu harakatidan qutidor bilan Oftob oyim ajabsinishib bir-birlariga qarashg‘an edilar. Kumushbibi qo‘lida ikkinchi bir maktub ko‘targanicha uydan chiqdi-da, sham’ yonida ikki xatni bir-birisiga solishtirib ko‘rdi. Bu xat Homidning Otabek tilidan yozg‘an taloqnomasi edi. Bu ikki xat birinchi qarashdayoq ikki kishi tomonidan yozilg‘anliqlarini o‘z og‘izlaridan so‘zlab turar edilar.
 
-Kumushbibi ikki xatni qator ushlab otasig‘a ko‘r-satdi:
+Kumushbibi ikki xatni qator ushlab otasig‘a ko‘rsatdi:
 
 — Bularga qarangiz, ota! Bizni nechog‘liq g‘aflat bosqan ekan, — dedi.
 
@@ -5422,7 +5422,7 @@ Kumushbibi Otabekning xatini buklab cho‘nchagiga soldi-da, soxta xatni sham’
 
 — Jaholat kelsa, aql qochadir, qizim, — deb qo‘ydi.
 
-Oftob oyim bilan qutidor Homidning iblisona ishla-riga «tavba-tavba» deb muqobala qilsalar ham, ammo Otabekning favqulodda yurakini so‘z orasida «baraka topkur, umring uzoq bo‘lg‘ur» bilan qarshi olar edilar. Kumushbibi esa butunlay boshqa qayg‘uda edi. Eru xotinning so‘zlari Otabekning Toshkandga ketib qolishi to‘g‘risig‘a kelib taqaldi-da, Oftob oyim Kumushdan so‘radi:
+Oftob oyim bilan qutidor Homidning iblisona ishlariga «tavba-tavba» deb muqobala qilsalar ham, ammo Otabekning favqulodda yurakini so‘z orasida «baraka topkur, umring uzoq bo‘lg‘ur» bilan qarshi olar edilar. Kumushbibi esa butunlay boshqa qayg‘uda edi. Eru xotinning so‘zlari Otabekning Toshkandga ketib qolishi to‘g‘risig‘a kelib taqaldi-da, Oftob oyim Kumushdan so‘radi:
 
 — Senga kelishidan aytkanmi?
 
@@ -5432,13 +5432,13 @@ Kumushbibi siltalash nazari bilan ularga qaradi va keskin ohangda javob berdi.
 
 Eru xotin ma’nolik qilib bir-birlariga qarashib olg‘ach, orada uzoqqina sukut boshlandi.
 
-Kumush quti-dorg‘a savol nazari bilan bir-ikki qayta qarab ham qo‘ydi.
+Kumush qutidorg‘a savol nazari bilan bir-ikki qayta qarab ham qo‘ydi.
 
-— Kelib qolsa yaxshi, — dedi nihoyat qutidor, — kelmasa, Toshkandga o‘zimiz tushamiz-da, — deb xo-tinig‘a qaradi.
+— Kelib qolsa yaxshi, — dedi nihoyat qutidor, — kelmasa, Toshkandga o‘zimiz tushamiz-da, — deb xotinig‘a qaradi.
 
 Bu so‘z Oftob oyimg‘a yoqmag‘anliqdan yuzini chetka burdi. Ammo Kumush otasidan rozi qolib, onasig‘a qaradi.
 
-— Qizing har qaysi yerda bo‘lsa ham sog‘ bo‘lsin, — dedi xotinig‘a qutidor. — Eriga topshirib, sen bilan manim tinchkina duo qilib o‘lturganimiz ma’qul o‘x-shaydir.
+— Qizing har qaysi yerda bo‘lsa ham sog‘ bo‘lsin, — dedi xotinig‘a qutidor. — Eriga topshirib, sen bilan manim tinchkina duo qilib o‘lturganimiz ma’qul o‘xshaydir.
 
 — Endi qizingizning bir kami kundash balosi edimi?— dedi sapchib Oftob oyim.
 
@@ -5464,9 +5464,9 @@ Uldurki, qizimni kundash ustiga yuborishg‘a tish-tirnog‘im bilan qarshiman.
 
 — Necha kunga?
 
-— Menga qolsa bitta-ikkita bolaliq bo‘lg‘uncha tur-sin, deyar edim. Sen bunga ko‘nmasang, bir-ikki oy turib kelsin, loaqal. Bir yigit qizingni deb ikki yillab sarson bo‘lg‘anda qizingni ikki oylik kundash azobidan hayf ko‘rish juda uyat, axir! Qutidor «bitta-ikkita bolaliq» so‘zini aytkanda Kumush qizarinib yerga qarag‘an edi.
+— Menga qolsa bitta-ikkita bolaliq bo‘lg‘uncha tursin, deyar edim. Sen bunga ko‘nmasang, bir-ikki oy turib kelsin, loaqal. Bir yigit qizingni deb ikki yillab sarson bo‘lg‘anda qizingni ikki oylik kundash azobidan hayf ko‘rish juda uyat, axir! Qutidor «bitta-ikkita bolaliq» so‘zini aytkanda Kumush qizarinib yerga qarag‘an edi.
 
-Oftob oyim eri-ning keyingi so‘zi bilan anchagina bo‘shashdi:
+Oftob oyim erining keyingi so‘zi bilan anchagina bo‘shashdi:
 
 — Bir oydan ortiqqa men rozi emasman, shunda ham kuyavimning yaxshilig‘i uchun, — dedi.
 
@@ -5484,21 +5484,21 @@ Oftob oyim eri-ning keyingi so‘zi bilan anchagina bo‘shashdi:
 
 # 41. Musulmonqul istibdodiga xotima
 
-Musulmonqulning aholi ustiga bo‘lg‘an jabru zulmi haddan tashqari ketdi. Uning istibdodi o‘zga shahar-larga uncha sezilmasa ham, ammo markaz — Qo‘qon odamlarini juda to‘ydirdi. Uning o‘z kayficha oyda emas, haftada solib turg‘an soliqlari fuqaroning terisini shilsa, arzimagan sabablar bilan qora chopon beklarini osdirib, kesdirib turishi xosni (xavosni) ham esankiratdi. Otig‘ag‘ina xon bo‘lib o‘lturg‘uchi Xudoyor ham osdirish, kesdirish va yorlaqash o‘z ixtiyorida bo‘lg‘an Musulmonqul maydondan olinmagan fursatda o‘zining qo‘g‘irchoq sifat yuraberishini tushundi. Ko‘bdan beri unga yuragida kek saqlab kelib, ammo ne tariqada najotka chiqishini bilmadi. Chunki ul suyanadirg‘an Qo‘qon beklarini «mana» deganlari Musulmonqul va kishilari (qipchoqlar) tomonidan osilib kesilganlar, qolg‘anlari tovush chiqarishg‘a majolsiz edilar. Atrof shahar va qishloq beklari ham aksar qipchoqlardan, ya’ni Musulmonqulning o‘z odamlaridan, ulardan bir ish kutish yana mumkin emas.
+Musulmonqulning aholi ustiga bo‘lg‘an jabru zulmi haddan tashqari ketdi. Uning istibdodi o‘zga shaharlarga uncha sezilmasa ham, ammo markaz — Qo‘qon odamlarini juda to‘ydirdi. Uning o‘z kayficha oyda emas, haftada solib turg‘an soliqlari fuqaroning terisini shilsa, arzimagan sabablar bilan qora chopon beklarini osdirib, kesdirib turishi xosni (xavosni) ham esankiratdi. Otig‘ag‘ina xon bo‘lib o‘lturg‘uchi Xudoyor ham osdirish, kesdirish va yorlaqash o‘z ixtiyorida bo‘lg‘an Musulmonqul maydondan olinmagan fursatda o‘zining qo‘g‘irchoq sifat yuraberishini tushundi. Ko‘bdan beri unga yuragida kek saqlab kelib, ammo ne tariqada najotka chiqishini bilmadi. Chunki ul suyanadirg‘an Qo‘qon beklarini «mana» deganlari Musulmonqul va kishilari (qipchoqlar) tomonidan osilib kesilganlar, qolg‘anlari tovush chiqarishg‘a majolsiz edilar. Atrof shahar va qishloq beklari ham aksar qipchoqlardan, ya’ni Musulmonqulning o‘z odamlaridan, ulardan bir ish kutish yana mumkin emas.
 
-Shahar xalqining har bir tabaqasi deyarlik Musul-monqul dakkisini yeb kelgan, magar ulamo xalqi undan juda rozi, zeroki Musulmonqulning birinchi istinodgohi o‘zining qipchoqlari bo‘lsa, ikkinchisi ulamolar edi. Ul ulamo orqaliq o‘z zulmini mashru’ bir tuska qo‘yg‘an, o‘zi uchun zararlik unsurlarni yo‘qotishda shu ulamolardan «ululamirga bog‘iyliq» degan fatvoni olishni unutmag‘an edi. Ulamoning bu yanglig‘ istibdodni «bog‘iyliq» rangi bilan bo‘yab berishi mukofoti uchun Qo‘qon va Andijon kabi shaharlarga ma’lum madrasalarni bino qilg‘an va bu madrasalarga xizmati bilan tanilg‘an ulamodan mudarrislar ta’yinlag‘an edi. Ammo Musulmonqulg‘a yaqinlasha olmag‘an, ya’ni uning xizmat va marhamatidan chetda qolg‘an «nimcha» ulamolar ham yo‘q emas edilar.
+Shahar xalqining har bir tabaqasi deyarlik Musulmonqul dakkisini yeb kelgan, magar ulamo xalqi undan juda rozi, zeroki Musulmonqulning birinchi istinodgohi o‘zining qipchoqlari bo‘lsa, ikkinchisi ulamolar edi. Ul ulamo orqaliq o‘z zulmini mashru’ bir tuska qo‘yg‘an, o‘zi uchun zararlik unsurlarni yo‘qotishda shu ulamolardan «ululamirga bog‘iyliq» degan fatvoni olishni unutmag‘an edi. Ulamoning bu yanglig‘ istibdodni «bog‘iyliq» rangi bilan bo‘yab berishi mukofoti uchun Qo‘qon va Andijon kabi shaharlarga ma’lum madrasalarni bino qilg‘an va bu madrasalarga xizmati bilan tanilg‘an ulamodan mudarrislar ta’yinlag‘an edi. Ammo Musulmonqulg‘a yaqinlasha olmag‘an, ya’ni uning xizmat va marhamatidan chetda qolg‘an «nimcha» ulamolar ham yo‘q emas edilar.
 
-Aztahidil Musulmonqulning otalig‘idan qutilishni va mustaqil ravishda hukmron bo‘lishni orzu etkan Xudoyor, nihoyat keyin qayin otasi bilan kurashda o‘ziga birinchi istinodgoh qilib shu keyingi sinf ulamoni oldi. Musulmonqul balosidan qutilg‘andan so‘ng Xudo-yorning ularga qiladirg‘an in’om va ehsonlari, beradirgan mansablarining naqddek va’dasi barakasida bu keyingi tabaqa — Qo‘qon mullalari harakatka keldilar.
+Aztahidil Musulmonqulning otalig‘idan qutilishni va mustaqil ravishda hukmron bo‘lishni orzu etkan Xudoyor, nihoyat keyin qayin otasi bilan kurashda o‘ziga birinchi istinodgoh qilib shu keyingi sinf ulamoni oldi. Musulmonqul balosidan qutilg‘andan so‘ng Xudoyorning ularga qiladirg‘an in’om va ehsonlari, beradirgan mansablarining naqddek va’dasi barakasida bu keyingi tabaqa — Qo‘qon mullalari harakatka keldilar.
 
-Musulmonqul tarafdori ulamolar uning siyosatini shari’atqa qancha mutobiq ko‘rsatib kelgan bo‘lsalar, bu keyingilar ham o‘shancha xilofi shar’iy ekanligini isbotka kirishdilar. Boshda bu harakat albatta «yeng ichida» bo‘ldi va bu harakatning boshida Xudoyorning o‘zi turdi. Birinchi galda yashirin ravishda Toshkand, Andijon, Marg‘ilon va o‘zga shaharlarning ishonchlik ulamo va beklariga Musulmonqul istibdodidan qutulishda ko‘mak berish uchun murojaatnomalar yo‘llanildi. Bu murojaatnoma-larda Musulmonqulning nomashru’ ishlari, Qo‘qon odamlariga qilg‘an jabru zulmlari sanalgan, keyingi vaqtlarda xonning o‘zi ham bu zulmlar qarshisida chidab tura olmasliq holg‘a kelganligi so‘zlanilg‘an, agarda boshqa shahar ulamo va ashrofidan ko‘mak bo‘lg‘an taqdirda bilfe’l Musulmonqulg‘a qarshi ko‘tarilishka hozir turilg‘anlig‘i aytilgan edi. Ikkinchi galda Qo‘qon sipohlarining qipchoqdan boshqa qismig‘a yashirin ra-vishda, umuman anovilarg‘a qarshi tashviqot yurgizilib boshlang‘an edi.
+Musulmonqul tarafdori ulamolar uning siyosatini shari’atqa qancha mutobiq ko‘rsatib kelgan bo‘lsalar, bu keyingilar ham o‘shancha xilofi shar’iy ekanligini isbotka kirishdilar. Boshda bu harakat albatta «yeng ichida» bo‘ldi va bu harakatning boshida Xudoyorning o‘zi turdi. Birinchi galda yashirin ravishda Toshkand, Andijon, Marg‘ilon va o‘zga shaharlarning ishonchlik ulamo va beklariga Musulmonqul istibdodidan qutulishda ko‘mak berish uchun murojaatnomalar yo‘llanildi. Bu murojaatnomalarda Musulmonqulning nomashru’ ishlari, Qo‘qon odamlariga qilg‘an jabru zulmlari sanalgan, keyingi vaqtlarda xonning o‘zi ham bu zulmlar qarshisida chidab tura olmasliq holg‘a kelganligi so‘zlanilg‘an, agarda boshqa shahar ulamo va ashrofidan ko‘mak bo‘lg‘an taqdirda bilfe’l Musulmonqulg‘a qarshi ko‘tarilishka hozir turilg‘anlig‘i aytilgan edi. Ikkinchi galda Qo‘qon sipohlarining qipchoqdan boshqa qismig‘a yashirin ravishda, umuman anovilarg‘a qarshi tashviqot yurgizilib boshlang‘an edi.
 
 Andijon, Marg‘ilon, Namangan kabi shaharlardan «xon bu ishni maslahat ko‘rsalar, biz yordamga hozirmiz» degan quruq va’dalar kelib, ammo Toshkanddagi Yusufbek hoji to‘dasidan amaliy choralarini ham ko‘rsatilib yozilg‘an javob maktubi oling‘an edi.
 
 Maktubda aytilar edi:
 
- «Siz Xo‘qand ulamoyi kiromlarining Musulmonqul xunxo‘rlig‘idan faryodga kelib va shari’ati mustafoni orag‘a vosita qilib yozg‘an maxfiy xatlarini oldiq. Biz Toshkand ulamo va ashrofidin domla Solihbek oxund, mulla Yusufbek hoji, sarkardalardin Qosim va Niyoz qushbegilar, Karimqul va Muhammadrajab qo‘rboshi ham Qambar sharbatdorlar bir orag‘a o‘lturishib voqi’an Musulmonqulning zulm va taaddasi Xo‘qand fuqarosi va ayni zamonda bo‘lak shahar va qishloq, kent aholisi ustiga ham bag‘oyat oshib borg‘anlig‘ini muzokara va mukolama qilishdiq. Biz faqirlari ham Musulmonqul harakati behudasini shari’atga xilof, yurt va el uchun muzir, xalo-yiqning osoyish va umr guzaronlig‘i vajhiga xalaldir deb bildik. Bul ma’niga ul tojdor amiralmo‘’minin muvofaqat ko‘rsatsalar ul beparhez g‘osibi taxtu saltanatning haydalmog‘i behroqdir va yana Toshkand mardumlari bul to‘g‘rida haqiqat tomonida sobit qadam bo‘lmoqqa til berishurmiz. Basharti siz kiromlar ul beparhez zolimning mingboshiliq vazifasidin tard etishka azdilu jon bel bog‘lag‘an bo‘lsalaringiz, biz faqirlarning aqli qosirimizg‘a bir andisha keladir. Andog‘ki, Toshkand Xo‘qand hukumatidin yuz o‘girgan bo‘lib xudnafsiga mustaqillik e’lon qilsin. Bu taqdirda itoatdin bosh to‘lg‘ag‘an Toshkand ustiga albatta Musulmonqul zolim qo‘shin tortar. Ushbu qo‘shin orasig‘a siz kiromlar o‘z odamlaringizni ko‘broq kirguzishka ko‘shish qilib va yana janobi tojdor ham birga kelsinlar. Qo‘shin Toshkandga yetkan ba’dida bizlar tashqaridin va sizlar ichkaridin bo‘lib Musulmonqulni oradin ko‘targaymiz. Bul maslahat faqirlarning aqli qosirlarimizg‘a ko‘b tafakkurlar ba’dida kelib, yana ra’yi savob o‘zlarida bo‘lg‘ay. Ammo bul taqdirda qon to‘kilmasdin muddao husulg‘a kelurmu deb o‘ylaymiz. Boz maxfiy qol-mag‘aykim, Toshkand begi bo‘lg‘an zot borasida andisha lozim ermas, zero ul odam fuqaroning osoyishi yo‘lida jonbozliq qilg‘uchi kishidir. Bizlar limaslahatan nima desak, ul bo‘yin to‘lg‘amas. Inshoolloh, bu andishamiz kiromlarga ma’qul tushkan taqdirda janobi tojdorning hamray’larini olmoq va imkoni bo‘lsa ul janobning ismi shariflaridin bizlarga pisandnoma yozmoq marjudir. Toki bizlar ishonch birlan muddaog‘a shuru’ qilayliq».
+ «Siz Xo‘qand ulamoyi kiromlarining Musulmonqul xunxo‘rlig‘idan faryodga kelib va shari’ati mustafoni orag‘a vosita qilib yozg‘an maxfiy xatlarini oldiq. Biz Toshkand ulamo va ashrofidin domla Solihbek oxund, mulla Yusufbek hoji, sarkardalardin Qosim va Niyoz qushbegilar, Karimqul va Muhammadrajab qo‘rboshi ham Qambar sharbatdorlar bir orag‘a o‘lturishib voqi’an Musulmonqulning zulm va taaddasi Xo‘qand fuqarosi va ayni zamonda bo‘lak shahar va qishloq, kent aholisi ustiga ham bag‘oyat oshib borg‘anlig‘ini muzokara va mukolama qilishdiq. Biz faqirlari ham Musulmonqul harakati behudasini shari’atga xilof, yurt va el uchun muzir, xaloyiqning osoyish va umr guzaronlig‘i vajhiga xalaldir deb bildik. Bul ma’niga ul tojdor amiralmo‘’minin muvofaqat ko‘rsatsalar ul beparhez g‘osibi taxtu saltanatning haydalmog‘i behroqdir va yana Toshkand mardumlari bul to‘g‘rida haqiqat tomonida sobit qadam bo‘lmoqqa til berishurmiz. Basharti siz kiromlar ul beparhez zolimning mingboshiliq vazifasidin tard etishka azdilu jon bel bog‘lag‘an bo‘lsalaringiz, biz faqirlarning aqli qosirimizg‘a bir andisha keladir. Andog‘ki, Toshkand Xo‘qand hukumatidin yuz o‘girgan bo‘lib xudnafsiga mustaqillik e’lon qilsin. Bu taqdirda itoatdin bosh to‘lg‘ag‘an Toshkand ustiga albatta Musulmonqul zolim qo‘shin tortar. Ushbu qo‘shin orasig‘a siz kiromlar o‘z odamlaringizni ko‘broq kirguzishka ko‘shish qilib va yana janobi tojdor ham birga kelsinlar. Qo‘shin Toshkandga yetkan ba’dida bizlar tashqaridin va sizlar ichkaridin bo‘lib Musulmonqulni oradin ko‘targaymiz. Bul maslahat faqirlarning aqli qosirlarimizg‘a ko‘b tafakkurlar ba’dida kelib, yana ra’yi savob o‘zlarida bo‘lg‘ay. Ammo bul taqdirda qon to‘kilmasdin muddao husulg‘a kelurmu deb o‘ylaymiz. Boz maxfiy qolmag‘aykim, Toshkand begi bo‘lg‘an zot borasida andisha lozim ermas, zero ul odam fuqaroning osoyishi yo‘lida jonbozliq qilg‘uchi kishidir. Bizlar limaslahatan nima desak, ul bo‘yin to‘lg‘amas. Inshoolloh, bu andishamiz kiromlarga ma’qul tushkan taqdirda janobi tojdorning hamray’larini olmoq va imkoni bo‘lsa ul janobning ismi shariflaridin bizlarga pisandnoma yozmoq marjudir. Toki bizlar ishonch birlan muddaog‘a shuru’ qilayliq».
 
-Bu xat Xudoyorning qo‘lig‘a tekkandan keyin xatda ko‘rsatilgan tadbirni juda ma’qul topdi va tezlikda o‘z ismidan tashakkur va pisandnoma yo‘lladi. Ijobatni olg‘andan so‘ng yuqorida mazkur Toshkand ashroflari bir majlis qurib o‘lturishka Normuhammad qushbegi (Toshkand hokimi)ni ham chaqirdilar. Majlisda xondan va ulamodan oling‘an murojaatnomani o‘qub Normuhammad qushbegiga eshitdirdilar. Majliska yig‘ilg‘ anlardan Yusufbek hoji va domla Solihbek oxundlar qushbegining pir, deb inobat qilg‘an odamlari bo‘lg‘anlari uchun elning osoyishi va mamlakatning obodlig‘i nomiga bu taklifni, ya’ni Qo‘qong‘a qarshi isyon etkan bo‘lib turishni ul o‘z bo‘ynig‘a oldi. Bundan onglashiladirkim, Normuhammad qushbegi ham o‘zi-ning valine’mati bo‘lg‘an Musulmonqulning tutkan siyosatini yurt manfaatiga xilof deb bilibdir. Uzoqlamay Normuhammad qushbegi Qo‘qondan bosh toblab o‘z oldig‘a mustaqil hukumat e’lon qilg‘an bo‘ldi va Yusufbek hojilarning o‘ylag‘an tadbirlari ayni kutkan natijalarni bera boshladi. Itoatdan bosh tortqan Toshkandga qarshi Musulmonqulning tepa sochi tik turib, adab berish niyatida safar jabdug‘ini tuzdi. Toshkandga qarshi ayniqsa g‘azablangan bo‘lib ko‘rin-guchi Xudoyor ham bu safarning tadorikini barobar ko‘rishdi va Musulmonqul bilan birlikda Toshkand ustiga chiqdilar. Yo‘l ustida ham Toshkand bilan yashirincha so‘z olishib, xatti-harakat chizishib turishdilar. Musulmonqul ilg‘ori Chirchiq bo‘yiga kelib yetkanda, qushbegi boshluq Toshkand yigitlari ham suvning berigi yuzida yov kutib turg‘an edilar. Tush chog‘ida ikki yov birbirlarig‘ a qarshi kelishdilar. Qo‘qonliqlar dam bermayino Toshkand qo‘shuni miltiqlarg‘a o‘t berdi. Musulmonqul kutmagan joyda qo‘shunidan bir durkumi o‘z ustiga hujum boshlab va bir firqasi Toshkand yigitlari tomoniga qochib o‘tdi. Musulmonqulning o‘z yigitlari (qipchoqlar) sarosimalikda qolib, Musulmonqulning mudofaasini-da va  qochishni-da bilmay qoldilar. O‘z ustiga chug‘irchiqdek yopirilib kelmakda bo‘lg‘an qo‘qonliq va toshkandliklarga qarshi o‘zida kuch yo‘qlig‘ini bilgan Musulmonqul bir ot va bir qamchi arang qo‘shundan chiqib qochdi va bir qancha yo‘lg‘acha quvlandi. Boshluq orqasidan qochmoqchi bo‘lg‘an qipchoq yigitlariga munodi nido qildi:
+Bu xat Xudoyorning qo‘lig‘a tekkandan keyin xatda ko‘rsatilgan tadbirni juda ma’qul topdi va tezlikda o‘z ismidan tashakkur va pisandnoma yo‘lladi. Ijobatni olg‘andan so‘ng yuqorida mazkur Toshkand ashroflari bir majlis qurib o‘lturishka Normuhammad qushbegi (Toshkand hokimi)ni ham chaqirdilar. Majlisda xondan va ulamodan oling‘an murojaatnomani o‘qub Normuhammad qushbegiga eshitdirdilar. Majliska yig‘ilg‘ anlardan Yusufbek hoji va domla Solihbek oxundlar qushbegining pir, deb inobat qilg‘an odamlari bo‘lg‘anlari uchun elning osoyishi va mamlakatning obodlig‘i nomiga bu taklifni, ya’ni Qo‘qong‘a qarshi isyon etkan bo‘lib turishni ul o‘z bo‘ynig‘a oldi. Bundan onglashiladirkim, Normuhammad qushbegi ham o‘zining valine’mati bo‘lg‘an Musulmonqulning tutkan siyosatini yurt manfaatiga xilof deb bilibdir. Uzoqlamay Normuhammad qushbegi Qo‘qondan bosh toblab o‘z oldig‘a mustaqil hukumat e’lon qilg‘an bo‘ldi va Yusufbek hojilarning o‘ylag‘an tadbirlari ayni kutkan natijalarni bera boshladi. Itoatdan bosh tortqan Toshkandga qarshi Musulmonqulning tepa sochi tik turib, adab berish niyatida safar jabdug‘ini tuzdi. Toshkandga qarshi ayniqsa g‘azablangan bo‘lib ko‘ringuchi Xudoyor ham bu safarning tadorikini barobar ko‘rishdi va Musulmonqul bilan birlikda Toshkand ustiga chiqdilar. Yo‘l ustida ham Toshkand bilan yashirincha so‘z olishib, xatti-harakat chizishib turishdilar. Musulmonqul ilg‘ori Chirchiq bo‘yiga kelib yetkanda, qushbegi boshluq Toshkand yigitlari ham suvning berigi yuzida yov kutib turg‘an edilar. Tush chog‘ida ikki yov birbirlarig‘ a qarshi kelishdilar. Qo‘qonliqlar dam bermayino Toshkand qo‘shuni miltiqlarg‘a o‘t berdi. Musulmonqul kutmagan joyda qo‘shunidan bir durkumi o‘z ustiga hujum boshlab va bir firqasi Toshkand yigitlari tomoniga qochib o‘tdi. Musulmonqulning o‘z yigitlari (qipchoqlar) sarosimalikda qolib, Musulmonqulning mudofaasini-da va  qochishni-da bilmay qoldilar. O‘z ustiga chug‘irchiqdek yopirilib kelmakda bo‘lg‘an qo‘qonliq va toshkandliklarga qarshi o‘zida kuch yo‘qlig‘ini bilgan Musulmonqul bir ot va bir qamchi arang qo‘shundan chiqib qochdi va bir qancha yo‘lg‘acha quvlandi. Boshluq orqasidan qochmoqchi bo‘lg‘an qipchoq yigitlariga munodi nido qildi:
 
 — Qipchoq og‘aynilar! Bizning hamma adovatimiz Musulmonqulg‘a edi! Siz og‘aynilar ilgari xon yonida qandog‘ xizmatda bo‘lg‘an bo‘lsalaringiz, endi ham o‘sha vazifada qolaberasizlar va lekin Musulmonqulg‘a tarafdorlaringiz bo‘lsa, tinchlikcha qo‘shindan chiqib ketsin!
 
@@ -5508,17 +5508,17 @@ Qipchoq yigitlari ham bir yerga uyushib, o‘z taraflari-dan munodi qo‘ydilar.
 
 Shundan so‘ng qipchoq va o‘zbek birga aralashib ketdi, go‘yo hamma adovat Musulmonqul bilan birga ketkandek bo‘lib, ikki xalq bir-biri bilan ko‘rishdi. O‘n minglab xalq yangidan Xudoyorg‘a itoat izhor etib, chin xonlik bilan uni muborakbod qilishdilar.
 
-Toshkand xalqi izzat-ikrom ostida xonni va Qo‘qon sipohini shaharga tushurib, o‘rdada uch kun ziyofat berdilar. Ziyofat asno-sida ittifoqning foydalari, tarqoqliqning zararlari so‘zlanildi. Qushbegi va Yusufbek hojilarning taklifi bilan Musulmonqul o‘rniga O‘ttaboy qushbegi (Marg‘i-lon hokimi) mingboshi belgulanib, to‘rtinchi kun Xudoyorxon qo‘shuni bilan Qo‘qong‘a qaytdi.
+Toshkand xalqi izzat-ikrom ostida xonni va Qo‘qon sipohini shaharga tushurib, o‘rdada uch kun ziyofat berdilar. Ziyofat asnosida ittifoqning foydalari, tarqoqliqning zararlari so‘zlanildi. Qushbegi va Yusufbek hojilarning taklifi bilan Musulmonqul o‘rniga O‘ttaboy qushbegi (Marg‘ilon hokimi) mingboshi belgulanib, to‘rtinchi kun Xudoyorxon qo‘shuni bilan Qo‘qong‘a qaytdi.
 
 * * *
 
 Qish chiqar oldi. Musulmonqul voqi’asidan yigirma kunlar chamasi keyin edi. Muhammad Rajab qo‘rboshining uyidan ikki-uch qaytalab kishi kelabergandan keyin, Yusufbek hoji ilojsiz qolib borishg‘a majbur bo‘ldi.
 
-Yig‘inda Muhammadniyoz qushbegi, Qosim mingboshi, Qambar sharbatdor, Karimqul ponsadlardan tor-tib Toshkandning yetuklik ashrof va a’yonidan o‘n beshlab odam bor edi. Mehmonlar uchun meva-cheva, quyuq-suyuq tortildi. Ziyofat to‘kun edi. Yemak asnosida Niyoz qushbegi so‘zlab yig‘inning maqsadi bilan ahli majlisni tanishdira bordi:
+Yig‘inda Muhammadniyoz qushbegi, Qosim mingboshi, Qambar sharbatdor, Karimqul ponsadlardan tortib Toshkandning yetuklik ashrof va a’yonidan o‘n beshlab odam bor edi. Mehmonlar uchun meva-cheva, quyuq-suyuq tortildi. Ziyofat to‘kun edi. Yemak asnosida Niyoz qushbegi so‘zlab yig‘inning maqsadi bilan ahli majlisni tanishdira bordi:
 
 — Og‘alar, inilar! Bilindiki, og‘aynilar bir tan, bir jon bo‘lsalar qipchoq kasofatidan qutilish uncha qiyin tushmas ekan. Mundan bir oy ilgari biz qanday holda edik? Musulmonqulning omonsiz qilichi og‘aynining bo‘g‘zida edi. Xudo hoji akamizning umrini uzun qilib, bola-chaqasining egaligini ko‘rsatsinki, avvalo uning aqllik tadbiri, undan keyin og‘aynining bir yoqadan bosh chiqarishi soyasida Musulmonqul balosidan yengilgina qutildik. Ammo bu qutilishni chin qutilish deb bo‘lmaydi. Nega desalaringiz, oq it bo‘lmasa, qora it tovoq-qoshiqqa tegmakda. Hali biz sahroyi qipchoq elidan uzilkesil qutilg‘animiz yo‘q. Anovi Musulmonqul bo‘lmasa, boshqa Alimqulning bosh ko‘tarishi aniq, — dedi qushbegi va dasturxondan cho‘qinib davom etdi. — Normuhammadning ra’yini deb, hamma ixtiyor o‘z qo‘limizda bo‘lgani holda, O‘tabboyni mingboshi belgulab yuborduq... Bu ham o‘zimizning eng katta xatolarimizdin. Men o‘sha kundan beri o‘z-o‘zimdan bo‘g‘ilib yuriyman: Musulmonqulning iti bo‘lmasa, o‘zimizdan mingboshi bo‘larliq odam qurib qoluvdimi, deyman. Yo‘q, og‘alar, temirni qizig‘ida suqib qolish kerak! Qachong‘acha biz bu sahroyi itlar bilan sanu manga borishib yuramiz?
 
-Yaxshisi shulki, bu bosh og‘rig‘larni bir varakay oradan ko‘tarib tinchishaylik. Biz shu yerdagi og‘aynilar bilan kengashib bir gapka to‘xtab qo‘ydiq. Ammo bu maslahatning hoji akamizga ham ma’qul tushmog‘ida shubha qilmaymiz. Bu o‘yimizga xon ham bir narsa demasa kerak. Qo‘qon, Marg‘ilon, Andijon, O‘sh va boshqa yerlarning og‘aynilari ham bu gapdan bosh to‘lg‘amaslar. Nega desangiz, qipchoq degan iflos barchani ham jonidan to‘ydirdi, — dedi va nosqovog‘ini qoqa-qoqa bir otimini tilining tegiga tashladi. Yusufbek hoji haligi gap so‘zlang‘anda qo‘lidag‘i piyo-lasini chayqatib og‘ir bir holat kechirgan va chuqur bir sukutka ketkan edi. Boshqalar bo‘lsa Niyoz qushbegi-ning  so‘zidan keyin bir ko‘zdan deyarlik hojining yuziga ti-kilgan edilar. Hoji miq etmay o‘ltura bergach, Qambar sharbatdor o‘zining xipcha tovshi bilan qushbegining gapini kuchlab tushdi:
+Yaxshisi shulki, bu bosh og‘rig‘larni bir varakay oradan ko‘tarib tinchishaylik. Biz shu yerdagi og‘aynilar bilan kengashib bir gapka to‘xtab qo‘ydiq. Ammo bu maslahatning hoji akamizga ham ma’qul tushmog‘ida shubha qilmaymiz. Bu o‘yimizga xon ham bir narsa demasa kerak. Qo‘qon, Marg‘ilon, Andijon, O‘sh va boshqa yerlarning og‘aynilari ham bu gapdan bosh to‘lg‘amaslar. Nega desangiz, qipchoq degan iflos barchani ham jonidan to‘ydirdi, — dedi va nosqovog‘ini qoqa-qoqa bir otimini tilining tegiga tashladi. Yusufbek hoji haligi gap so‘zlang‘anda qo‘lidag‘i piyolasini chayqatib og‘ir bir holat kechirgan va chuqur bir sukutka ketkan edi. Boshqalar bo‘lsa Niyoz qushbegining  so‘zidan keyin bir ko‘zdan deyarlik hojining yuziga tikilgan edilar. Hoji miq etmay o‘ltura bergach, Qambar sharbatdor o‘zining xipcha tovshi bilan qushbegining gapini kuchlab tushdi:
 
 — So‘zingiz juda to‘g‘ri, qushbegi, — dedi, — siz aytkandek, bizga ikki yo‘l bor:
 
@@ -5554,11 +5554,11 @@ Hojining bu gapi majlisni bir-birisiga alanglatib qo‘ydi. Ammo qushbegi sirni 
 
 — Musulmonqul endi tinch yotar, deb o‘ylaysizmi?
 
-— Albatta, o‘ylamayman, lekin Musulmonqulni tin-chimaydir deb ho‘lu quruq qipchoqqa tig‘ tortish hech bir aqlg‘a sig‘adirg‘an gap emas. O‘zingiz qushbegi ay-tingchi, biz bu kungacha yomonliqni kimdan ko‘rdik? Qipchoq otlig‘ xalqdanmi yoki uning sanog‘liq bo‘lg‘an bir necha kishilaridanmi?
+— Albatta, o‘ylamayman, lekin Musulmonqulni tinchimaydir deb ho‘lu quruq qipchoqqa tig‘ tortish hech bir aqlg‘a sig‘adirg‘an gap emas. O‘zingiz qushbegi aytingchi, biz bu kungacha yomonliqni kimdan ko‘rdik? Qipchoq otlig‘ xalqdanmi yoki uning sanog‘liq bo‘lg‘an bir necha kishilaridanmi?
 
 — Nafsilamrni aytkanda, biz qipchoq deganning har birisidan ham dakki yeb kelamiz.
 
-— So‘ngizda yanglishliq bor, qushbegi! Agar siz naf-silamrga qarasangiz ikki xalqni bir-birisiga sovuq ko‘rsatib, adovat tuxumini sochib kelguchi bir nechagina odam bor... Menga qolsa mamlakatni tinchitish uchun shular to‘g‘risida o‘ylash kerak. Nainki, to‘rtta muttahamni deb butun bir xalqqa hujum qilish!
+— So‘ngizda yanglishliq bor, qushbegi! Agar siz nafsilamrga qarasangiz ikki xalqni bir-birisiga sovuq ko‘rsatib, adovat tuxumini sochib kelguchi bir nechagina odam bor... Menga qolsa mamlakatni tinchitish uchun shular to‘g‘risida o‘ylash kerak. Nainki, to‘rtta muttahamni deb butun bir xalqqa hujum qilish!
 
 — Siz aytkandek, yomon to‘rttagina emas, hoji! Sahrodan kelgan har bir qipchoq bizning yelkamizga minmakchi. Bizning tovog‘imizga tumshug‘ini tiqmoq-chi— bunga qolganda ishni bir oz yengil o‘ylab turibsiz, hoji aka!
 
@@ -5576,7 +5576,7 @@ Hoji sukut qildi, o‘zining shunchalik gaplarini havog‘a ketib turg‘anini, 
 
 Albatta, el foydasidan ko‘ra o‘z manfaatini olding‘a surg‘uchi bu cho‘talchi beklarga qarshi hojining sovuqqonliq saqlay olishi va asabiylashmasligi mumkin emasdi.
 
-— Beklar, — dedi, — manim hamma mulohazam yurt, el manfaati nuqtasidan turib aytiladir. Men hech bir vaqt inkor qilaolmaymankim, yolg‘iz o‘z g‘arazi yo‘lida ish qilg‘uchi palid kishilar qipchoqlar orasida bor bo‘lg‘anidek, bizda ham yo‘q emas... Balki anovilarda o‘nlab bo‘lsa, bizda yuzlab bor. O‘zi bizning ko‘zimizga itdek sovuq ko‘ringan qipchoq bachcha Normuham-madning el uchun qilib turg‘an to‘g‘ri xizmatini men o‘z umrimdagi Toshkand beklari orasida birinchi martaba ko‘raman. Buni siz, yaxshilar ham inkor qila olmassiz. Bas, ayb qipchoqda emas, balki uning manfaati shaxsiyasi yo‘lida ish ko‘rguchi boshliqlarida va qipchoqlar o‘ylag‘andek gunoh qora choponlilarda bo‘lmay, balki uning uch-to‘rt ma’nisiz beklarida!.. Burodarlar! O‘rus o‘z ichimizdan chiqadirg‘an fitna-fasodni kutib, darbozamiz tegida qo‘r to‘kib yotibdir. Shunday mashhar kabi bir kunda biz chin yovg‘a beradirgan kuchimizni o‘z qo‘limiz bilan o‘ldirsak, sen falon deb qirilishsaq holimiz nima bo‘ladir. Bu to‘g‘rida ham fikr qilg‘uchimiz bormi? Kunimizning kofir qo‘lig‘a qolishi to‘g‘risida ham o‘ylaymizmi yoki bunga qarshi hozirlik ko‘rib qo‘yg‘anmizmi?!
+— Beklar, — dedi, — manim hamma mulohazam yurt, el manfaati nuqtasidan turib aytiladir. Men hech bir vaqt inkor qilaolmaymankim, yolg‘iz o‘z g‘arazi yo‘lida ish qilg‘uchi palid kishilar qipchoqlar orasida bor bo‘lg‘anidek, bizda ham yo‘q emas... Balki anovilarda o‘nlab bo‘lsa, bizda yuzlab bor. O‘zi bizning ko‘zimizga itdek sovuq ko‘ringan qipchoq bachcha Normuhammadning el uchun qilib turg‘an to‘g‘ri xizmatini men o‘z umrimdagi Toshkand beklari orasida birinchi martaba ko‘raman. Buni siz, yaxshilar ham inkor qila olmassiz. Bas, ayb qipchoqda emas, balki uning manfaati shaxsiyasi yo‘lida ish ko‘rguchi boshliqlarida va qipchoqlar o‘ylag‘andek gunoh qora choponlilarda bo‘lmay, balki uning uch-to‘rt ma’nisiz beklarida!.. Burodarlar! O‘rus o‘z ichimizdan chiqadirg‘an fitna-fasodni kutib, darbozamiz tegida qo‘r to‘kib yotibdir. Shunday mashhar kabi bir kunda biz chin yovg‘a beradirgan kuchimizni o‘z qo‘limiz bilan o‘ldirsak, sen falon deb qirilishsaq holimiz nima bo‘ladir. Bu to‘g‘rida ham fikr qilg‘uchimiz bormi? Kunimizning kofir qo‘lig‘a qolishi to‘g‘risida ham o‘ylaymizmi yoki bunga qarshi hozirlik ko‘rib qo‘yg‘anmizmi?!
 
 Hoji o‘zini tutolmay ko‘z yoshisini oq soqolig‘a quyib davom etti:
 
@@ -5596,7 +5596,7 @@ Boshliqdan kulgiga ruxsat berilgach, boshqalar ham kulishib, orada ola-g‘ovir 
 
 Muhammad Rajab qo‘rboshi boshini chayqab Niyoz qushbegiga qaradi:
 
-— Men sizga aytib edim-a, qushbegi, — dedi, — hojini har narsaga ko‘ndirsangiz ham bu gapka ko‘ndi-rolmassiz, deb.
+— Men sizga aytib edim-a, qushbegi, — dedi, — hojini har narsaga ko‘ndirsangiz ham bu gapka ko‘ndirolmassiz, deb.
 
 — Men uni kela bermay ovora qilg‘anidan ham payqag‘an edim.
 
@@ -5618,7 +5618,7 @@ Majlis tasdiq ishorasini berib:
 
 — Albatta-albatta! — deyishdi.
 
-— So‘z bitta bo‘ladirgan bo‘lsa, — dedi qushbegi, — hojining ishi juda oson, biz hozir so‘zni bir joyga yetkuzamiz-da, birimiz hojining oldig‘a borib, masla-hatingizni muvofiq ko‘rdik, biz yanglishqan ekanmiz, deymiz. Albatta, hoji ishonadir-da, hech kimga so‘zlamay qo‘yadir. Biz bo‘lsak, yeng ichida hozirlik ko‘ra beramiz, ana xolos.
+— So‘z bitta bo‘ladirgan bo‘lsa, — dedi qushbegi, — hojining ishi juda oson, biz hozir so‘zni bir joyga yetkuzamiz-da, birimiz hojining oldig‘a borib, maslahatingizni muvofiq ko‘rdik, biz yanglishqan ekanmiz, deymiz. Albatta, hoji ishonadir-da, hech kimga so‘zlamay qo‘yadir. Biz bo‘lsak, yeng ichida hozirlik ko‘ra beramiz, ana xolos.
 
 — Ma’qul gap, to‘g‘ri maslahat!
 
@@ -5626,7 +5626,7 @@ Majlis tasdiq ishorasini berib:
 
 — Bog‘laymiz, bog‘laymiz!
 
-— Barakalla, — dedi qushbegi, — ma’lum bo‘la-dirki, hammamiz ham yakdil ekanmiz, endi boshqa gapka o‘tsaq ham bo‘ladir.
+— Barakalla, — dedi qushbegi, — ma’lum bo‘ladirki, hammamiz ham yakdil ekanmiz, endi boshqa gapka o‘tsaq ham bo‘ladir.
 
 — Xonni ko‘ndirib bo‘larmikin? — deb so‘radi Qosim mingboshi.
 
@@ -5648,7 +5648,7 @@ Qushbegi izoh berdi:
 
 Shundan keyin ishning o‘naqayi to‘g‘risida muzokara va mubohasa boshlandi. Har kim bir turlik fikr bayon qilib, uzoq bosh og‘ritdilar va natijada xonga quyidagi noma yozildi:
 
-«Tojdori musulmonon, xoqon ibni xoqon shahan-shohi navjuvon, toji sari xushbaxton huzuri humoyun oliylariga arzi ubudiyat adosidan so‘ngra biz faqirul-haqir sadoqatpeshai benazir qullaridin arzi bandalik shuldurkim, navkarlari doimulavqot ul janobga qipchoq xaloyiqi beparxezidin birar osibi yetarmu deb harosidadirmiz. Va yana ul haromzoda sahroyilarning ro‘yi zamindin taroshlamay turib, ul janobi oliyning ta’mini amniyatlari ham biz qullaricha ko‘b xavfu xatar ostida bo‘lg‘andek taxmin qilinadir. Shul mulohaza va andishalar ba’dida biz Toshkand qullaridin bir nechalarimiz bir yerga jam’ bo‘lishib, duru-daroz tafakkur va tahayyurlar so‘ngg‘ida azbaroyi ul shahanshohning ko‘b zamonlar boshimiz soyabon bo‘lmoqlari umidida bar taqdir ul tojdorning xotiri otir daryo muqotirlariga pisand tushib ijobat og‘oz qilsalar, bir ma’nini xo‘b va sadoqat maqosidig‘a mahbub deb bildik. Andog‘ki, ul xaloyiqi g‘assoblarni o‘n besh sinni solidin bolig‘ va yetmish yoshidin quyi har bir erkak zotini bilotarahhum qatli om qullaricha sazovordir va illo ul murtaddin badtar jobir va bexiradlardin janobi tojdorg‘a xarro‘z balki har soat xavf bordir. Ammo bul taqrirni o‘shal muayyan qatli om soati yetmag‘uncha har bir bexirat va bog‘iy bo‘lmog‘i yaqin majhul odamlardin po‘shida tutilmog‘i marjudir. Va lekin ul tojdor bir soati sa’idi muzaffarni muayyan aylab qalamravlaridagi barcha shahar  va ko‘ylar, qishloq va kentlarning sadoqati zohir va qalbi tohir qullarig‘a maxfiy nomalar ko‘ndirib, sakbachchalarning qatli omig‘a amri oliylarini darig‘ tutmag‘aylar. Ammo Xo‘qandi firdavs monandning o‘zida ul shaqovatpeshalar behad va behisob nufuska molik bo‘lg‘anlari vajhidin biz Toshkand navkarlarining i’onati beshakku shubha vojibdur. Siz shahanshohi, o‘shal soati muzaffarni ta’yin aylab, biz qullarig‘a xabar yuborsalar, bunda lozim bo‘lg‘an odamimizni qoldirib va yana har qayusimizg‘a tegishlik bir yuz, ikki yuz va besh yuz yigitimizni olib, xaloyiq ko‘zida go‘yo janobi tojdorning Musulmonqul falokatidin ozodliqg‘a chiqib mustaqil sohibi toj bo‘lg‘anlarini muborakbod qilmoq uchun yurgan bo‘lib, i’onatlariga yetarmiz va darbozadin kirishimiz on faj’atan ul galai saklarga hujum boshlab, qatli omga qilich tortarmiz. Va yana maxfiy qolmag‘aykim, Toshkandning alhol beklik mansabida o‘lturg‘uchi qipchoq Normuhammad borasida qandog‘ farmon ber-g‘aylar, bul ma’nida ham ishoratini darig‘ tutmasalar qullarini andishadan ozod qilg‘an bo‘lg‘aylar. Ushbu boloda mazkur mahzi samarayi sadoqat aqli qosirlari-miz xusuli natijasini biz qullarig‘a ushbu nomani qosidi qo‘lidin savob va xato, rad va ijobat, pisand va nopisand javobini irso qilsalar va yana o‘z fikri bosavoblarini izofa qilib, qusur va xatolarimizni tanbeh etsalar, biz navkari bejavhar va bosadoqati befarosatlarni dunyo-dunyo shodu xurram qilib, ul soyaboni marhamat va mehriboni boshafqatning xizmatlariga kamari xizmatni berk bog‘latqan bo‘lur edilar, huval-lohulmusta’in. Sadoqatingiz majlisiga jam’ bo‘lg‘uchi navkarlaringiz (imzolar)”.
+«Tojdori musulmonon, xoqon ibni xoqon shahanshohi navjuvon, toji sari xushbaxton huzuri humoyun oliylariga arzi ubudiyat adosidan so‘ngra biz faqirul-haqir sadoqatpeshai benazir qullaridin arzi bandalik shuldurkim, navkarlari doimulavqot ul janobga qipchoq xaloyiqi beparxezidin birar osibi yetarmu deb harosidadirmiz. Va yana ul haromzoda sahroyilarning ro‘yi zamindin taroshlamay turib, ul janobi oliyning ta’mini amniyatlari ham biz qullaricha ko‘b xavfu xatar ostida bo‘lg‘andek taxmin qilinadir. Shul mulohaza va andishalar ba’dida biz Toshkand qullaridin bir nechalarimiz bir yerga jam’ bo‘lishib, duru-daroz tafakkur va tahayyurlar so‘ngg‘ida azbaroyi ul shahanshohning ko‘b zamonlar boshimiz soyabon bo‘lmoqlari umidida bar taqdir ul tojdorning xotiri otir daryo muqotirlariga pisand tushib ijobat og‘oz qilsalar, bir ma’nini xo‘b va sadoqat maqosidig‘a mahbub deb bildik. Andog‘ki, ul xaloyiqi g‘assoblarni o‘n besh sinni solidin bolig‘ va yetmish yoshidin quyi har bir erkak zotini bilotarahhum qatli om qullaricha sazovordir va illo ul murtaddin badtar jobir va bexiradlardin janobi tojdorg‘a xarro‘z balki har soat xavf bordir. Ammo bul taqrirni o‘shal muayyan qatli om soati yetmag‘uncha har bir bexirat va bog‘iy bo‘lmog‘i yaqin majhul odamlardin po‘shida tutilmog‘i marjudir. Va lekin ul tojdor bir soati sa’idi muzaffarni muayyan aylab qalamravlaridagi barcha shahar  va ko‘ylar, qishloq va kentlarning sadoqati zohir va qalbi tohir qullarig‘a maxfiy nomalar ko‘ndirib, sakbachchalarning qatli omig‘a amri oliylarini darig‘ tutmag‘aylar. Ammo Xo‘qandi firdavs monandning o‘zida ul shaqovatpeshalar behad va behisob nufuska molik bo‘lg‘anlari vajhidin biz Toshkand navkarlarining i’onati beshakku shubha vojibdur. Siz shahanshohi, o‘shal soati muzaffarni ta’yin aylab, biz qullarig‘a xabar yuborsalar, bunda lozim bo‘lg‘an odamimizni qoldirib va yana har qayusimizg‘a tegishlik bir yuz, ikki yuz va besh yuz yigitimizni olib, xaloyiq ko‘zida go‘yo janobi tojdorning Musulmonqul falokatidin ozodliqg‘a chiqib mustaqil sohibi toj bo‘lg‘anlarini muborakbod qilmoq uchun yurgan bo‘lib, i’onatlariga yetarmiz va darbozadin kirishimiz on faj’atan ul galai saklarga hujum boshlab, qatli omga qilich tortarmiz. Va yana maxfiy qolmag‘aykim, Toshkandning alhol beklik mansabida o‘lturg‘uchi qipchoq Normuhammad borasida qandog‘ farmon berg‘aylar, bul ma’nida ham ishoratini darig‘ tutmasalar qullarini andishadan ozod qilg‘an bo‘lg‘aylar. Ushbu boloda mazkur mahzi samarayi sadoqat aqli qosirlarimiz xusuli natijasini biz qullarig‘a ushbu nomani qosidi qo‘lidin savob va xato, rad va ijobat, pisand va nopisand javobini irso qilsalar va yana o‘z fikri bosavoblarini izofa qilib, qusur va xatolarimizni tanbeh etsalar, biz navkari bejavhar va bosadoqati befarosatlarni dunyo-dunyo shodu xurram qilib, ul soyaboni marhamat va mehriboni boshafqatning xizmatlariga kamari xizmatni berk bog‘latqan bo‘lur edilar, huval-lohulmusta’in. Sadoqatingiz majlisiga jam’ bo‘lg‘uchi navkarlaringiz (imzolar)”.
 
 Bu noma ertasi kun xonga yuboriladirg‘an bo‘lib, bunga maxsus kishi belgulandi. Majlisning qo‘rqunchi Yusufbek hojidan bo‘lg‘an uchun unga soxta qarorni eshitdirmak to‘g‘risig‘a Muhammad Niyoz qushbegining o‘zi bevosita majlisdan chiqib ketdi. Shuning ila bu majlis tarqaldi.
 
@@ -5658,7 +5658,7 @@ Otabek Marg‘ilondan qaytib kelgandan keyin o‘n kunlar o‘tkazib usta Alimda
 
 Maktubning yana bir o‘rnida: «Sizning qayerda bo‘lg‘anlig‘ingizni so‘rag‘an edi, men bilganimni aytdim. Kelarmikin degan edi, bunga ham o‘zingizning o‘shal muhmal javobingizni berdim. Fikrimcha, qishda bo‘lmag‘anda ham, ko‘klamga chiqib o‘zlari Toshkand tusharlar, deb o‘ylayman”.
 
-Xatning oxirida: «Sizdan bir kun so‘ng Homid o‘ldi. Haytovur bir og‘iz so‘zsiz to‘ng‘iz qo‘pibdi. Men o‘lar chog‘ida ham sizga bir tuhmat to‘qirmi, deb qo‘rqqan edim. Qutidorg‘a hech bir jarima ortmabdirlar. Maqtul-larning egalari hech kimni tutib ko‘rsatolmag‘anlari uchun mahkamalar ham ishni tekshirmay qo‘ydilar. O‘ylashimcha, hech kim bilmaganda ham, sirni o‘lgan Sodiqning onasi bilsa kerak edi. Ammo uning ham dami ichida, so‘rag‘anlarg‘a xudodan ko‘rdim, deb javob berar emish. Bul xotinning qo‘lidan har bir ish keladir deb o‘ylab, o‘tkan kun qayin otangizg‘a aytdim: begona  xotinni uyingizga yo‘latmasinlar va chetdan kelgan taomni yemasinlar deb. Har holda yomondan xazar lozimdir”, deb yozar edi.
+Xatning oxirida: «Sizdan bir kun so‘ng Homid o‘ldi. Haytovur bir og‘iz so‘zsiz to‘ng‘iz qo‘pibdi. Men o‘lar chog‘ida ham sizga bir tuhmat to‘qirmi, deb qo‘rqqan edim. Qutidorg‘a hech bir jarima ortmabdirlar. Maqtullarning egalari hech kimni tutib ko‘rsatolmag‘anlari uchun mahkamalar ham ishni tekshirmay qo‘ydilar. O‘ylashimcha, hech kim bilmaganda ham, sirni o‘lgan Sodiqning onasi bilsa kerak edi. Ammo uning ham dami ichida, so‘rag‘anlarg‘a xudodan ko‘rdim, deb javob berar emish. Bul xotinning qo‘lidan har bir ish keladir deb o‘ylab, o‘tkan kun qayin otangizg‘a aytdim: begona  xotinni uyingizga yo‘latmasinlar va chetdan kelgan taomni yemasinlar deb. Har holda yomondan xazar lozimdir”, deb yozar edi.
 
 Bu xatdan keyin Marg‘ilondan tiq etkan xabar bo‘lmadi va oradan ikki oylab fursat o‘tib ketdi. Shuning uchun Otabekning kunlari quyosh botib chiqg‘an sayin bir onglashilmovchiliqg‘a, qorong‘uliqg‘a kira borib, har soat achchig‘ va yo chuchuklig‘i noma’lum bir hol kechirib boshladi. Ba’zi kezlarda ul umid quchog‘ida shoshib qolar edi va ikkinchi vaqtda yaramas — qora xayollar bilan entikar edi.
 
@@ -5670,9 +5670,9 @@ Ikkinchi bir vaqtda kimningdir quyidagi gapini eshitar edi:
 
 — Ul o‘zining dushmanlarini o‘ldirish uchungina Marg‘ilong‘a qatnab yurg‘an ekan, hisobini tugatdi-da, bedarak ketdi, qoldi. Tuzukroq joyi chiqsa berib qolayliq Kumushni... umri ham o‘tib boradir.
 
-Ana shu qora xayol uni chindan yonib turg‘an bir o‘t ichiga tashlar va shu choq o‘zini muvoxazaga boshlar edi: «Men nega ikki yil sarson bo‘lib yurdim-da, bu sarsonlig‘ning natijasiga borib chiqg‘anda shunday ahmoq-liqqa tushdim?” der va Marg‘ilon yo‘lini ko‘zlar edi. Ammo endi unga Marg‘ilon borish o‘naqayi sira kelmas: «Men nega keldimda, endi nega boraman va nima deb boraman? Qizingizni Toshkand olib tusharsiz deb ketkan edim... Siz olib tusha bermaganigizdan keyin o‘zim qaytib keldim deyaymi?” Otabek mana shunday chuchmal azoblar ichida keyingi kunlarini kechira boshladi. Oy to‘lmasdan Marg‘ilon qatnab turg‘uchi o‘g‘lini endi uch oylab qo‘zg‘almay qolishi uchun O‘zbek oyim eskicha yana quvonib ketdi. «Keyingi qildirg‘an issig‘-sovug‘im kor qildi shekillik, birato‘lasig‘a Marg‘ilonni tiliga olmayoq qo‘ydi. Endi xotinig‘a isib, mehmonxo-nada yotishni ham barham bersa... har nuchukda duodan qolmayliq”, deb Zaynabni domlanikiga qistar edi.
+Ana shu qora xayol uni chindan yonib turg‘an bir o‘t ichiga tashlar va shu choq o‘zini muvoxazaga boshlar edi: «Men nega ikki yil sarson bo‘lib yurdim-da, bu sarsonlig‘ning natijasiga borib chiqg‘anda shunday ahmoq-liqqa tushdim?” der va Marg‘ilon yo‘lini ko‘zlar edi. Ammo endi unga Marg‘ilon borish o‘naqayi sira kelmas: «Men nega keldimda, endi nega boraman va nima deb boraman? Qizingizni Toshkand olib tusharsiz deb ketkan edim... Siz olib tusha bermaganigizdan keyin o‘zim qaytib keldim deyaymi?” Otabek mana shunday chuchmal azoblar ichida keyingi kunlarini kechira boshladi. Oy to‘lmasdan Marg‘ilon qatnab turg‘uchi o‘g‘lini endi uch oylab qo‘zg‘almay qolishi uchun O‘zbek oyim eskicha yana quvonib ketdi. «Keyingi qildirg‘an issig‘-sovug‘im kor qildi shekillik, birato‘lasig‘a Marg‘ilonni tiliga olmayoq qo‘ydi. Endi xotinig‘a isib, mehmonxonada yotishni ham barham bersa... har nuchukda duodan qolmayliq”, deb Zaynabni domlanikiga qistar edi.
 
-Otabek keyingi vaqtlarda savdoga yurishni tark qilib qo‘yg‘ani uchun Hasanali ishsiz qolg‘an, uzun kun uyda bekor zerikkanlikdan hojiga aytib bir muncha dastmoya bilan guzardan baqqolliq do‘kon ochgan edi. Otabek ko‘pincha mehmonxonasidagi kutubxonadan uni-buni o‘qub o‘lturar, o‘qushdan zerikkan kezlarida Hasan-alining do‘koniga chiqar va guzardan ham zerikkandan keyin boshi og‘qan yoqlarg‘a, Salor bo‘ylarig‘acha ketar va gohi Chuqur qishloq tomonlarig‘a ham tushar edi. Ammo tushkani bilan burung‘icha ichmas, ikki-uch, ortib ketkanda to‘rt oyoq ila kifoyalanar, ko‘z o‘nglari oz-oz jimirlashkan, turlik xayollari bir muncha tarqalg‘an holda qaytar va lekin Hasanali ham uning bu kayfini juda siyrak seza olur edi. O‘tkan kun Chuqur qishloqqa tushkan edi. Asr vaqtlarida qaytib guzarga keldi-da, xayolat bilan Hasanali do‘koniga o‘lturdi. Otliq, yayov o‘tkinchilar to‘rt tomong‘a qatnab turardilar, uning bu kungi kayfi o‘tacharoq ketkan bo‘lsa kerak, ularni g‘ira-shira ko‘zga ilgandek qaraydir.
+Otabek keyingi vaqtlarda savdoga yurishni tark qilib qo‘yg‘ani uchun Hasanali ishsiz qolg‘an, uzun kun uyda bekor zerikkanlikdan hojiga aytib bir muncha dastmoya bilan guzardan baqqolliq do‘kon ochgan edi. Otabek ko‘pincha mehmonxonasidagi kutubxonadan uni-buni o‘qub o‘lturar, o‘qushdan zerikkan kezlarida Hasanalining do‘koniga chiqar va guzardan ham zerikkandan keyin boshi og‘qan yoqlarg‘a, Salor bo‘ylarig‘acha ketar va gohi Chuqur qishloq tomonlarig‘a ham tushar edi. Ammo tushkani bilan burung‘icha ichmas, ikki-uch, ortib ketkanda to‘rt oyoq ila kifoyalanar, ko‘z o‘nglari oz-oz jimirlashkan, turlik xayollari bir muncha tarqalg‘an holda qaytar va lekin Hasanali ham uning bu kayfini juda siyrak seza olur edi. O‘tkan kun Chuqur qishloqqa tushkan edi. Asr vaqtlarida qaytib guzarga keldi-da, xayolat bilan Hasanali do‘koniga o‘lturdi. Otliq, yayov o‘tkinchilar to‘rt tomong‘a qatnab turardilar, uning bu kungi kayfi o‘tacharoq ketkan bo‘lsa kerak, ularni g‘ira-shira ko‘zga ilgandek qaraydir.
 
 Hasanali bir-ikki uni kuzatkandan keyin so‘radi:
 
@@ -5688,9 +5688,9 @@ yurg‘andan...
 
 — Qaydam...
 
-Ilgari shunday savol chog‘larida o‘zining yolg‘on javoblaridan juda xafalanar, Hasanaliga o‘tkan gaplarni birin-birin aytib bergusi va «manim uylanishimga sen sabab  bo‘lg‘an eding, endi uni mendan ajratdilar”, deb undan o‘z dardiga davo istagusi kelar edi. Hozir o‘zidan xafalik, o‘ng‘aysizliq sezmagan bo‘lsa ham boshig‘a «o‘zim borolmasam-da, Hasanalini yuborishim va kezini topib o‘tkan gaplarni otag‘a hikoya qilishim kerak edi”, degan fikr keldi. Bora-bora bu fikr uning boshig‘a jiddiy o‘rinlashib oldi, shu to‘g‘rida chinlab o‘ylab ketib kayfi ham tarqalayozdi. Do‘konni yopib, Hasanali bilan birga ketdi — yo‘lda, mehmonxonada birga o‘lturib osh yedi, dasturxon ustida uning o‘ylag‘ani faqat shu bo‘lib qoldi. Biroq bu fikr qaror tusiga kirib keta olmadi, daqiqa sayin tarqalib borg‘an kayfidek turlik mone’larg‘a uchray boshladi: — Hali Marg‘ilonda ishlar qalayikin? Ular yana aynab qolmag‘anmikinlar? Marg‘ilondan bir narsa pay-qamay turib, kishini ovora qilishg‘a arzirmikin?..
+Ilgari shunday savol chog‘larida o‘zining yolg‘on javoblaridan juda xafalanar, Hasanaliga o‘tkan gaplarni birin-birin aytib bergusi va «manim uylanishimga sen sabab  bo‘lg‘an eding, endi uni mendan ajratdilar”, deb undan o‘z dardiga davo istagusi kelar edi. Hozir o‘zidan xafalik, o‘ng‘aysizliq sezmagan bo‘lsa ham boshig‘a «o‘zim borolmasam-da, Hasanalini yuborishim va kezini topib o‘tkan gaplarni otag‘a hikoya qilishim kerak edi”, degan fikr keldi. Bora-bora bu fikr uning boshig‘a jiddiy o‘rinlashib oldi, shu to‘g‘rida chinlab o‘ylab ketib kayfi ham tarqalayozdi. Do‘konni yopib, Hasanali bilan birga ketdi — yo‘lda, mehmonxonada birga o‘lturib osh yedi, dasturxon ustida uning o‘ylag‘ani faqat shu bo‘lib qoldi. Biroq bu fikr qaror tusiga kirib keta olmadi, daqiqa sayin tarqalib borg‘an kayfidek turlik mone’larg‘a uchray boshladi: — Hali Marg‘ilonda ishlar qalayikin? Ular yana aynab qolmag‘anmikinlar? Marg‘ilondan bir narsa payqamay turib, kishini ovora qilishg‘a arzirmikin?..
 
-Bu kun quyosh ochiq havoda kezishi uchun jim-jim tovlanib, yer yuziga kulib qaradi. Ikki kundan beri quyosh betini qoplab, turlik yerlarga jon suvi sepish ila charchag‘an bahor bulutlari burchak-burchakka tarqalib borar edilar. Uyalaridan chiqish bilanoq chumchuqlar chirqillashib, musichalar kukulashdilar. Anovi ar-ar te-rakka uya qo‘yishg‘a o‘ylag‘an bir juft karruklar ham vijir-vijir qilishib kengash ochdilar. Podachining tovshini eshitib, dalaga oshiqg‘an onasig‘a ergashib qashqa buzoq ham mag‘rab yubordi. Modasiga tegishkani uchun tomdagi kaptar ham bo‘qog‘ini chiqarib raqibining tevaragida yag‘rin bera boshladi... Qisqasi bu kun uyg‘onishdanoq butun koinotning yaxshi tush ko‘rib turg‘anlig‘i sezilar edi.
+Bu kun quyosh ochiq havoda kezishi uchun jim-jim tovlanib, yer yuziga kulib qaradi. Ikki kundan beri quyosh betini qoplab, turlik yerlarga jon suvi sepish ila charchag‘an bahor bulutlari burchak-burchakka tarqalib borar edilar. Uyalaridan chiqish bilanoq chumchuqlar chirqillashib, musichalar kukulashdilar. Anovi ar-ar terakka uya qo‘yishg‘a o‘ylag‘an bir juft karruklar ham vijir-vijir qilishib kengash ochdilar. Podachining tovshini eshitib, dalaga oshiqg‘an onasig‘a ergashib qashqa buzoq ham mag‘rab yubordi. Modasiga tegishkani uchun tomdagi kaptar ham bo‘qog‘ini chiqarib raqibining tevaragida yag‘rin bera boshladi... Qisqasi bu kun uyg‘onishdanoq butun koinotning yaxshi tush ko‘rib turg‘anlig‘i sezilar edi.
 
 Bahorning bu kungi sihirlik kuni Otabekni ham qitiqladi. Choyini naridan-beri tugatib, Hasanali ketidan guzarga chiqdi. Ul guzarga chiqg‘anda Hasanalining qo‘shnisi bo‘lg‘an Ali erinibkina do‘kon taxtasini tushirmakda edi. Otabekni ko‘rish bilan do‘kon ochishni to‘xtatdi:
 
@@ -5710,7 +5710,7 @@ Otabek yarqirab chiqib kelgan quyoshg‘a qaradi:
 
 — Yoping bo‘lmasa, — dedi.
 
-Otabek Hasanalining do‘koni vositasida Ali bilan yaqinda tanishqan edi. Ul ichi kirsiz, serkulki, ochiq-qina bir yigit bo‘lub, bek bilan go‘yo ko‘b yillardan beri bo‘lg‘an tanishlarcha muomala qilar edi.
+Otabek Hasanalining do‘koni vositasida Ali bilan yaqinda tanishqan edi. Ul ichi kirsiz, serkulki, ochiqqina bir yigit bo‘lub, bek bilan go‘yo ko‘b yillardan beri bo‘lg‘an tanishlarcha muomala qilar edi.
 
 Bekga bu tasodif juda qulay keldi. Chunki uydan chiqishdanoq uning qasdi bu kunni dalada o‘tkizmak edi. Et oldilar-da, yayovlashib Ming o‘rukka ketdilar. «Ming o‘ruk» mavzi’i otidan ham ma’lum, bunda ming chog‘liq o‘ruk daraxti o‘sqan uchun bo‘lib, Shiblining suvidan boshlab to Salor arig‘ig‘acha qator-qator o‘ruklar edi. Salorning narigi yog‘i biydek qir, endigina ko‘m-ko‘k o‘t gilami unib chiqg‘an edi. Ming o‘rukning etagi bo‘lg‘an Salor bo‘yicha uch-to‘rtta qozoq o‘tovlari tikilgan edilar. Ikkisi Salor bo‘yig‘a yetib, To‘la qozoqning kelinchagiga etni sho‘rva qilish uchun berdilar. Ali o‘tovdan kiygiz olib, Salor bo‘yiga yozdi. Kelinchak yostiq, ko‘rpacha tashlab berdi, Otabek hordiq chiqarib yaslandi.
 
@@ -5732,13 +5732,13 @@ Otabek ham shu go‘zallikni o‘ziga tatitmay turg‘an dardidan shikoyatlandi:
 
 — Masalan?
 
-— Masalanmi, — dedi kulib Ali, — sizning bilan otangizning obro‘si qushbegida ham yo‘q, davlat to‘g‘ri-sida bo‘lsa, ochiqarlik yerda emassiz... Ikkita to‘tidek xotiningiz bek akam uchun sochini tarab o‘lturadir... tag‘in qanaqa kamu ko‘st?
+— Masalanmi, — dedi kulib Ali, — sizning bilan otangizning obro‘si qushbegida ham yo‘q, davlat to‘g‘risida bo‘lsa, ochiqarlik yerda emassiz... Ikkita to‘tidek xotiningiz bek akam uchun sochini tarab o‘lturadir... tag‘in qanaqa kamu ko‘st?
 
 Kishining baxtini yuzakigina ko‘rib hukm qilg‘uchi Ali unga qiziq ko‘rindi va kulib:
 
 — To‘g‘ri aytdingiz! — dedi.
 
-— Shukur qilish kerak, bek aka, — dedi Ali va o‘zi-ning baxtsizligidan, topqanini ro‘zg‘ordan ortdirolmay, shu kungacha uylanalmay kelishidan hasrat qilib ketdi. Otabek uning hasratini diqqat bilan eshitdi, hayotning zarbasi har kimning o‘z darajasiga qarab va lekin istisnosiz bo‘lg‘anlig‘ini tushundi.
+— Shukur qilish kerak, bek aka, — dedi Ali va o‘zining baxtsizligidan, topqanini ro‘zg‘ordan ortdirolmay, shu kungacha uylanalmay kelishidan hasrat qilib ketdi. Otabek uning hasratini diqqat bilan eshitdi, hayotning zarbasi har kimning o‘z darajasiga qarab va lekin istisnosiz bo‘lg‘anlig‘ini tushundi.
 
 — Dunyoning ishi shunaqa ekan, mulla Ali, — deb uni yupatib qo‘ydi. Ikkisi ham bir necha vaqt jim qoldilar.
 
@@ -5792,15 +5792,15 @@ Otabekning xayoli bo‘linib, Aliga qaradi:
 
  — Akangiz yigitmidi?
 
-— Yo‘q, mergan edi. Qo‘qon ketayotgan o‘rtoqlarig‘a qiziqib, borma deganga ko‘nmadi. Urush ehtimoli yo‘q-mi, shunchaki fotiha uchun ketishkandirlar-a?
+— Yo‘q, mergan edi. Qo‘qon ketayotgan o‘rtoqlarig‘a qiziqib, borma deganga ko‘nmadi. Urush ehtimoli yo‘qmi, shunchaki fotiha uchun ketishkandirlar-a?
 
-— Kim bilsin, — dedi bek va bir oz o‘ylab qolg‘an-dan keyin, — bo‘lmas, — deb qo‘ydi.
+— Kim bilsin, — dedi bek va bir oz o‘ylab qolg‘andan keyin, — bo‘lmas, — deb qo‘ydi.
 
-Korsondagi qimiz tugab, sho‘rva ham ichildi. Dasturxonni yig‘quvchi kelinchakka o‘g‘ul tilab duo qilin-g‘andan keyin, qo‘lig‘a o‘ttuz chaqa surma puli berdilar va qirni aylanish, binafsha terish uchun turib ketdilar.
+Korsondagi qimiz tugab, sho‘rva ham ichildi. Dasturxonni yig‘quvchi kelinchakka o‘g‘ul tilab duo qiling‘andan keyin, qo‘lig‘a o‘ttuz chaqa surma puli berdilar va qirni aylanish, binafsha terish uchun turib ketdilar.
 
 # 43. Qipchoqqa qirg'in
 
-Kechki soat to‘rtlarda Qoymas darbozasidan qaytib shaharga kirdilar-da, darbozadan o‘n adim narida boshi tanidan oling‘an uch kishining gavdasiga yo‘liqdilar. Otabek bu holga tushunmadi, chunki ahyonda osiladirg‘on gunohkor Eski namozgoh doriga elitilar edi. Shunga ko‘ra darbozabonni hujrasidan chaqirib so‘-radi:
+Kechki soat to‘rtlarda Qoymas darbozasidan qaytib shaharga kirdilar-da, darbozadan o‘n adim narida boshi tanidan oling‘an uch kishining gavdasiga yo‘liqdilar. Otabek bu holga tushunmadi, chunki ahyonda osiladirg‘on gunohkor Eski namozgoh doriga elitilar edi. Shunga ko‘ra darbozabonni hujrasidan chaqirib so‘radi:
 
 — Bular qanday gunohkorlar ekan?
 
@@ -5828,13 +5828,13 @@ Darbozabon qo‘l qovishtirg‘ancha Otabekka ajablanib qaradi:
 
 — Yo‘q!
 
-— Voy-boyov taqsir, bu kun ertalabdan beri ko‘rin-gan qipchoqni so‘yib yurdilar-ku.
+— Voy-boyov taqsir, bu kun ertalabdan beri ko‘ringan qipchoqni so‘yib yurdilar-ku.
 
 Gunohlari surishtirilmadi, taqsir, — dedi va o‘luklarning yonig‘a yurib kelib izoh berdi, — manovisini uyidan olib chiqib so‘ydilar, manovisi manim yonimda turg‘an darbozabon edi — rahmatlik. Manovisini tanimayman va lekin o‘zi qipchoq bo‘lsa kerak. Otabek dahshatlanib yonidag‘i Aliga qaradi, Ali esa yotqan jonsiz gavdalarga qarab labini tishlab turar edi.
 
 — Kimlar o‘ldirdi? — deb Otabek dahshat ichida darbozabondan so‘radi.
 
-— Bu yerga kelguchilar yigirma chog‘liq edilar, o‘zimizning Toshkand yigitlaridan ham bor, qo‘qonliqlar ham ko‘rinadilar. O‘zlari ham qipchoqni qidiraberib hamma yoqni tozayam g‘alvir qilib yubordilar-da, taq-sir... Qo‘qonga ketkan beklardanmi, xondanmi, ishqilib, shunaqa buyruq kepti-da, taqsir... Bizlar xizmatkor odam — nimani bilaylik, to‘ram!
+— Bu yerga kelguchilar yigirma chog‘liq edilar, o‘zimizning Toshkand yigitlaridan ham bor, qo‘qonliqlar ham ko‘rinadilar. O‘zlari ham qipchoqni qidiraberib hamma yoqni tozayam g‘alvir qilib yubordilar-da, taqsir... Qo‘qonga ketkan beklardanmi, xondanmi, ishqilib, shunaqa buyruq kepti-da, taqsir... Bizlar xizmatkor odam — nimani bilaylik, to‘ram!
 
 Otabek masalaga tushungandek bo‘ldi va dahshat ichida Ali bilan yo‘lg‘a tushdi. O‘ttiz qadam bosmay tag‘in ikki o‘lukka uchradilar. O‘n adimda bir jonsiz gavda... Endi Ali so‘ramay chidamadi:
 
@@ -5844,7 +5844,7 @@ Endi Ali so‘ramay chidamadi:
 
 — So‘ramang!
 
-— Yo‘g‘-a, — dedi Ali, — axir hammasi ham gunoh-kormikin?
+— Yo‘g‘-a, — dedi Ali, — axir hammasi ham gunohkormikin?
 
 — Gunohkor!.. — deb zaharxanda qildi bek, — Musulmonqulni bilarsiz, albatta?
 
@@ -5854,7 +5854,7 @@ Endi Ali so‘ramay chidamadi:
 
  — Shu ham gapmi, xudoyo tavba!
 
-Adim sayin bir o‘lukka uchrar edilar. Ali sanab kelar edi, guzarga yetkanda sanoq yetmishdan ortdi. Hali bu birgina to‘g‘ri ko‘chaning hisobi bo‘lib, keng Tosh-kandning o‘zga ko‘chalarini ham hisobga olg‘anda faji’ bir adad tashkil etishi ma’lum. Guzarning ichiga kirganda qator chizilg‘an qirq chog‘liq o‘luklarni ko‘rdilar...
+Adim sayin bir o‘lukka uchrar edilar. Ali sanab kelar edi, guzarga yetkanda sanoq yetmishdan ortdi. Hali bu birgina to‘g‘ri ko‘chaning hisobi bo‘lib, keng Toshkandning o‘zga ko‘chalarini ham hisobga olg‘anda faji’ bir adad tashkil etishi ma’lum. Guzarning ichiga kirganda qator chizilg‘an qirq chog‘liq o‘luklarni ko‘rdilar...
 
 Kun asrdan og‘ib shomga yaqin, shuning uchun guzardagi do‘konlardan ochug‘i uchto‘ rtta, jumladan, Hasanali ham yarim ochiq do‘konni oldida o‘lturar edi.
 
@@ -5872,15 +5872,15 @@ Otabek boshqa xayolda edi. Hasanalining so‘zini go‘yo eshitmagandek so‘rad
 
 — Bas, — dedi Otabek. Hasanali hikoyadan to‘xtadi, chunki bekning yuragi ezilib oqish darajasiga yetib, Ali Ota bilan xayrlashmasdanoq qochqan edi...
 
-Uyga borib kechki oshni ham yemadi va otasig‘a ham uchrashmadi, go‘yo shu yirtqichlar dunyosidan yashi-ring‘andek oq kundayoq to‘shagiga yotib, ko‘rpasiga burkanib oldi. Uning bu holiga uy ichi tushunganlari uchun, nima qildi, deb so‘ramadilar va yonig‘a ham kelmadilar...
+Uyga borib kechki oshni ham yemadi va otasig‘a ham uchrashmadi, go‘yo shu yirtqichlar dunyosidan yashiring‘andek oq kundayoq to‘shagiga yotib, ko‘rpasiga burkanib oldi. Uning bu holiga uy ichi tushunganlari uchun, nima qildi, deb so‘ramadilar va yonig‘a ham kelmadilar...
 
-Yusufbek hoji ertalab choyni Otabek bilan birga ichish uchun mehmonxonag‘a chiqdi. Otabek tersaygancha kelib choyg‘a o‘lturdi, otasiga salom bermadi. Chunki ul o‘z otasini qipchoq qirg‘inining bosh omilla-ridan deb qaror qo‘yg‘an edi. Choy yarimlay yozdi. Oradan churq etkan so‘z chiqmadi.
+Yusufbek hoji ertalab choyni Otabek bilan birga ichish uchun mehmonxonag‘a chiqdi. Otabek tersaygancha kelib choyg‘a o‘lturdi, otasiga salom bermadi. Chunki ul o‘z otasini qipchoq qirg‘inining bosh omillaridan deb qaror qo‘yg‘an edi. Choy yarimlay yozdi. Oradan churq etkan so‘z chiqmadi.
 
 Nihoyat, o‘g‘lig‘a yengillik berish niyatida hoji tilga keldi:
 
 — Xafa bo‘lma, o‘g‘lim.
 
-— Sizlarga o‘xshab, — dedi istehzolanib, — quvo-naymi?
+— Sizlarga o‘xshab, — dedi istehzolanib, — quvonaymi?
 
 Hoji o‘g‘lining qandog‘ fikrda va nima uchun tersayganini bildi.
 
@@ -5904,7 +5904,7 @@ Hoji entikdi va:
 
 Yusufbek hoji boladan kulgandek qilib iljaydi.
 
-— Ba’zi yengil muhokamalaring onangnikidan qo-lishmaydir, Otabek! — dedi. — Majlisdan xabaring bo‘l-g‘an bo‘lsa, kim qaysi fikrda qolg‘anini ham bilarsan?
+— Ba’zi yengil muhokamalaring onangnikidan qolishmaydir, Otabek! — dedi. — Majlisdan xabaring bo‘lg‘an bo‘lsa, kim qaysi fikrda qolg‘anini ham bilarsan?
 
 — Yo‘q.
 
@@ -5922,13 +5922,13 @@ Hoji bir oz to‘xtab davom etdi:
 
 — Kecha ertalab o‘rdaga borg‘an edim. Sahn yuzida uch-to‘rt yuz musallah yigitlarni biravini kutkan holda ko‘rdim va iltifotsiz qushbegi mahkamasiga kirdim. Kirsam, Qo‘qong‘a ketkan Qayum ponsad uch-to‘rtta yigiti bilan qushbegining qarshisida turibdir. Qushbegi qo‘lida bir qog‘oz ushlab, go‘yo es-hushidan ayrilgan kabi qotib o‘ltiribdir. Meni eshikdan ko‘rib, so‘zsiz-nesiz qo‘lidag‘i qog‘ozni menga cho‘zdi va boshini tebratib qo‘ydi. Men bir narsaga ham tushunmagan holda borib qog‘ozni oldim... O‘qudimo‘ qudimda, manim hushim boshimdan uchib, qushbegi holiga tushdim. Bu qog‘oz xonning yorlig‘i edi va bunda taxminan shunday gaplar bor edi:
 
-«Biz Turkiston mamlakatining xoni o‘z qalamravimiz va saltanatimiz uchun qipchoq toifasini muzir deb bildik. Bu yanglig‘ hukmimizni o‘z qalamravimizda bo‘lg‘an barcha beklarimizga, hokim va qo‘rboshi va dahboshilari-mizga bildirib buyuramizkim, ushbu farmonimizni olg‘an on darhol o‘n besh yoshdan to yetmish yoshg‘acha bo‘lg‘an qipchoq er zotini qilichdan kechirgaylar va hech bir silai rahmni vosita qilmag‘aylar. Ushbu hukmimizni yeriga yetkuzishda sustlik qilg‘an mansabdor bizg‘a itoatdan bosh tortqan hisoblanib, eng qattig‘ jazoimizg‘a mahkum qili-nur. Bu hukmimizni ijro etkuchi Toshkand hokimi Nor-muhammad qushbegiga marhamati shohonamiz shuldurkim, garchi sizning qipchoq qavmig‘a mansubiyatingiz bo‘lsa ham, Musulmonqulni haydashda bizga unutilmasliq xayrixohliqlar va xizmatlar ko‘rsatdingiz, binoan alayhi siz bu jazodan ma’fudirsiz va sadoqatingizda boqiy qolib amrimizni ijro etishingizda shubha qilmaymiz!»
+«Biz Turkiston mamlakatining xoni o‘z qalamravimiz va saltanatimiz uchun qipchoq toifasini muzir deb bildik. Bu yanglig‘ hukmimizni o‘z qalamravimizda bo‘lg‘an barcha beklarimizga, hokim va qo‘rboshi va dahboshilarimizga bildirib buyuramizkim, ushbu farmonimizni olg‘an on darhol o‘n besh yoshdan to yetmish yoshg‘acha bo‘lg‘an qipchoq er zotini qilichdan kechirgaylar va hech bir silai rahmni vosita qilmag‘aylar. Ushbu hukmimizni yeriga yetkuzishda sustlik qilg‘an mansabdor bizg‘a itoatdan bosh tortqan hisoblanib, eng qattig‘ jazoimizg‘a mahkum qili-nur. Bu hukmimizni ijro etkuchi Toshkand hokimi Normuhammad qushbegiga marhamati shohonamiz shuldurkim, garchi sizning qipchoq qavmig‘a mansubiyatingiz bo‘lsa ham, Musulmonqulni haydashda bizga unutilmasliq xayrixohliqlar va xizmatlar ko‘rsatdingiz, binoan alayhi siz bu jazodan ma’fudirsiz va sadoqatingizda boqiy qolib amrimizni ijro etishingizda shubha qilmaymiz!»
 
 Qushbegiga qaradim, ul ham manim og‘zimg‘a qarab turar edi. «Buyruqni qachon oldingiz?» deb so‘radim. Ul javob o‘rniga Qayum ponsadga imladi.
 
 «— Men olib keldim», — dedi Qayum ponsad.
 
-«— Siz Qo‘qondan olib keldingizmi?» — deb so‘-radim. Chunki sen aytkandek besholti kunda Qo‘qong‘a borib-kelish sira aqlg‘a sig‘mas edi.
+«— Siz Qo‘qondan olib keldingizmi?» — deb so‘radim. Chunki sen aytkandek besholti kunda Qo‘qong‘a borib-kelish sira aqlg‘a sig‘mas edi.
 
 «— Biz beklar bilan Qo‘qon yo‘lida edik, — dedi Qayum, — yo‘l ustida xondan ushbu yorliq kelib qoldi. Niyoz qushbegi menga yigit qo‘shib bu hukmnomani ijro qilishda yordam bermak uchun jo‘natdi».
 
@@ -5960,7 +5960,7 @@ Uning bu harakatidan achchig‘im qistadi:
 
 «— Qushbegining!»
 
-«— Bas, siz bilan men faqat u yordam so‘-rag‘andag‘ina ketman ko‘taramiz, boshqa daxlimiz yo‘q!» — dedim.
+«— Bas, siz bilan men faqat u yordam so‘rag‘andag‘ina ketman ko‘taramiz, boshqa daxlimiz yo‘q!» — dedim.
 
 Qayum zaharxanda bilan yonini kavlab ikkinchi bir buyruq chiqardi va menga berib:
 
@@ -5982,7 +5982,7 @@ qushbegidan so‘radi: «— Nima deysiz endi, bek?»
 
 «— Sira iloj yo‘q, qushbegi! Chunki barcha shahar va kuylarga ham faqat shu — bu kunga, deb buyurg‘an ekan!»— dedi Qayum.
 
-Qushbegi bilan men go‘yo tog‘ ostida bosiriq bo‘lg‘an edik. Boshimizg‘a hech bir gap kelmas edi. Qayum o‘rnidan turg‘an holda qushbegidan javob kutar edi. Qushbegi ko‘b fursat qotib o‘lturg‘andan keyin, Qayumga qo‘li bilan chiqishg‘a ishorat qilib: «— Bilganingizni qilaberingiz», — dedi. Qayum yonidag‘i yi-gitlari bilan mahkamadan chiqdi.
+Qushbegi bilan men go‘yo tog‘ ostida bosiriq bo‘lg‘an edik. Boshimizg‘a hech bir gap kelmas edi. Qayum o‘rnidan turg‘an holda qushbegidan javob kutar edi. Qushbegi ko‘b fursat qotib o‘lturg‘andan keyin, Qayumga qo‘li bilan chiqishg‘a ishorat qilib: «— Bilganingizni qilaberingiz», — dedi. Qayum yonidag‘i yigitlari bilan mahkamadan chiqdi.
 
 Uning chiqishi bilan qushbegiga dedim:
 
@@ -5998,9 +5998,9 @@ Uning chiqishi bilan qushbegiga dedim:
 
 «— Kesilabersinlar!» — dedi qushbegi. Men iztirob ichida unga tushunolmay qolg‘an edim. Ul yig‘i ichida tilga keldi:
 
-«— Mamlakatning tinchlig‘i qipchoqlarni kesish bilan hosil bo‘lsa, mayli, kessinlar! Yurtning obodlig‘i gunohsiz qipchoqning qizil qonig‘a qolg‘an bo‘lsa mayli, o‘ldirsinlar! Agarda najotimiz qipchoq tuxumini quritishda bo‘l-sa— meni ham ossinlar! Bu palidlarning marhamatiga men ham muhtoj emasman!»
+«— Mamlakatning tinchlig‘i qipchoqlarni kesish bilan hosil bo‘lsa, mayli, kessinlar! Yurtning obodlig‘i gunohsiz qipchoqning qizil qonig‘a qolg‘an bo‘lsa mayli, o‘ldirsinlar! Agarda najotimiz qipchoq tuxumini quritishda bo‘lsa— meni ham ossinlar! Bu palidlarning marhamatiga men ham muhtoj emasman!»
 
-Hozir inodning o‘rni emasligini harchand uqdir-moqchi bo‘ldim, ko‘nmadi. Noiloj, yolg‘iz o‘zim chiqib qo‘limdan kelgancha qipchoqlarni qochirishga harakat qildim, tevarakka kishilar yo‘lladim. Ammo to‘rt yuz jallodning qarshisig‘a chiqg‘an bir kishining uhdasi albatta bir kishicha edi. Muttahamlar ko‘b bechoraning yostig‘ini quritishg‘a muvaffaq bo‘ldilar, — dedi hoji.— Mana, Otabek, haqiqat shul, kishi tushunmasdan turib biravga tuhmat to‘qimaydir.
+Hozir inodning o‘rni emasligini harchand uqdirmoqchi bo‘ldim, ko‘nmadi. Noiloj, yolg‘iz o‘zim chiqib qo‘limdan kelgancha qipchoqlarni qochirishga harakat qildim, tevarakka kishilar yo‘lladim. Ammo to‘rt yuz jallodning qarshisig‘a chiqg‘an bir kishining uhdasi albatta bir kishicha edi. Muttahamlar ko‘b bechoraning yostig‘ini quritishg‘a muvaffaq bo‘ldilar, — dedi hoji.— Mana, Otabek, haqiqat shul, kishi tushunmasdan turib biravga tuhmat to‘qimaydir.
 
 Otabek o‘zining o‘rinsiz gapidan uyalg‘annamo yerga qaradi va bir muncha vaqt fikrga ketib o‘lturg‘andan so‘ng so‘radi:
 
@@ -6012,7 +6012,7 @@ Xon ersa Musulmonqulg‘a bo‘lg‘an adovatini qipchoqni qirib alamdan chiqmoq
 
 — Men ko‘b umrimni shu yurtning tinchlig‘i va fuqaroning osoyishi uchun sarf qilib, o‘zimga azobdan boshqa hech bir qanoat hosil qilolmadim.
 
-Ittifoqni ne el ekanini bilmagan, yolg‘iz o‘z manfaati shaxsiyasi yo‘lida bir-birini yeb, ichkan man-sabparast, dunyoparast va shuhratparast muttahamlar Turkiston tuprog‘idan yo‘qolmay turib, bizning odam bo‘lishimizg‘a aqlim yetmay qoldi. Biz shu holda ketadirgan, birbirimizning tegimizga suv quyadirg‘an bo‘lsaq yaqindirki, o‘rus istibdodi o‘zining iflos oyog‘i bilan Turkistonimizni bulg‘atar va biz bo‘lsaq o‘z qo‘limiz bilan kelgusi naslimizning bo‘ynig‘a o‘rus bo‘yindirig‘ini kiydirgan bo‘larmiz. O‘z naslini o‘z qo‘li bilan kofir qo‘lig‘a tutqin qilib topshirquchi — biz ko‘r va aqlsiz otalarg‘a xudoning la’nati albatta tushar, o‘g‘lim! Bobolarning muqaddas gavdasi madfun Turkistonimizni to‘ng‘uzxona qilishig‘a hozirlang‘an biz itlar yaratguchining qahriga albatta yo‘liqarmiz! Temur Ko‘ragon kabi dohiylarning, Mirzo Bobur kabi fotihlarning, Forobiy, Ulug‘bek va Ali Sino kabi olimlarning o‘sib-ungan va nash’u namo qilg‘anlari bir o‘lkani halokat chuqurig‘a qarab sudrag‘uchi albatta tangrining qahrig‘a sazovordir, o‘g‘lim! Gunohsiz bechoralarni bo‘g‘izlab, bolalar yatimxonalarini vayron qilg‘uchi zolimlar — qurtlar va qushlar, yerdan o‘sib chiqg‘an gi-yohlar qarg‘ishig‘a nishonadir, o‘g‘lim!..
+Ittifoqni ne el ekanini bilmagan, yolg‘iz o‘z manfaati shaxsiyasi yo‘lida bir-birini yeb, ichkan mansabparast, dunyoparast va shuhratparast muttahamlar Turkiston tuprog‘idan yo‘qolmay turib, bizning odam bo‘lishimizg‘a aqlim yetmay qoldi. Biz shu holda ketadirgan, birbirimizning tegimizga suv quyadirg‘an bo‘lsaq yaqindirki, o‘rus istibdodi o‘zining iflos oyog‘i bilan Turkistonimizni bulg‘atar va biz bo‘lsaq o‘z qo‘limiz bilan kelgusi naslimizning bo‘ynig‘a o‘rus bo‘yindirig‘ini kiydirgan bo‘larmiz. O‘z naslini o‘z qo‘li bilan kofir qo‘lig‘a tutqin qilib topshirquchi — biz ko‘r va aqlsiz otalarg‘a xudoning la’nati albatta tushar, o‘g‘lim! Bobolarning muqaddas gavdasi madfun Turkistonimizni to‘ng‘uzxona qilishig‘a hozirlang‘an biz itlar yaratguchining qahriga albatta yo‘liqarmiz! Temur Ko‘ragon kabi dohiylarning, Mirzo Bobur kabi fotihlarning, Forobiy, Ulug‘bek va Ali Sino kabi olimlarning o‘sib-ungan va nash’u namo qilg‘anlari bir o‘lkani halokat chuqurig‘a qarab sudrag‘uchi albatta tangrining qahrig‘a sazovordir, o‘g‘lim! Gunohsiz bechoralarni bo‘g‘izlab, bolalar yatimxonalarini vayron qilg‘uchi zolimlar — qurtlar va qushlar, yerdan o‘sib chiqg‘an giyohlar qarg‘ishig‘a nishonadir, o‘g‘lim!..
 
 # 44. Oy etak bilan yopilmas
 
@@ -6042,7 +6042,7 @@ Hoji o‘g‘lining kinoyasiga tushunmadi:
 
 — Hali bilmaysizmi?
 
-— Bilmayman, — dedi hoji, — aytishlariga qara-g‘anda seni hech kim majbur qilmag‘an.
+— Bilmayman, — dedi hoji, — aytishlariga qarag‘anda seni hech kim majbur qilmag‘an.
 
 — Meni zo‘rlag‘an va majbur qilg‘an edilar, dada, — dedi zaharxanda bilan. — Yo‘qsa, sizning o‘g‘lingiz bo‘lg‘an bir yigitning sha’niga albatta odam o‘ldirish uyat va nomusdir.
 
@@ -6060,15 +6060,15 @@ Hoji o‘g‘lining kinoyasiga tushunmadi:
 
 Hoji labini tishlab, boshini chayqadi.
 
-— Xom sut emgan bandamiz, — dedi, — xayr, bu aybniku bizning bo‘ynimizg‘a qo‘yasan, darhaqiqat qo‘-yishga haqqing ham bordir... Ammo oralaringg‘a yomonlar oralag‘an ekan, shuncha muddatdan beri nega meni xabardor qilmading? Yoki bunda ham birav seni indamaslikka majbur qildimi?
+— Xom sut emgan bandamiz, — dedi, — xayr, bu aybniku bizning bo‘ynimizg‘a qo‘yasan, darhaqiqat qo‘yishga haqqing ham bordir... Ammo oralaringg‘a yomonlar oralag‘an ekan, shuncha muddatdan beri nega meni xabardor qilmading? Yoki bunda ham birav seni indamaslikka majbur qildimi?
 
 — Hech kim majbur qilmadi, — dedi, — ammo meni shu vartaga tashlag‘an do‘stlarimdan... ko‘mak so‘rash ham ma’qul ko‘rinmadi...
 
-Hoji boshini quyi soldi. O‘g‘lining keyingi so‘zi unga juda ta’sir qilg‘an edi... Nima qilsinki, Otabek to‘g‘ri gapni aytar edi...— Biz seni Toshkanddan o‘ylantirsak-da, — dedi nihoyat hoji, — katta xotiningdan ajratish fikrida emas edik. Agar sen shu xayol bilan bizdan si-ringni yashirib kelgan bo‘lsang, katta ahmoqliq qilibsan, bolam. Otabek dadasining bu keyingi so‘ziga qarshi hech narsa demadi, go‘yo hamma alamini yuqoridag‘i ikki jumla bilan chiqarib yuborgandek jimgina somi’lik darajasiga tushdi. Ammo natijani tezroq eshitib olish uchun uning yuragi qaynag‘an oshdek shopirilar edi.
+Hoji boshini quyi soldi. O‘g‘lining keyingi so‘zi unga juda ta’sir qilg‘an edi... Nima qilsinki, Otabek to‘g‘ri gapni aytar edi...— Biz seni Toshkanddan o‘ylantirsak-da, — dedi nihoyat hoji, — katta xotiningdan ajratish fikrida emas edik. Agar sen shu xayol bilan bizdan siringni yashirib kelgan bo‘lsang, katta ahmoqliq qilibsan, bolam. Otabek dadasining bu keyingi so‘ziga qarshi hech narsa demadi, go‘yo hamma alamini yuqoridag‘i ikki jumla bilan chiqarib yuborgandek jimgina somi’lik darajasiga tushdi. Ammo natijani tezroq eshitib olish uchun uning yuragi qaynag‘an oshdek shopirilar edi.
 
 Hoji davom etdi:
 
-— Kishining boshig‘a bir ish tushkanda, darrov biravdan kengash va yordam so‘raydir. Hatto ota-onasidan ham sir saqlag‘an bir yigitni o‘z o‘g‘lum bo‘lib chiqg‘ani menga qiziq ko‘rinadir. Qayin otang menga bir xat yozibdir, o‘qub-o‘qub mazmuniga tushunolmay hayron bo‘laman. Oy sayin Marg‘ilon borib turar edi-ku, deb o‘ylayman. Xatni ikki-uch qayta o‘qib chiqg‘andan keyin, bilsam haqiqat shu emish... Mirzakarimning yozg‘anig‘a qarag‘anda bir muncha yanglishiq undan ham o‘tkan ko‘rinadir va lekin sening bolalig‘ing oldida uniki holvadir... Yaxshiki, bu aqlsizlig‘ing boshqalarning boshiga ko‘ringan... O‘zing ayt, agar menga shu kasa-lingni bir og‘iz bildirsang, men qayin otangg‘a xat yozmasmi edim, Hasanalini yuborib haqiqatni ochmasmidim va bu taqdirda odam o‘ldirib yurishlarga qanday hojat qolar edi?  Otabekning boshig‘a bu gaplarning bir harfi bo‘lsin o‘rnashmas va o‘zi kutkan natijaga borib yetish uchun-gina qiynalar edi.
+— Kishining boshig‘a bir ish tushkanda, darrov biravdan kengash va yordam so‘raydir. Hatto ota-onasidan ham sir saqlag‘an bir yigitni o‘z o‘g‘lum bo‘lib chiqg‘ani menga qiziq ko‘rinadir. Qayin otang menga bir xat yozibdir, o‘qub-o‘qub mazmuniga tushunolmay hayron bo‘laman. Oy sayin Marg‘ilon borib turar edi-ku, deb o‘ylayman. Xatni ikki-uch qayta o‘qib chiqg‘andan keyin, bilsam haqiqat shu emish... Mirzakarimning yozg‘anig‘a qarag‘anda bir muncha yanglishiq undan ham o‘tkan ko‘rinadir va lekin sening bolalig‘ing oldida uniki holvadir... Yaxshiki, bu aqlsizlig‘ing boshqalarning boshiga ko‘ringan... O‘zing ayt, agar menga shu kasalingni bir og‘iz bildirsang, men qayin otangg‘a xat yozmasmi edim, Hasanalini yuborib haqiqatni ochmasmidim va bu taqdirda odam o‘ldirib yurishlarga qanday hojat qolar edi?  Otabekning boshig‘a bu gaplarning bir harfi bo‘lsin o‘rnashmas va o‘zi kutkan natijaga borib yetish uchungina qiynalar edi.
 
 — Shunchalik ishlarni qilib, nega oxirda qayin otangg‘a yo‘liqmay kelding?
 
@@ -6084,7 +6084,7 @@ Garchi bekning yuragi hozir bo‘lsa ham Marg‘ilong‘a qarab uchishka tayyor 
 
 — Qayin otang kelin bolani olib shu hafta ichi yo‘lg‘a chiqmoqchi ekan, — dedi hoji, — tarixiga qarag‘anda xatning yozilg‘anig‘a o‘n kunlab bor, ehtimolki, erta-indin kelib qolsalar, to‘rdagi uyni bo‘shatdirib, polos yozish kerak edi...
 
-Ul bu gapni eshitar ekan borliq, yo‘qliq — ish qilib allaqandog‘ qiziq bir holat kechirdi. Issig‘ bir narsa badaniga tegib ketgandek hurkinib qo‘ydi va «nihoyat, endimi?” degandek qilib entikdi. Ko‘z o‘ngidan birav-ning surati o‘tib sarxushlandi va til bilan onglatib bo‘lmasliq bir sog‘inish chidamsizligi ichida bu ivir-jivir holatdan gangib ko‘z ochdi. Ko‘z ochdi, biroq o‘ziga «nima deysan?” deb qarab turg‘uchi otasig‘a muvofiq javob berishni bilmadi. Yusufbek hoji esa o‘g‘lining bu sustlikka o‘xshab ko‘ringan holini yomong‘a yo‘ydi. Marg‘ilon degan shahardagi katta o‘zini kichik olib qizi ila kelayotgan Mirzakarim akaga o‘g‘lining xo‘rliq keltirishidan cho‘chidi. Shunga binoan Otabekni epaqag‘a olish uchun unga kulki tuyulgan bir qancha nasihatlarni chizdi:
+Ul bu gapni eshitar ekan borliq, yo‘qliq — ish qilib allaqandog‘ qiziq bir holat kechirdi. Issig‘ bir narsa badaniga tegib ketgandek hurkinib qo‘ydi va «nihoyat, endimi?” degandek qilib entikdi. Ko‘z o‘ngidan biravning surati o‘tib sarxushlandi va til bilan onglatib bo‘lmasliq bir sog‘inish chidamsizligi ichida bu ivir-jivir holatdan gangib ko‘z ochdi. Ko‘z ochdi, biroq o‘ziga «nima deysan?” deb qarab turg‘uchi otasig‘a muvofiq javob berishni bilmadi. Yusufbek hoji esa o‘g‘lining bu sustlikka o‘xshab ko‘ringan holini yomong‘a yo‘ydi. Marg‘ilon degan shahardagi katta o‘zini kichik olib qizi ila kelayotgan Mirzakarim akaga o‘g‘lining xo‘rliq keltirishidan cho‘chidi. Shunga binoan Otabekni epaqag‘a olish uchun unga kulki tuyulgan bir qancha nasihatlarni chizdi:
 
 — O‘g‘lim, — dedi, — siylag‘anni siylash kerak, endi senga qadrsizlang‘an bo‘lsalar, ammo bizning qoshimizda ularning qadr-qiymatlari yuqori, qutidor bo‘lsa ko‘z ochib ko‘rgan qudamiz, xotining bo‘lsa bosh kelinimiz. Agar sen meni otam deydirgan bo‘lsang, shularning ko‘nglini olmoqqa tirish. Qayin otangdan meni quvladi, deb ko‘ngling olinmasin, chunki u bechora ham bir shaytonning vasvasasi bilan bu xatoga tushkan. Har holda hurmatlarini bajo keltir, Marg‘ilon degan shahardan sening yuzingni, deb keladirlar.
 
@@ -6104,7 +6104,7 @@ Hoji shundan keyin o‘g‘lidan bir daraja qanoatlandi va choyga fotiha o‘qub
 
 — Xatning ichidan chiqdi. Kelindan — senga bo‘lsa kerak, — dedi.
 
-Otabek maktubni olib otasining ketishini kutib qoldi. Xat sakkiz buklanib, qizil ipak bilan bir-ikki yeridan chatilg‘an va Otabekka atalg‘an edi. Otasining uzoq-lashishini kutar ekan, yuragi yomonlag‘an otdek tipirchilar edi. Tikilgan ipaklarni so‘kdi va maktubni ochib och ko‘zini ishka qo‘ydi:
+Otabek maktubni olib otasining ketishini kutib qoldi. Xat sakkiz buklanib, qizil ipak bilan bir-ikki yeridan chatilg‘an va Otabekka atalg‘an edi. Otasining uzoqlashishini kutar ekan, yuragi yomonlag‘an otdek tipirchilar edi. Tikilgan ipaklarni so‘kdi va maktubni ochib och ko‘zini ishka qo‘ydi:
 
 «Yusuf savdosida beqaror Zulayho ismidan, Majnun ishqida yig‘lag‘an Layli otidan — sizga boshimdag‘i sochlarimning tuklaricha behad salom. — Mendan — haddu-hisobsiz  gunoh, sizdan — kechirish. O‘tkan ishga salavot. Chunki shu ikki yil ichida kechirgan qora kunlarni eska olish manim uchun o‘sha kunlarni qaytadan boshdan kechirishlik singari, ul kunlarni siz unuting, unutmang, ammo men unutdim. Shuning uchun so‘zimni o‘zimni oxirg‘i, ham chin baxt islari hidlagan tariximdan boshlayman.
 
@@ -6118,23 +6118,23 @@ Yo‘l bosishliq ko‘ngilga bir umr ko‘rinur...
 
 3-inchi hamal, Marg‘ilon, Kumushingiz yozdi».
 
-Otabekning suyunchi ichiga sig‘masliq, o‘zini yo‘qo-tib qo‘yg‘an holda iljayar edi. Xatni ikkinchi qayta o‘qub chiqib yana so‘yina boshlag‘an edi, kechagi manzaralar unga ko‘rinish bergandek bo‘ldilar. Ul seskandi, ko‘z o‘ngidan kechagi mazlum gavdalar birma-bir o‘tib, ul oshig‘ich ravishda xatni bukladi va ulardan yashirg‘andek cho‘nchagiga tiqdi, irg‘ib o‘rnidan turib ketdi...
+Otabekning suyunchi ichiga sig‘masliq, o‘zini yo‘qotib qo‘yg‘an holda iljayar edi. Xatni ikkinchi qayta o‘qub chiqib yana so‘yina boshlag‘an edi, kechagi manzaralar unga ko‘rinish bergandek bo‘ldilar. Ul seskandi, ko‘z o‘ngidan kechagi mazlum gavdalar birma-bir o‘tib, ul oshig‘ich ravishda xatni bukladi va ulardan yashirg‘andek cho‘nchagiga tiqdi, irg‘ib o‘rnidan turib ketdi...
 
 Ko‘chani bir aylanib kelgandan so‘ng, boyag‘i manzaralardan bir oz qutilg‘andek bo‘lib yana maktub esiga tushdi. Mehmonxonaning darichasiga qiya turg‘an holda xatni yana o‘qub chiqdi. Lekin bu gal ham xat boyag‘idek so‘yinch emas, kechagi mazlumlarga ta’ziya tutqandek og‘ir ma’no berdi: «Ammo... suyganingiz — jekirishlaridan, qarg‘inishlaridan behad qo‘rqaman...» Boya nima uchun so‘yinganiga o‘z-o‘zidan hayron bo‘la boshladi. Chindan ham maktubning muncha ko‘chirilgan jumlasi, o‘ylab qarag‘anda, hech qanday quvonchg‘a yo‘l qo‘ymasliq darajada qora ma’nolik edi. Bu jumla kelasidagi onglashilib bitmagan, lekin bo‘lishi aniqg‘a o‘xshag‘an yaramas va tinchsiz bir hayotning go‘yo muqaddimasi edi...
 
 Otabek Kumush aytkandek kundash, ya’ni Zaynabdan uncha qo‘rqmasa ham, ammo dardning eng davosizi bo‘lg‘an onasi to‘g‘risida yuragi titradi. Umrining eng qiymatlik kunlarini og‘ulag‘an, ikki yil bo‘yi davosiz dardga mubtalo qilg‘an, yaramas va ishonchsiz yo‘llarda sanqishig‘a sabab bo‘lg‘an o‘z onasi emasmidi? Va raqiblarga, dushmanlarga yo‘l ochib bergan shu onaning orzusi emasmidi?
 
-Butun shaharni alg‘oq-dalg‘oq qilib ko‘hliq qiz qidirg‘an, nihoyat chiroylilikda tanho, aqllilikda yakto topib, to‘ylar, tomoshalar, orzu va havaslar bilan o‘g‘lig‘a «xotin bu  bo‘libdir!» degan iftixor va mag‘ru-riyat ila taqdim qilg‘an suyukli kelini ustiga go‘yo o‘chakishkandek bo‘lib keladigan Marg‘ilon parisiga nima va qanday muomala qilar edi. Kumush kundashning jekirishidangina cho‘chig‘an bo‘lsa, Otabek bu cho‘chishni o‘zining ko‘lagasida qol-diraturg‘on onasi to‘g‘risida tamom aqlini yo‘qotib qo‘ydi.
+Butun shaharni alg‘oq-dalg‘oq qilib ko‘hliq qiz qidirg‘an, nihoyat chiroylilikda tanho, aqllilikda yakto topib, to‘ylar, tomoshalar, orzu va havaslar bilan o‘g‘lig‘a «xotin bu  bo‘libdir!» degan iftixor va mag‘ruriyat ila taqdim qilg‘an suyukli kelini ustiga go‘yo o‘chakishkandek bo‘lib keladigan Marg‘ilon parisiga nima va qanday muomala qilar edi. Kumush kundashning jekirishidangina cho‘chig‘an bo‘lsa, Otabek bu cho‘chishni o‘zining ko‘lagasida qoldiraturg‘on onasi to‘g‘risida tamom aqlini yo‘qotib qo‘ydi.
 
 # 46. O'zbek oyim - og'ma Zaynabning dardi
 
-Yusufbek hoji chala-dumbul tabiatlik xotinining fe’li xo‘yini yaxshi bilgani uchun o‘tkan voqi’larni, ya’ni Otabek sirlarini unga ochmasliqqa qaror bergan bo‘lsa ham, ammo marg‘ilonliq kelin va qudalarning kelishla-ridan xabar berishni lozim deb topdi. Chunki xotinining marg‘ilonliq kelinga bo‘lg‘an adovatini Otabekdan ham yaxshiroq bilar va uning «O‘g‘lingiz Marg‘ilondan uylanmadi, bir balodan uylandi!» deb qiladirg‘an shikoyatla-rini hamma vaqt eshitar, doimo issig‘-sovuqchi domla, xo‘jalarnikida bosh og‘ritib yurishini ham bilar edi. Shuning uchun o‘z tarafidan O‘zbek oyim tushkurni yaxshilab ebka olmoq, yuz qizaradirg‘an ishlarga qarshi choralarni ko‘rmak fikriga tushdi.
+Yusufbek hoji chala-dumbul tabiatlik xotinining fe’li xo‘yini yaxshi bilgani uchun o‘tkan voqi’larni, ya’ni Otabek sirlarini unga ochmasliqqa qaror bergan bo‘lsa ham, ammo marg‘ilonliq kelin va qudalarning kelishlaridan xabar berishni lozim deb topdi. Chunki xotinining marg‘ilonliq kelinga bo‘lg‘an adovatini Otabekdan ham yaxshiroq bilar va uning «O‘g‘lingiz Marg‘ilondan uylanmadi, bir balodan uylandi!» deb qiladirg‘an shikoyatlarini hamma vaqt eshitar, doimo issig‘-sovuqchi domla, xo‘jalarnikida bosh og‘ritib yurishini ham bilar edi. Shuning uchun o‘z tarafidan O‘zbek oyim tushkurni yaxshilab ebka olmoq, yuz qizaradirg‘an ishlarga qarshi choralarni ko‘rmak fikriga tushdi.
 
 Cholu kampirning har bir o‘lturishlarida so‘z O‘zbek oyim tomonidan boshlandimi, albatta noqobil o‘g‘ul bilan marg‘ilonliq «andi» kelin ustida bo‘lar va uning uchun eng ahamiyatlik masala faqatgina shugina bo‘lib ko‘rinar edi.
 
 Boshqa kezlarda kampirning bu to‘g‘ridag‘i dod-hasratini kulgulik bilan va kam havsalalilik bilan eshitsa ham, ammo bu gal O‘zbek oyimning o‘sha eski ashulasini ortiqcha bir to‘zimsizlik orasida kutar edi. Kampirning dardi g‘o‘zada, sichqonning ko‘zi donlik ko‘zada, deganlaridek, bizning O‘zbek oyimizning ham dardi bo‘zada edi. So‘z urindi, so‘zdan — so‘z chiqdi, nihoyat hojining kutkanidek o‘g‘ul hasrati ham boshlandi:
 
-— Ahmoqingiz bir oz esini yig‘qan ko‘rinadir, — dedi O‘zbek oyim, — haytovur uch oydan beri Marg‘i-lonni esidan chiqarib qo‘ydi.
+— Ahmoqingiz bir oz esini yig‘qan ko‘rinadir, — dedi O‘zbek oyim, — haytovur uch oydan beri Marg‘ilonni esidan chiqarib qo‘ydi.
 
 Hoji kuldi:
 
@@ -6160,7 +6160,7 @@ Hoji tag‘in kuldi:
 
 — Kuling-e, kuling! Xudo o‘lim bersin kulguga! — dedi O‘zbek oyim va achchig‘i bilan yuzini chetka o‘girdi.
 
-— Menga qara, xotin, — dedi hoji jiddiy tusda. O‘zbek oyim qaradi. — O‘rinsiz chiransang, beling sinadir, deydi tojiklar. Shunga o‘xshash o‘zing joysiz chiranganingdek, meni ham o‘z yoningg‘a tortmoqchi bo‘-lasan.
+— Menga qara, xotin, — dedi hoji jiddiy tusda. O‘zbek oyim qaradi. — O‘rinsiz chiransang, beling sinadir, deydi tojiklar. Shunga o‘xshash o‘zing joysiz chiranganingdek, meni ham o‘z yoningg‘a tortmoqchi bo‘lasan.
 
 — Bo‘lmasa manim barcha harakatlarim o‘rinsiz ekan-da?
 
@@ -6174,7 +6174,7 @@ Hoji tag‘in kuldi:
 
 — Mana bu harakatingni o‘rinsiz chiranish, deydilar. Nega desang, bilfarz o‘g‘lingni oldingg‘a olsangda, undan so‘rasang «qaysi xotining bilan bo‘lishni xohlaysan? Xohlamag‘aningni qo‘y», deb. Ana shu vaqtda o‘g‘ling nima der edi? Nima deyishini o‘zing ham yaxshi bilsang kerak, xotin!
 
-— Bilaman, — dedi O‘zbek oyim, — marg‘ilonliq-ning domlasi kuchlik. O‘g‘lim bechoraning boshini aylantirib, ko‘nglini xippa o‘ziga bog‘lag‘an.
+— Bilaman, — dedi O‘zbek oyim, — marg‘ilonliqning domlasi kuchlik. O‘g‘lim bechoraning boshini aylantirib, ko‘nglini xippa o‘ziga bog‘lag‘an.
 
 Yusufbek hoji o‘zini kulgidan yana to‘xtata olmadi:
 
@@ -6186,11 +6186,11 @@ O‘zbek oyim erining bu savolidan hayron bo‘lib turmadi:
 
 Hoji endi kulmadi. Chunki xotinining holiga achina boshlag‘an edi.
 
-— Bundog‘ aqlsiz ishlarni qo‘yayliq, xotin, — deb muloyimona so‘zlab ketdi, — bir oz aqlg‘a yon berib ish qilg‘an kishi hech bir vaqt dard qilmaydir. Modomiki, ikkimizning yolg‘iz ishonchimiz shu o‘g‘limiz ekan va uning sog‘liq, shodlig‘i bizning tirikligimizning tiragi ekan, bas, bizga lozimi uning xursandlig‘i nima bilan bo‘lsa, shuni axtarishdir. Men yaxshi bilamanki, sen bu ishlarni faqat o‘g‘lingni ayag‘aningdan qilasan va senda shundan boshqa hech bir maqsad yo‘q, bu tarafdan qarag‘anda seni ham ayblab o‘lturish oson emas... Shuni yaxshi bilg‘ilkim, o‘g‘lingning oy sayin Marg‘ilong‘a qatnab turishi seni xafa qilsa, meni ham sendan battar achchig‘imni qistatar, hatto ba’zi kezlarda so‘kib yubo-rish darajalarigacha borib qaytar edim. Ammo sening jahlingni chiqarib kulishim bo‘lsa, faqat «o‘lganimdan kulaman, yuzimni yerga suraman» qabilidan bo‘lib, bunga sen tushunmas eding. Nihoyat sen aytkandek jonim hiqildog‘img‘a yetdi-da, o‘g‘lingni bu gal Marg‘i-long‘a borma, deb yo‘ldan qaytarib qolg‘uchi ham men— o‘zim bo‘ldim... O‘zbek oyim boshini tervatib so‘zni eshitib kelar edi. Bu keyingi so‘zni eshitkandan keyin boshini ko‘ksigacha yetkuzib, «barakalla, rahmat» degandek qilib qo‘ydi.
+— Bundog‘ aqlsiz ishlarni qo‘yayliq, xotin, — deb muloyimona so‘zlab ketdi, — bir oz aqlg‘a yon berib ish qilg‘an kishi hech bir vaqt dard qilmaydir. Modomiki, ikkimizning yolg‘iz ishonchimiz shu o‘g‘limiz ekan va uning sog‘liq, shodlig‘i bizning tirikligimizning tiragi ekan, bas, bizga lozimi uning xursandlig‘i nima bilan bo‘lsa, shuni axtarishdir. Men yaxshi bilamanki, sen bu ishlarni faqat o‘g‘lingni ayag‘aningdan qilasan va senda shundan boshqa hech bir maqsad yo‘q, bu tarafdan qarag‘anda seni ham ayblab o‘lturish oson emas... Shuni yaxshi bilg‘ilkim, o‘g‘lingning oy sayin Marg‘ilong‘a qatnab turishi seni xafa qilsa, meni ham sendan battar achchig‘imni qistatar, hatto ba’zi kezlarda so‘kib yuborish darajalarigacha borib qaytar edim. Ammo sening jahlingni chiqarib kulishim bo‘lsa, faqat «o‘lganimdan kulaman, yuzimni yerga suraman» qabilidan bo‘lib, bunga sen tushunmas eding. Nihoyat sen aytkandek jonim hiqildog‘img‘a yetdi-da, o‘g‘lingni bu gal Marg‘ilong‘a borma, deb yo‘ldan qaytarib qolg‘uchi ham men— o‘zim bo‘ldim... O‘zbek oyim boshini tervatib so‘zni eshitib kelar edi. Bu keyingi so‘zni eshitkandan keyin boshini ko‘ksigacha yetkuzib, «barakalla, rahmat» degandek qilib qo‘ydi.
 
 Hoji davom etdi:
 
-— Manim bu to‘xtatib yubormay qo‘yg‘animdan xabarsizlig‘ing uchun bo‘lsa kerak, ko‘ngling dom-laxo‘janing duosiga ketib qoldi va men sening so‘zingdan kuldim. Chunki haqiqatda buning sababchisi o‘zim edim...
+— Manim bu to‘xtatib yubormay qo‘yg‘animdan xabarsizlig‘ing uchun bo‘lsa kerak, ko‘ngling domlaxo‘janing duosiga ketib qoldi va men sening so‘zingdan kuldim. Chunki haqiqatda buning sababchisi o‘zim edim...
 
 O‘zbek oyim eridan o‘pkaladi:
 
@@ -6240,7 +6240,7 @@ O‘zbek oyim o‘lturmadi va uni-buni surishtirib, o‘ylab turmadi:
 
 — Ikkalasiga bir pardan ko‘ylaklik ol! Birini past, birini baland qilma, bu xotining bo‘lg‘anda ul ham ko‘z ochib ko‘rganing... Zaynab, sen men bilan jurchi, hoji otang chaqiryaptilar, — dedi.
 
-Tomdan tarasha tushkandek qilib so‘zlangan yuqo-ridag‘i gaplarga boshda ularning ikkavi ham tushunmadi. Ammo bir ozdan so‘ng Otabek aytilgan telva-teskari so‘zlarning ma’nosini onglab oldi, onasining nima bo‘lsa ham Marg‘ilon tarafka og‘ishqanini va o‘zining kuchlik bir dushmandan qutilayozganini bilib Zaynabni nima uchun chaqirilg‘anini ham payqadi. Zaynab esa bir nar-sa tushunmagan holda qayin onasi bilan chiqdi.
+Tomdan tarasha tushkandek qilib so‘zlangan yuqoridag‘i gaplarga boshda ularning ikkavi ham tushunmadi. Ammo bir ozdan so‘ng Otabek aytilgan telva-teskari so‘zlarning ma’nosini onglab oldi, onasining nima bo‘lsa ham Marg‘ilon tarafka og‘ishqanini va o‘zining kuchlik bir dushmandan qutilayozganini bilib Zaynabni nima uchun chaqirilg‘anini ham payqadi. Zaynab esa bir narsa tushunmagan holda qayin onasi bilan chiqdi.
 
 Qayin ona, kelin qarshisig‘a kelib o‘lturishkandan keyin, hoji Zaynabka qarab oldi.
 
@@ -6276,7 +6276,7 @@ Zaynab sukut qildi.
 
 Zaynab boshini irg‘atib qo‘ydi. Yusufbek hojining duosidan so‘ng, Zaynab Otabekning oldig‘a kirdi.
 
-Otabek Zaynabning yuzidagi ma’yuslikni birinchi ko‘rishdayoq sezdi. Bir oz jimgina qarshima-qarshi o‘lturishdilar, ikkisiga ham so‘z aytish o‘ng‘aysiz va al-lanarsa mone’dek edi.
+Otabek Zaynabning yuzidagi ma’yuslikni birinchi ko‘rishdayoq sezdi. Bir oz jimgina qarshima-qarshi o‘lturishdilar, ikkisiga ham so‘z aytish o‘ng‘aysiz va allanarsa mone’dek edi.
 
 — Nega chaqirg‘an ekanlar? — deb nihoyat Otabek so‘rab yubordi.
 
@@ -6304,7 +6304,7 @@ Otabek o‘zini tinch ushlagan holda:
 
 — Yanglishasiz! — dedi.
 
-— Hech yanglishmayman,— dedi Zaynab,— siz uyla-nishdayoq uni suyub olg‘ansiz, meni bo‘lsa... men: ota-onangizning orzularicha, — dedi va ko‘ziga jiq yosh oldi. Otabek og‘ir holga tushdi, bu to‘g‘ri so‘z uni tamom esankiratdi va bu haqiqatka qarshi borish, ya’ni yolg‘onlash yana og‘ir edi. Shunday bo‘lsa ham yolg‘onlamay chorasi bo‘lmadi:
+— Hech yanglishmayman,— dedi Zaynab,— siz uylanishdayoq uni suyub olg‘ansiz, meni bo‘lsa... men: ota-onangizning orzularicha, — dedi va ko‘ziga jiq yosh oldi. Otabek og‘ir holga tushdi, bu to‘g‘ri so‘z uni tamom esankiratdi va bu haqiqatka qarshi borish, ya’ni yolg‘onlash yana og‘ir edi. Shunday bo‘lsa ham yolg‘onlamay chorasi bo‘lmadi:
 
 — Boshda... suyub uylanganim siz aytkancha to‘g‘ri, ammo hozir undog‘ emas, — dedi.
 
@@ -6324,11 +6324,11 @@ Zaynab bir oz unga qarab turg‘andan keyin:
 
 — Ikki...
 
-— Shu ikki yildan menga bo‘lg‘an aloqangiz bir zar-ra ham o‘zgargan emas, — dedi Zaynab, — meni xotin o‘rnida ko‘rmaysiz!
+— Shu ikki yildan menga bo‘lg‘an aloqangiz bir zarra ham o‘zgargan emas, — dedi Zaynab, — meni xotin o‘rnida ko‘rmaysiz!
 
 — Bekor gap...
 
-— Bekor gap emas, jonim, — dedi Zaynab qizishqan holda. — Marg‘ilondan qaytkandan keyingi kunlaringizni mehmonxonada kechirib kelishingizdan albatta tona olmassiz. Shu ham umid bilan bir yostiqqa bosh qo‘yg‘an edi, deb manim to‘g‘rimda o‘ylab qaramas-lig‘ingizning sababi ham o‘zingizga...
+— Bekor gap emas, jonim, — dedi Zaynab qizishqan holda. — Marg‘ilondan qaytkandan keyingi kunlaringizni mehmonxonada kechirib kelishingizdan albatta tona olmassiz. Shu ham umid bilan bir yostiqqa bosh qo‘yg‘an edi, deb manim to‘g‘rimda o‘ylab qaramaslig‘ingizning sababi ham o‘zingizga...
 
 Zaynab so‘zini bitira olmadi, chetka qarab ko‘z yoshisini to‘kdi. Otabek go‘yo tog‘ ostida qolg‘an edi.
 
@@ -6364,11 +6364,11 @@ Zaynab ishonar-ishonmas unga qaradi.
 
 — Ishonmasangiz o‘zingiz biling, lekin haqiqat gap shu, sizdan uzoqda yurishimning sababi ham shunda.
 
-— Ishong‘animda ham bu hol tashqarida yotib yu-rishingiz uchun katta sabab bo‘la olmaydir. Chunki men faqat shuning uchun sizdan o‘pkalamayman, — dedi va ko‘zini to‘ldirib Otabekka qaradi. — Menga sizning mizojingiz kerak emas... O‘zingiz!.. — dedi va yig‘lab yolborg‘an holda Otabekning quchog‘ig‘a o‘zini tashladi. Otabek Zaynabning shu qadar yurak dardi borlig‘ini bi-rinchi martaba bilar edi. Bechora Zaynab jonsiz haykalni o‘pib quchoqlar va yolborar edi.
+— Ishong‘animda ham bu hol tashqarida yotib yurishingiz uchun katta sabab bo‘la olmaydir. Chunki men faqat shuning uchun sizdan o‘pkalamayman, — dedi va ko‘zini to‘ldirib Otabekka qaradi. — Menga sizning mizojingiz kerak emas... O‘zingiz!.. — dedi va yig‘lab yolborg‘an holda Otabekning quchog‘ig‘a o‘zini tashladi. Otabek Zaynabning shu qadar yurak dardi borlig‘ini birinchi martaba bilar edi. Bechora Zaynab jonsiz haykalni o‘pib quchoqlar va yolborar edi.
 
 # 47. Qudalarni kutib olish
 
-Kechagi kirgan savdogarlardan qudalarning bu kun aniq kirish xabarlarini bilgan edilar. Nariroqdan kuzatib kirish uchun Hasanali yo‘l ustiga ketkan, Yusufbek hoji-ning o‘zi ish boshida turib, Oybodoqqa tashqari havlini tozalatar edi. Ichkarida bo‘lsa, O‘zbek oyim qo‘shni xotinlardan bir nechasini hasharga aytib, hammani joy-joyig‘a qo‘ydirg‘an, havli yuzini ham yog‘ tushsa yalag‘undek holga kelturgan edi. Ammo o‘z uyini bo‘shatdirib, gilam solib qo‘yg‘anig‘a endi uch kunlab bor, qudalarning ziyo-fati uchun kerak bo‘lg‘an hamma narsalarni ham hozirlatqan, ular kelib tushdi deguncha, bo‘g‘izlatish uchun, deb bir g‘o‘non qo‘yni og‘ilning ustuniga qantattirib qo‘yg‘an edi.
+Kechagi kirgan savdogarlardan qudalarning bu kun aniq kirish xabarlarini bilgan edilar. Nariroqdan kuzatib kirish uchun Hasanali yo‘l ustiga ketkan, Yusufbek hojining o‘zi ish boshida turib, Oybodoqqa tashqari havlini tozalatar edi. Ichkarida bo‘lsa, O‘zbek oyim qo‘shni xotinlardan bir nechasini hasharga aytib, hammani joy-joyig‘a qo‘ydirg‘an, havli yuzini ham yog‘ tushsa yalag‘undek holga kelturgan edi. Ammo o‘z uyini bo‘shatdirib, gilam solib qo‘yg‘anig‘a endi uch kunlab bor, qudalarning ziyofati uchun kerak bo‘lg‘an hamma narsalarni ham hozirlatqan, ular kelib tushdi deguncha, bo‘g‘izlatish uchun, deb bir g‘o‘non qo‘yni og‘ilning ustuniga qantattirib qo‘yg‘an edi.
 
 Kumush bilan Zaynabka atalib oling‘an xon atlaslarga ko‘ngli to‘lmay «har nuchukda tegi nozik, bu bo‘lsa endi ko‘p kiydi, atlasning yonig‘a yana bir xitoyi latta olingiz», deb marg‘ilonliqning ko‘ynagini bir qo‘sha qildirg‘an, bitta xitoy jujim mursakni kam ko‘rib, yonig‘a o‘zining qiymat baho zarrin mursagini va ikkita ro‘ymolga ham qoniqmay, o‘zining kelinligidan o‘rolmay qolg‘an qalmoqi sallachasini qo‘shqan edi. Zaynab ham uncha xafa ko‘rinmas, qayin onasining buyruqlarini eski holicha bajarib yurar va hozirda uyga kirib olib mehmonlar kelib tushdi deguncha, oldilarig‘a yozish uchun dasturxon yasatar edi.
 
@@ -6410,7 +6410,7 @@ Zaynab asalga ketdi. Hoji O‘zbek oyimning yonig‘a yurib keldi va sekin so‘
 
 — Axir, so‘rayman-da.
 
-— Tuppa-tuzik, — dedi O‘zbek oyim, — tashqarin-gizdan Oybodoq qutilayozdimi?
+— Tuppa-tuzik, — dedi O‘zbek oyim, — tashqaringizdan Oybodoq qutilayozdimi?
 
 — Qutilib qoldi. Mahalladan ham uch-to‘rtta kishi aytdim, oshni ko‘proq qilish kerak.
 
@@ -6426,15 +6426,15 @@ Hoji uyon-buyong‘a alang‘lab olg‘andan keyin so‘radi:
 
 — Guzar-puzarga chiqg‘andir, — dedi O‘zbek oyim.
 
-Oybodoq tashqarini yig‘ishtirib kirdi. Hoji meh-monxonaga chiqib ketdi. O‘zbek oyimning amricha Oybodoq, Zaynab va hasharchi xotinlar kulcha yasashg‘a o‘lturdilar. Kun tushdan og‘qanda hamma saranjom oling‘an edi. O‘zbek oyim to‘yga boradirg‘an xotinlardek yasangan, egnida odimi xon atlas ko‘ynak, boshida oq shohi dakana, ko‘zida surma edi. O‘zbek oyimning: «Kelinni xor tutar ekan demasinlar, sen ham o‘zingni tuzat», deb aytkani uchun Zaynab ham tamom ipaklarga ko‘milib yasang‘an, kecha erga tekkan yangi kelinlar suratiga kirgan edi.
+Oybodoq tashqarini yig‘ishtirib kirdi. Hoji mehmonxonaga chiqib ketdi. O‘zbek oyimning amricha Oybodoq, Zaynab va hasharchi xotinlar kulcha yasashg‘a o‘lturdilar. Kun tushdan og‘qanda hamma saranjom oling‘an edi. O‘zbek oyim to‘yga boradirg‘an xotinlardek yasangan, egnida odimi xon atlas ko‘ynak, boshida oq shohi dakana, ko‘zida surma edi. O‘zbek oyimning: «Kelinni xor tutar ekan demasinlar, sen ham o‘zingni tuzat», deb aytkani uchun Zaynab ham tamom ipaklarga ko‘milib yasang‘an, kecha erga tekkan yangi kelinlar suratiga kirgan edi.
 
-Zaynabning onasi — Mohira oyim, opasi — Xush-ro‘ybibi va yangasi Hanifanisolar ham kelishdilar. O‘zbek oyimning ko‘ngil tortar qo‘shnilaridan Karima otin, Sharofat chevar va Mahinabonular ham yasanib-tusanib chiqdilar. O‘n chog‘liq xotin bo‘lishib sovutmachoq dasturxonga o‘lturishdilar. O‘zbek oyim majliska— marg‘ilonliq qudaning odamgarchilikni bilishidan, Ota-bekni Toshkanddan uylantirishga qarshi lom-mim demay, qaytag‘a o‘zi kuyavi bilan birga kelib, to‘yni o‘tkazib ketkanidan, marg‘ilondag‘i obro‘sidan va davlatidan bahs qilib aytar edi:
+Zaynabning onasi — Mohira oyim, opasi — Xushro‘ybibi va yangasi Hanifanisolar ham kelishdilar. O‘zbek oyimning ko‘ngil tortar qo‘shnilaridan Karima otin, Sharofat chevar va Mahinabonular ham yasanib-tusanib chiqdilar. O‘n chog‘liq xotin bo‘lishib sovutmachoq dasturxonga o‘lturishdilar. O‘zbek oyim majliska— marg‘ilonliq qudaning odamgarchilikni bilishidan, Otabekni Toshkanddan uylantirishga qarshi lom-mim demay, qaytag‘a o‘zi kuyavi bilan birga kelib, to‘yni o‘tkazib ketkanidan, marg‘ilondag‘i obro‘sidan va davlatidan bahs qilib aytar edi:
 
 — Bechoraning bori-yo‘g‘i peshonasidagi bolasi shu bizning kelinimiz. Otabekni o‘z bolasidan ham yaxshi ko‘rib, «O‘g‘lim bo‘lsa shundog‘ bo‘lar edi-da, mendan keyin hamma davlatim shuniki, ilohi omon bo‘lsin», der ekan.
 
 Mohira oyim allanuchkalangani holatda javob berar edi:
 
-— Ha, aylanay quda, qars ikki qo‘ldan chiqadir, de-ganlar... Buzoq yaxshi bo‘lsa, ikki onani ham emar ekan...
+— Ha, aylanay quda, qars ikki qo‘ldan chiqadir, deganlar... Buzoq yaxshi bo‘lsa, ikki onani ham emar ekan...
 
 Quyoshning qizdirishidan changi chiqib ketkan havlig‘a suv sepib turgan Oybodoq tashqaridag‘i guldir-guldirni eshitdi va chopib mehmonlar o‘lturg‘an uyning darichasi yonig‘a keldi: «Kelishkanga o‘xshaydirlar», dedi. O‘zbek oyim gapirib turgan so‘zini yarim yo‘lda qoldirib, o‘rnidan turdi va mehmonlar ham unga ergashdilar. Zaynab bo‘zarg‘an holatda uyiga yugurib ketdi. O‘zbek oyim boshliq xotinlar havli yuzasiga tushdilar. Mohira oyim qizi Xushro‘yning qulog‘ig‘a nimadir shivirlab kulib qo‘ydi. O‘zbek oyim o‘rta eshikka borib yetmagan ham edi, narigi yoqdan qo‘shnining bolasi yugirib kirib qoldi.
 
@@ -6448,7 +6448,7 @@ dedi va yo‘lakka qarab: — To‘xtang, to‘xtang, ilgari men so‘yinchimni 
 
 — Bu kishi qudachangiz — Oftob oyim bo‘ladirlar.
 
-O‘zbek oyim Oftob oyim bilan salomlashib quchoq-lasha ketdilar. O‘zbek oyimdan keyin boshqa xotinlar uning bilan ko‘rishib chiqdilar. Hammaning ko‘zi along-jalong‘ keldi. Kumushni axtarishar edilar. Kumush hali ichkariga kirgan emas. O‘zbek oyimning ikki ko‘zi yo‘lakda, Hasanali bir yo‘lakka va bir O‘zbek oyimg‘a qarab nima uchundir ko‘zini qisib qo‘yar edi. Xotinlar bilan ko‘rishib chetda turgan Oftob oyim qudasi yonig‘a keldi: «Uyalib turg‘andir» deb kuldi. O‘zbek oyim kulimsirab yo‘lak tomong‘a:
+O‘zbek oyim Oftob oyim bilan salomlashib quchoqlasha ketdilar. O‘zbek oyimdan keyin boshqa xotinlar uning bilan ko‘rishib chiqdilar. Hammaning ko‘zi along-jalong‘ keldi. Kumushni axtarishar edilar. Kumush hali ichkariga kirgan emas. O‘zbek oyimning ikki ko‘zi yo‘lakda, Hasanali bir yo‘lakka va bir O‘zbek oyimg‘a qarab nima uchundir ko‘zini qisib qo‘yar edi. Xotinlar bilan ko‘rishib chetda turgan Oftob oyim qudasi yonig‘a keldi: «Uyalib turg‘andir» deb kuldi. O‘zbek oyim kulimsirab yo‘lak tomong‘a:
 
 — Hoy, posha kelin! — dedi, — bizlar kutib qoldiq-a, uyalmang bolam! Hasanalining ko‘rmanasi bo‘lsa tayyor!
 
@@ -6458,17 +6458,17 @@ Hasanali tanitdi:
 
 — Mana bu kishi qayin onangiz — bek oyim bo‘ladirlar.
 
-Kumush salom berdi va qo‘lidag‘i paranjisini yerga tashladi, yugirib kelib o‘zini O‘zbek oyimning qucho-g‘ig‘a oldi. O‘zbek oyim ham uni mahkam siqib quchoqlab olg‘an, yuzidan shap-shap o‘pib aylanib, o‘rgular va tikilib-tikilib nima uchundir yig‘lar edi... Kutib turgan xotinlar, Mohira oyim, Xushro‘y va Hanifalar Kumushni ko‘rgan on birbirlariga qarashib lablarini tishlashdilar...
+Kumush salom berdi va qo‘lidag‘i paranjisini yerga tashladi, yugirib kelib o‘zini O‘zbek oyimning quchog‘ig‘a oldi. O‘zbek oyim ham uni mahkam siqib quchoqlab olg‘an, yuzidan shap-shap o‘pib aylanib, o‘rgular va tikilib-tikilib nima uchundir yig‘lar edi... Kutib turgan xotinlar, Mohira oyim, Xushro‘y va Hanifalar Kumushni ko‘rgan on birbirlariga qarashib lablarini tishlashdilar...
 
-Qayin ona-kelin bir daqiqa chamasi ko‘rishib qoldilar. So‘ngra Kumush boshqalar bilan bir-bir ko‘ri-shib chiqdi. O‘zbek oyim har bir xotinni kim bo‘lganini unga tanitib bordi.  Eng keyin orqadan Zaynab ko‘rindi. Chunki ul uydan endi chiqib kelgan edi. O‘zbek oyim kulib Kumushka qaradi.
+Qayin ona-kelin bir daqiqa chamasi ko‘rishib qoldilar. So‘ngra Kumush boshqalar bilan bir-bir ko‘rishib chiqdi. O‘zbek oyim har bir xotinni kim bo‘lganini unga tanitib bordi.  Eng keyin orqadan Zaynab ko‘rindi. Chunki ul uydan endi chiqib kelgan edi. O‘zbek oyim kulib Kumushka qaradi.
 
 — Qani, o‘zing tani-chi, kim ekan bu?
 
 Kumush hayron bo‘lib qolmadi... Ipaklar ichiga g‘arq bo‘lg‘an Zaynabka qarab olib, unga tomon adim tashladi:
 
-— Zaynab opam! — dedi. Zaynab ham kulimsiragan holda Kumushka yaqinlashib keldi... Ikki kundash «esonmisiz, omonmisiz, eson-omon yuribsizmi...» so‘z-lari bilan ozorsiz qilib bir-birining yelkasiga va qo‘ltiq ostig‘a qo‘l yuborishdilar. Ular ko‘rishib turg‘anda yo‘lakdan Yusufbek hoji ko‘rinib, qochadirg‘an xotinlar o‘zlarini chetka oldilar. Hoji ularning oldig‘a — yuzaga chiqg‘ach,Oftob oyim salom berib ro‘ymoli bilan tomog‘ ostlarini o‘rab oldi. Hoji qudachasi bilan so‘rashib:
+— Zaynab opam! — dedi. Zaynab ham kulimsiragan holda Kumushka yaqinlashib keldi... Ikki kundash «esonmisiz, omonmisiz, eson-omon yuribsizmi...» so‘zlari bilan ozorsiz qilib bir-birining yelkasiga va qo‘ltiq ostig‘a qo‘l yuborishdilar. Ular ko‘rishib turg‘anda yo‘lakdan Yusufbek hoji ko‘rinib, qochadirg‘an xotinlar o‘zlarini chetka oldilar. Hoji ularning oldig‘a — yuzaga chiqg‘ach,Oftob oyim salom berib ro‘ymoli bilan tomog‘ ostlarini o‘rab oldi. Hoji qudachasi bilan so‘rashib:
 
-— Barakalla, singlim! Haytovur charchamay kelding-larmi, men sizlarni ovora qildimov, — deb uzr aytib kulgan va uyalib borg‘an qudachasig‘a yengillik bergan bo‘ldi.
+— Barakalla, singlim! Haytovur charchamay keldinglarmi, men sizlarni ovora qildimov, — deb uzr aytib kulgan va uyalib borg‘an qudachasig‘a yengillik bergan bo‘ldi.
 
 — Qani, bek otasi, ko‘rmanani bering-chi! — dedi O‘zbek oyim Kumushni imlab. Kumush uyalib zo‘rg‘ag‘ina salom berdi va Yusufbek hojining yaqinig‘a kelib bo‘yin egdi. Hoji qo‘li bilan Kumushning yelkasiga qoqib suydi va Kumushning manglayig‘a tegizib olg‘an o‘z qo‘lini o‘pdi:
 
@@ -6482,13 +6482,13 @@ Hamma duog‘a yuz siypashdilar. So‘ngra Yusufbek hoji Kumush bilan Zaynabka q
 
 # 48. Zimnan adovat
 
-Shundan keyin O‘zbek oyim olding‘a tushib, qudasi bilan Kumushni uyga boshladi. Ularning ketidan bosh-qa mehmonlar yurdilar. O‘zbek oyim yo‘l ustidan Oybo-doqqa:
+Shundan keyin O‘zbek oyim olding‘a tushib, qudasi bilan Kumushni uyga boshladi. Ularning ketidan boshqa mehmonlar yurdilar. O‘zbek oyim yo‘l ustidan Oybodoqqa:
 
 — Tezroq choyingga qara, bechoralarning aravada ichagi uzulg‘andir,— dedi va Oftob oyim bilan Kumushka,— men sizlardan juda xafaman,— deb qo‘ydi.
 
 Oftob oyim Kumushka qaranib javob berdi:
 
-— Aytsangiz, aytmasangiz biz juda uyatlik bo‘lg‘an-miz.
+— Aytsangiz, aytmasangiz biz juda uyatlik bo‘lg‘anmiz.
 
 Uyning dahliziga kirdilar. O‘zbek oyim ularni to‘rga taklif qildi:
 
@@ -6514,11 +6514,11 @@ So‘z navbati O‘zbek oyimg‘a keldi:
 
 — Kelmaganlaringizda Otabekni endi sira ham yubormasliqqa qaror qo‘yg‘an edim, — dedi, — booo xudo, o‘g‘lim, uch yildan beri oy sayin Marg‘ilong‘a qatnab zerikmadingmi, endi ular ham kelsin axir, deb yo‘ldan to‘xtatqan edim.
 
-Kumush Otabek ismini eshitkach, sekingina ko‘tari-lib qo‘ydi. Oftob oyim Hasanalidan hamma sirni o‘rganib olg‘an, shuning uchun O‘zbek oyimning dovdirashiga tushundi:
+Kumush Otabek ismini eshitkach, sekingina ko‘tarilib qo‘ydi. Oftob oyim Hasanalidan hamma sirni o‘rganib olg‘an, shuning uchun O‘zbek oyimning dovdirashiga tushundi:
 
 — Yuzimizga solmasangiz ham juda uyatlik bo‘l-g‘anmiz, — dedi.
 
-Zaynab dasturxon ko‘tarib kirdi va mehmonlarga «Xush kelibsiz» aytkandan so‘ng dasturxonni yozdi. Dahlizdan — Oybodoq qo‘lidan yasalg‘an barkashlarni olar ekan, birikki qayta yer ostidan Kumushka ko‘z yubordi va Kumushning ko‘zi ham uning keyingi qarashida to‘qnashib oldi. Barkashlar qo‘yilib bo‘ldi. Oybodoq to‘rt choydish choyni mis tekligi bilan kirgu-zib berdi. Zaynab choydishlar yoniga mehmonlarga choy quyish uchun o‘ltirdi. O‘zbek oyim chiqib borg‘an Oybodoqni to‘xtatib so‘radi:
+Zaynab dasturxon ko‘tarib kirdi va mehmonlarga «Xush kelibsiz» aytkandan so‘ng dasturxonni yozdi. Dahlizdan — Oybodoq qo‘lidan yasalg‘an barkashlarni olar ekan, birikki qayta yer ostidan Kumushka ko‘z yubordi va Kumushning ko‘zi ham uning keyingi qarashida to‘qnashib oldi. Barkashlar qo‘yilib bo‘ldi. Oybodoq to‘rt choydish choyni mis tekligi bilan kirguzib berdi. Zaynab choydishlar yoniga mehmonlarga choy quyish uchun o‘ltirdi. O‘zbek oyim chiqib borg‘an Oybodoqni to‘xtatib so‘radi:
 
 — Qassob kelganmikin?
 
@@ -6536,7 +6536,7 @@ Oftob oyim Mohira oyimg‘a qaradi.
 
 O‘zbek oyim ham «siz bering» degandek qilib Oftob oyimg‘a imladi. Oftob oyim uyalinqirab fotiha berdi. Oybodoq chiqg‘andan keyin dasturxonga qaradilar va «olingoling » bilan bir-birlarini qistasha boshladilar. Boyag‘idek ko‘bchilikning ko‘zi Kumushda edi. Ayniqsa O‘zbek oyim suqlanib unga qarar va tomoqqa qistar edi:
 
-— Ol bolam, ol! Men tomoqdan uyalaturg‘an kishini yomon ko‘raman. Yoki eshikdan kirishingdanoq sansi-ray boshlag‘anim uchun xafa bo‘ldingmi?
+— Ol bolam, ol! Men tomoqdan uyalaturg‘an kishini yomon ko‘raman. Yoki eshikdan kirishingdanoq sansiray boshlag‘anim uchun xafa bo‘ldingmi?
 
 — Xafa bo‘lish emas, so‘yindim, — dedi Kumush va dasturxondan cho‘qindi.
 
@@ -6550,7 +6550,7 @@ Karima otin:
 
 Zaynab:
 
-— Meni ham chimildiqdan chiqishim bilanoq sansi-ragan edilar...
+— Meni ham chimildiqdan chiqishim bilanoq sansiragan edilar...
 
 O‘zbek oyim:
 
@@ -6560,7 +6560,7 @@ O‘zbek oyim:
 
 Kumush uzr aytdi:
 
-— Charchadim shekillik, — dedi, — ishtihom bo‘g‘il-g‘ang‘a o‘xshaydir...
+— Charchadim shekillik, — dedi, — ishtihom bo‘g‘ilg‘ang‘a o‘xshaydir...
 
  O‘zbek oyim kuldi:
 
@@ -6570,11 +6570,11 @@ O‘zbek oyim Oftob va Mohira qudalarni dastur-xong‘a qistadi:
 
 — Oling quda, siz yoshlarni qo‘yabering, bularni yigit asrasa, siz bilan meni tomoq asraydir.
 
-Yana kulgi boshlandi. Oftob oyim o‘zini tutolmay kular edi. Kumush ham ochiq kulib, kulgi orasida Zay-nabka qarab oldi — Zaynab ham kular edi...
+Yana kulgi boshlandi. Oftob oyim o‘zini tutolmay kular edi. Kumush ham ochiq kulib, kulgi orasida Zaynabka qarab oldi — Zaynab ham kular edi...
 
 Kulgi bosilib tushkandan keyin, Zaynabning yangasi Kumushdan so‘radi:
 
-— Begingiz bilan ko‘rishmaganingizga qancha bo‘l-di?
+— Begingiz bilan ko‘rishmaganingizga qancha bo‘ldi?
 
 Kumush dahshatlanib onasig‘a qaradi. Oftob oyim javob berdi:
 
@@ -6590,7 +6590,7 @@ Xushro‘y o‘zining zolim ko‘zini o‘ynatdi:
 
 qo‘ydim-ku, axir!
 
-Kumushning ko‘nglidan kechdi: «Aniq bilasiz, jo‘rt-taga to‘xtatdingiz!»
+Kumushning ko‘nglidan kechdi: «Aniq bilasiz, jo‘rttaga to‘xtatdingiz!»
 
 Oftob oyim kulib javob berdi:
 
@@ -6610,7 +6610,7 @@ O‘zbek oyim Zaynabka qaradi:
 
 O‘zbek oyim ajablandi:
 
-— Boya otang ham so‘rag‘an edilar... — dedi, — qa-yoqqa ketkan ekan, aqlsiz...
+— Boya otang ham so‘rag‘an edilar... — dedi, — qayoqqa ketkan ekan, aqlsiz...
 
 Ertalab senga hech narsa demabmidi?
 
@@ -6618,7 +6618,7 @@ Kumush Zaynabning og‘ziga tikildi, Zaynab ham unga qarab oldi:
 
 — Ertalab mendan ust to‘nlarini so‘rag‘an edilar,— dedi, — men to‘nni berib qayoqqa borishlarini so‘rag‘animda, bir joyda ishim bor, degan edilar...
 
-Zaynab zimnan Kumushni chaqib oldi. Kumush loy kabi bo‘shashib, Oftob oyim ham og‘ir tortdi. Zaynabning qarindoshlari kulgan sumol bir-birlariga qarashib oldilar. O‘zbek oyim oradan o‘tkan sirni payqadi: «Birarta zarur ishi chiqg‘andir», dedi. Shu vaqt darichadan Hasanali ko‘rindi, qo‘lida bir mesh qimiz ko‘targan edi, darichadan turib mehmonlarni «Xush kelibsiz» qildi» va qimizni uza-tib Oftob oyimg‘a qarab kuldi:
+Zaynab zimnan Kumushni chaqib oldi. Kumush loy kabi bo‘shashib, Oftob oyim ham og‘ir tortdi. Zaynabning qarindoshlari kulgan sumol bir-birlariga qarashib oldilar. O‘zbek oyim oradan o‘tkan sirni payqadi: «Birarta zarur ishi chiqg‘andir», dedi. Shu vaqt darichadan Hasanali ko‘rindi, qo‘lida bir mesh qimiz ko‘targan edi, darichadan turib mehmonlarni «Xush kelibsiz» qildi» va qimizni uzatib Oftob oyimg‘a qarab kuldi:
 
 — Qimizni kuyavingiz sizga kirgizdi.
 
@@ -6682,11 +6682,11 @@ So‘z to‘rtinchi kuni bo‘lib o‘tkan qipchoq qirg‘ini ustida ketib, Yusu
 
 Yunus Muhammad oxund uning so‘zini bo‘ldi:
 
-— Ey hoji, — dedi, — hamma fasod ululamirda, agar ululamir durust odam bo‘lsa, uch-to‘rtta muttahamning yomonlig‘i hech qayerg‘a bormas va buncha gunohsiz bechoraning qoni o‘rinsiz to‘kilmas edi. Janobi payg‘ambari xudo hadisi shariflarida aytadirlarkim, «Bismillahir-rohmanir-rohim qola an-nabiyu alay-hissalom: Izo vasada alamru ilo g‘ayri ahlihi fantazir as-soata, ya’ni ul sarvari koinot marhamat qilurlarkim, agar bir qavmning ishi noahl odamg‘a topshirilg‘an bo‘lsa, bas, o‘shal qavmning qiyomatini yaqin bil, ya’ni halokatiga muntazir bo‘l». Bas, bizning korlarimiz ham ko‘b  fursatlardan beri noahl odamlarning qo‘lig‘a qolib va har zamon ul nobakorlar bizlarning boshimizg‘a anvo’i kulfatlarni soladirlar. Ilohi kori badlari o‘z boshlari birlan daf’ bo‘lg‘ay.
+— Ey hoji, — dedi, — hamma fasod ululamirda, agar ululamir durust odam bo‘lsa, uch-to‘rtta muttahamning yomonlig‘i hech qayerg‘a bormas va buncha gunohsiz bechoraning qoni o‘rinsiz to‘kilmas edi. Janobi payg‘ambari xudo hadisi shariflarida aytadirlarkim, «Bismillahir-rohmanir-rohim qola an-nabiyu alayhissalom: Izo vasada alamru ilo g‘ayri ahlihi fantazir as-soata, ya’ni ul sarvari koinot marhamat qilurlarkim, agar bir qavmning ishi noahl odamg‘a topshirilg‘an bo‘lsa, bas, o‘shal qavmning qiyomatini yaqin bil, ya’ni halokatiga muntazir bo‘l». Bas, bizning korlarimiz ham ko‘b  fursatlardan beri noahl odamlarning qo‘lig‘a qolib va har zamon ul nobakorlar bizlarning boshimizg‘a anvo’i kulfatlarni soladirlar. Ilohi kori badlari o‘z boshlari birlan daf’ bo‘lg‘ay.
 
-— Saddaqta yo rasulilloh, — dedi hoji va hadisni takrorladi: — «Izo vasada al-amru ilo g‘ayri ahlihi fantazir as-soata» — voy bo‘lsin biz badbaxtlarning holiga,— dedi. Bir oz ma’yuslanib to‘xtadi va domla tarafidan bo‘lingan so‘zini shu gaplar bilan tamomladi:
+— Saddaqta yo rasulilloh, — dedi hoji va hadisni takrorladi: — «Izo vasada alamru ilo g‘ayri ahlihi fantazir as-soata» — voy bo‘lsin biz badbaxtlarning holiga,— dedi. Bir oz ma’yuslanib to‘xtadi va domla tarafidan bo‘lingan so‘zini shu gaplar bilan tamomladi:
 
-— Shu kungacha bo‘lmag‘anlarg‘a bo‘lishmoqchi bo‘lib umrimning nihoyatiga yetib qoldim, — dedi. Soqolini tutamladi. — Bu soqol shu el qayg‘usida oqardi. Bu ko‘ngil shu manfaatparastlar ta’sirida qoraydi. Yoshim oltmish beshka yetib bir vaqt bo‘lsin ibodatimni janobi haqqa bevosita yo‘naltirg‘animni va ko‘ngil ko‘zim ochilib qilg‘an sajdamni xotirlay olmayman. Bu aldanishim ersa, haq tarafidan bir tanbeh, bo‘lmag‘ anlarg‘a bo‘lishmoqchi bo‘lg‘anim uchun bir kinoya-dir. Endi mundan keyingi besh kunlik umrim dunyo mojarolaridan etak silkib to‘sha’i oxirat tadorikini qilmog‘im uchun g‘animat ko‘rinadir.
+— Shu kungacha bo‘lmag‘anlarg‘a bo‘lishmoqchi bo‘lib umrimning nihoyatiga yetib qoldim, — dedi. Soqolini tutamladi. — Bu soqol shu el qayg‘usida oqardi. Bu ko‘ngil shu manfaatparastlar ta’sirida qoraydi. Yoshim oltmish beshka yetib bir vaqt bo‘lsin ibodatimni janobi haqqa bevosita yo‘naltirg‘animni va ko‘ngil ko‘zim ochilib qilg‘an sajdamni xotirlay olmayman. Bu aldanishim ersa, haq tarafidan bir tanbeh, bo‘lmag‘ anlarg‘a bo‘lishmoqchi bo‘lg‘anim uchun bir kinoyadir. Endi mundan keyingi besh kunlik umrim dunyo mojarolaridan etak silkib to‘sha’i oxirat tadorikini qilmog‘im uchun g‘animat ko‘rinadir.
 
 Bu so‘z majliska bir ma’yusiyat berdi. Ko‘b vaqt hammalari sukutda qoldilar. Hojining gapi ayniqsa Pirnazar akaga ta’sir qilg‘an edi. Ul o‘z hunari ruhida mulohazasini so‘zladi:
 
@@ -6702,9 +6702,9 @@ Pirnazar aka jiddiycha Otabekka qaradi.
 
 — Otabek menga o‘xshag‘an jallodkina emas, amiri lashkar bo‘la oladir. Siz fotiha bersangiz va Otabek amr bersa men xudo haqqi yomonning boshini olishdan qaytsam, — dedi.
 
-— Bizning kattadan-kichigimizning, — dedi hoji,— topqan-tutqanimiz faqat bosh olish... Biz o‘ylaymizki, go‘yo bosh olish bilan olam tinchiydir va biz o‘z xohlag‘animizni qila olamiz. Tuzik, jallod aytkanidek, yomonning boshini olmoqqa men ham qarshi emasman va lekin buning nozik shartlari bor: avvalo manfaati shaxsiyasidan kechib, faqat el baxti uchun bosh tikkanlar jamoasi kerak va bu jamoaning o‘z maslaki yo‘lida kuzatkan ma’lum bir nishonasi bo‘lmog‘i zarur. Ana shundan keyin haligi nishonaga qarab intilishda oyog‘ ostig‘a elashkan cho‘p-xaslarni supira borish lozim. Mana shundagina to‘kilgan qonlar o‘rinlik va mashru’, berilgan boshlar chin qurbon hisoblanadirlar. Yo‘qsa, sizning bosh olishingiz ham anovilarning qirg‘inidan farq-lik bo‘lolmas, — dedi va bir oz to‘xtab olg‘andan keyin afsuslandi, — shu yoshg‘a yetib bu xalq orasida haligi jamoani uch-to‘rt nafardan ortiq uchratolmadim, afsus.
+— Bizning kattadan-kichigimizning, — dedi hoji,— topqan-tutqanimiz faqat bosh olish... Biz o‘ylaymizki, go‘yo bosh olish bilan olam tinchiydir va biz o‘z xohlag‘animizni qila olamiz. Tuzik, jallod aytkanidek, yomonning boshini olmoqqa men ham qarshi emasman va lekin buning nozik shartlari bor: avvalo manfaati shaxsiyasidan kechib, faqat el baxti uchun bosh tikkanlar jamoasi kerak va bu jamoaning o‘z maslaki yo‘lida kuzatkan ma’lum bir nishonasi bo‘lmog‘i zarur. Ana shundan keyin haligi nishonaga qarab intilishda oyog‘ ostig‘a elashkan cho‘p-xaslarni supira borish lozim. Mana shundagina to‘kilgan qonlar o‘rinlik va mashru’, berilgan boshlar chin qurbon hisoblanadirlar. Yo‘qsa, sizning bosh olishingiz ham anovilarning qirg‘inidan farqlik bo‘lolmas, — dedi va bir oz to‘xtab olg‘andan keyin afsuslandi, — shu yoshg‘a yetib bu xalq orasida haligi jamoani uch-to‘rt nafardan ortiq uchratolmadim, afsus.
 
-Yana bir muncha gaplar o‘tkandan keyin hammalari masjidga chiqib peshinni o‘qub kirish uchun qo‘zg‘al-dilar. Otabek ham ko‘bchilik bilan birga qo‘zg‘alg‘an edi, Hasanali uni to‘xtatdi:
+Yana bir muncha gaplar o‘tkandan keyin hammalari masjidga chiqib peshinni o‘qub kirish uchun qo‘zg‘aldilar. Otabek ham ko‘bchilik bilan birga qo‘zg‘alg‘an edi, Hasanali uni to‘xtatdi:
 
 — Siz to‘xtangiz, Otabek, — dedi. Kishilar havli yuziga tushkandan keyin, — ichkariga bir kirib chiq-masangiz ayb bo‘ladir... Boyag‘i ishingizni bo‘lsa zo‘rg‘a yolg‘on-yashiq bilan ularning ko‘nglidan chiqardim.
 
@@ -6714,13 +6714,13 @@ Otabek nihoyatda bo‘shashqan holda qaytib o‘rniga o‘lturdi:
 
 # 50. Hasanalining hiylasi
 
-Kishi ortiqcha qo‘rqqanda gangib a’zosi harakatsiz va og‘riq holga tushadirkim, albatta buni biz qattig‘ qo‘rqqandan deb bilamiz. Darhaqiqat, bizning qarshi-mizg‘a yo‘lbars chiqsa, biz qattig‘ qo‘rqamiz, chunki bizni o‘lum kutadir, inson uchun dunyoda o‘lumdan qo‘rqunch narsa yo‘q. Binoan alayhi biz bundagi qo‘rquvni tabiiy hisoblaymiz. Ammo qizig‘i shundakim, bizni dunyo baxti kutkanda, bizga saodat bashorati berilganda nega biz o‘lum kutkandagi holga tushamiz va uzviy tashkilotimiz (o‘rganizmamiz) birinchidagi holatni kechiradir?
+Kishi ortiqcha qo‘rqqanda gangib a’zosi harakatsiz va og‘riq holga tushadirkim, albatta buni biz qattig‘ qo‘rqqandan deb bilamiz. Darhaqiqat, bizning qarshimizg‘a yo‘lbars chiqsa, biz qattig‘ qo‘rqamiz, chunki bizni o‘lum kutadir, inson uchun dunyoda o‘lumdan qo‘rqunch narsa yo‘q. Binoan alayhi biz bundagi qo‘rquvni tabiiy hisoblaymiz. Ammo qizig‘i shundakim, bizni dunyo baxti kutkanda, bizga saodat bashorati berilganda nega biz o‘lum kutkandagi holga tushamiz va uzviy tashkilotimiz (o‘rganizmamiz) birinchidagi holatni kechiradir?
 
-Otabek ham hozir shu keyingi holatka tushkan edi. Erta bilandan boshlang‘an bu holat Hasanalining ke-yingi so‘zi bilan tamom bir dahshat kasb etdi va hushsiz-larcha o‘lturib qoldi.
+Otabek ham hozir shu keyingi holatka tushkan edi. Erta bilandan boshlang‘an bu holat Hasanalining keyingi so‘zi bilan tamom bir dahshat kasb etdi va hushsizlarcha o‘lturib qoldi.
 
 Hasanali kirgandan so‘ng qilinadirg‘an muomalani ta’lim berdi:
 
-— Onangiz bilan Zaynab anovi mojarolaringizdan xabarsizdirlar, buni qayin onangiz bilan kelinga ham uqdirib qo‘yg‘anman. Ular bilan so‘rashib, so‘zlashqa-ningizda, go‘yo uch oydan berigina ko‘rishmaganlardek bo‘lingiz.
+— Onangiz bilan Zaynab anovi mojarolaringizdan xabarsizdirlar, buni qayin onangiz bilan kelinga ham uqdirib qo‘yg‘anman. Ular bilan so‘rashib, so‘zlashqaningizda, go‘yo uch oydan berigina ko‘rishmaganlardek bo‘lingiz.
 
 Otabek bo‘zarib entikdi:
 
@@ -6842,7 +6842,7 @@ Kumush kulib Otabekning yuziga urdi:
 
 — Hech narsa qilmaydir... Yaxshi emas-da,— dedi,— bir ozdan keyin chiqib oyim bilan so‘rashing, kirmaganingiz uchun qayin onalaringiz so‘yinishib o‘layotiptilar.
 
-Kumush yana bir kulib qarag‘andan keyin uydan chiqdi. Otabek endi tamom o‘zini bosib olgan, endigi yurak urishi faqat haligi farishta tomong‘a oshiqibqina edi. O‘zi yolg‘iz qolg‘andan so‘ng nimaga bo‘lsa iljaydi va Hasanaliga ilgarigidan ham quyuqroq o‘zida muhabbat sezdi. Shu daqiqadan boshlab kechiradirgan mas’ud kunlarini tasavvurdan ojiz va Zaynab to‘g‘risida o‘ylab ham qaramas, boshqa gap esiga-da kelmas edi. Oradan Kumushning uyga kirib olishi fursat o‘tkandan keyin, uydan chiqdi va parvosizcha mehmonlar o‘lturgan uyga bordi. Uning kelishini o‘z uyidan ko‘rgan Zaynab yugirgancha Otabek orqasidan mehmonlar oldig‘a kirdi. Uydagilar Otabek-ni ko‘rish ila o‘rinlaridan turganlar, faqat O‘zbek oyim «hap» etkancha o‘lturar edi. Otabek Oftob oyim bilan ko‘rishdi... Oftob oyim uni quchoqlab yuzidan o‘pdi va ko‘ziga yosh oldi... So‘ngra kichkina qayin onasi bilan, Zaynabning opasi va boshqalar bilan so‘rashib chiqdi va kulimsiragan holda Kumushka «esonmisiz...» deb qo‘ydi. Kumush ham «shukur» deb kulindi. So‘rashish tamom bo‘lg‘andan keyin o‘lturishdilar. Otabek onasining yonig‘a, Zaynab uning yonig‘a o‘lturdilar. Kumush Zaynabning bu qilig‘ig‘a g‘ijinib bir-ikki qayta yer ostidan unga ko‘z yubordi.
+Kumush yana bir kulib qarag‘andan keyin uydan chiqdi. Otabek endi tamom o‘zini bosib olgan, endigi yurak urishi faqat haligi farishta tomong‘a oshiqibqina edi. O‘zi yolg‘iz qolg‘andan so‘ng nimaga bo‘lsa iljaydi va Hasanaliga ilgarigidan ham quyuqroq o‘zida muhabbat sezdi. Shu daqiqadan boshlab kechiradirgan mas’ud kunlarini tasavvurdan ojiz va Zaynab to‘g‘risida o‘ylab ham qaramas, boshqa gap esiga-da kelmas edi. Oradan Kumushning uyga kirib olishi fursat o‘tkandan keyin, uydan chiqdi va parvosizcha mehmonlar o‘lturgan uyga bordi. Uning kelishini o‘z uyidan ko‘rgan Zaynab yugirgancha Otabek orqasidan mehmonlar oldig‘a kirdi. Uydagilar Otabekni ko‘rish ila o‘rinlaridan turganlar, faqat O‘zbek oyim «hap» etkancha o‘lturar edi. Otabek Oftob oyim bilan ko‘rishdi... Oftob oyim uni quchoqlab yuzidan o‘pdi va ko‘ziga yosh oldi... So‘ngra kichkina qayin onasi bilan, Zaynabning opasi va boshqalar bilan so‘rashib chiqdi va kulimsiragan holda Kumushka «esonmisiz...» deb qo‘ydi. Kumush ham «shukur» deb kulindi. So‘rashish tamom bo‘lg‘andan keyin o‘lturishdilar. Otabek onasining yonig‘a, Zaynab uning yonig‘a o‘lturdilar. Kumush Zaynabning bu qilig‘ig‘a g‘ijinib bir-ikki qayta yer ostidan unga ko‘z yubordi.
 
 Fotiha o‘qulib kuyav qayin onag‘a uzr aytdi:
 
@@ -6854,7 +6854,7 @@ Oftob oyim:
 
 O‘zbek oyim:
 
-— Qimiz kirguzib qayin onangning og‘zini ho‘l-lamag‘aningda nax balog‘a qolib eding, bolam.
+— Qimiz kirguzib qayin onangning og‘zini ho‘llamag‘aningda nax balog‘a qolib eding, bolam.
 
 Kulishdilar. Karima otin:
 
@@ -6878,7 +6878,7 @@ O‘zbek oyimning bu fikriga Karima otin qarshi tushdi:
 
  — Yanglishdingiz, oyi, — dedi, — bundagi farqni Yusuf-Zulayho qissalarini o‘qug‘an kishi biladir... Uch oy degan fursat ozg‘ina vaqt emas, Kumush xonimning ozg‘ani sog‘inishniki!
 
-Karima otin qosh qo‘yaman, deb ko‘z chiqarayozdi. Ya’ni Otabek bilan Kumushni Yusuf-Zulayxoga o‘xsha-tib, Zaynab va qarindoshlarini o‘t ichiga tashlag‘an edi.
+Karima otin qosh qo‘yaman, deb ko‘z chiqarayozdi. Ya’ni Otabek bilan Kumushni Yusuf-Zulayxoga o‘xshatib, Zaynab va qarindoshlarini o‘t ichiga tashlag‘an edi.
 
 — O‘zbek oyimniki to‘g‘ri, — dedi Mohira oyim, — Zaynab quvnoq, Kumushnisa manim ko‘zimga ham serfikrga o‘xshab ko‘rinadirlar...
 
@@ -6902,13 +6902,13 @@ Otabek kulib o‘rnidan turdi va «topolmadingiz, topolmadingiz» degancha uydan
 
 # 51. Kumushning so'z o'yuni
 
-Shomga yaqin mehmonlar tarqalishdilar. Mehmon-xonada hoji, qutidor, Hasanali va Otabek qolg‘an edilar.
+Shomga yaqin mehmonlar tarqalishdilar. Mehmonxonada hoji, qutidor, Hasanali va Otabek qolg‘an edilar.
 
 Ichkarida O‘zbek oyim mehmonlarni kuzatib bo‘lib, Kumush bilan onasidan ho‘ppak olar edi.
 
 — Men sizlardan juda xafa bo‘lg‘an edim. Sizlarni churuk lattaga tugib, tokchag‘a tashlash darajasiga yetgan edim. Nahotki uch yil bo‘lsayu — bir yo‘li o‘z bilgularingizcha kelmasalaringiz. O‘g‘lim bechora oy o‘tmasdan bo‘zchining mokisidek qatnab tursa... Axir manim ham o‘zimga yarasha obro‘m bor. Toshkandda kimsan, Yusufbek hoji deganing ko‘chiman. Xudoyorxon ham bir kun kechasi kelib bizga mehmon bo‘ldilar... Qushbegining uy ichlari bo‘lsa, bir ishni manim kengashimsiz qilmaydirlar... Shuncha obro‘ ko‘rgan bir kishi kelib-kelib nahotki o‘z qudasidan va kelinidan munchalik obro‘sizlik ko‘rsa... Shahardagi kattadan kichik ertayu kech quloq-miyamni yeydirki, hoy, marg‘ilonliq keliningiz keldilarmi, nega shundog‘ keliningiz bo‘laturib Marg‘ilong‘a tashlab qo‘yibsiz? Men bo‘lsam hech so‘z topolmag‘animdan aytaman: — Kelinimning onasi kasal emish... Ikkinchi vaqtda: — Kelinim bechora munglug‘... deyman. Endi ko‘rsam miltiqning o‘qidek, pushti gulning to‘qidek kelinim bor ekan... Men bu adabsizga tag‘in o‘zim o‘lturgan uyimni bo‘shatib beribman-a, — der edi.
 
-O‘zbek oyimning dali-g‘ulilig‘idan Oftob oyim va Kumush unga juda o‘zlashib olg‘anlar, uning so‘ziga goh kulib, goh uzr aytar edilar. Hozir uyda Otabek bo‘lmag‘ani uchunmi, nimadan bo‘lsa ham har nuchuk Zaynab o‘z uyida kuymalanishib yotar va mehmonlarni O‘zbek oyimning tanho o‘ziga tashlag‘an edi.
+O‘zbek oyimning dalig‘ulilig‘idan Oftob oyim va Kumush unga juda o‘zlashib olg‘anlar, uning so‘ziga goh kulib, goh uzr aytar edilar. Hozir uyda Otabek bo‘lmag‘ani uchunmi, nimadan bo‘lsa ham har nuchuk Zaynab o‘z uyida kuymalanishib yotar va mehmonlarni O‘zbek oyimning tanho o‘ziga tashlag‘an edi.
 
 Tokchalarga sham’lar yoqilib, vaqt xuftanga yaqinlashib qolg‘andan so‘ng uyga Otabek kirdi. Ul kirgandan keyin Oftob oyim bilan O‘zbek oyim ular oldida o‘ltirishni eb bilmadilar-da, sirlashish uchun boshqa uyga chiqib ketdilar. Ularning chiqib ketishini  kutib turg‘andek, qo‘lig‘a bir choydish choy ko‘targani holda Zaynab kirdi va Otabekdan choy ichib, ichmasini so‘radi. Otabek ichmayman, deb javob bergan edi, Kumush orag‘a tushdi.
 
@@ -6950,7 +6950,7 @@ Otabek «endi nima deysan» degandek qilib Kumushka qaradi. Kumush bo‘lsa parv
 
 «Bu kishi» Kumushning yolg‘on uyushdirishidan kuldi, Zaynab ersa erini oqlab tushdi:
 
-— Ayb sizda ekan, — dedi, — siz ham nega birav-ning o‘rtasig‘a tushasiz?
+— Ayb sizda ekan, — dedi, — siz ham nega biravning o‘rtasig‘a tushasiz?
 
 — Ayb mendalikka menda, — dedi Kumush va Otabekka qaradi. — Nafsilamrga qarag‘anda ayb bizning oramizg‘a cho‘p bo‘lib tushkan xolamning qizi Zaynabda, shundog‘ emasmi? — deb so‘radi.
 
@@ -6962,7 +6962,7 @@ Kumush kuldi va eski holini buzmadi:
 
 — Siz hovliqmang, bek, — dedi, — tunovi kun xolamnikiga borg‘an edim, xolam qizi Zaynabdan shikoyat qilib hamma gapni Homid cho‘chqaning qulog‘ig‘a yetkizguchi o‘z qizi Zaynab gumbaz bo‘lg‘anini birma-bir aytib berdi, bildingizmi?
 
-Otabek zo‘rg‘a-zo‘rg‘a xaxolashdan o‘zini tutib qol-di:
+Otabek zo‘rg‘a-zo‘rg‘a xaxolashdan o‘zini tutib qoldi:
 
 — Nima bo‘lg‘anda ham ayb sizda, nega boshda o‘zingiz bu ishka aralashdingiz, axir? — dedi.
 
@@ -6976,7 +6976,7 @@ Kumush jiddiy tus oldi:
 
 Otabek xaxolab yubordi:
 
-— Hamon aybni o‘z bo‘yningizga olmaysiz, astag‘-firulloh...
+— Hamon aybni o‘z bo‘yningizga olmaysiz, astag‘firulloh...
 
 Zaynab Kumushdan:
 
@@ -7158,7 +7158,7 @@ Kumush ko‘rpaga burkanib oldi:
 
 — Chiqing... uyqum keldi.
 
-Otabek zo‘rg‘agina o‘rnidan turdi... Ul uzog‘lash-qandan keyin Kumush sekingina yuzidan ko‘rpani oldi va mudroq ko‘zlari bilan Otabekka kulimsirab qaradi. Otabek havlidag‘i oyog‘ tovshini eshitib, tokchadag‘i sham’lardan uchtasini o‘chirg‘an edi, darichadan Zaynab ko‘rindi: «Hali ham shu yerda ekansiz, men sizni tashqarig‘a chiqg‘ansiz, deb o‘ylabman...» dedi. Otabek javob bermay qolg‘an sham’larni o‘chirdi. Zaynabning «hali ham shu yerda...» so‘zi bilan Kumushning ko‘zi uyqudan ochilib ketkan edi... Otabek eshikni yopib chiqdi.
+Otabek zo‘rg‘agina o‘rnidan turdi... Ul uzog‘lashqandan keyin Kumush sekingina yuzidan ko‘rpani oldi va mudroq ko‘zlari bilan Otabekka kulimsirab qaradi. Otabek havlidag‘i oyog‘ tovshini eshitib, tokchadag‘i sham’lardan uchtasini o‘chirg‘an edi, darichadan Zaynab ko‘rindi: «Hali ham shu yerda ekansiz, men sizni tashqarig‘a chiqg‘ansiz, deb o‘ylabman...» dedi. Otabek javob bermay qolg‘an sham’larni o‘chirdi. Zaynabning «hali ham shu yerda...» so‘zi bilan Kumushning ko‘zi uyqudan ochilib ketkan edi... Otabek eshikni yopib chiqdi.
 
 # 52. Kundash - kundashdir
 
@@ -7174,7 +7174,7 @@ O‘n oltinchi kun mehmon oyog‘i tovsillanib, O‘zbek oyim Sorabek oyimga o�
 
 Kumushning ma’yuslanib qilg‘an sukutidan keyin, O‘zbek oyim mundog‘ izoh berib chiqdi:
 
-— Sen Toshkanddagi Yusufbek hojining kelini bo‘lasan, bolam! Chorlamag‘an joyga borish uchun se-ning kafshing ko‘chada qolg‘an emas, — dedi.
+— Sen Toshkanddagi Yusufbek hojining kelini bo‘lasan, bolam! Chorlamag‘an joyga borish uchun sening kafshing ko‘chada qolg‘an emas, — dedi.
 
 Otabek qayoqqadir ot minib ketgan edi. Yusufbek hoji bilan qutidor Solihbek oxundning Ko‘kaldosh hujrasiga mehmon bo‘lib ketganlar. Faqat bu kun uyda qoladirg‘anlar — Kumush, Zaynab va Oybodoq edilar.
 
@@ -7216,11 +7216,11 @@ Zaynab bir sabab ko‘rsatalmay o‘ngg‘aysiz holda qoldi. Darhaqiqat, uning b
 
 — Chokni yaxshi tikar ekansiz, kimga?
 
-— Biravga atag‘anim yo‘q, axir bittasi kiyar... O‘ltu-ring.
+— Biravga atag‘anim yo‘q, axir bittasi kiyar... O‘lturing.
 
 Ikki kundash qarshima-qarshi o‘ltirishdilar. Kumush unga tikilib-tikilib qarar edi...
 
-Zaynab boyag‘i o‘ng-g‘aysizliqdan hali chiqib yetmagan, qizarinqirab yerga boqqan edi.
+Zaynab boyag‘i o‘ngg‘aysizliqdan hali chiqib yetmagan, qizarinqirab yerga boqqan edi.
 
 Bir-ikki daqiqani so‘zsiz kechirdilar.
 
@@ -7232,7 +7232,7 @@ Bir-ikki daqiqani so‘zsiz kechirdilar.
 
 — Bu arzimagan gapmi? — dedi Kumush, — uyda hech kim yo‘qlig‘ini bilaturib o‘zingizni chetka tortasiz... Bu esa yuzingni ko‘rishga toqatim yo‘q deganingiz bo‘ladir.
 
- — Qo‘ying-chi... O‘zingiz har bir narsani ham ko‘ng-lingizga olaberar ekansiz... men unaqa emasman...
+ — Qo‘ying-chi... O‘zingiz har bir narsani ham ko‘nglingizga olaberar ekansiz... men unaqa emasman...
 
 Boshlanishda anchayin hazilga o‘xshab ko‘ringan bu kinaxonliq kutilmagan joyda bir tus olib ketdi. Kumush o‘n besh kunlardan beri yig‘ilib kelgan achchig‘ini bir varakay to‘kib soldi:
 
@@ -7286,11 +7286,11 @@ Oybodoq ketdi. Uning keti bilan Zaynab «tavba» deb qo‘ydi.
 
 — Tavba demang, Zaynab... Bu gaplar ayniqsa siz bilan menga kelishmasa ham azbaroyi meni yolg‘iz tashlab qo‘yg‘aningizdan aytdim... men sizning uyingizga butun umrga kelgan emasman... Atigi uch-to‘rt kun qayin ota, qayin onalarimni ko‘rib ketish uchungina kelganman. Shunchalikka bir-biravimizdan chetlashib, ming‘ayishib yurishimiz kishiga og‘ir kelar ekan.
 
-Kumushning «uch-to‘rt kuni...» bilan Zaynab yo-rishib ketgandek bo‘ldi:
+Kumushning «uch-to‘rt kuni...» bilan Zaynab yorishib ketgandek bo‘ldi:
 
 — Voy o‘lay, Kumush opa, — dedi Zaynab bo‘shashqan ohangda, — chindan ham ko‘nglingizga olibsiz deyman. Ko‘nglimda tariqdek yomonlig‘im bo‘lsa, ertagacha yetmayin.
 
-«Ketish» so‘zini eshitib ond ichib boshlag‘an Zay-nabka Kumush ichdan kulib qo‘ydi va «endi o‘lsam ham ketmay, sen qarab tur!» deb yandi.
+«Ketish» so‘zini eshitib ond ichib boshlag‘an Zaynabka Kumush ichdan kulib qo‘ydi va «endi o‘lsam ham ketmay, sen qarab tur!» deb yandi.
 
 Shundan keyin oradan gap-so‘z to‘xtag‘andek bo‘ldi. Kumush tizzasini quchoqlab nimanidir xayolida, Zaynab bo‘lsa qatimini uzun tortib to‘ppisini tikar edi. Anchagina shu holatda qatim tortqandan so‘ng Zaynab sekingina qarshisidag‘i g‘ayri rasmiy yovg‘a  yovlarcha qaradi. Uzoqqina qarab turg‘andan keyin o‘ziga ham sezdirmaslik qilib entikdi, yana uch-to‘rt qatim tortti...
 
@@ -7310,11 +7310,11 @@ Kumush bir oz javobsiz qoldi va surilib devorga suyaldi:
 
 — Sizniki ham uyat!
 
-Yana ikki kundash hujumga hozirlanishqan xo‘roz-lardek bir-birlarining ustlariga hurpayishdilar.
+Yana ikki kundash hujumga hozirlanishqan xo‘rozlardek bir-birlarining ustlariga hurpayishdilar.
 
 — Nimam uyat? — deb so‘radi Kumush.
 
-— Men erim bilan o‘lturganda ustimga kirma, de-yishingiz albatta uyat.
+— Men erim bilan o‘lturganda ustimga kirma, deyishingiz albatta uyat.
 
 — Avvalo men bu so‘zni sizning haligi qilig‘ingizg‘a qarshi aytdim. Agar siz buni chinga hisoblag‘an bo‘lsangiz, men ham sizdan chinda so‘rayin: siz eringiz bilan o‘lturganda
 
@@ -7372,7 +7372,7 @@ Zaynab unga ikki piyola choyni ichirgandan so‘ng so‘radi:
 
 — Sizni kech qaytarsiz, deb osh qoldirmag‘an edik, sovug‘roq bo‘lsa ham ozroq olib qo‘yg‘an edim... yesangiz?
 
-Otabek ochiqib kelgan edi, «mayli, bering», dedi. Boyagi gap bilan yeyilmagan lag‘mon Otabekning oldig‘a keldi. Ustidagi qiymasi bilan laganning buzilma-g‘anini ko‘rib Otabek so‘radi:
+Otabek ochiqib kelgan edi, «mayli, bering», dedi. Boyagi gap bilan yeyilmagan lag‘mon Otabekning oldig‘a keldi. Ustidagi qiymasi bilan laganning buzilmag‘anini ko‘rib Otabek so‘radi:
 
 — O‘zlaring yemadinglarmi?
 
@@ -7388,9 +7388,9 @@ Zaynab o‘zining bu tasodufiy muvaffaqiyatini kundash nazaridan o‘tkuzib olmo
 
 Zaynab shu holda uzoq fursat erini yelpidi va natijada ma’lum ko‘rukni odatdan tashqari bir muvaffaqiyat ichida kundash nazaridan o‘tkazdi: nima yumish bilandir uydan chiqg‘an Kumush Otabekning yostig‘i yonida qo‘lig‘a yelpug‘ich ushlagan Zaynabka ko‘z qirini tashlab o‘tdi.
 
-Birar soatdan keyin Otabek uyg‘ondi. Zaynab ham kundash yuragini un qilg‘uchi yel tegirmonini to‘xtat-moqqa majbur bo‘ldi.
+Birar soatdan keyin Otabek uyg‘ondi. Zaynab ham kundash yuragini un qilg‘uchi yel tegirmonini to‘xtatmoqqa majbur bo‘ldi.
 
-Otabek uyga kirganda yostiq betini tartibsiz soch o‘rimlari bilan chulg‘atib Kumush uxlar edi. Otabek bir necha daqiqa uning uyquliq holatiga termulib qoldi va unga rohatsizlik bermas uchun sekingina orqasig‘a qayt-di. Uy eshigidan chiqar chog‘ida yana bir qarab oldi... Endi uyquliq ko‘z ochilg‘an edi.
+Otabek uyga kirganda yostiq betini tartibsiz soch o‘rimlari bilan chulg‘atib Kumush uxlar edi. Otabek bir necha daqiqa uning uyquliq holatiga termulib qoldi va unga rohatsizlik bermas uchun sekingina orqasig‘a qaytdi. Uy eshigidan chiqar chog‘ida yana bir qarab oldi... Endi uyquliq ko‘z ochilg‘an edi.
 
 — Tinch uxlay bering, men ketaman.
 
@@ -7456,7 +7456,7 @@ Ul Kumushdan munday ters gaplarni umrida birinchi martaba eshitar edi. Bir onda 
 
 — Zaynab sizga bir narsa dedimi?
 
-— Dedi, «Sensiz turolmayman» deb aytkan so‘zla-ringizni ham dedi.
+— Dedi, «Sensiz turolmayman» deb aytkan so‘zlaringizni ham dedi.
 
 Unga nima bo‘lsa ham ikki kundash o‘rtasidan ancha gaplar o‘tkani bir daraja ma’lum bo‘lib, Zaynabning yolg‘on-yashiq gaplar bilan Kumush yuragiga o‘t yoqqanini payqadi.
 
@@ -7500,7 +7500,7 @@ Kumushning qoshlari chimirildi:
 
 Kumush uyalg‘annamo yuzini chetka burdi, Otabek tovshini sekinlatib davom etdi:
 
-— O‘tkan kun sizdan «Toshkandda qolasizmi, yo‘q-mi?» deb so‘rag‘anim ham faqat shunga o‘xshash gaplar bilan siz xafalanmang, deb aytilgan edi. Agarda siz siqilar ekansiz, hali ham Toshkandda qolmasligingiz menga ma’qul ko‘rinadir. Chunki men sizni shuning singari o‘rinsiz ozor chekishingizni xohlamayman.
+— O‘tkan kun sizdan «Toshkandda qolasizmi, yo‘qmi?» deb so‘rag‘anim ham faqat shunga o‘xshash gaplar bilan siz xafalanmang, deb aytilgan edi. Agarda siz siqilar ekansiz, hali ham Toshkandda qolmasligingiz menga ma’qul ko‘rinadir. Chunki men sizni shuning singari o‘rinsiz ozor chekishingizni xohlamayman.
 
 — Siz quvlamasangiz, men Marg‘ilong‘a bormayman.
 
@@ -7534,9 +7534,9 @@ Kumush Otabekdan javob kutib o‘lturmay yana dedi:
 
 — Boshqalar yuragini sinab ko‘rishka qudratim yetmasa ham manim yuragim ikki narsani o‘z ichiga sig‘dira olmaydir...
 
-— Sening yuraging ikki narsani o‘z ichiga sig‘di-radir, demakchisiz.
+— Sening yuraging ikki narsani o‘z ichiga sig‘diradir, demakchisiz.
 
-— Demakchi emasman, — dedi Kumush, — chunki hech vaqt bo‘ladirg‘an gap emas... Kumush hamon yuqorida aytilgan bir ma’nonigina ifoda qilmoqchi bo‘lar edi. Ammo Otabek Kumushning to‘sindan o‘zgarib ketkan xarakter qat’iyatiga va bir kundayoq, bunchalik masofani o‘tkan keskinlikka juda taaj-jubda, qarshisidag‘ining suratida emas, siyratida qiziq bir o‘zgarish ko‘rar edi.
+— Demakchi emasman, — dedi Kumush, — chunki hech vaqt bo‘ladirg‘an gap emas... Kumush hamon yuqorida aytilgan bir ma’nonigina ifoda qilmoqchi bo‘lar edi. Ammo Otabek Kumushning to‘sindan o‘zgarib ketkan xarakter qat’iyatiga va bir kundayoq, bunchalik masofani o‘tkan keskinlikka juda taajjubda, qarshisidag‘ining suratida emas, siyratida qiziq bir o‘zgarish ko‘rar edi.
 
 — Maqsadingizga yaxshi tushunaman, — dedi oxirda,— har jihatdan qaralg‘anda ham siz bu to‘g‘rida haqlisiz. Ammo o‘shang‘acha... balki buni o‘zingiz his etarsiz, deb o‘ylayman...
 
@@ -7544,7 +7544,7 @@ Kumush indamay qo‘ydi. Ehtimolki, ul keyingi masala to‘g‘risida erining fi
 
 # 53. Eson bo'saq ko'risharmiz
 
-Toshkandga kelishning yigirmanchi kunidan qutidor Marg‘ilong‘a qaytish fikriga tushdi. Hoji va Otabeklar yana bir necha hafta qolishg‘a qistasalar ham, bo‘lmay uzr aytdi: «Uy yolg‘iz, faqat To‘ybeka bilan Oysha ona; hollari nima kechti, nima qo‘ydi ma’lum emas. Boshqa tarafdan o‘zimning savdo ishlarim ham o‘lda-jo‘lda, shunchalik mehmon bo‘ldiq. Bas, qilg‘an izzat va ikrom-laringiz uchun rahmat», dedi. Hojining: «Endi kelin bolani yubormaymiz-da», deb kulishiga — «Manim bolam emas — sizniki, u yer ham bu yer ham o‘zining uyi, janobingiz nimani muvofiq ko‘rsalar, menga ham ma’quli o‘sha», dedi. Hoji birmuncha gap aylantirib, «O‘rtadan anovi gaplar o‘tmagan bo‘lsa edi, albatta bu yerda olib qolmas, zeroki, sizning bag‘ringizni bo‘sh qo‘yish insofdan bo‘lmas edi. Agar sizga og‘ir tushmasa yurtdagi gap-so‘z bosilg‘uncha birar yil Toshkandda tur-sin, so‘ngra Marg‘ilon borsin, derdim», dedi. Qutidorg‘a ham bu mulohaza juda ma’qul tushib «bu mulohazalari beandoza to‘g‘ri, albatta munda birar yil turishi lozim va lobid!» deb javob berdi.
+Toshkandga kelishning yigirmanchi kunidan qutidor Marg‘ilong‘a qaytish fikriga tushdi. Hoji va Otabeklar yana bir necha hafta qolishg‘a qistasalar ham, bo‘lmay uzr aytdi: «Uy yolg‘iz, faqat To‘ybeka bilan Oysha ona; hollari nima kechti, nima qo‘ydi ma’lum emas. Boshqa tarafdan o‘zimning savdo ishlarim ham o‘lda-jo‘lda, shunchalik mehmon bo‘ldiq. Bas, qilg‘an izzat va ikromlaringiz uchun rahmat», dedi. Hojining: «Endi kelin bolani yubormaymiz-da», deb kulishiga — «Manim bolam emas — sizniki, u yer ham bu yer ham o‘zining uyi, janobingiz nimani muvofiq ko‘rsalar, menga ham ma’quli o‘sha», dedi. Hoji birmuncha gap aylantirib, «O‘rtadan anovi gaplar o‘tmagan bo‘lsa edi, albatta bu yerda olib qolmas, zeroki, sizning bag‘ringizni bo‘sh qo‘yish insofdan bo‘lmas edi. Agar sizga og‘ir tushmasa yurtdagi gap-so‘z bosilg‘uncha birar yil Toshkandda tursin, so‘ngra Marg‘ilon borsin, derdim», dedi. Qutidorg‘a ham bu mulohaza juda ma’qul tushib «bu mulohazalari beandoza to‘g‘ri, albatta munda birar yil turishi lozim va lobid!» deb javob berdi.
 
 Kumushning Toshkandda qolishig‘a otasi shunday yovosh qaradi, bu to‘g‘rida Oftob oyimning fikr va rizolig‘i bilan hisoblashish emas, hatto uni ko‘ngliga ham kelturib ko‘rmadi. Holbuki Marg‘ilondan chiqishda Oftob oyimning «Kumushni Toshkandda qoldirmaysiz!» deb qo‘yg‘an birinchi shartiga qayta-qayta qo‘l qo‘yg‘uchi shu qutidor edi. So‘zni cho‘zmoqqa hojat yo‘q: erlarimizning Oftob oyimlarg‘a qarashi hamisha shundan boshqa emas.
 
@@ -7570,7 +7570,7 @@ Kumush iljayib onasig‘a qarab qo‘ydi, yana ishini tika berdi:
 
 — Men qolaman.
 
-Oftob oyim tushunolmay qizig‘a bir necha vaqt tiki-lib turdi. Kumush unga qaramay nina sanchar edi.
+Oftob oyim tushunolmay qizig‘a bir necha vaqt tikilib turdi. Kumush unga qaramay nina sanchar edi.
 
 — Hazilingni qo‘y.
 
@@ -7600,7 +7600,7 @@ Kumush ishini yonig‘a qo‘yib endi onasig‘a qaradi:
 
 — Erim, deb tuqqan onangdan kechasanmi, yuzsiz?
 
-— Yo‘q, kechmayman, faqat bir necha vaqt sog‘i-nibqina yuraman.
+— Yo‘q, kechmayman, faqat bir necha vaqt sog‘inibqina yuraman.
 
 Oftob oyim qizining bu gapini eshitib yig‘lab yubordi:
 
@@ -7696,7 +7696,7 @@ O‘zbek oyim bir gapdan toymay: «Ketish uyat, Otabek, uch yil qatnag‘anda qi
 
 Shuncha to‘qumadan O‘zbek oyimning yuzida hech bir o‘zgarish sezilmadi:
 
-— Albatta unaqa gap har kimda ham bo‘ladi, — dedi,— shukur, men bilan hoji otangiz tirik bo‘lsaq, undog‘ gaplarga yo‘l qo‘ymaymiz. Zaynab bo‘lsa xudo-ning yaratkan maxluqi; urish va araz degan gapni bilmaydir.
+— Albatta unaqa gap har kimda ham bo‘ladi, — dedi,— shukur, men bilan hoji otangiz tirik bo‘lsaq, undog‘ gaplarga yo‘l qo‘ymaymiz. Zaynab bo‘lsa xudoning yaratkan maxluqi; urish va araz degan gapni bilmaydir.
 
 — Zaynabingizning fe’li albatta sizga ma’lum ekan, ammo men Kumushni sizga yaxshi, deb aytalmayman.
 
@@ -7748,7 +7748,7 @@ Oftob oyim qudasining keyingi gapidan ancha siqildi. Go‘yo o‘zi Kumushni qol
 
 Marg‘ilong‘acha aravani Hasanali minadirgan bo‘ldi. Chunki Marg‘ilondan arava minib kelguchi yollanilg‘an kishi bo‘lib, Toshkandga kelishning ertasi kuni hisobini olg‘an edi. Qudalarning qaytishi chinga aylangandan keyin, yo‘l taraddudi boshlandi. O‘zbek oyim bo‘g‘irsoq qovirtirish, talqon tuydirish, to‘qoch yopdirish bilan mashg‘ul bo‘ldi. Oftob oyim eridan ham qo‘lini yuvib qo‘ltug‘ig‘a urgan edi. «Hoji afandi birar yil tursin, deb aytdi. Endi bir yilni o‘zimizcha ko‘rmasak bo‘lmas. Ikki oyog‘imizni bir etukka tiqishimiz uyatka o‘xshaydir» deyishi va so‘zga quloq ham solmay — «mehmonxonada hoji bor, sen bilan yo‘lakda ezilishib o‘lturolmayman, nomus!» deb burilib ketishi bechorani juda ham esankiratib tashladi. Oxirda Otabekka ham murojaat qilib ko‘rdi. Undan ham asli maqsadni hosil qilolmay, faqat ularnikidan jo‘yalikroq uzr eshitdi. Otabek qayin onasining fikriga qisman qo‘shilib «Nima bo‘lsa ham besh-o‘n kun og‘irliqni manim uchun o‘z ustingizga olasiz. Agar men sizning talabingizni ma’qul qiladirg‘an bo‘lsam, ayniqsa qizingizning ko‘ngliga shubha keladir... Sizga aytkulugi yo‘q, bu to‘g‘rig‘a manim aralashmog‘im yaxshi bo‘lmas. Kundash adovati borasidagi fikrlaringiz to‘g‘ri va lekin ish u darajalarga yetmas, deb o‘ylayman... Juda bo‘lmaganda Kumushning o‘zini oldingizg‘a jo‘natarman, xotirjam bo‘ling!» dedi.
 
-Oftob oyim shu yo‘sun har tarafdan ham umidsiz-lanib, mengravsib qoldi. Kumushni ko‘rgan sayin allanuchka yuragi achir, judoliq kunlarini aslo tasavvur qilolmas edi. Kumush bo‘lsa, onasining hozirgi holiga aching‘andek, unga yaqinlashmay, chetlab yurar va ikkinchi tarafdan Zaynabning bir yarim qarich osilib ketkan qovoq-dudog‘ig‘a istehzolanib tomosha qilar edi.
+Oftob oyim shu yo‘sun har tarafdan ham umidsizlanib, mengravsib qoldi. Kumushni ko‘rgan sayin allanuchka yuragi achir, judoliq kunlarini aslo tasavvur qilolmas edi. Kumush bo‘lsa, onasining hozirgi holiga aching‘andek, unga yaqinlashmay, chetlab yurar va ikkinchi tarafdan Zaynabning bir yarim qarich osilib ketkan qovoq-dudog‘ig‘a istehzolanib tomosha qilar edi.
 
 Yo‘l hozirliklari bitib, O‘zbek oyimning Oysha kampirga atab tikdirgan sarupolari ham bitdi. Bu kun mehmonlarning eng so‘nggi kechalari edi. O‘zbek oyim yarim kechalargacha qudachasi bilan so‘zlashib o‘lturdi.
 
@@ -7764,13 +7764,13 @@ Kumush onasining yuragidagi o‘tni hozir sinamasdan ham his etkan, chunki yigir
 
 — Besh-olti oy... hech narsa bo‘lmas, oyi. Eson bo‘lsaq tag‘in ko‘risharmiz.
 
-Oftob oyim ko‘z yoshisini duv to‘kib yubordi. Nachog‘lik o‘zini qattig‘ ushlagan Kumush ham sirrini yashirolmadi... Ona-bola bir necha vaqt yig‘i ichida bo‘-g‘ildilar.
+Oftob oyim ko‘z yoshisini duv to‘kib yubordi. Nachog‘lik o‘zini qattig‘ ushlagan Kumush ham sirrini yashirolmadi... Ona-bola bir necha vaqt yig‘i ichida bo‘g‘ildilar.
 
 — Qolishg‘a-qolding, — dedi oxirda ona, — ammo qayin ota va qayin onalaringg‘a xizmat qil, yaxshiliqni qo‘lingdan berma, ayniqsa, kundashingga yomonliq sog‘inma, yaxshiliqdir, yomonliqdir har nimaiki o‘zlari qilsinlar, zinhor sen aralashma.
 
 — Manim nima ishim bor...
 
-— Albatta ishing bo‘lmas... Shundog‘ bo‘lsa ham men kechagi so‘zingdan cho‘chib qoldim. Kunda-shingning ko‘rinishi bayovg‘a o‘xshasa ham, ammo o‘zi pismiq ekan...
+— Albatta ishing bo‘lmas... Shundog‘ bo‘lsa ham men kechagi so‘zingdan cho‘chib qoldim. Kundashingning ko‘rinishi bayovg‘a o‘xshasa ham, ammo o‘zi pismiq ekan...
 
 Bunday odamdan albatta hazar kerak. Agar oralaringg‘a savuqchiliq tushadirg‘an bo‘lsa, sen o‘chakishib yurma, yaxshisi qayin otangg‘a uzringni aytib, bu uydan ketish harakatini qil. Men bu to‘g‘rida ering bilan ham so‘zlashib qo‘ydim, tuzikmi?
 
@@ -7830,13 +7830,13 @@ Arava ko‘chadan burilg‘uncha «yaxshi qoling, yaxshi boring, salom ayting» 
 
 # 54. Xushro'ybibi va Zaynab
 
-Xushro‘ybibi Zaynabning egachisidir. Mohirabonu-dan ikki o‘g‘ul va ikki qiz dunyog‘a kelib, to‘ng‘uchi Azimbek, undan keyingisi Xushro‘y (yoshlig‘ida Xushro‘y o‘rniga Xushra der edilar), uchunchisi Karimbek va to‘rtinchisi bizning Zaynab edi. Zaynab egachisi Xushro‘ydan yetti yosh chamasi kichik edi. Garchi bu ikki egachi-singil bir qorindan talashib tushkan bo‘lsalar ham, sajiya — xarakterda tanib bo‘lmasliq darajada birbirlaridan farqlik edilar. Sajiyadagina emas, surat va siymo vajida ham katta o‘zgaliklari bor edi.
+Xushro‘ybibi Zaynabning egachisidir. Mohirabonudan ikki o‘g‘ul va ikki qiz dunyog‘a kelib, to‘ng‘uchi Azimbek, undan keyingisi Xushro‘y (yoshlig‘ida Xushro‘y o‘rniga Xushra der edilar), uchunchisi Karimbek va to‘rtinchisi bizning Zaynab edi. Zaynab egachisi Xushro‘ydan yetti yosh chamasi kichik edi. Garchi bu ikki egachi-singil bir qorindan talashib tushkan bo‘lsalar ham, sajiya — xarakterda tanib bo‘lmasliq darajada birbirlaridan farqlik edilar. Sajiyadagina emas, surat va siymo vajida ham katta o‘zgaliklari bor edi.
 
-Xushro‘y uzun bo‘ylik, qotmaroq va zarcha tanlik edi. Zaynab qisqa bo‘y, go‘shtdor va oq tanlik edi. Xush-ro‘yning harakati yengil va lavzi tez edi. Zaynab loppos va o‘nta so‘zga arang bitta javob qaytaradirg‘an edi. Xushro‘yning ko‘zi o‘ynab, har sekuntda o‘n yoqqa alang‘lar edi. Singlisi bo‘lsa birav bilan betma-bet kelib so‘zlashqanida ham ko‘zini hamisha bir nuqtadan uzmas edi. Xushro‘yga bolaliq chog‘idayoq uy ichi va qo‘ni-qo‘shni «shaddod» deb ism berganlar, chunki ul kimdan bo‘lsa-bo‘lsin, aytkanini qildirmay qo‘ymas, agar birarta ish uning tilagiga teskari ketsa shovqin-suronni xudda boshig‘a kiyib olar edi. Shuning uchun Xushro‘yning ra’yini bilmasdan qozon osilmas, unga yoqmagan gapka og‘iz ochilmas, ul bor joyda qadam ham sanalib bosilur edi.
+Xushro‘y uzun bo‘ylik, qotmaroq va zarcha tanlik edi. Zaynab qisqa bo‘y, go‘shtdor va oq tanlik edi. Xushro‘yning harakati yengil va lavzi tez edi. Zaynab loppos va o‘nta so‘zga arang bitta javob qaytaradirg‘an edi. Xushro‘yning ko‘zi o‘ynab, har sekuntda o‘n yoqqa alang‘lar edi. Singlisi bo‘lsa birav bilan betma-bet kelib so‘zlashqanida ham ko‘zini hamisha bir nuqtadan uzmas edi. Xushro‘yga bolaliq chog‘idayoq uy ichi va qo‘ni-qo‘shni «shaddod» deb ism berganlar, chunki ul kimdan bo‘lsa-bo‘lsin, aytkanini qildirmay qo‘ymas, agar birarta ish uning tilagiga teskari ketsa shovqin-suronni xudda boshig‘a kiyib olar edi. Shuning uchun Xushro‘yning ra’yini bilmasdan qozon osilmas, unga yoqmagan gapka og‘iz ochilmas, ul bor joyda qadam ham sanalib bosilur edi.
 
 Zaynab egachisining aksicha o‘z yaqinlaridan «pismiq» deb ism olg‘an, onasi bo‘lsa achchig‘i chiqg‘anda «ming‘aymas o‘lgur» deb uni qarg‘ar edi. Ayniqsa quyida zikr qiladirg‘an holimiz bu ikki opa-singilning xarakteridagi farqlarini ochib ko‘rsatish uchun yetadir:
 
-Mohira oyim har bir hayitdan birar oylar ilgari eriga aytib bolalarig‘a kiyimlik oldirar edi. Oldirg‘an kiyimlik Xushro‘yg‘a yoqmasa darrav yaramag‘anini aytib almashdirib berishka dadasini majbur etar va ko‘ngli-dag‘ini hosil qilib tinchir edi. Ammo Zaynab bo‘lsa o‘ziga kelgan kiyimlikka qarshi boshda bir narsa demas, kiyimlik bichilib va tikilib ham arafa kunlari kelib yetkandan keyin hurpayib hech kim bilan so‘zlashmay qo‘yar edi. Mohira oyim qizining birarta ishdan norozilig‘ini payqab «Ming‘aymas, pismiq o‘lgur, tag‘in nima jin urdi seni?» deb so‘rag‘anida, Zaynab qovoq-dudog‘ini solib bir og‘iz ham javob bermas edi. Nihoyat ertaga hayit degan kuni Zaynabning hurpayishi yig‘i bilan almashar va yig‘i orasi maqsad ochilsa ham ko‘pincha natijasiz qolar edi. Birar joyga mehmondorchiliq uchun boradirg‘an bo‘lsalar, Xushro‘y hammadan ilgari e’lon etar edi: «Men ham boraman!» Albatta uni qoldirib ketish uchun endi hech kimda had yo‘q. Ikkinchi vaqt: «Men bormayman!» Bu taqdirda uni bir qadam siljitilsin-chi! Ammo Zaynab onasi bilan yangasi Hanifa bir joyga otlanadirg‘an bo‘lsalar, «boraman, bormayman» demas, ular ham yig‘lamag‘an bolag‘a sut berilmas qabi-lidan indashmasdan mehmondorchilikka ketar edilar. Kechqurun qaytib kelsalar bir burchakda
+Mohira oyim har bir hayitdan birar oylar ilgari eriga aytib bolalarig‘a kiyimlik oldirar edi. Oldirg‘an kiyimlik Xushro‘yg‘a yoqmasa darrav yaramag‘anini aytib almashdirib berishka dadasini majbur etar va ko‘nglidag‘ini hosil qilib tinchir edi. Ammo Zaynab bo‘lsa o‘ziga kelgan kiyimlikka qarshi boshda bir narsa demas, kiyimlik bichilib va tikilib ham arafa kunlari kelib yetkandan keyin hurpayib hech kim bilan so‘zlashmay qo‘yar edi. Mohira oyim qizining birarta ishdan norozilig‘ini payqab «Ming‘aymas, pismiq o‘lgur, tag‘in nima jin urdi seni?» deb so‘rag‘anida, Zaynab qovoq-dudog‘ini solib bir og‘iz ham javob bermas edi. Nihoyat ertaga hayit degan kuni Zaynabning hurpayishi yig‘i bilan almashar va yig‘i orasi maqsad ochilsa ham ko‘pincha natijasiz qolar edi. Birar joyga mehmondorchiliq uchun boradirg‘an bo‘lsalar, Xushro‘y hammadan ilgari e’lon etar edi: «Men ham boraman!» Albatta uni qoldirib ketish uchun endi hech kimda had yo‘q. Ikkinchi vaqt: «Men bormayman!» Bu taqdirda uni bir qadam siljitilsin-chi! Ammo Zaynab onasi bilan yangasi Hanifa bir joyga otlanadirg‘an bo‘lsalar, «boraman, bormayman» demas, ular ham yig‘lamag‘an bolag‘a sut berilmas qabilidan indashmasdan mehmondorchilikka ketar edilar. Kechqurun qaytib kelsalar bir burchakda
 
 Zaynab yig‘lab o‘lturipti:
 
@@ -7846,29 +7846,29 @@ Zaynab yig‘lab o‘lturipti:
 
 Zaynabning shu fe’li balog‘atka yetib, erga tekkandan keyin ham o‘zgarmadi.
 
-Otabekning Zaynabka bo‘lg‘an munosabatini o‘qu-g‘uchig‘a albatta so‘zlagulugi yo‘q. Eri unga oylab, yil-lab qaramay qo‘yg‘anida ham ul ih deb tovush chiqarmadi.
+Otabekning Zaynabka bo‘lg‘an munosabatini o‘qug‘uchig‘a albatta so‘zlagulugi yo‘q. Eri unga oylab, yillab qaramay qo‘yg‘anida ham ul ih deb tovush chiqarmadi.
 
-Otabekning bu holiga qarshi chiqg‘uchi va Zaynabni yo‘l-yo‘ruqqa solg‘uchi yana faqat  O‘zbek oyim ediki, buning sababi ham izzatlik o‘qug‘uchimizg‘a bir daraja ma’lum bo‘lsa kerak. Sut bilan kirgan jon bilan chiqar deganlaridek, O‘zbek oyimning o‘shal vaqtlardag‘i tash-viqotlari ham uning tarafidan faqat «kelinlik» majburi-yati ostida qabul qilinar, masalan, qayin ona — «falonchi domlag‘a borib mundog‘ qil, Zaynab», deb buyur-mag‘uncha o‘rnidan qo‘zg‘almas va shuning bilan birga erining tashlab qo‘yishi to‘g‘risida onasi, egachisi va boshqa yaqinlarig‘a churq etib og‘iz ochmas edi. Zaynabning bu holiga hukman — «erining qarash va qaramaslig‘i uning uchun farqsiz edi» deb aytish albatta to‘g‘ri bo‘lmaydir. Chunki kundashining Toshkandga kelish xabarini eshitkan Zaynabni biz yuqorida Otabek quchog‘ig‘a tashlang‘an holda ko‘rib edik. Xulosa, Zaynabning bolaliq vaqti bilan hozirgi holini chaqishdirib qarasaq ko‘ramiz; yosh Zaynab bir oy ilgari tikilib qo‘yilgan kiyimning o‘ziga yoqmag‘anini faqat arafa kuni aytib, yig‘laydir, bu kungi Zaynab o‘zining muhabbatini eriga faqat kundashi kelib yetar oldida e’lon qiladir.
+Otabekning bu holiga qarshi chiqg‘uchi va Zaynabni yo‘l-yo‘ruqqa solg‘uchi yana faqat  O‘zbek oyim ediki, buning sababi ham izzatlik o‘qug‘uchimizg‘a bir daraja ma’lum bo‘lsa kerak. Sut bilan kirgan jon bilan chiqar deganlaridek, O‘zbek oyimning o‘shal vaqtlardag‘i tashviqotlari ham uning tarafidan faqat «kelinlik» majburiyati ostida qabul qilinar, masalan, qayin ona — «falonchi domlag‘a borib mundog‘ qil, Zaynab», deb buyurmag‘uncha o‘rnidan qo‘zg‘almas va shuning bilan birga erining tashlab qo‘yishi to‘g‘risida onasi, egachisi va boshqa yaqinlarig‘a churq etib og‘iz ochmas edi. Zaynabning bu holiga hukman — «erining qarash va qaramaslig‘i uning uchun farqsiz edi» deb aytish albatta to‘g‘ri bo‘lmaydir. Chunki kundashining Toshkandga kelish xabarini eshitkan Zaynabni biz yuqorida Otabek quchog‘ig‘a tashlang‘an holda ko‘rib edik. Xulosa, Zaynabning bolaliq vaqti bilan hozirgi holini chaqishdirib qarasaq ko‘ramiz; yosh Zaynab bir oy ilgari tikilib qo‘yilgan kiyimning o‘ziga yoqmag‘anini faqat arafa kuni aytib, yig‘laydir, bu kungi Zaynab o‘zining muhabbatini eriga faqat kundashi kelib yetar oldida e’lon qiladir.
 
 Biz yuqorida yosh Xushro‘y bilan o‘qug‘uchini bir darajada tanishdirgan edik. Endi uning oila hayoti bilan ham tanishdirishka majburmiz:
 
-Xushro‘yning erga tegishi ham o‘ziga o‘xshash fav-qulodda bo‘lg‘an edi. Masalan aksariyat qizlarimiz ota-ona kimni muvofiq ko‘rsa, shunga tegishka majburdirlar. Lekin Xushro‘yniki mundog‘ bo‘lmadi. Xushro‘y o‘n sakkiz yoshka yetkandan keyin unga sovchilar kela boshlaydirlar. Tabiiy Xushro‘yning fe’lini yaxshi bilgan ota-ona uning ra’yini olmasdan turib bir ish qilmoqdan qo‘rqadirlar. Olim ponsadboshig‘a ma’qul bo‘lg‘an necha yigitlar, Mohira oyimg‘a yoqg‘an qancha tegu taxtlik xonadonlar Xushro‘y tomonidan rad qilina boradir. «Falonchining o‘g‘limi?» deb so‘raydir Xushro‘y va onasidan javob kutmay: «xudoy ko‘tarsin erni. O‘shanga tekkanimdan ko‘ra, qaro yerga tekkanim yaxshi!» deydir. Bir necha vaqt shu yo‘sun Xushro‘yning ra’yiga qarab er-xotin zerikadirlarda, o‘zlaricha bir joyga qudalashmoqchi bo‘ladirlar. Ularning andishasini bilgan Xushro‘y boshda bunga qarshi bir narsa demaydir. Ammo uzil-kesil fotiha o‘qub, qudalashish uchun uyla-riga kelgan sovchi va quda xotinlarning oldilarig‘a kelib betlariga aytadir: «Hali men ersirab qolg‘anim yo‘q, fotiha o‘qub tashvish chekmay uylaringga jo‘nay beringlar». Mohira oyim bu yuzsizlikdan yer yorilsa yerga kirgundek bo‘ladir. Sovchilar ersa mundog‘ uyatsiz qizdan alhazar o‘qushib jo‘naydirlar. Albatta ota-onaning bunga qarshi choralari qarg‘ish va ranjishdan nariga o‘tolmaydir. Og‘asi Azimbekning Xushro‘y ustiga ko‘targan mushti ham «nega meni urasiz, men falonlik qildimmi?» degan haqlik so‘z bilan darmonsizlanadir.
+Xushro‘yning erga tegishi ham o‘ziga o‘xshash favqulodda bo‘lg‘an edi. Masalan aksariyat qizlarimiz ota-ona kimni muvofiq ko‘rsa, shunga tegishka majburdirlar. Lekin Xushro‘yniki mundog‘ bo‘lmadi. Xushro‘y o‘n sakkiz yoshka yetkandan keyin unga sovchilar kela boshlaydirlar. Tabiiy Xushro‘yning fe’lini yaxshi bilgan ota-ona uning ra’yini olmasdan turib bir ish qilmoqdan qo‘rqadirlar. Olim ponsadboshig‘a ma’qul bo‘lg‘an necha yigitlar, Mohira oyimg‘a yoqg‘an qancha tegu taxtlik xonadonlar Xushro‘y tomonidan rad qilina boradir. «Falonchining o‘g‘limi?» deb so‘raydir Xushro‘y va onasidan javob kutmay: «xudoy ko‘tarsin erni. O‘shanga tekkanimdan ko‘ra, qaro yerga tekkanim yaxshi!» deydir. Bir necha vaqt shu yo‘sun Xushro‘yning ra’yiga qarab er-xotin zerikadirlarda, o‘zlaricha bir joyga qudalashmoqchi bo‘ladirlar. Ularning andishasini bilgan Xushro‘y boshda bunga qarshi bir narsa demaydir. Ammo uzil-kesil fotiha o‘qub, qudalashish uchun uylariga kelgan sovchi va quda xotinlarning oldilarig‘a kelib betlariga aytadir: «Hali men ersirab qolg‘anim yo‘q, fotiha o‘qub tashvish chekmay uylaringga jo‘nay beringlar». Mohira oyim bu yuzsizlikdan yer yorilsa yerga kirgundek bo‘ladir. Sovchilar ersa mundog‘ uyatsiz qizdan alhazar o‘qushib jo‘naydirlar. Albatta ota-onaning bunga qarshi choralari qarg‘ish va ranjishdan nariga o‘tolmaydir. Og‘asi Azimbekning Xushro‘y ustiga ko‘targan mushti ham «nega meni urasiz, men falonlik qildimmi?» degan haqlik so‘z bilan darmonsizlanadir.
 
-Shu voqi’adan so‘ng sovchilar oyoqi uziladir. Xush-ro‘y uchun hech kim og‘iz solmay qo‘yadir. Chunki boyag‘i sovchilar bu favqulodda muomalani ko‘ringan biravga doston qilib o‘quydirlar. Mohira oyim ta’naga til ochadir: «Endi dunyodan ersiz o‘tasan, qizim!» Lekin Xushro‘y hanuz pinagini buzmaydir: «Er qurib ketkan emasdir, xohlasam ertagayoq erga tega olaman», deydir.
+Shu voqi’adan so‘ng sovchilar oyoqi uziladir. Xushro‘y uchun hech kim og‘iz solmay qo‘yadir. Chunki boyag‘i sovchilar bu favqulodda muomalani ko‘ringan biravga doston qilib o‘quydirlar. Mohira oyim ta’naga til ochadir: «Endi dunyodan ersiz o‘tasan, qizim!» Lekin Xushro‘y hanuz pinagini buzmaydir: «Er qurib ketkan emasdir, xohlasam ertagayoq erga tega olaman», deydir.
 
-O‘rtadan bir necha vaqt o‘tib Azimbekning o‘rtoqla-ridan bo‘lgan Nusratbek otlig‘ bir beknikidan xotin ustiga sovchilar keladir. Mohira oyim eridan fikr so‘rash o‘rnig‘a qizig‘a arz qiladir va Xushro‘y munga qolganda quloq qoqmaydir. Bu roziliqni eshitib otasi va og‘asi juda so‘yinishadirlar. Zero Nusratbek beklar ichida obro‘likroq kishining o‘g‘li va hozirgi tutib turg‘an ishi ham ancha dong‘lik bo‘ladir. Shuning uchun uning xotinliq bo‘lish kamchiligi ham e’tiborg‘a olinmaydir. Fotihaning ikkinchi haftasi to‘y-nikohlari bo‘lib, Xushro‘yning Nusratbek bilan chodirda qilg‘an birinchi muomalasidan til biriktirib erga tekkani xotinlarg‘a ma’lum bo‘ladir.
+O‘rtadan bir necha vaqt o‘tib Azimbekning o‘rtoqlaridan bo‘lgan Nusratbek otlig‘ bir beknikidan xotin ustiga sovchilar keladir. Mohira oyim eridan fikr so‘rash o‘rnig‘a qizig‘a arz qiladir va Xushro‘y munga qolganda quloq qoqmaydir. Bu roziliqni eshitib otasi va og‘asi juda so‘yinishadirlar. Zero Nusratbek beklar ichida obro‘likroq kishining o‘g‘li va hozirgi tutib turg‘an ishi ham ancha dong‘lik bo‘ladir. Shuning uchun uning xotinliq bo‘lish kamchiligi ham e’tiborg‘a olinmaydir. Fotihaning ikkinchi haftasi to‘y-nikohlari bo‘lib, Xushro‘yning Nusratbek bilan chodirda qilg‘an birinchi muomalasidan til biriktirib erga tekkani xotinlarg‘a ma’lum bo‘ladir.
 
 Xushro‘y chodirdan chiqmasdanoq choy tashib, xizmat qilib yurgan kundashiga kesatuq bilan hujum boshlaydir. Ikkinchi va uchunchi kunlarda to‘ppa-to‘g‘ri kundash ustiga sapchiydir. Hafta, o‘n kun o‘tmasdan erini o‘z tomonig‘a og‘ishdirib kundashi  yonig‘a kirgizmayoq qo‘yadir. Ikkinchi va uchunchi haftalarda o‘choqboshini o‘z qo‘lig‘a olib kundashini ikkita yosh bolasi bilan tomoq vajidan ham siqa boshlaydir. Nusratbek bo‘lsa ko‘chaga chiqg‘anda beklik da’vosini qilib, uyiga kirganda Xushro‘ybekka mute’. Bechora katta xotin Xushro‘yning doimiy hujumiga mahkum qolib, eridan loaqal ikkita go‘daklari yuzi uchun bo‘lsin marhamat ko‘rmay azoblanadir. Ikkinchi oylardan boshlab Xushro‘y kundashini bo‘g‘ib urish odatini chiqaradir va o‘rim-o‘rim kundash sochini alafdek yulib olishdan ham tortinmaydir.
 
-Tamom jonidan to‘ygan bechora kundash uchunchi oyg‘a chidab borolmay eridan taloq so‘raydir. Noiloj Nusratbek ham unga javob berishka majbur bo‘ladir. Alamzada bechora ikki go‘dakni eriga tashlab ketmakchi bo‘lg‘anida Xushro‘ydan ochiqchasig‘a shu gapni eshitadir: «Itdan bo‘lg‘an qurbonliqqa yaramas! Bolalaringdan umidingni uzgan bo‘lsang, itbachchala-ringni bu uyda qoldir!» Xushro‘yning og‘zidan chiqg‘an bu tahdid bechora onaning yuragini uyushdiradir. Darhaqiqat, Xushro‘yning bu ishdan ham toymaslig‘ini aniq bilib, yig‘lay-yig‘lay bolalarini o‘zi bilan birga olib ketadir.
+Tamom jonidan to‘ygan bechora kundash uchunchi oyg‘a chidab borolmay eridan taloq so‘raydir. Noiloj Nusratbek ham unga javob berishka majbur bo‘ladir. Alamzada bechora ikki go‘dakni eriga tashlab ketmakchi bo‘lg‘anida Xushro‘ydan ochiqchasig‘a shu gapni eshitadir: «Itdan bo‘lg‘an qurbonliqqa yaramas! Bolalaringdan umidingni uzgan bo‘lsang, itbachchalaringni bu uyda qoldir!» Xushro‘yning og‘zidan chiqg‘an bu tahdid bechora onaning yuragini uyushdiradir. Darhaqiqat, Xushro‘yning bu ishdan ham toymaslig‘ini aniq bilib, yig‘lay-yig‘lay bolalarini o‘zi bilan birga olib ketadir.
 
 Xushro‘y uch oy ichida tomir yoyib qolg‘an bir oilani ildizi bilan yulqib tashlab tinchiydir. Mundan boshqa Nusratbek kabi bir odamni ham o‘z ishoratiga qaratadir.
 
-Endi yetti-sakkiz yil bor, ul o‘z kayficha yashab ke-ladir. Har narsadan ham mamnun, biroq... Shuncha muddatdan beri ona bo‘lolmag‘anidan xafa, hamma qayg‘u hasrati ana shu tug‘masliqda. Mundan ikki yilcha burun eri Nusratbek: «Olti yildan beri tug‘maysan, ko‘r-satmagan tovuping qolmadi. Endi nima qilamiz?» deb kulgan edi, Xushro‘y erining maqsadi nima ekanini payqab: «Bolasiz kishi dunyoda turolmaydirg‘an bo‘lsa, bir oz zaharni boshlab sizga beraman, undan keyin o‘zim yeyman!» dedi. Shundan keyin Nusratbek mundog‘ gapni ikkinchi gapirmay qo‘ydi. Darhaqiqat, Xush-ro‘yning bu so‘zini hazil deb bo‘lmas edi.
+Endi yetti-sakkiz yil bor, ul o‘z kayficha yashab keladir. Har narsadan ham mamnun, biroq... Shuncha muddatdan beri ona bo‘lolmag‘anidan xafa, hamma qayg‘u hasrati ana shu tug‘masliqda. Mundan ikki yilcha burun eri Nusratbek: «Olti yildan beri tug‘maysan, ko‘rsatmagan tovuping qolmadi. Endi nima qilamiz?» deb kulgan edi, Xushro‘y erining maqsadi nima ekanini payqab: «Bolasiz kishi dunyoda turolmaydirg‘an bo‘lsa, bir oz zaharni boshlab sizga beraman, undan keyin o‘zim yeyman!» dedi. Shundan keyin Nusratbek mundog‘ gapni ikkinchi gapirmay qo‘ydi. Darhaqiqat, Xushro‘yning bu so‘zini hazil deb bo‘lmas edi.
 
 # 55. Esini kirgizdi
 
-«Kundashlik uyda kunda janjal» deganlar. Albatta buni aytkuchi kishi o‘ylamasdan va bilmasdan aytmagandir. Jilla, har kuni janjal bo‘lmag‘anda ham haftada, o‘n kunda bir to‘polon chiqmasa albatta kundashni kundash, deb bo‘lmas. Nega desangiz, bizning ba’zi bir kundashsiz, chiqitsiz oilalarda ham ikki, uch kunda tovoq-qoshiq sinib, tog‘ora yangilanganini har qaysimiz bila-miz, bas, endi kundashlik oilalarimizga kelganda-chi, albatta yuqoridag‘i — «kundashlik uyda kunda janjal» maqolini to‘g‘rig‘a, chinga chiqarmasdan chora yo‘q.
+«Kundashlik uyda kunda janjal» deganlar. Albatta buni aytkuchi kishi o‘ylamasdan va bilmasdan aytmagandir. Jilla, har kuni janjal bo‘lmag‘anda ham haftada, o‘n kunda bir to‘polon chiqmasa albatta kundashni kundash, deb bo‘lmas. Nega desangiz, bizning ba’zi bir kundashsiz, chiqitsiz oilalarda ham ikki, uch kunda tovoq-qoshiq sinib, tog‘ora yangilanganini har qaysimiz bilamiz, bas, endi kundashlik oilalarimizga kelganda-chi, albatta yuqoridag‘i — «kundashlik uyda kunda janjal» maqolini to‘g‘rig‘a, chinga chiqarmasdan chora yo‘q.
 
 Men — yozg‘uchi, «O‘tkan kunlar» hikoyalarini otam marhumdan necha qaytalab eshitsam ham zerikmas edim, faqat bir joyigina meni zeriktirar edi. Bu kun men shu «O‘tkan kunlar»ni qalamga olganimda ham o‘sha o‘zimni zeriktirgan faslini tashlab o‘tishka majbur bo‘ldim. Darhaqiqat, o‘z oramizda kundash janjalini kim bilmasin? Arzimagan gap ustida dunyo buzg‘an kundash to‘polonlari kimning qulog‘ig‘a yoqsin? O‘qug‘uchining qimmatlik vaqtini ayag‘animdek, qalamni ham bu g‘idi-bididan ozod qilishni muvofiq ko‘rdim. Meni kechirsinlar.
 
@@ -7890,7 +7890,7 @@ Zaynab xafaligi oshqan kezlarda qarindosh-urug‘lari-nikiga yurib chigilini yes
 
 Xushro‘y singlisini o‘tqazib cho‘risiga choy buyurdi. Fotihadan keyin «pochcham eson, omonmilar?» deb so‘rag‘uchi singlisiga:
 
-— Pochchang o‘lsin! — dedi achchig‘lanib Xush-ro‘y,— Najmiddinbek deganning dalasiga ketkan edi. To‘rt kundan beri dovu daraksiz, o‘ldimi, qoldimi — bilmayman. Zaynab uch-to‘rt oyning ichida kishi tanimasliq holga tushkan edi. Ilgarigi to‘lalig‘ining yarmisini yo‘qotqanidek tusiga qarimsiqlik kirgan, ko‘z harakatida ham bir besaranjomliq zohir va bularning ustiga har qachon unda ko‘rilgan «og‘irliq» o‘rniga asabiylikka yaqin bir vaziyat o‘lturg‘andek edi. Zaynab egachisining haligi gapiga rizosizliq bildirdi:
+— Pochchang o‘lsin! — dedi achchig‘lanib Xushro‘y,— Najmiddinbek deganning dalasiga ketkan edi. To‘rt kundan beri dovu daraksiz, o‘ldimi, qoldimi — bilmayman. Zaynab uch-to‘rt oyning ichida kishi tanimasliq holga tushkan edi. Ilgarigi to‘lalig‘ining yarmisini yo‘qotqanidek tusiga qarimsiqlik kirgan, ko‘z harakatida ham bir besaranjomliq zohir va bularning ustiga har qachon unda ko‘rilgan «og‘irliq» o‘rniga asabiylikka yaqin bir vaziyat o‘lturg‘andek edi. Zaynab egachisining haligi gapiga rizosizliq bildirdi:
 
 — Noshukur ekansiz, opa, — dedi, — pochchamdan nolishingiz yaxshi emas, sizning ham boshingizg‘a manim kunimni solsa nima qilar edingiz?
 
@@ -7948,7 +7948,7 @@ Xushro‘yning rahmsiz muhokamasidan oqg‘an bu haqiqatlar Zaynabni yig‘latdi
 
 — Sening yeringda bo‘lsam bilasanmi nima qilar edim, Zaynab, — dedi Xushro‘y, — dunyosini ost-ust qilar edim, bir tomchi yoshimni yuz tomchi zahar bilan qo‘shib tashlar edim.
 
-Zaynab keyingi gap bilan egachisining yuziga ko‘ta-rilib qaradi va Xushro‘yning yuzida zolimona bir istehzo ko‘rdi.
+Zaynab keyingi gap bilan egachisining yuziga ko‘tarilib qaradi va Xushro‘yning yuzida zolimona bir istehzo ko‘rdi.
 
 — Yaxshi, — dedi Zaynab bir xil siniq tovushda, — hamma do‘stlaringiz sizga dushman bo‘lsin, uch yildan beri sizning so‘zingizni aytib yoningizda kelgan qayin onangiz ham dushmaningiz yonig‘a o‘tsin: hatto sizni tuqg‘an ota-onangiz ham «sabr qil, bolam!» deb quruq so‘z aytib o‘ltursinlar... Bas, shu holatda siz yig‘lamay nima qilar edingiz?
 
@@ -7982,7 +7982,7 @@ Xushro‘y:
 
 — Erdan chiqg‘anlar qanday qilsa, sen ham shunday qilasan!
 
-Zaynab javob bermadi. Cho‘ri xotin o‘rtag‘a dastur-xon yozib choy keltirdi, Xushro‘y xizmatchini o‘choqboshi yumishlariga buyurib choyni o‘zi quydi.
+Zaynab javob bermadi. Cho‘ri xotin o‘rtag‘a dasturxon yozib choy keltirdi, Xushro‘y xizmatchini o‘choqboshi yumishlariga buyurib choyni o‘zi quydi.
 
  — Dasturxonga qara, Zaynab!
 
@@ -8020,7 +8020,7 @@ Xushro‘y kuldi:
 
 — Ya’ni rohatini buzaversang, ering seni qo‘yar?..
 
-Zaynab bu haqiqat oldida o‘ylanib qoldi. Xushro‘y o‘zining vahshiy ko‘zlari bilan singlisiga qarab kulimsi-rar edi. Bu kulimsirash orasi «qo‘lingdan nima keladi?» degandek bo‘lar edi. Zaynabning tusi shu choqg‘acha ko‘rilmagan ravishda o‘zgarib ketdi. Negadir tinmay oqib turg‘an ko‘z yoshisi ham quridi va tovshida ham hanuz eshitilmagan keskin bir ohang bor edi:
+Zaynab bu haqiqat oldida o‘ylanib qoldi. Xushro‘y o‘zining vahshiy ko‘zlari bilan singlisiga qarab kulimsirar edi. Bu kulimsirash orasi «qo‘lingdan nima keladi?» degandek bo‘lar edi. Zaynabning tusi shu choqg‘acha ko‘rilmagan ravishda o‘zgarib ketdi. Negadir tinmay oqib turg‘an ko‘z yoshisi ham quridi va tovshida ham hanuz eshitilmagan keskin bir ohang bor edi:
 
 — Esimni kiritdingiz, opa, — dedi, — rahmat sizga.
 
@@ -8028,9 +8028,9 @@ Zaynab bu haqiqat oldida o‘ylanib qoldi. Xushro‘y o‘zining vahshiy ko‘zl
 
 # 56. Oy-kuni yaqin edi
 
-Kumushning oy-kuni yaqin edi. Nabiralik bo‘la-dirg‘an O‘zbek oyimning ishi boshidan oshqan, Kumushning oyi tug‘masdanoq ul beshik yasatish bilan mashg‘ul edi. Doyacha kim, aqiqaga nechta qo‘y kerak, nechanchi kunda to‘y o‘tkaziladir, nechta erkak, nechta xotin aytiladir va kimlar? Mana shuningdek masalalar bilan O‘zbek oyimning miyasi juda shishkan edi. Kumushda ko‘rilgan ba’zi nishonalarga binoan nabirasining o‘g‘ul bo‘lishida shubha qilmas — «o‘g‘ul tug‘asan, Kumush, men ham Otabekni senga o‘xshash yengil ko‘targan edim», der edi. Kumushni xizmatdan bo‘shatilib ba’zi o‘choq-boshi yumishlarini Zaynab idorasiga topshirilg‘anig‘a endi bir oylab bor.
+Kumushning oy-kuni yaqin edi. Nabiralik bo‘ladirg‘an O‘zbek oyimning ishi boshidan oshqan, Kumushning oyi tug‘masdanoq ul beshik yasatish bilan mashg‘ul edi. Doyacha kim, aqiqaga nechta qo‘y kerak, nechanchi kunda to‘y o‘tkaziladir, nechta erkak, nechta xotin aytiladir va kimlar? Mana shuningdek masalalar bilan O‘zbek oyimning miyasi juda shishkan edi. Kumushda ko‘rilgan ba’zi nishonalarga binoan nabirasining o‘g‘ul bo‘lishida shubha qilmas — «o‘g‘ul tug‘asan, Kumush, men ham Otabekni senga o‘xshash yengil ko‘targan edim», der edi. Kumushni xizmatdan bo‘shatilib ba’zi o‘choqboshi yumishlarini Zaynab idorasiga topshirilg‘anig‘a endi bir oylab bor.
 
-O‘zbek oyim nabira masalasida qancha xursand bo‘lsa, Otabek shunchalik xafa, chunki Kumushni ko‘rgan sayin usta Alim foji’asini xotirlar edi. Yusufbek hoji ma’lum aldanishdan so‘ng yurt ishidan qo‘l yuvg‘an, ko‘b vaqtini mehmonxonada «Qur’on» va «Daloyil» o‘qub kechirar, kundash orasi buzilib, o‘rtadan so‘z chiqg‘anini goho eshitsa, ikkala kelinni o‘z oldig‘a chaqirtirib, ularni qator o‘tqazar edi. Avvalo Kumushdan o‘pka qilib: «Oyim, har nima siz kattasiz, Zaynab yosh, kattadan-kichikka shafqat lozim, mundog‘ yaxshi emas!» va Zaynabka qarab: «Bolam Zaynab otin! Sizdan hali yoshlik g‘ururi ketmagan, lekin manim bolam bo‘lg‘an-lig‘ingizni siz ham unutmang!» der va shuning singari yumshoq gaplardan keyin ikkisini duo qilib bir-birisiga salom berdirar — «ana, shundog‘ bo‘lsin, opoq qizlarim!» deb ketishka ruxsat berar edi. Ular ketkandan  keyin albatta O‘zbek oyim eri yonig‘a kirar, hoji bo‘lsa xotinig‘a sizsirab: «Siz ikki kelin ushlashni bilmabsiz, Zaynabka jabr qilg‘an ko‘rinasiz, ayniqsa Zaynabning ko‘ngliga qarashingiz kerak, Otabekka ham nasihatingiz lozim!» der edi. O‘zbek oyim shunday kezlarda Kumushning yonini olib «Zaynabni xudoy ko‘tarsin, ayb o‘zida...» deya boshlasa, hoji uning og‘zini arang to‘xtatur: «Sekin-sekin, uyat! Qayin ona deganning adl turishi lozim. Zaynab siz bilan manim orzu havasimiz emasmidi?»
+O‘zbek oyim nabira masalasida qancha xursand bo‘lsa, Otabek shunchalik xafa, chunki Kumushni ko‘rgan sayin usta Alim foji’asini xotirlar edi. Yusufbek hoji ma’lum aldanishdan so‘ng yurt ishidan qo‘l yuvg‘an, ko‘b vaqtini mehmonxonada «Qur’on» va «Daloyil» o‘qub kechirar, kundash orasi buzilib, o‘rtadan so‘z chiqg‘anini goho eshitsa, ikkala kelinni o‘z oldig‘a chaqirtirib, ularni qator o‘tqazar edi. Avvalo Kumushdan o‘pka qilib: «Oyim, har nima siz kattasiz, Zaynab yosh, kattadan-kichikka shafqat lozim, mundog‘ yaxshi emas!» va Zaynabka qarab: «Bolam Zaynab otin! Sizdan hali yoshlik g‘ururi ketmagan, lekin manim bolam bo‘lg‘anlig‘ingizni siz ham unutmang!» der va shuning singari yumshoq gaplardan keyin ikkisini duo qilib bir-birisiga salom berdirar — «ana, shundog‘ bo‘lsin, opoq qizlarim!» deb ketishka ruxsat berar edi. Ular ketkandan  keyin albatta O‘zbek oyim eri yonig‘a kirar, hoji bo‘lsa xotinig‘a sizsirab: «Siz ikki kelin ushlashni bilmabsiz, Zaynabka jabr qilg‘an ko‘rinasiz, ayniqsa Zaynabning ko‘ngliga qarashingiz kerak, Otabekka ham nasihatingiz lozim!» der edi. O‘zbek oyim shunday kezlarda Kumushning yonini olib «Zaynabni xudoy ko‘tarsin, ayb o‘zida...» deya boshlasa, hoji uning og‘zini arang to‘xtatur: «Sekin-sekin, uyat! Qayin ona deganning adl turishi lozim. Zaynab siz bilan manim orzu havasimiz emasmidi?»
 
 Ammo nabira masalasidagi O‘zbek oyimning ba’zi bir quyushqondan tashqari harakatlarini ham bosquchi yana hoji edi: «Zaynab bor, Zaynabni unutdingizmi. O‘z keliningiz Zaynabni!»
 
@@ -8038,15 +8038,15 @@ Mundan o‘n besh kuncha ilgari Kumush onasig‘a bir xat yozg‘an edikim, aham
 
 «Onajon, kuyavingizning yozg‘anlaridan tashqari men sizga shu bilan oltinchi xat yozdim. Ammo sizdan uchta va dadamdan ikkita xat oldim. Ayniqsa dadamning keyingi xatidagi qora xabar bilan dori dunyo ko‘zimga toraydi. O‘lim haq, ammo bechora buvim jon berar ekan, yonida turib duosini olib qolmag‘anim uchun ko‘b hasrat chekdim. Ayniqsa musofirchiligim yomon asar qildi. Ko‘z yoshlarim bilan yuzimni yuvdim. Bu kun beshinchi kundan beri rahmatlik buvim arvohig‘a atab qur’on boshladim, xatim qilib bag‘ishlayman. Xudo g‘ariqi rahmat qilsin, sizga sabr bersin. Endi musofir qizingizning baxtiga siz o‘lmang, omin.
 
-Ba’da ma’lum bo‘lsinki, alhamdulilloh kuyavingiz va qudalaringiz salomatdirlar va ularning soyalarida men qizingiz ham o‘ynab-kulib yuribman. Sizni va otamni juda sog‘indim, agarda og‘ir oyoq bo‘lmasam edi, qish bo‘lishig‘a qaramasdan Marg‘ilong‘a jo‘nar edim. Qudangiz — qayin onamning so‘ziga qarag‘anda, kelasi oyg‘a ko‘zim yorir emish. Qudangiz meni na yerga va na ko‘kka ishonadir, o‘n besh kundan beri qo‘limni sovuq suvga ham urdirmay qo‘ydi. O‘zi go‘yoki to‘yga hozir-lang‘andek beshik yasab, sarpa tikib yuriydir... Manim bo‘lsa nima uchundir yuragimda bir qo‘rquv bor... O‘tkan xatlarimda kundashim bilan mirosamiz kelishmay turganini kulguluk tarzida yozg‘an edim. Nafsilamrda ersa, oramiz juda buzilg‘an, men ham o‘shal vaqtlarda chin kundashlik to‘nini kiygan edim. Zaynabning bitmas xusumati esa g‘olibo manim ikki qatlig‘im oshkor bo‘lg‘an kundan boshlandi. Sizning boshingizdan kundashlik savdosi o‘tmagan bo‘lsa ham tushunsangiz kerak: biz ikav agar qo‘yib bersalar go‘yo birbirimizni yeb-ichmakchi edik... U kunlardagi holimdan o‘zimga endi hisob berishka ham uyalaman... Yaxshiki, bizning mojarolardan qayin otam juda siyrak xabardor bo‘ldi.
+Ba’da ma’lum bo‘lsinki, alhamdulilloh kuyavingiz va qudalaringiz salomatdirlar va ularning soyalarida men qizingiz ham o‘ynab-kulib yuribman. Sizni va otamni juda sog‘indim, agarda og‘ir oyoq bo‘lmasam edi, qish bo‘lishig‘a qaramasdan Marg‘ilong‘a jo‘nar edim. Qudangiz — qayin onamning so‘ziga qarag‘anda, kelasi oyg‘a ko‘zim yorir emish. Qudangiz meni na yerga va na ko‘kka ishonadir, o‘n besh kundan beri qo‘limni sovuq suvga ham urdirmay qo‘ydi. O‘zi go‘yoki to‘yga hozirlang‘andek beshik yasab, sarpa tikib yuriydir... Manim bo‘lsa nima uchundir yuragimda bir qo‘rquv bor... O‘tkan xatlarimda kundashim bilan mirosamiz kelishmay turganini kulguluk tarzida yozg‘an edim. Nafsilamrda ersa, oramiz juda buzilg‘an, men ham o‘shal vaqtlarda chin kundashlik to‘nini kiygan edim. Zaynabning bitmas xusumati esa g‘olibo manim ikki qatlig‘im oshkor bo‘lg‘an kundan boshlandi. Sizning boshingizdan kundashlik savdosi o‘tmagan bo‘lsa ham tushunsangiz kerak: biz ikav agar qo‘yib bersalar go‘yo birbirimizni yeb-ichmakchi edik... U kunlardagi holimdan o‘zimga endi hisob berishka ham uyalaman... Yaxshiki, bizning mojarolardan qayin otam juda siyrak xabardor bo‘ldi.
 
 Shundog‘ ham bo‘lsa bu janjallar goho uning qulog‘ig‘a yetib qolar va biz ikki yov uning oldig‘a chaqirilib nasihatini eshitar va lekin yana yomonlig‘imizdan qolmas edik. Siz ranjisangiz ham aytay: qayin otamni o‘z dadamdan ham yaxshi ko‘raman. Bu yaxshi ko‘rishim kuyavingizning dadasi bo‘lg‘ani uchun emas, balki uning nur ichiga cho‘milg‘andek bo‘lib ko‘ringan siymosini, oyim deb xitob qilg‘andagi muloyim, beozor va muassir so‘zini yaxshi ko‘raman. Ul nasihat uchun og‘iz ochsa vujudim erib ketkandek va bir turluk uxlab huzurlang‘andek. Qisqasi, Zaynab bilan janjallashishning o‘zi bir huzur va janjaldan bo‘shalg‘ach, qayin otamning qarshisig‘a o‘lturib nasihat eshitish undan ham yaxshi huzur... Siz manim telba so‘zlarimdan achchig‘lanmang. Agar bu gapimning to‘g‘rilig‘ini bilmakchi bo‘lsangiz, Toshkand kelingizda, qayin otamning nasihatini o‘z qulog‘ingiz bilan eshiting-da, undan keyin so‘zimga qiymat bering.
 
-Shu yo‘sun Zaynab bilan uyatsizcha ko‘b olishdiq, bu it-mushuklikdan biz zerikmasakda, kuyavingizning jonidan to‘ydirayozdiq. Mundan bir muncha ilgari ul biz ikki kundashning yuzimizga: «Agar shu holda davom etabersalaring ikavlaringga ham barobar javob berib quti-laman!» dedi. Uning bu tahdidi ikkimizga emas, balki bittamizgagina xos edi. Men bu tahdiddan albatta qo‘rqmadim, ammo «Zaynab tushunib  qolmasa yaxshi edi», deb qo‘rqdim. Darvoqi’ natija men qo‘rqqancha bo‘ldi. Zaynab bu tahdiddan so‘ng onasining uyiga arazlagannamo ketib qoldi. Ulardan ham yaxshig‘ina dakki yegan bo‘lsa kerak, bir necha kundan so‘ng yovoshqina bo‘lib qaytib keldi. Endi shu voqi’aga ikki oy chamasi vaqt o‘tdi va lekin oramizdan janjal chiqmadi. Men jo‘rttaga ba’zi gaplarni teskarilikka olib ko‘rsam ham ul churq etmaydir. Uning bu holi ersa manim uchun yaxshi emas, ul yana ko‘b vaqt bizning oramizda tikan bo‘lmoqchi...
+Shu yo‘sun Zaynab bilan uyatsizcha ko‘b olishdiq, bu it-mushuklikdan biz zerikmasakda, kuyavingizning jonidan to‘ydirayozdiq. Mundan bir muncha ilgari ul biz ikki kundashning yuzimizga: «Agar shu holda davom etabersalaring ikavlaringga ham barobar javob berib qutilaman!» dedi. Uning bu tahdidi ikkimizga emas, balki bittamizgagina xos edi. Men bu tahdiddan albatta qo‘rqmadim, ammo «Zaynab tushunib  qolmasa yaxshi edi», deb qo‘rqdim. Darvoqi’ natija men qo‘rqqancha bo‘ldi. Zaynab bu tahdiddan so‘ng onasining uyiga arazlagannamo ketib qoldi. Ulardan ham yaxshig‘ina dakki yegan bo‘lsa kerak, bir necha kundan so‘ng yovoshqina bo‘lib qaytib keldi. Endi shu voqi’aga ikki oy chamasi vaqt o‘tdi va lekin oramizdan janjal chiqmadi. Men jo‘rttaga ba’zi gaplarni teskarilikka olib ko‘rsam ham ul churq etmaydir. Uning bu holi ersa manim uchun yaxshi emas, ul yana ko‘b vaqt bizning oramizda tikan bo‘lmoqchi...
 
 Kelasi oydan juda yuragim uyushadir... Kechalari ko‘kka qarab kelasi oy shu kunlarda yorug‘ dunyoda bormanmi, yo‘qmanmi deyman... Oysha buvim marhum bo‘lmag‘anda shu oy ichi o‘zingiz Toshkandga yetib kelar edingiz. Aza hamma vaqt topiladi desangiz, qizingizning ko‘ngli uchun hali ham kelganingiz yaxshi. Dadamga manim arzimni aytsangiz, albatta qaytarmas. Mendan dadamga behad salom. Kelasi oydan qo‘rqaman... Ko‘rishalmasak mendan rozi bo‘ling, dadam va boshqa yoru do‘slar ham. Kumush yozdim. Toshkand, 1269-inchi yil 1-qavs oyida».
 
-Kumush o‘z xatida yozg‘anidek, darhaqiqat, Zaynab shu keyingi kunlarda yovoshka tortqan, o‘n og‘izg‘a bir og‘iz so‘z qaytarmas, tinchkina, muloyimgina, ya’ni mundan bir yil burung‘icha edi. Qayin ona tarafidan «Opangning ko‘zi yorir vaqti yetdi, o‘choqboshi ishla-ringni endi o‘z qo‘lingg‘a ol!» deb qiling‘an taklifni mamnuniyat bilan qabul etib, hatto Oybodoq onani ham o‘choqboshi yumishidan xalos eta yozg‘an, unga faqat havli supurish, uy yig‘ish va shunga o‘xshash mayda ishlarnigina qoldirg‘an edi. Zaynabdagi bu o‘zgarish faqat haligi taraf bilangina qolmay, eri to‘g‘risida ham shundog‘ edi. Otabek o‘z yonig‘a kirsa — kirdingmi demas va kirmasa — kirmading demas edi. Erining ba’zi bir samimiyati qorong‘uroq muomalalariga qarshi Zaynab ham muhmalrak qilib kulib qo‘yar edi.
+Kumush o‘z xatida yozg‘anidek, darhaqiqat, Zaynab shu keyingi kunlarda yovoshka tortqan, o‘n og‘izg‘a bir og‘iz so‘z qaytarmas, tinchkina, muloyimgina, ya’ni mundan bir yil burung‘icha edi. Qayin ona tarafidan «Opangning ko‘zi yorir vaqti yetdi, o‘choqboshi ishlaringni endi o‘z qo‘lingg‘a ol!» deb qiling‘an taklifni mamnuniyat bilan qabul etib, hatto Oybodoq onani ham o‘choqboshi yumishidan xalos eta yozg‘an, unga faqat havli supurish, uy yig‘ish va shunga o‘xshash mayda ishlarnigina qoldirg‘an edi. Zaynabdagi bu o‘zgarish faqat haligi taraf bilangina qolmay, eri to‘g‘risida ham shundog‘ edi. Otabek o‘z yonig‘a kirsa — kirdingmi demas va kirmasa — kirmading demas edi. Erining ba’zi bir samimiyati qorong‘uroq muomalalariga qarshi Zaynab ham muhmalrak qilib kulib qo‘yar edi.
 
 * * *
 
@@ -8082,7 +8082,7 @@ Otabek mehmonxonaga yaqinlashishi bilan chaqaloq yig‘isini eshitib ixtiyorsiz 
 
 — O‘zi?..
 
-— O‘zi yaxshi, xotirjam bo‘l, — dedi O‘zbek oyim, orqasig‘a qaytdi. Otabek ketiga burilib tashqari yo‘lak-dan kirguchi dadasi bilan Hasanali sharpasini oldi va o‘ylanib to‘xtadi. Ayniqsa hozirgi paytda dadasi bilan to‘qnashish uning uchun bir oz o‘ngg‘aysizroq tuyulgan edi. Shu yo‘sun bir muncha vaqt yo‘lakda turib, so‘ngra ichkariga tomon yurdi. Zaynabning uyiga o‘tar ekan, bir necha qayta Kumush yotqan uy tarafka qarab oldi.
+— O‘zi yaxshi, xotirjam bo‘l, — dedi O‘zbek oyim, orqasig‘a qaytdi. Otabek ketiga burilib tashqari yo‘lakdan kirguchi dadasi bilan Hasanali sharpasini oldi va o‘ylanib to‘xtadi. Ayniqsa hozirgi paytda dadasi bilan to‘qnashish uning uchun bir oz o‘ngg‘aysizroq tuyulgan edi. Shu yo‘sun bir muncha vaqt yo‘lakda turib, so‘ngra ichkariga tomon yurdi. Zaynabning uyiga o‘tar ekan, bir necha qayta Kumush yotqan uy tarafka qarab oldi.
 
 — O‘g‘ul muborak bo‘lsin!
 
@@ -8130,13 +8130,13 @@ Zaynab kuldi:
 
 Otabekning yuragi juda uyushib ketdi. Hatto kundashini parishoni xotir qilg‘an bu gap Otabekka qandog‘ ta’sir qilishi ko‘b tafsilga muhtoj emas. Bu to‘g‘rida Zaynabka yana savol tashlab tafsilot olishdan qo‘rqdi, ham uzoq o‘lturolmadi. Choyini naridan-beri ichib, o‘runini to‘shatib yotdi. Zaynab sham’ni o‘chirdi. Hali yotmoqqa vaqt erta edi — Zaynab Kumushlik uyga — xotinlar oldig‘a chiqib ketdi.
 
-Otabek uxlash uchun yotqan bo‘lsa ham haligi gap uni ko‘z yumdirmay qo‘ydi, o‘ng, so‘l, chalqancha yotib boqar edi. Lekin Zaynabning «qiynalish ham gapmi?» jumlasi qulog‘i ostidan ketmas edi... Kumushning uyidan keti uzilmay kelib turg‘an xotinlarning g‘o‘ng‘ir-g‘o‘ng‘iri ham uning uyqusig‘a xalal berar va ora-chora go‘dakning yig‘lag‘an tovshi ham eshitilar edi. Bu ma’sum tovushqa qarshi unda bir xil yaqinliq — otaliq hissi qo‘zg‘alg‘andek bo‘lsa ham, ammo boshqa qora xayollar ichida tez yo‘qolur edi. Shu yo‘sun ivir-jivir, achchig‘ va chuchuk holat ichida uxlab ketdi. Bir-ikki kun mi-yonasidagi kechinmalar turlik rang bilan uning uyquliq dimog‘ida akslana boshladilar... Cho‘chib uyg‘ondi... Yonida Kumush... Zaynab yo‘q edi. Uyquliq ko‘zi bilan narigi uyga quloq soldi, hanuz boyag‘i tovushni eshitdi va o‘ng yonini bosib ko‘rpaga burkandi, mundan keyin tinch uxlab ketdi...
+Otabek uxlash uchun yotqan bo‘lsa ham haligi gap uni ko‘z yumdirmay qo‘ydi, o‘ng, so‘l, chalqancha yotib boqar edi. Lekin Zaynabning «qiynalish ham gapmi?» jumlasi qulog‘i ostidan ketmas edi... Kumushning uyidan keti uzilmay kelib turg‘an xotinlarning g‘o‘ng‘ir-g‘o‘ng‘iri ham uning uyqusig‘a xalal berar va ora-chora go‘dakning yig‘lag‘an tovshi ham eshitilar edi. Bu ma’sum tovushqa qarshi unda bir xil yaqinliq — otaliq hissi qo‘zg‘alg‘andek bo‘lsa ham, ammo boshqa qora xayollar ichida tez yo‘qolur edi. Shu yo‘sun ivir-jivir, achchig‘ va chuchuk holat ichida uxlab ketdi. Bir-ikki kun miyonasidagi kechinmalar turlik rang bilan uning uyquliq dimog‘ida akslana boshladilar... Cho‘chib uyg‘ondi... Yonida Kumush... Zaynab yo‘q edi. Uyquliq ko‘zi bilan narigi uyga quloq soldi, hanuz boyag‘i tovushni eshitdi va o‘ng yonini bosib ko‘rpaga burkandi, mundan keyin tinch uxlab ketdi...
 
 Tush ko‘rar edi: «Chamanda gullar ochilg‘an emish... Bu gulshan uning o‘ziniki emish... Ul rango-rang chechaklardan ko‘zini ololmas emish. Tevarakka kelgan yovdan xavf bor emish... Xanjarini ushlab yovg‘a qarshi chiqg‘an emish... Yov qochqan emish... Yov orasida onasi ham bor, otasi ham ko‘rinar emish... Qaytib chamanga kirsa bir sigir gulni bosib, yanchib o‘tlab yurg‘an emish... Bu holdan o‘zini unutkan va qo‘lidag‘i xanjari bilan sigirga yugirgan emish... Sigir emas — sariq sochlik albasti emish... Darmonsizlang‘an va xanjari qo‘lidan tushkan emish... Dunyoni qorong‘uliq bosqan emish...» Cho‘chib uyg‘ondi va o‘z yonida uxlab yotqan Zaynabni ko‘rdi. Haligi bosinqirashdan yuragi gup-gup urar va vujudini ter bosqan edi. Sekingina o‘ng yonig‘a ag‘darilib havli tomong‘a qarab yotdi. Uning ag‘darilishi bilan Zaynabning ko‘zi ohistag‘ina ochilib yana yopildi.
 
 Vaqt saharga yaqin, tevarakdagi xo‘rozlar ketma-ket qichqirar edilar. Yaqin oradag‘i objuvoz poyko‘pining zarbi yerni silkitib-silkitib to‘lqin berar edi. Narigi uyda yonib yotqan sham’ nuri daricha tirqishidan milt-milt ko‘zga ilinur, ammo ship etkan tovush eshitilmas edi. Ul qaytib uxlayolmadi. Kumushning kechagi qiynalishi to‘g‘risida xayollanib ketdi. Subh azoni aytilib, sekin-sekin tong yorib bordi, mahalla masjididan ham azon tovshi kelgach, ul tahorat olmoq uchun qo‘zg‘aldi.
 
-Kumushning yonig‘a kirish qulay bo‘lsin, deb no-nishtani Zaynabning uyida qildi. O‘zbek oyim tarafidan kirish uchun ruxsat berilgan edi. Choydan keyin doyacha Kumush yonidan bir oz vaqtg‘a chiqib turdi. To‘rga Kumush yotqizilg‘an, uning oyog‘ tomonida O‘zbek oyim chaqaloqni ko‘tarib o‘lturgan edi. Otabek kirganda o‘zining siniqg‘an yuzi, ichkariga botinqirag‘an ko‘zi bilan Kumush iljayib unga qaradi. Otabek tutilinqirab, «muborak bo‘lsin!» dedi. Kumush javob o‘rniga uyalib yuzini ko‘rpaga yashirdi. O‘zbek oyim:
+Kumushning yonig‘a kirish qulay bo‘lsin, deb nonishtani Zaynabning uyida qildi. O‘zbek oyim tarafidan kirish uchun ruxsat berilgan edi. Choydan keyin doyacha Kumush yonidan bir oz vaqtg‘a chiqib turdi. To‘rga Kumush yotqizilg‘an, uning oyog‘ tomonida O‘zbek oyim chaqaloqni ko‘tarib o‘lturgan edi. Otabek kirganda o‘zining siniqg‘an yuzi, ichkariga botinqirag‘an ko‘zi bilan Kumush iljayib unga qaradi. Otabek tutilinqirab, «muborak bo‘lsin!» dedi. Kumush javob o‘rniga uyalib yuzini ko‘rpaga yashirdi. O‘zbek oyim:
 
 — Berganga qulliq bo‘lsin, o‘ltur, — dedi.
 
@@ -8182,7 +8182,7 @@ Otabek eshik yonig‘a kelgandan so‘ng uydan bir necha xotin paranji yopinib c
 
 Kumush javob beralmadi.
 
-— Bilmadim... boyatdan beri to‘xtovsiz qusyapti, — dedi O‘zbek oyim. Qusib charchag‘an Kumush holsiz-lanib boshini yostiqqa tashladi. O‘qchib yoshlang‘an ko‘zlari bilan eriga qarab oldi.
+— Bilmadim... boyatdan beri to‘xtovsiz qusyapti, — dedi O‘zbek oyim. Qusib charchag‘an Kumush holsizlanib boshini yostiqqa tashladi. O‘qchib yoshlang‘an ko‘zlari bilan eriga qarab oldi.
 
 — Yoqmaydirg‘an xo‘rak bergansiz.
 
@@ -8204,7 +8204,7 @@ Hasanali ishini tashladi:
 
 — Keliningiz boyadan beri qusar emish.
 
-Hasanali tabibga yugurdi. Otabek qaytib uyga kirdi. Chaqaloqni Zaynab ko‘targan, Kumush hamon qus-moqda... Kumush holsizlanib o‘zini yostiqqa oldi. Qovoq ostlari ko‘kargan, yonig‘a kelgan Otabekka ham qaramoqqa majolsiz edi.
+Hasanali tabibga yugurdi. Otabek qaytib uyga kirdi. Chaqaloqni Zaynab ko‘targan, Kumush hamon qusmoqda... Kumush holsizlanib o‘zini yostiqqa oldi. Qovoq ostlari ko‘kargan, yonig‘a kelgan Otabekka ham qaramoqqa majolsiz edi.
 
 — Tuzikmisiz?
 
@@ -8250,7 +8250,7 @@ Nima deyishka ham hayron tabib:
 
 — Man... man... o‘zingiz o‘ylab ko‘ring-chi... Man darrav doru yuboray, darrav ichiring, tuzikmi? — dedi.
 
-— Bildim, bildim! — dedi bechora Otabek. — Zay-nab, Zaynab, Zaynab... Jalab!
+— Bildim, bildim! — dedi bechora Otabek. — Zaynab, Zaynab, Zaynab... Jalab!
 
 Yuboring, yuboring, darrav yuboring!
 
@@ -8274,7 +8274,7 @@ Zaynab yugurib uyga kirdi. Tusi murdadek oqarg‘an edi. Otabek Kumushni qo‘yi
 
 — Chiq, Zaynab, chiq! — dedi ul ham, — la’nat sendek xoting‘a!
 
-Zaynab chetlanib uydan chiqdi... Hoji Kumushning boshig‘a kelib o‘lturdi. Otabek va onasi oyog‘ ustida edilar, Kumushning ko‘zi yumiq, sochlari yuzi ustida pari-shon edi. Hoji o‘z qo‘li bilan sochlarni tuzatib Kumushning ko‘kimtil tovlang‘an yuzini ko‘rdi va manglayini bosdi...
+Zaynab chetlanib uydan chiqdi... Hoji Kumushning boshig‘a kelib o‘lturdi. Otabek va onasi oyog‘ ustida edilar, Kumushning ko‘zi yumiq, sochlari yuzi ustida parishon edi. Hoji o‘z qo‘li bilan sochlarni tuzatib Kumushning ko‘kimtil tovlang‘an yuzini ko‘rdi va manglayini bosdi...
 
 — Oyim... Oyim!.. — dedi hoji. Kumush ko‘zini ochib besaranjom unga nazar tashladi va tanib... qo‘zg‘almoqchi bo‘ldi.
 
@@ -8338,7 +8338,7 @@ Qutidor bilan hoji tushunisholmay bir-birlariga qarashdilar. Yo‘lakda turgan O
 
 — Xo‘sh!
 
-Marg‘ilong‘a jo‘naydirg‘an Hasanali gangib ko‘cha-ning o‘rtasidan hojig‘a qaradi. Hoji yo‘lakdagi oyimg‘a yer ostidan ko‘z qirini tashladi... Otabek ortig‘a qaramasdan aravani haydar edi...
+Marg‘ilong‘a jo‘naydirg‘an Hasanali gangib ko‘chaning o‘rtasidan hojig‘a qaradi. Hoji yo‘lakdagi oyimg‘a yer ostidan ko‘z qirini tashladi... Otabek ortig‘a qaramasdan aravani haydar edi...
 
 # 57. Xotima
 
@@ -8354,14 +8354,14 @@ Otabek tovush egasini tanidi. Bu majnuna Zaynab edi.
 
 — Ket mundan!
 
-— Men Kumush! — dedi yana Zaynab, ammo ketmay iloji qolmadi. Zeroki dunyodag‘i eng yaqin kishisi unga «ket!» amrini bergan edi. Zaynab orqasig‘a qaray-qaray Otabekdan uzoqlashdi. Otabek qaytib unga qaramadi, qabr yonig‘a tiz cho‘kdi... Ertasi kun O‘zbek oyim yig‘lay-yig‘lay Yodgorbek uchun tikdirgan kiyimlarini o‘g‘lig‘a topshirdi. Otabek usta Alim bilan birga Marg‘ilong‘a jo‘nadi. Bundan so‘ng Otabek Toshkandga qaytib kelmadi, bir necha qayta O‘zbek oyimning o‘zi Marg‘ilon borib keldi. 1277-nchi yilning kuz kezlarida bo‘lsa kerak, Yusuf-bek hoji Qanoatshodan bir xat oldi. Qanoatsho Avliyo otadan yozar edi.
+— Men Kumush! — dedi yana Zaynab, ammo ketmay iloji qolmadi. Zeroki dunyodag‘i eng yaqin kishisi unga «ket!» amrini bergan edi. Zaynab orqasig‘a qaray-qaray Otabekdan uzoqlashdi. Otabek qaytib unga qaramadi, qabr yonig‘a tiz cho‘kdi... Ertasi kun O‘zbek oyim yig‘lay-yig‘lay Yodgorbek uchun tikdirgan kiyimlarini o‘g‘lig‘a topshirdi. Otabek usta Alim bilan birga Marg‘ilong‘a jo‘nadi. Bundan so‘ng Otabek Toshkandga qaytib kelmadi, bir necha qayta O‘zbek oyimning o‘zi Marg‘ilon borib keldi. 1277-nchi yilning kuz kezlarida bo‘lsa kerak, Yusufbek hoji Qanoatshodan bir xat oldi. Qanoatsho Avliyo otadan yozar edi.
 
-«O‘g‘lingiz Otabek yana bir kishi bilan bizning qo‘shunda edi. Olmaota ustidagi o‘rus bilan to‘qunish-mamizda birinchi safimizni shu ikki yigit oldi va qahramonona urushib shahid bo‘ldi. Men o‘z qo‘lim bilan ikkisini dafn etdim...»
+«O‘g‘lingiz Otabek yana bir kishi bilan bizning qo‘shunda edi. Olmaota ustidagi o‘rus bilan to‘qunishmamizda birinchi safimizni shu ikki yigit oldi va qahramonona urushib shahid bo‘ldi. Men o‘z qo‘lim bilan ikkisini dafn etdim...»
 
 Yusufbek hoji xatmi qur’on qilib yurtka osh berdi, O‘zbek oyim qora kiyib ta’ziya ochdi.
 
-B i t d i
+## Bitdi
 
-YOZG‘UCHIDAN
+# Yozg‘uchidan
 
 Keyingi Marg‘ilon borishimda yaqin o‘rtoqlardan Yodgorbek to‘g‘risini surishtirib bildim: Yodgorbek ushbu asrning o‘n to‘qqiz va yigirmanchi ochliq yillari miyonasida vafot qilib, undan ikki o‘g‘ul qolibdir. O‘g‘ullaridan bittasi bu kunda Marg‘ilonning mas’ul ishchilaridan bo‘lib, ikkinchisi Farg‘ona bosmachilari orasida ekan. Bu kunda nomu nishonsiz, o‘luk-tirigi ma’lum emas, deydilar.

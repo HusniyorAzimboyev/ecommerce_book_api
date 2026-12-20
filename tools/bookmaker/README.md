@@ -89,6 +89,19 @@ The years are a cautious reading of Uzbekistan's life + 70 rule (it was life + 5
 
 Wrapped lines are joined into one paragraph, a blank line starts a new one. The text is never edited. The one optional exception is `normalize_apostrophes = true`, which turns a plain or curly apostrophe after o or g into the Uzbek letter ʻ (U+02BB) and reports how many it changed.
 
+## Broken hyphens and joined words (textcheck / textfix)
+
+Texts copied from wikis or scans often keep the hyphen where a line was broken (`oʻzga-rishni`) or have words stuck together. The tool never fixes these by itself:
+
+```powershell
+python -m bookmaker textcheck books --out out      # a report and a proposed fixes file per book, in out/textcheck/
+python -m bookmaker textfix books/oʻtkan-kunlar    # dry run of books/<slug>/fixes.txt
+python -m bookmaker textfix books/oʻtkan-kunlar --write
+python -m bookmaker build books/oʻtkan-kunlar --out out
+```
+
+The report sorts hyphenated words: **A** (the joined spelling also appears in the book), **B** (the part after the hyphen is an ending), **C1** (a part is only a short piece of a word), **C2** (a part is not a word the book uses on its own), and leaves real compounds and particles (`ota-ona`, `dedi-da`) alone. It also lists run-together words, letters spaced out (`B i t d i`) and lines in capitals that were probably headings. A person reads it, edits the proposed file (one `broken => fixed` per line, `#` switches a line off) and saves it as `books/<slug>/fixes.txt`. Only whole words are replaced, capitals and the text's own apostrophes and line endings are kept. The word lists are for Uzbek in the Latin script. Other books are skipped.
+
 ## What it checks
 
 - Rights record and tiers, genre, language, page size, description length.
