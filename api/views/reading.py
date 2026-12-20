@@ -42,21 +42,23 @@ class LibraryViewSet(mixins.ListModelMixin, viewsets.GenericViewSet):
     lookup_url_kwarg = "pk"
 
     def get_queryset(self):
-        qs = LibraryEntry.objects.filter(user=self.request.user).select_related("book").prefetch_related("book__book_authors__author")
+        # Shelves only list published books, so a book that was taken down disappears from them.
+        qs = (LibraryEntry.objects.filter(user=self.request.user, book__is_published=True)
+              .select_related("book").prefetch_related("book__book_authors__author"))
         shelf = self.request.query_params.get("shelf")
         if shelf:
             qs = qs.filter(shelf=shelf)
         return qs
 
     def get_object(self):
-        return get_object_or_404(LibraryEntry, user=self.request.user, book_id=self.kwargs["pk"])
+        return get_object_or_404(LibraryEntry, user=self.request.user, book_id=self.kwargs["pk"], book__is_published=True)
 
     def retrieve(self, request, pk=None):
         return Response(self.get_serializer(self.get_object()).data)
 
     def update(self, request, pk=None):
         """Add the book to the library or change its shelf, page or bookmarks."""
-        book = get_object_or_404(Book, pk=pk)
+        book = get_object_or_404(Book, pk=pk, is_published=True)
         entry, created = LibraryEntry.objects.get_or_create(user=request.user, book=book)
         ser = self.get_serializer(entry, data=request.data, partial=True)
         ser.is_valid(raise_exception=True)

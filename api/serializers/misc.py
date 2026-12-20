@@ -16,6 +16,7 @@ class BookSer(serializers.ModelSerializer):
     active_sale = serializers.SerializerMethodField()
     has_pdf = serializers.SerializerMethodField()
     has_text = serializers.SerializerMethodField()
+    can_read = serializers.SerializerMethodField()
     # Compatibility fields for the current frontend, now derived from the relations.
     author = serializers.SerializerMethodField()
     author_name = serializers.SerializerMethodField()
@@ -32,15 +33,21 @@ class BookSer(serializers.ModelSerializer):
         model = Book
         fields = ['id', 'title', 'author', 'author_name', 'authors', 'translators', 'author_ids',
                   'genre', 'genre_name', 'language', 'script', 'publisher', 'published_year',
-                  'pages', 'description', 'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf', 'has_text']
+                  'pages', 'description', 'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf', 'has_text',
+                  'rights', 'can_read']
         # The PDF file is only handed out through the login-protected download_pdf action.
-        extra_kwargs = {'pdf': {'write_only': True}}
+        # `rights` is shown to readers but only changed in the admin; rights_note and source_url stay staff-only.
+        extra_kwargs = {'pdf': {'write_only': True}, 'rights': {'read_only': True}}
 
     def get_has_pdf(self, obj):
         return obj.has_readable_pdf
 
     def get_has_text(self, obj):
         return obj.has_reader_text
+
+    def get_can_read(self, obj):
+        """True when the reading gate is open and a file exists: what the book page uses for \"Read\" vs \"Coming soon\"."""
+        return obj.can_read
 
     def get_author(self, obj):
         """Id of the first author (what the old single-author field held)."""

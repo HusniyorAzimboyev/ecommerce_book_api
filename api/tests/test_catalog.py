@@ -131,8 +131,16 @@ class BookPayloadTests(APITestCase):
         data = self.detail()
         self.assertNotIn("rights_note", data)
         self.assertNotIn("source_url", data)
-        self.assertNotIn("rights", data)
         self.assertNotIn("is_published", data)
+
+    def test_rights_is_shown_but_only_changed_in_the_admin(self):
+        self.client.force_authenticate(self.staff)
+        data = self.detail()
+        self.assertEqual(data["rights"], "unknown")
+        # Even staff cannot change it through the API.
+        resp = self.client.patch(reverse("book-detail", args=[data["id"]]), {"rights": "public_domain"}, format="json")
+        self.assertIn(resp.status_code, (200, 400))
+        self.assertEqual(self.detail()["rights"], "unknown")
 
     def test_book_without_authors_or_genre(self):
         book = make_book("Loner")

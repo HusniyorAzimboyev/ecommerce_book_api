@@ -62,11 +62,24 @@ class ProductViewSet(ModelViewSet):
 
         return Response({"average_rating":sum([review.rating for review in reviews])/reviews.count()})
 
+    @staticmethod
+    def _refuse_unless_readable(book):
+        """The reading gate. Returns a refusal Response, or None when the book may be read.
+
+        Applies to everyone, staff included: a draft or a book of unknown rights is not served.
+        """
+        if book.can_be_read:
+            return None
+        return Response({"error": "This book isn't available to read yet."}, status=403)
+
     @action(detail=True, methods=["GET"])
     def download_pdf(self, request, pk=None):
         """Download PDF file with X-Frame-Options header"""
         book = self.get_object()
-        
+        refusal = self._refuse_unless_readable(book)
+        if refusal:
+            return refusal
+
         if not book.pdf:
             return Response({"error": "PDF file not available"}, status=404)
         
@@ -82,6 +95,9 @@ class ProductViewSet(ModelViewSet):
     def read(self, request, pk=None):
         """Stream the book's PDF for the in-browser reader (inline, never cached)."""
         book = self.get_object()
+        refusal = self._refuse_unless_readable(book)
+        if refusal:
+            return refusal
         if not book.has_readable_pdf:
             return Response({"error": "This book can't be read online."}, status=404)
         try:
@@ -97,6 +113,9 @@ class ProductViewSet(ModelViewSet):
     def reader_text(self, request, pk=None):
         """The book as flowing text (JSON chapters) for the in-browser reader. Needs a login."""
         book = self.get_object()
+        refusal = self._refuse_unless_readable(book)
+        if refusal:
+            return refusal
         if not book.has_reader_text:
             return Response({"error": "This book has no flowing text."}, status=404)
         try:
