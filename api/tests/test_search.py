@@ -14,17 +14,17 @@ TITLE = "Oʻtkan kunlar"  # U+02BB, as stored on the site
 
 class NormalizeTests(SimpleTestCase):
     def test_every_apostrophe_becomes_one_sign(self):
-        for typed in ["o'tkan", "oʻtkan", "o`tkan", "o‘tkan", "o’tkan", "oʼtkan", "o´tkan"]:
-            self.assertEqual(normalize(typed), "o'tkan", typed)
+        for typed in ["o'zbek", "oʻzbek", "o`zbek", "o‘zbek", "o’zbek", "oʼzbek", "o´zbek"]:
+            self.assertEqual(normalize(typed), "o'zbek", typed)
 
     def test_g_with_any_apostrophe_is_the_same(self):
         self.assertEqual({normalize(f"g{a}afur") for a in "'ʻʼ`‘’"}, {"g'afur"})
 
     def test_case_and_spacing_are_ignored(self):
-        self.assertEqual(normalize("  OʻTKAN\n  Kunlar "), "o'tkan kunlar")
+        self.assertEqual(normalize("  OʻZBEK\n  Kitoblari "), "o'zbek kitoblari")
 
     def test_cyrillic_becomes_latin(self):
-        self.assertEqual(normalize("Ўткан кунлар"), "o'tkan kunlar")
+        self.assertEqual(normalize("Ўзбек кунлар"), "o'zbek kunlar")
         self.assertEqual(normalize("Абдулла Қодирий"), "abdulla qodiriy")
         self.assertEqual(normalize("Ғафур Ғулом"), "g'afur g'ulom")
         self.assertEqual(normalize("маъно"), "ma'no")
@@ -32,6 +32,18 @@ class NormalizeTests(SimpleTestCase):
     def test_ye_only_at_the_start_of_a_word_or_after_a_vowel(self):
         self.assertEqual(normalize("Ер"), "yer")
         self.assertEqual(normalize("мезон"), "mezon")
+
+    def test_tk_and_tg_are_the_same_text(self):
+        self.assertEqual(normalize("Oʻtkan"), normalize("o'tgan"))
+        self.assertEqual(normalize("ўткан"), normalize("ўтган"))
+        self.assertEqual(normalize("Oʻtkan kunlar"), "o'tgan kunlar")
+
+    def test_the_rule_leaves_ordinary_words_alone(self):
+        for word in ["kitob", "qadam", "kitoblar", "Navoiy", "bahor", "kuz", "gul", "tarix", "toshkent"]:
+            self.assertEqual(normalize(word), word.lower(), word)
+        # only the pair tk/tg is folded: no general k/g (or t/d) fuzzing
+        self.assertNotEqual(normalize("kitob"), normalize("gitob"))
+        self.assertNotEqual(normalize("qadam"), normalize("qatam"))
 
     def test_empty(self):
         self.assertEqual((normalize(""), normalize(None)), ("", ""))
@@ -53,7 +65,7 @@ class SearchApiTests(APITestCase):
         return [b["title"] for b in resp.data["results"]]
 
     def test_title_found_however_it_is_typed(self):
-        for query in ["o'tkan", "oʻtkan", "o`tkan", "O‘TKAN", "ўткан", "Ўткан кунлар", "o'tkan kunlar"]:
+        for query in ["o'tkan", "oʻtkan", "o`tkan", "O‘TKAN", "ўткан", "ўтган", "Ўтган кунлар", "o'tgan", "o'tkan kunlar"]:
             self.assertEqual(self.titles(query), [TITLE], query)
 
     def test_author_found_in_any_case_and_script(self):
@@ -74,6 +86,13 @@ class SearchApiTests(APITestCase):
         BookAuthor.objects.create(book=self.otkan, author=Author.objects.create(name="Qodiriy Jr"), position=1)
         self.assertEqual(self.titles("qodiriy"), [TITLE])
 
+    def test_ordinary_words_still_find_only_their_books(self):
+        kitob = Book.objects.create(title="Kitob", pages=1, description="d")
+        Book.objects.create(title="Qadam", pages=1, description="d")
+        self.assertEqual(self.titles("kitob"), ["Kitob"])
+        self.assertEqual(self.titles("qadam"), ["Qadam"])
+        self.assertEqual(kitob.search_text, "kitob d")
+
     def test_empty_search_lists_everything(self):
         self.assertEqual(len(self.titles("")), 2)
 
@@ -86,7 +105,7 @@ class KeepSearchFieldsFreshTests(APITestCase):
         author = Author.objects.create(name="Қодирий")
         book = Book.objects.create(title=TITLE, pages=1, description="Roman")
         self.assertEqual(author.search_name, "qodiriy")
-        self.assertEqual(book.search_text, "o'tkan kunlar roman")
+        self.assertEqual(book.search_text, "o'tgan kunlar roman")
 
     def test_follows_a_rename(self):
         author = Author.objects.create(name="Oybek")
@@ -99,7 +118,7 @@ class KeepSearchFieldsFreshTests(APITestCase):
         book.title = "Oʻtkan"
         book.save(update_fields=["title"])  # a partial save of the title must refresh the search field
         book.refresh_from_db()
-        self.assertEqual(book.search_text, "o'tkan d")
+        self.assertEqual(book.search_text, "o'tgan d")
 
     def test_stock_changes_leave_it_alone(self):
         book = Book.objects.create(title="Old", pages=1, description="d")
@@ -135,4 +154,31 @@ class FillSearchFieldsMigrationTests(TransactionTestCase):
         self.migrate(self.after)
 
         self.assertEqual(Author.objects.get(pk=author.pk).search_name, "abdulla qodiriy")
-        self.assertEqual(Book.objects.get().search_text, "o'tkan kunlar roman")
+        self.assertEqual(Book.objects.get().search_text, "o'tgan kunlar roman")
+
+
+class RefillMigrationTests(TransactionTestCase):
+    """0020 repairs values that 0019 stored before the tk/tg rule existed (as on the live site)."""
+
+    def migrate(self, target):
+        executor = MigrationExecutor(connection)
+        executor.migrate(target)
+        return MigrationExecutor(connection).loader.project_state(target).apps
+
+    def tearDown(self):
+        MigrationExecutor(connection).migrate(MigrationExecutor(connection).loader.graph.leaf_nodes())
+
+    def test_stale_values_are_recomputed_like_save_does(self):
+        old = self.migrate([("api", "0019_fill_search_fields")])
+        old.get_model("api", "Author").objects.create(name="Abdulla Qodiriy", slug="abdulla", search_name="x")
+        old.get_model("api", "Book").objects.create(
+            title=TITLE, pages=10, description="Roman", price=1, stock=1, search_text="o'tkan kunlar roman")
+
+        self.migrate([("api", "0020_refill_search_fields")])
+
+        self.assertEqual(Book.objects.get().search_text, "o'tgan kunlar roman")
+        self.assertEqual(Author.objects.get().search_name, "abdulla qodiriy")
+        # the same value save() would write
+        book = Book.objects.get()
+        book.save()
+        self.assertEqual(book.search_text, "o'tgan kunlar roman")
