@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from bookmaker import build, markup, meta, render  # noqa: E402
+from bookmaker import build, lint, markup, meta, render  # noqa: E402
 
 DEMO = ROOT / "examples" / "demo-namuna"
 TODAY = 2026
@@ -332,6 +332,64 @@ class RenderTests(unittest.TestCase):
             self.assertEqual(rows[0]["slug"], "namuna-kitob")
             self.assertEqual(rows[0]["authors"], "Namuna Muallif")
             self.assertTrue(rows[0]["pdf"].endswith(".pdf"))
+
+
+class TextCheckTests(unittest.TestCase):
+    """The text check only reports; the fixes file is what changes a book."""
+
+    TEXT = (
+        "# Bob\n\n"
+        "Bu kishining ishi emas. Bu kishi-ning ishi emas. Ular bir-ikki kun turdi-da ketdi. Bir-ikki kishi keldi. Bir kishi, ikki kishi.\n\n"
+        "Bu oʻzga-rishni kutdi. Oʻzgarish ham, oʻzgarishlar ham bor edi. Uzoq yoʻl. Ular yozil-gʻanidan keyin ketdi.\n\n"
+        "B i t d i\n\nYOZGʻUCHIDAN\n\n"
+    )
+
+    def check(self, text=None):
+        return lint.check_text("x", "X", text or self.TEXT)
+
+    def test_a_hyphen_before_an_ending_is_reported_with_the_joined_spelling(self):
+        r = self.check(self.TEXT + "Kishining uyi. " * 3)
+        hit = next(h for h in r.of("hyphen") if h.word == "kishi-ning")
+        self.assertEqual(hit.suggestion, "kishining")
+        self.assertEqual(hit.tier, "A")
+
+    def test_real_compounds_and_particles_are_left_alone(self):
+        r = self.check()
+        words = {h.word for h in r.hits}
+        self.assertNotIn("turdi-da", words)
+        self.assertNotIn("bir-ikki", words)
+
+    def test_a_piece_that_is_not_a_word_is_reported(self):
+        r = self.check()
+        self.assertIn("yozil-gʻanidan", {h.word for h in r.of("hyphen", "C2")})
+
+    def test_spaced_letters_and_capital_lines_are_found(self):
+        r = self.check()
+        self.assertEqual([h.suggestion for h in r.of("spaced")], ["Bitdi"])
+        self.assertEqual([h.word for h in r.of("caps")], ["YOZGʻUCHIDAN"])
+
+    def test_the_check_changes_nothing(self):
+        before = self.TEXT
+        self.check(before)
+        self.assertEqual(before, self.TEXT)
+
+    def test_fixes_replace_whole_words_only_and_keep_capitals_and_apostrophes(self):
+        src = "Oʻzga-rishni ko‘rdi. oʻzga-rishni yana. Oʻzga-rishnilar emas. Bo‘l-g‘an edi.\r\n"
+        pairs = lint.parse_fixes("oʻzga-rishni => oʻzgarishni\nboʻl-gʻan => boʻlgʻan\n# bu => u\n")
+        out, done = lint.apply_fixes(src, pairs)
+        self.assertEqual(out, "Oʻzgarishni ko‘rdi. oʻzgarishni yana. Oʻzga-rishnilar emas. Bo‘lg‘an edi.\r\n")
+        self.assertEqual(done["oʻzga-rishni"], 2)
+
+    def test_a_bad_fixes_line_is_refused(self):
+        with self.assertRaises(ValueError):
+            lint.parse_fixes("just one word\n")
+
+    def test_the_proposed_file_switches_on_only_the_sure_tiers(self):
+        r = self.check(self.TEXT + "Kishining uyi. " * 3)
+        proposed = lint.proposed_fixes(r)
+        self.assertIn("\nkishi-ning => kishining", proposed)
+        active = [ln for ln in proposed.splitlines() if ln and not ln.startswith("#")]
+        self.assertNotIn("yozil-gʻanidan => yozilgʻanidan", active)
 
 
 if __name__ == "__main__":
