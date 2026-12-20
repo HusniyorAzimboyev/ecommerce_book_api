@@ -92,9 +92,19 @@ REST_FRAMEWORK = {
         'rest_framework_simplejwt.authentication.JWTAuthentication',
         'rest_framework.authentication.BasicAuthentication',
     ],
-    # Only views that set throttle_scope are limited (the sign-in endpoints).
+    # Only views that set throttle_scope are limited (the sign-in endpoints). The book text and
+    # PDF stream have their own throttle for signed-out visitors (api.throttles.AnonReaderThrottle).
     'DEFAULT_THROTTLE_CLASSES': ['rest_framework.throttling.ScopedRateThrottle'],
-    'DEFAULT_THROTTLE_RATES': {'auth': '20/min', 'auth_poll': '90/min'},
+    'DEFAULT_THROTTLE_RATES': {
+        'auth': '20/min',
+        'auth_poll': '90/min',
+        # Per visitor address. The PDF reader asks for the file in 256 KB pieces, so this is generous.
+        'anon_read': os.environ.get('ANON_READ_RATE', '120/min'),
+    },
+    # nginx is the only proxy in front of the app, and it appends the real client address to
+    # X-Forwarded-For. Counting from the right means a visitor can't dodge a limit by sending
+    # a fake X-Forwarded-For of their own. 0 (no proxy) in development.
+    'NUM_PROXIES': int(os.environ.get('NUM_PROXIES', '1' if IS_PRODUCTION else '0')),
 }
 
 # Keep storefront sessions alive with refresh tokens (POST /api/v1/auth/jwt/refresh/).

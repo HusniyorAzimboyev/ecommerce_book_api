@@ -75,9 +75,10 @@ class ReadingGateTests(APITestCase):
         self.client.force_authenticate(self.staff)
         self.assertEqual(self.statuses(book), [403, 403, 403])
 
-    def test_still_needs_a_login(self):
+    def test_signed_out_visitors_read_online_but_cannot_download(self):
+        # read (PDF stream) and text are open to everyone through the gate; the full download needs a login.
         book = make_book("Open", "public_domain")
-        self.assertEqual(self.statuses(book), [401, 401, 401])
+        self.assertEqual(self.statuses(book), [200, 401, 200])
 
     # --- unpublished books are hidden ---
 
