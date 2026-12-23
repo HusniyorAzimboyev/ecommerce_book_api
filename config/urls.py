@@ -14,10 +14,12 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
+import posixpath
+
 from django.contrib import admin
 from django.urls import path, re_path
 from django.urls import include
-from django.http import JsonResponse
+from django.http import Http404, JsonResponse
 from drf_yasg import openapi
 from drf_yasg.views import get_schema_view
 from rest_framework import permissions
@@ -85,13 +87,21 @@ urlpatterns = [
     path('', schema_view.with_ui('swagger', cache_timeout=0), name='schema-swagger-ui'),
     path('redoc/', schema_view.with_ui('redoc', cache_timeout=0), name='schema-redoc'),
 ] 
-# Uploaded files (book covers). `static()` only works with DEBUG=True, so serve them
-# explicitly; nginx proxies everything to Django. PDFs and the reader text are excluded: they are
-# only handed out through the login-protected /api/v1/book/<id>/read/ and .../text/ endpoints.
+# Uploaded files. `static()` only works with DEBUG=True, so serve them explicitly; nginx proxies
+# everything to Django. Only the folders listed here are public: PDFs and the reader text are
+# handed out through /api/v1/book/<id>/read/ and .../text/, which apply the rights gate.
+PUBLIC_MEDIA = ("books/covers/", "authors/photos/")
+
+
 def media(request, path):
-    return serve(request, path, document_root=settings.MEDIA_ROOT)
+    # Check the path that will really be opened: `serve` normalises it, so "books//pdfs/x" or
+    # "books/covers/../pdfs/x" must be normalised *before* the check, not after.
+    clean = posixpath.normpath(path).lstrip("/")
+    if "\\" in clean or not clean.startswith(PUBLIC_MEDIA):
+        raise Http404
+    return serve(request, clean, document_root=settings.MEDIA_ROOT)
 
 
 urlpatterns += [
-    re_path(r'^media/(?P<path>(?!books/(?:pdfs|texts)/).+)$', media, name='media'),
+    re_path(r'^media/(?P<path>.+)$', media, name='media'),
 ]
