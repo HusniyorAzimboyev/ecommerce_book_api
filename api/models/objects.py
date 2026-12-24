@@ -1,6 +1,8 @@
+from django.core.validators import FileExtensionValidator
 from django.db import models
 
 from api.book_text import validate_book_text
+from api.private_storage import RIGHTS_PROOF_TYPES, private_storage, rights_proof_path
 from api.slugs import unique_slug
 from api.textnorm import normalize
 
@@ -103,6 +105,15 @@ class Book(models.Model):
     rights = models.CharField(max_length=20, choices=Rights.choices, default=Rights.UNKNOWN)
     rights_note = models.TextField(blank=True)  # staff only, never in the API
     source_url = models.URLField(blank=True)    # staff only, never in the API
+    # Proof of the rights, all staff only and never in the API.
+    rights_proof = models.FileField(
+        upload_to=rights_proof_path, storage=private_storage, blank=True,
+        validators=[FileExtensionValidator(RIGHTS_PROOF_TYPES)],
+        help_text="Permission letter or licence. Stored privately; only admins can open it.")
+    rights_granted_by = models.CharField(max_length=200, blank=True, help_text="Who gave the permission or licence.")
+    rights_granted_on = models.DateField(null=True, blank=True)
+    public_domain_reason = models.TextField(
+        blank=True, help_text="Why the book is free: the author's death year and the source of the text.")
     is_published = models.BooleanField(default=True)  # drafts are hidden from the public list
 
     price = models.SmallIntegerField(default=0, blank=True)
@@ -119,6 +130,23 @@ class Book(models.Model):
         through this one rule. It says nothing about whether a file exists; see `can_read` for that.
         """
         return self.is_published and self.rights in self.READABLE_RIGHTS
+
+    @property
+    def has_rights_proof(self):
+        """True when a proof file is attached and is really there."""
+        return bool(self.rights_proof) and self.rights_proof.storage.exists(self.rights_proof.name)
+
+    @property
+    def has_proven_rights(self):
+        """Public domain with a written reason, or permission / licence with a proof file.
+
+        Not enforced yet: only `rights_report` uses it, to show which books would pass.
+        """
+        if self.rights == self.Rights.PUBLIC_DOMAIN:
+            return bool(self.public_domain_reason.strip())
+        if self.rights in (self.Rights.PERMISSION, self.Rights.LICENSED):
+            return self.has_rights_proof
+        return False
 
     @property
     def can_read(self):

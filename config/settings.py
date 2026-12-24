@@ -281,6 +281,8 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+# Never served: proof-of-rights files (api/private_storage.py). A Docker volume in production.
+PRIVATE_ROOT = os.path.join(BASE_DIR, 'private')
 
 # Logging - send everything to stdout/stderr so Docker captures it.
 LOGGING = {

@@ -1,5 +1,9 @@
 from django.contrib import admin
+from django.core.exceptions import PermissionDenied
+from django.http import FileResponse, Http404
+from django.urls import path
 
+from .private_storage import RIGHTS_PROOF_DIR
 from .models import Author, Book, BookAuthor, Genre, LibraryEntry, Order, OrderItem, ReadingDay
 
 admin.site.site_title = "BookJourney Admin"
@@ -40,6 +44,26 @@ class BookAdmin(admin.ModelAdmin):
 
     def get_queryset(self, request):
         return super().get_queryset(request).select_related("genre").prefetch_related("book_authors__author")
+
+    def get_urls(self):
+        # Before the default urls, whose catch-all would swallow this one.
+        return [
+            path("rights-proof/<str:filename>/", self.admin_site.admin_view(self.rights_proof_view),
+                 name="api_book_rights_proof"),
+        ] + super().get_urls()
+
+    def rights_proof_view(self, request, filename):
+        """The only way to open a proof file: signed-in staff who may see books."""
+        if not self.has_view_permission(request):
+            raise PermissionDenied
+        book = Book.objects.filter(rights_proof=f"{RIGHTS_PROOF_DIR}/{filename}").first()
+        if book is None or not book.has_rights_proof:
+            raise Http404
+        # Always a download, never rendered in the admin's own origin.
+        response = FileResponse(book.rights_proof.open("rb"), as_attachment=True, filename=filename)
+        response["Cache-Control"] = "private, no-store"
+        response["X-Content-Type-Options"] = "nosniff"
+        return response
 
     @admin.display(description="Authors")
     def author_names(self, obj):

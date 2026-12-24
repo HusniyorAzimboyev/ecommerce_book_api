@@ -31,6 +31,7 @@ services:
     volumes:
       - staticfiles:/app/staticfiles
       - media:/app/media
+      - private:/app/private   # proof-of-rights files; back this up, pg_dump doesn't include it
     depends_on:
       db:
         condition: service_healthy
@@ -109,5 +110,6 @@ services:
 volumes:
   staticfiles:
   media:
+  private:
   redis_data:
   postgres_data:
