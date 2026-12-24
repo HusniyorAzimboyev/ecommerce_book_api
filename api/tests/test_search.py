@@ -135,7 +135,7 @@ class KeepSearchFieldsFreshTests(APITestCase):
 class FillSearchFieldsMigrationTests(TransactionTestCase):
     """0019 fills the new columns for books and authors that existed before them."""
     before = [("api", "0017_book_text")]
-    after = [("api", "0019_fill_search_fields")]
+    after = [("api", "0021_rights_proof")]
 
     def migrate(self, target):
         executor = MigrationExecutor(connection)
@@ -174,7 +174,7 @@ class RefillMigrationTests(TransactionTestCase):
         old.get_model("api", "Book").objects.create(
             title=TITLE, pages=10, description="Roman", price=1, stock=1, search_text="o'tkan kunlar roman")
 
-        self.migrate([("api", "0020_refill_search_fields")])
+        self.migrate([("api", "0021_rights_proof")])
 
         self.assertEqual(Book.objects.get().search_text, "o'tgan kunlar roman")
         self.assertEqual(Author.objects.get().search_name, "abdulla qodiriy")

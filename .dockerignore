@@ -26,6 +26,7 @@ db.sqlite3
 db.sqlite3-journal
 staticfiles/
 media/
+private/
 local_settings.py
 
 # Environment / secrets

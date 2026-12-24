@@ -33,7 +33,7 @@ WORKDIR /app
 COPY --from=builder /install /usr/local
 COPY . .
 
-RUN mkdir -p /app/staticfiles /app/media \
+RUN mkdir -p /app/staticfiles /app/media /app/private \
     && groupadd -r django \
     && useradd -r -g django django \
     && chown -R django:django /app
