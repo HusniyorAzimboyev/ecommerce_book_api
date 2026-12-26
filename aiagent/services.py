@@ -1,10 +1,31 @@
+import logging
+
 import requests
+from django.conf import settings
+
+log = logging.getLogger(__name__)
+
+HOST = "chatgpt-42.p.rapidapi.com"
+# Below gunicorn's own timeout, so a slow provider becomes an answer rather than a killed worker.
+TIMEOUT_SECONDS = 60
+
 
 LANGUAGES = {"en": "English", "uz": "Uzbek (Latin script)", "ru": "Russian"}
 
 
+class AiNotConfigured(Exception):
+    """RAPIDAPI_KEY is not set."""
+
+
+class AiFailed(Exception):
+    """The provider could not be reached, refused, or answered with something else."""
+
+
 def ai_recommends(surveyr: dict, language="en"):
-    url = "https://chatgpt-42.p.rapidapi.com/gpt4"
+    if not settings.RAPIDAPI_KEY:
+        log.error("RAPIDAPI_KEY is not set")
+        raise AiNotConfigured
+    url = f"https://{HOST}/gpt4"
 
     payload = {
         "messages": [
@@ -89,15 +110,20 @@ The final recommendations should feel: personal, emotionally intelligent, comfor
         "web_access": False
     }
     headers = {
-        # "x-rapidapi-key": "54048b746fmshda22903440ad421p1034c5jsn64cb525b2b1b",
-        # "x-rapidapi-host": "chatgpt-42.p.rapidapi.com",
-
-        'x-rapidapi-key': "eb74dacf31msh6bf82c62c2d0123p1fc187jsnc8fd36e01345",
-        'x-rapidapi-host': "chatgpt-42.p.rapidapi.com",
+        "x-rapidapi-key": settings.RAPIDAPI_KEY,
+        "x-rapidapi-host": HOST,
         "Content-Type": "application/json"
     }
 
-    response = requests.post(url, json=payload, headers=headers)
-    return response.json()
-
-
+    try:
+        response = requests.post(url, json=payload, headers=headers, timeout=TIMEOUT_SECONDS)
+        response.raise_for_status()
+        data = response.json()
+    except (requests.RequestException, ValueError) as exc:
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+        log.warning("AI provider failed: %s (status %s)", type(exc).__name__, status)
+        raise AiFailed from exc
+    if not isinstance(data, dict) or not isinstance(data.get("result"), str) or not data["result"].strip():
+        log.warning("AI provider answered without a result")
+        raise AiFailed
+    return data
