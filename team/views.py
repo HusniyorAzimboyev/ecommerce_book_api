@@ -2,7 +2,7 @@ from datetime import datetime, time, timedelta
 
 from django.contrib.auth import get_user_model
 from django.db import IntegrityError, transaction
-from django.db.models import DurationField, F, Sum
+from django.db.models import DurationField, F, Q, Sum
 from django.utils import timezone
 from rest_framework import generics, status
 from rest_framework.pagination import PageNumberPagination
@@ -12,7 +12,7 @@ from rest_framework.views import APIView
 from api.views.reading import LOCAL_TZ, local_today
 
 from .models import Project, WorkSession
-from .permissions import IsTeamMember
+from .permissions import TEAM_GROUP, IsTeamMember
 from .serializers import ProjectSer, StartSer, StopSer, WorkSessionSer, display_name
 
 
@@ -67,6 +67,37 @@ def named_totals(field, names_for):
     return sorted(rows, key=lambda row: (-row["week"], -row["all"], row["name"].lower()))
 
 
+def last_days(user_ids, count=7):
+    """Finished seconds on each of the last `count` Tashkent days, oldest first, per user."""
+    today = local_today()
+    starts = [day_start(today - timedelta(days=back)) for back in range(count - 1, -1, -1)]
+    result = {pk: [0] * count for pk in user_ids}
+    recent = (finished().filter(user_id__in=user_ids, ended_at__gt=starts[0])
+              .values_list("user_id", "started_at", "ended_at"))
+    for pk, started, ended in recent:
+        for i, since in enumerate(starts):
+            overlap = min(ended, since + timedelta(days=1)) - max(started, since)
+            result[pk][i] += max(0, int(overlap.total_seconds()))
+    return result
+
+
+def members(me):
+    """Everyone on the team, the person asking first, each with their last week and last note."""
+    found = (get_user_model().objects
+             .filter(Q(groups__name=TEAM_GROUP) | Q(pk=me.pk) | Q(work_sessions__ended_at__isnull=True,
+                                                                  work_sessions__isnull=False),
+                     is_active=True)
+             .distinct())
+    users = sorted(found, key=lambda user: (user.pk != me.pk, display_name(user).lower(), user.pk))
+    days = last_days([user.pk for user in users])
+    rows = []
+    for user in users:
+        last = sessions().filter(user=user, ended_at__isnull=False).order_by("-ended_at", "-id").first()
+        rows.append({"id": user.pk, "name": display_name(user), "is_me": user.pk == me.pk, "days": days[user.pk],
+                     "last": WorkSessionSer(last).data if last else None})
+    return rows
+
+
 class DashboardView(APIView):
     """Everything the team page shows above the log."""
 
@@ -80,6 +111,7 @@ class DashboardView(APIView):
             "now": timezone.now(),
             "mine": WorkSessionSer(mine).data if mine else None,
             "running": WorkSessionSer(running, many=True).data,
+            "members": members(request.user),
             "projects": ProjectSer(Project.objects.filter(is_active=True), many=True).data,
             "people": named_totals("user_id", people_names),
             "project_totals": named_totals("project_id", project_names),

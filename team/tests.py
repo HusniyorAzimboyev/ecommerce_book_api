@@ -150,6 +150,18 @@ class LogAndTotalsTests(TeamCase):
         ])
         self.assertEqual([(p["name"], p["all"]) for p in data["project_totals"]], [("Website", 18000), ("App", 1800)])
 
+    def test_members_put_me_first_with_my_last_seven_days(self):
+        self.worked(self.vali, self.at(15, 23, 30), 60)   # half on the 15th, half today
+        self.worked(self.vali, self.at(1, 9), 60)         # older than a week
+        User.objects.create_user(email="reader@example.com", password="x")
+        self.client.force_authenticate(self.vali)
+        with mock.patch("django.utils.timezone.now", return_value=self.NOW):
+            members = self.dashboard()["members"]
+        self.assertEqual([(m["name"], m["is_me"]) for m in members], [("vali", True), ("Ali", False)])
+        self.assertEqual(members[0]["days"], [0, 0, 0, 0, 0, 1800, 1800])
+        self.assertEqual(members[0]["last"]["summary"], "s")
+        self.assertEqual((members[1]["days"], members[1]["last"]), ([0] * 7, None))
+
     def test_log_lists_finished_sessions_and_filters(self):
         app = Project.objects.create(name="App")
         self.worked(self.ali, self.at(15, 9), 60)
