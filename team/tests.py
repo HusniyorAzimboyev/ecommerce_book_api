@@ -3,6 +3,8 @@ from unittest import mock
 
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
+from django.core.cache import cache
+from django.test import override_settings
 from django.urls import reverse
 from django.utils import timezone
 from rest_framework.test import APITestCase
@@ -72,6 +74,76 @@ class AccessTests(TeamCase):
     def test_membership_gives_no_catalog_rights(self):
         r = self.client.post(reverse("genre-list"), {"name": "New"}, format="json")
         self.assertEqual(r.status_code, 403)
+
+
+class NameLoginTests(TeamCase):
+    def setUp(self):
+        super().setUp()
+        self.client.force_authenticate(None)
+        cache.clear()  # the sign-in throttle counts across tests
+
+    def login(self, name, password):
+        return self.client.post(reverse("team-login"), {"name": name, "password": password}, format="json")
+
+    def test_member_signs_in_with_name_and_password(self):
+        r = self.login(" ali ", "x")
+        self.assertEqual(r.status_code, 200)
+        self.client.credentials(HTTP_AUTHORIZATION=f"Bearer {r.data['access']}")
+        self.assertEqual(self.client.get(reverse("team-dashboard")).data["members"][0]["name"], "Ali")
+
+    def test_wrong_password_unknown_name_and_outsiders_look_the_same(self):
+        User.objects.create_user(email="z@example.com", password="x", first_name="Zed")
+        for name, password in (("Ali", "nope"), ("Nobody", "x"), ("Zed", "x")):
+            r = self.login(name, password)
+            self.assertEqual((r.status_code, r.data["detail"]), (401, "Wrong name or password."), name)
+
+    def test_disabled_member_is_refused(self):
+        self.ali.is_active = False
+        self.ali.save()
+        self.assertEqual(self.login("Ali", "x").status_code, 401)
+
+
+# Admin pages link stylesheets; without collectstatic the manifest storage can't name them.
+@override_settings(STORAGES={"default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
+                             "staticfiles": {"BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"}})
+class MemberAdminTests(TeamCase):
+    PASSWORD = "harbor-kettle-42"
+
+    def setUp(self):
+        super().setUp()
+        self.client.force_authenticate(None)
+        self.client.force_login(User.objects.create_superuser("+998900000001", password="x"))
+        cache.clear()
+
+    def add(self, name, first=PASSWORD, second=PASSWORD):
+        return self.client.post(reverse("admin:team_member_add"),
+                                {"first_name": name, "password1": first, "password2": second, "is_active": "on"})
+
+    def test_add_a_member_with_only_a_name_and_password(self):
+        self.assertEqual(self.add("Sardor").status_code, 302)
+        member = User.objects.get(first_name="Sardor")
+        self.assertIsNone(member.email)
+        self.assertTrue(member.groups.filter(name="Team").exists() and member.check_password(self.PASSWORD))
+        self.assertFalse(member.is_staff)
+        r = self.client.post(reverse("team-login"), {"name": "sardor", "password": self.PASSWORD}, format="json")
+        self.assertEqual(r.status_code, 200)
+
+    def test_bad_entries_are_refused(self):
+        for args in (("ali",), ("New", "12345", "12345"), ("New", self.PASSWORD, "different-9981"), ("New", "", "")):
+            self.assertEqual(self.add(*args).status_code, 200, args)  # the form again, with errors
+        self.assertFalse(User.objects.filter(first_name="New").exists())
+
+    def test_change_keeps_the_password_unless_a_new_one_is_typed(self):
+        url = reverse("admin:team_member_change", args=[self.ali.pk])
+        self.assertEqual(self.client.post(url, {"first_name": "Alisher", "is_active": "on"}).status_code, 302)
+        self.ali.refresh_from_db()
+        self.assertTrue(self.ali.first_name == "Alisher" and self.ali.check_password("x"))
+
+    def test_removing_keeps_the_account(self):
+        self.client.post(reverse("admin:team_member_changelist"),
+                         {"action": "remove_from_team", "_selected_action": [self.ali.pk]})
+        self.assertTrue(User.objects.filter(pk=self.ali.pk).exists())
+        self.assertFalse(self.ali.groups.filter(name="Team").exists())
 
 
 class StopwatchTests(TeamCase):

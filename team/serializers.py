@@ -56,6 +56,11 @@ class WorkSessionSer(serializers.ModelSerializer):
         return self._duration(obj) > LONG_SESSION
 
 
+class LoginSer(serializers.Serializer):
+    name = serializers.CharField(max_length=30)
+    password = serializers.CharField(max_length=128, trim_whitespace=False)
+
+
 class StartSer(serializers.Serializer):
     project = serializers.PrimaryKeyRelatedField(queryset=Project.objects.filter(is_active=True))
     plan = serializers.CharField(max_length=200, required=False, allow_blank=True, default="")
