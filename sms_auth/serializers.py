@@ -5,7 +5,7 @@ from rest_framework import serializers
 from team.permissions import is_team_member
 
 User = get_user_model()
-LANGS = ("en", "uz")
+LANGS = ("en", "uz", "ru")
 
 
 class EmailSerializer(serializers.Serializer):

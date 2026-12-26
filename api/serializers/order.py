@@ -1,4 +1,5 @@
 from django.db import transaction
+from django.utils.translation import gettext_lazy as _
 from rest_framework import serializers
 
 from api.models import Book, Order, OrderItem
@@ -52,9 +53,9 @@ class OrderSer(serializers.ModelSerializer):
 
     def validate_items(self, items):
         if not items:
-            raise serializers.ValidationError("Add at least one book.")
+            raise serializers.ValidationError(_("Add at least one book."))
         if len(items) > MAX_LINES:
-            raise serializers.ValidationError(f"An order can hold at most {MAX_LINES} different books.")
+            raise serializers.ValidationError(_("An order can hold at most %(max)d different books.") % {"max": MAX_LINES})
         merged = {}
         for item in items:  # The same book twice becomes one line.
             book = item["product"]
@@ -68,7 +69,7 @@ class OrderSer(serializers.ModelSerializer):
             books = {b.pk: b for b in Book.objects.select_for_update().filter(pk__in=[l["product"].pk for l in lines]).order_by("pk")}
             short = [books[l["product"].pk].title for l in lines if l["quantity"] > books[l["product"].pk].stock]
             if short:
-                raise serializers.ValidationError({"items": [f"Not enough copies in stock: {', '.join(short)}"]})
+                raise serializers.ValidationError({"items": [_("Not enough copies in stock: %(titles)s") % {"titles": ", ".join(short)}]})
             order = Order.objects.create(**validated_data)
             for line in lines:
                 book = books[line["product"].pk]

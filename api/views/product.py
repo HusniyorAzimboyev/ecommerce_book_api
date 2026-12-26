@@ -16,6 +16,7 @@ from rest_framework.decorators import action
 from django.utils import timezone
 from django.http import FileResponse
 from django.core.exceptions import ObjectDoesNotExist
+from django.utils.translation import gettext_lazy as _
 class NormalisedSearchFilter(filters.SearchFilter):
     """?search= that ignores apostrophe style, case and script (Latin or Cyrillic).
 
@@ -87,7 +88,7 @@ class ProductViewSet(ModelViewSet):
         reviews = book.reviews.all()
 
         if reviews.count()==0:
-            return Response({"message":"There is no reviews yet("})
+            return Response({"message":_("There is no reviews yet(")})
 
         return Response({"average_rating":sum([review.rating for review in reviews])/reviews.count()})
 
@@ -100,7 +101,7 @@ class ProductViewSet(ModelViewSet):
         """
         if book.can_be_read:
             return None
-        return Response({"error": "This book isn't available to read yet."}, status=404)
+        return Response({"error": _("This book isn't available to read yet.")}, status=404)
 
     @action(detail=True, methods=["GET"])
     def download_pdf(self, request, pk=None):
@@ -111,7 +112,7 @@ class ProductViewSet(ModelViewSet):
             return refusal
 
         if not book.pdf:
-            return Response({"error": "PDF file not available"}, status=404)
+            return Response({"error": _("PDF file not available")}, status=404)
         
         try:
             response = FileResponse(book.pdf.open('rb'), content_type='application/pdf')
@@ -119,7 +120,7 @@ class ProductViewSet(ModelViewSet):
             response['X-Frame-Options'] = 'SAMEORIGIN'
             return response
         except ObjectDoesNotExist:
-            return Response({"error": "PDF file not found"}, status=404)
+            return Response({"error": _("PDF file not found")}, status=404)
 
     @action(detail=True, methods=["GET"])
     def read(self, request, pk=None):
@@ -129,11 +130,11 @@ class ProductViewSet(ModelViewSet):
         if refusal:
             return refusal
         if not book.has_readable_pdf:
-            return Response({"error": "This book can't be read online."}, status=404)
+            return Response({"error": _("This book can't be read online.")}, status=404)
         try:
             response = ranged_file_response(request, book.pdf, "application/pdf")
         except (FileNotFoundError, ObjectDoesNotExist):
-            return Response({"error": "PDF file not found"}, status=404)
+            return Response({"error": _("PDF file not found")}, status=404)
         response["Content-Disposition"] = "inline"
         response["Cache-Control"] = "private, no-store"
         response["X-Content-Type-Options"] = "nosniff"
@@ -147,11 +148,11 @@ class ProductViewSet(ModelViewSet):
         if refusal:
             return refusal
         if not book.has_reader_text:
-            return Response({"error": "This book has no flowing text."}, status=404)
+            return Response({"error": _("This book has no flowing text.")}, status=404)
         try:
             response = FileResponse(book.text.open("rb"), content_type="application/json; charset=utf-8")
         except (FileNotFoundError, ObjectDoesNotExist):
-            return Response({"error": "Text file not found"}, status=404)
+            return Response({"error": _("Text file not found")}, status=404)
         response["Content-Disposition"] = "inline"
         response["Cache-Control"] = "private, no-store"
         response["X-Content-Type-Options"] = "nosniff"

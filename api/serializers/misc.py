@@ -3,6 +3,7 @@ from api.models import *
 from rest_framework import serializers
 from django.utils import timezone
 from django.shortcuts import get_object_or_404
+from django.utils.translation import gettext_lazy as _
 from api.i18n import request_language
 
 class PersonSer(ModelSerializer):
@@ -138,7 +139,7 @@ class ReviewSer(ModelSerializer):
 
     def validate_rating(self, value):
         if not 1 <= value <= 5:
-            raise serializers.ValidationError("Rating must be between 1 and 5.")
+            raise serializers.ValidationError(_("Rating must be between 1 and 5."))
         return value
 
 class FlashSaleSer(ModelSerializer):

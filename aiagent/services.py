@@ -1,6 +1,9 @@
 import requests
 
-def ai_recommends(surveyr: dict):
+LANGUAGES = {"en": "English", "uz": "Uzbek (Latin script)", "ru": "Russian"}
+
+
+def ai_recommends(surveyr: dict, language="en"):
     url = "https://chatgpt-42.p.rapidapi.com/gpt4"
 
     payload = {
@@ -61,6 +64,7 @@ Multiple choice: Which pace do you prefer?
 - Emotional impact is more important than genre
 - Do NOT mention the survey or analysis in the output
 - Respond in a friendly, conversational tone 
+- Write the whole answer in {LANGUAGES[language]}
 - Do NOT use JSON format in your response
 
 📌 Description Guidelines
