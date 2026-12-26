@@ -87,3 +87,11 @@ msgstr "Сессия истекла. Войдите снова."
 
 msgid "Token is invalid or expired"
 msgstr "Сессия истекла. Войдите снова."
+
+#: aiagent/views.py
+msgid "AI recommendations are not available right now."
+msgstr "Подборки от ИИ сейчас недоступны."
+
+#: aiagent/views.py
+msgid "The AI could not answer. Please try again."
+msgstr "ИИ не смог ответить. Попробуйте ещё раз."

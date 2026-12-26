@@ -249,6 +249,9 @@ TELEGRAM_WEBHOOK_URL = os.environ.get("TELEGRAM_WEBHOOK_URL", "")
 TELEGRAM_BOT_USERNAME = os.environ.get("TELEGRAM_BOT_USERNAME", "")
 ADMIN_ID = os.environ.get("ADMIN_ID")
 
+# AI book picks (aiagent). Without a key the endpoint answers 503.
+RAPIDAPI_KEY = os.environ.get("RAPIDAPI_KEY", "")
+
 # Internationalization
 # https://docs.djangoproject.com/en/5.1/topics/i18n/
 
