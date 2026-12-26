@@ -48,6 +48,15 @@ Create a free check at <https://healthchecks.io> with period 1 day and grace
 backup fails, is much smaller than the last one, or does not arrive at all. The
 PC also puts `BOOKJOURNEY-BACKUP-FAILED.txt` on the Desktop.
 
+A second task, `Book Journey backup check`, runs every 6 hours. It starts the
+backup again when the newest good copy is more than 26 hours old, and after 48
+hours it shows a message and puts `BOOKJOURNEY-NO-RECENT-BACKUP.txt` on the
+Desktop. It can only warn while this computer is on; healthchecks.io covers the
+time it is off.
+
+A run waits up to 5 minutes for the network (the computer may have just woken)
+and gives up after 20 minutes, so a stuck run is reported as failed.
+
 ## Everyday use
 
 | What | Command |
