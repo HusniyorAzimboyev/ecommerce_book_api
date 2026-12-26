@@ -80,6 +80,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path("api/v1/ai/",include("aiagent.urls")),
     path("api/",include("api.urls")),
+    path("api/v1/team/", include("team.urls")),
     # path("api/v1/sms_auth/",include("sms_auth.urls")),
 
     # swagger

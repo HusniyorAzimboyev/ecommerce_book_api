@@ -1,0 +1,165 @@
+from datetime import datetime, timedelta
+from unittest import mock
+
+from django.contrib.auth import get_user_model
+from django.contrib.auth.models import Group
+from django.urls import reverse
+from django.utils import timezone
+from rest_framework.test import APITestCase
+
+from api.views.reading import LOCAL_TZ
+
+from .models import Project, WorkSession
+
+User = get_user_model()
+
+
+class TeamCase(APITestCase):
+    def setUp(self):
+        self.group = Group.objects.get(name="Team")  # created by the migration
+        self.ali = self.member("ali@example.com", first_name="Ali")
+        self.vali = self.member("vali@example.com")
+        self.project = Project.objects.create(name="Website")
+        self.client.force_authenticate(self.ali)
+
+    def member(self, email, **extra):
+        user = User.objects.create_user(email=email, password="x", **extra)
+        user.groups.add(self.group)
+        return user
+
+    def start(self, **data):
+        return self.client.post(reverse("team-sessions"), {"project": self.project.id, **data}, format="json")
+
+    def stop(self, **data):
+        return self.client.post(reverse("team-stop"), data, format="json")
+
+    def dashboard(self):
+        return self.client.get(reverse("team-dashboard")).data
+
+    def worked(self, user, started, minutes, project=None):
+        return WorkSession.objects.create(user=user, project=project or self.project, started_at=started,
+                                          ended_at=started + timedelta(minutes=minutes), summary="s")
+
+
+class AccessTests(TeamCase):
+    def urls(self):
+        return [("get", "team-dashboard"), ("get", "team-sessions"), ("post", "team-sessions"),
+                ("post", "team-stop"), ("post", "team-projects")]
+
+    def test_visitors_are_refused(self):
+        self.client.force_authenticate(None)
+        for method, name in self.urls():
+            self.assertEqual(getattr(self.client, method)(reverse(name)).status_code, 401, name)
+
+    def test_readers_and_catalog_staff_are_refused(self):
+        for extra in ({}, {"is_staff": True}):
+            user = User.objects.create_user(email=f"r{len(extra)}@example.com", password="x", **extra)
+            self.client.force_authenticate(user)
+            for method, name in self.urls():
+                self.assertEqual(getattr(self.client, method)(reverse(name)).status_code, 403, name)
+
+    def test_superuser_is_in_without_the_group(self):
+        boss = User.objects.create_superuser("+998900000001", password="x")
+        self.client.force_authenticate(boss)
+        self.assertEqual(self.client.get(reverse("team-dashboard")).status_code, 200)
+
+    def test_me_says_who_is_a_member(self):
+        self.assertTrue(self.client.get(reverse("auth-me")).data["is_team_member"])
+        reader = User.objects.create_user(email="x@example.com", password="x")
+        self.client.force_authenticate(reader)
+        self.assertFalse(self.client.get(reverse("auth-me")).data["is_team_member"])
+
+    def test_membership_gives_no_catalog_rights(self):
+        r = self.client.post(reverse("genre-list"), {"name": "New"}, format="json")
+        self.assertEqual(r.status_code, 403)
+
+
+class StopwatchTests(TeamCase):
+    def test_start_shows_to_the_whole_team(self):
+        self.assertEqual(self.start(plan="Fix header").status_code, 201)
+        self.client.force_authenticate(self.vali)
+        data = self.dashboard()
+        self.assertIsNone(data["mine"])
+        self.assertEqual([(s["person"]["name"], s["plan"]) for s in data["running"]], [("Ali", "Fix header")])
+
+    def test_only_one_stopwatch_each(self):
+        self.start()
+        self.assertEqual(self.start().status_code, 409)
+        self.assertEqual(WorkSession.objects.count(), 1)
+        self.client.force_authenticate(self.vali)
+        self.assertEqual(self.start().status_code, 201)
+
+    def test_stopping_needs_a_summary(self):
+        self.start()
+        for data in ({}, {"summary": ""}, {"summary": "   "}):
+            self.assertEqual(self.stop(**data).status_code, 400, data)
+        self.assertIsNone(WorkSession.objects.get().ended_at)
+        r = self.stop(summary="Fixed the header")
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual((r.data["summary"], r.data["edited"]), ("Fixed the header", False))
+        self.assertIsNone(self.dashboard()["mine"])
+
+    def test_cannot_stop_what_is_not_running(self):
+        self.client.force_authenticate(self.vali)
+        self.start()
+        self.client.force_authenticate(self.ali)
+        self.assertEqual(self.stop(summary="x").status_code, 409)
+        self.assertIsNone(WorkSession.objects.get().ended_at)
+
+    def test_forgotten_stopwatch_end_time_can_be_corrected(self):
+        started = timezone.now() - timedelta(hours=10)
+        WorkSession.objects.create(user=self.ali, project=self.project, started_at=started)
+        self.assertTrue(self.dashboard()["mine"]["long"])
+        for bad in (started - timedelta(minutes=1), timezone.now() + timedelta(hours=1)):
+            self.assertEqual(self.stop(summary="x", ended_at=bad.isoformat()).status_code, 400)
+        r = self.stop(summary="x", ended_at=(started + timedelta(hours=2)).isoformat())
+        self.assertEqual((r.data["seconds"], r.data["edited"], r.data["long"]), (7200, True, False))
+
+    def test_archived_project_cannot_be_started(self):
+        self.project.is_active = False
+        self.project.save()
+        self.assertEqual(self.start().status_code, 400)
+        self.assertEqual(self.dashboard()["projects"], [])
+
+    def test_add_project(self):
+        r = self.client.post(reverse("team-projects"), {"name": "  Mobile   app "}, format="json")
+        self.assertEqual((r.status_code, r.data["name"]), (201, "Mobile app"))
+        for name in ("mobile app", " "):
+            self.assertEqual(self.client.post(reverse("team-projects"), {"name": name}).status_code, 400, name)
+
+
+class LogAndTotalsTests(TeamCase):
+    # Wednesday noon in Tashkent: the week began on Monday the 14th.
+    NOW = datetime(2026, 9, 16, 12, 0, tzinfo=LOCAL_TZ)
+
+    def at(self, day, hour, minute=0):
+        return datetime(2026, 9, day, hour, minute, tzinfo=LOCAL_TZ)
+
+    def test_totals_by_day_week_and_all_time(self):
+        self.worked(self.ali, self.at(16, 9), 60)        # today
+        self.worked(self.ali, self.at(15, 23, 30), 60)   # crosses midnight: half is today's
+        self.worked(self.ali, self.at(13, 23), 120)      # Sunday into Monday: one hour this week
+        self.worked(self.ali, self.at(2, 9), 60)         # long ago
+        self.worked(self.vali, self.at(16, 10), 30, Project.objects.create(name="App"))
+        WorkSession.objects.create(user=self.vali, project=self.project, started_at=self.at(16, 11))  # running
+        with mock.patch("django.utils.timezone.now", return_value=self.NOW):
+            data = self.dashboard()
+        self.assertEqual(data["people"], [
+            {"id": self.ali.id, "name": "Ali", "today": 5400, "week": 10800, "all": 18000},
+            {"id": self.vali.id, "name": "vali", "today": 1800, "week": 1800, "all": 1800},
+        ])
+        self.assertEqual([(p["name"], p["all"]) for p in data["project_totals"]], [("Website", 18000), ("App", 1800)])
+
+    def test_log_lists_finished_sessions_and_filters(self):
+        app = Project.objects.create(name="App")
+        self.worked(self.ali, self.at(15, 9), 60)
+        self.worked(self.vali, self.at(16, 9), 60, app)
+        WorkSession.objects.create(user=self.ali, project=self.project, started_at=self.at(16, 11))
+
+        def log(query=""):
+            return [s["person"]["id"] for s in self.client.get(reverse("team-sessions") + query).data["results"]]
+
+        self.assertEqual(log(), [self.vali.id, self.ali.id])
+        self.assertEqual(log(f"?person={self.ali.id}"), [self.ali.id])
+        self.assertEqual(log(f"?project={app.id}"), [self.vali.id])
+        self.assertEqual(log("?person=abc"), [self.vali.id, self.ali.id])

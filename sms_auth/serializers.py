@@ -2,6 +2,8 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.password_validation import validate_password
 from rest_framework import serializers
 
+from team.permissions import is_team_member
+
 User = get_user_model()
 LANGS = ("en", "uz")
 
@@ -55,12 +57,13 @@ class MeSerializer(serializers.ModelSerializer):
     telegram_linked = serializers.SerializerMethodField()
     google_linked = serializers.SerializerMethodField()
     has_password = serializers.SerializerMethodField()
+    is_team_member = serializers.SerializerMethodField()
 
     class Meta:
         model = User
         fields = [
             "id", "email", "email_verified", "phone_number", "first_name", "last_name",
-            "telegram_linked", "google_linked", "has_password",
+            "telegram_linked", "google_linked", "has_password", "is_team_member",
         ]
         read_only_fields = ["id", "email", "email_verified", "phone_number"]
 
@@ -72,3 +75,6 @@ class MeSerializer(serializers.ModelSerializer):
 
     def get_has_password(self, obj):
         return obj.has_usable_password()
+
+    def get_is_team_member(self, obj):
+        return is_team_member(obj)

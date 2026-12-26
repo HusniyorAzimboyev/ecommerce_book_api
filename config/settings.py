@@ -78,6 +78,7 @@ INSTALLED_APPS = [
     'billing',
     'sms_auth',
     'aiagent',
+    'team',
 ]
 
 AUTH_USER_MODEL = 'sms_auth.CustomUser'
