@@ -8,6 +8,7 @@ from rest_framework.test import APITestCase
 
 from api.models import Author, Book, BookAuthor
 from api.textnorm import normalize
+from api.tests.helpers import PUBLISHED
 
 TITLE = "Oʻtkan kunlar"  # U+02BB, as stored on the site
 
@@ -52,11 +53,11 @@ class NormalizeTests(SimpleTestCase):
 class SearchApiTests(APITestCase):
     def setUp(self):
         self.qodiriy = Author.objects.create(name="Abdulla Qodiriy")
-        self.otkan = Book.objects.create(title=TITLE, pages=10, language="uz",
+        self.otkan = Book.objects.create(title=TITLE, pages=10, language="uz", **PUBLISHED,
                                          description="Tarixiy roman, Ўзбек адабиёти.")
         BookAuthor.objects.create(book=self.otkan, author=self.qodiriy)
         other = Author.objects.create(name="Oybek")
-        self.navoiy = Book.objects.create(title="Navoiy", pages=10, description="d")
+        self.navoiy = Book.objects.create(title="Navoiy", pages=10, description="d", **PUBLISHED)
         BookAuthor.objects.create(book=self.navoiy, author=other)
 
     def titles(self, query):
@@ -87,8 +88,8 @@ class SearchApiTests(APITestCase):
         self.assertEqual(self.titles("qodiriy"), [TITLE])
 
     def test_ordinary_words_still_find_only_their_books(self):
-        kitob = Book.objects.create(title="Kitob", pages=1, description="d")
-        Book.objects.create(title="Qadam", pages=1, description="d")
+        kitob = Book.objects.create(title="Kitob", pages=1, description="d", **PUBLISHED)
+        Book.objects.create(title="Qadam", pages=1, description="d", **PUBLISHED)
         self.assertEqual(self.titles("kitob"), ["Kitob"])
         self.assertEqual(self.titles("qadam"), ["Qadam"])
         self.assertEqual(kitob.search_text, "kitob d")
@@ -127,7 +128,7 @@ class KeepSearchFieldsFreshTests(APITestCase):
         self.assertEqual(book.search_text, "old d")
 
     def test_not_exposed_by_the_api(self):
-        Book.objects.create(title="Old", pages=1, description="d")
+        Book.objects.create(title="Old", pages=1, description="d", **PUBLISHED)
         resp = self.client.get(reverse("book-list"))
         self.assertNotIn("search_text", resp.data["results"][0])
 
@@ -180,5 +181,5 @@ class RefillMigrationTests(TransactionTestCase):
         self.assertEqual(Author.objects.get().search_name, "abdulla qodiriy")
         # the same value save() would write
         book = Book.objects.get()
-        book.save()
+        book.save(update_fields=["title", "description"])
         self.assertEqual(book.search_text, "o'tgan kunlar roman")

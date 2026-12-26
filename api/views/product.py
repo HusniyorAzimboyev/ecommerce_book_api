@@ -95,11 +95,12 @@ class ProductViewSet(ModelViewSet):
     def _refuse_unless_readable(book):
         """The reading gate. Returns a refusal Response, or None when the book may be read.
 
-        Applies to everyone, staff included: a draft or a book of unknown rights is not served.
+        Applies to everyone, staff included: a draft or a book without proven rights is not served,
+        and answers 404 like a book that does not exist.
         """
         if book.can_be_read:
             return None
-        return Response({"error": "This book isn't available to read yet."}, status=403)
+        return Response({"error": "This book isn't available to read yet."}, status=404)
 
     @action(detail=True, methods=["GET"])
     def download_pdf(self, request, pk=None):

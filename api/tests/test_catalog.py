@@ -15,12 +15,14 @@ from rest_framework import status
 from rest_framework.test import APITestCase
 
 from api.models import Author, Book, BookAuthor, Genre, LibraryEntry
+from api.tests.helpers import PUBLISHED
 
 User = get_user_model()
 
 
 def make_book(title="B", genre=None, authors=(), **extra):
-    book = Book.objects.create(title=title, genre=genre, pages=10, description="d", **extra)
+    # Published and accepted by the publishing rule unless the test says otherwise.
+    book = Book.objects.create(title=title, genre=genre, pages=10, description="d", **{**PUBLISHED, **extra})
     for position, author in enumerate(authors):
         BookAuthor.objects.create(book=book, author=author, position=position)
     return book
@@ -136,11 +138,11 @@ class BookPayloadTests(APITestCase):
     def test_rights_is_shown_but_only_changed_in_the_admin(self):
         self.client.force_authenticate(self.staff)
         data = self.detail()
-        self.assertEqual(data["rights"], "unknown")
+        self.assertEqual(data["rights"], "public_domain")
         # Even staff cannot change it through the API.
-        resp = self.client.patch(reverse("book-detail", args=[data["id"]]), {"rights": "public_domain"}, format="json")
+        resp = self.client.patch(reverse("book-detail", args=[data["id"]]), {"rights": "unknown"}, format="json")
         self.assertIn(resp.status_code, (200, 400))
-        self.assertEqual(self.detail()["rights"], "unknown")
+        self.assertEqual(self.detail()["rights"], "public_domain")
 
     def test_book_without_authors_or_genre(self):
         book = make_book("Loner")

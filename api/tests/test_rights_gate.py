@@ -19,16 +19,22 @@ TEXT = json.dumps({"version": 1, "chapters": [{"id": "c1", "title": "One", "html
 
 
 def make_book(title, rights, published=True, pdf=True, text=True):
-    book = Book.objects.create(title=title, price=0, pages=10, stock=0, description="d",
-                               rights=rights, is_published=published)
+    """A book with the evidence its rights need. `published` is written straight to the database,
+    so tests can also build the state the model refuses: published without proven rights."""
+    book = Book.objects.create(title=title, price=0, pages=10, stock=0, description="d", rights=rights,
+                               public_domain_reason="1938" if rights == "public_domain" else "")
+    if rights in ("permission", "licensed"):
+        book.rights_proof.save("proof.pdf", ContentFile(PDF))
     if pdf:
         book.pdf.save("b.pdf", ContentFile(PDF))
     if text:
         book.text.save("b.text.json", ContentFile(TEXT))
+    Book.objects.filter(pk=book.pk).update(is_published=published)
+    book.refresh_from_db()
     return book
 
 
-@override_settings(MEDIA_ROOT=MEDIA)
+@override_settings(MEDIA_ROOT=MEDIA, PRIVATE_ROOT=MEDIA)
 class ReadingGateTests(APITestCase):
     @classmethod
     def tearDownClass(cls):
@@ -61,19 +67,20 @@ class ReadingGateTests(APITestCase):
     def test_unknown_rights_book_is_refused_everywhere(self):
         book = make_book("Unclear", "unknown")
         self.client.force_authenticate(self.reader)
-        self.assertEqual(self.statuses(book), [403, 403, 403])
+        self.assertEqual(self.statuses(book), [404, 404, 404])
 
     def test_default_rights_is_unknown_so_a_new_book_is_closed(self):
         book = Book.objects.create(title="Fresh", price=0, pages=10, stock=0, description="d")
         book.pdf.save("b.pdf", ContentFile(PDF))
         self.assertEqual(book.rights, "unknown")
         self.client.force_authenticate(self.reader)
-        self.assertEqual(self.statuses(book)[0], 403)
+        self.assertFalse(book.is_published)
+        self.assertEqual(self.statuses(book)[0], 404)
 
     def test_staff_do_not_bypass_the_gate(self):
         book = make_book("Unclear", "unknown")
         self.client.force_authenticate(self.staff)
-        self.assertEqual(self.statuses(book), [403, 403, 403])
+        self.assertEqual(self.statuses(book), [404, 404, 404])
 
     def test_signed_out_visitors_read_online_but_cannot_download(self):
         # read (PDF stream) and text are open to everyone through the gate; the full download needs a login.
@@ -91,7 +98,7 @@ class ReadingGateTests(APITestCase):
     def test_unpublished_book_is_not_served_even_to_staff(self):
         book = make_book("Draft", "public_domain", published=False)
         self.client.force_authenticate(self.staff)
-        self.assertEqual(self.statuses(book), [403, 403, 403])
+        self.assertEqual(self.statuses(book), [404, 404, 404])
 
     def test_lists_and_search_show_only_published_books(self):
         make_book("Visible Alpha", "public_domain")
@@ -112,7 +119,7 @@ class ReadingGateTests(APITestCase):
         no_file = make_book("NoFile", "public_domain", pdf=False, text=False)
         for book in (open_book, unclear, no_file):
             book.rights_note, book.source_url = "private note", "https://example.org/private"
-            book.save()
+            book.save(update_fields=["rights_note", "source_url"])
         flags = {}
         for book in (open_book, unclear, no_file):
             data = self.client.get(reverse("book-detail", args=[book.id])).data["book"]

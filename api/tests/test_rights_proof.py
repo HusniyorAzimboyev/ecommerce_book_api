@@ -1,4 +1,4 @@
-"""Stage A: the proof-of-rights fields, the private file and rights_report. Nothing is blocked yet."""
+"""The proof-of-rights fields, the private file and rights_report. Blocking is in test_publishing_rule."""
 import shutil
 import tempfile
 from io import StringIO
@@ -37,6 +37,8 @@ class PrivateFilesMixin:
     def with_proof(self, **extra):
         book = make_book(rights="permission", **extra)
         book.rights_proof.save("Letter from Ali Valiyev.pdf", ContentFile(b"SECRET"))
+        book.is_published = True
+        book.save()
         return book
 
 
@@ -122,15 +124,12 @@ class RightsRuleAndReportTests(PrivateFilesMixin, APITestCase):
         self.assertFalse(book.has_rights_proof)
         self.assertFalse(book.has_proven_rights)
 
-    def test_stage_a_blocks_nothing(self):
-        book = make_book(rights="public_domain")  # no reason yet
-        self.assertTrue(book.can_be_read)
-
     def test_report_lists_every_book_and_changes_nothing(self):
-        good = make_book("Good", rights="public_domain", public_domain_reason="1938")
+        good = make_book("Good", rights="public_domain", public_domain_reason="1938", is_published=True)
         BookAuthor.objects.create(book=good, author=Author.objects.create(name="Choʻlpon"))
         bad = make_book("Bad", rights="unknown")
-        make_book("Draft", rights="unknown", is_published=False)
+        Book.objects.filter(pk=bad.pk).update(is_published=True)  # the model itself refuses this
+        make_book("Draft", rights="unknown")
         before = list(Book.objects.order_by("id").values())
         out = StringIO()
 
