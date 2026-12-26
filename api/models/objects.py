@@ -1,3 +1,4 @@
+from django.core.exceptions import ValidationError
 from django.core.validators import FileExtensionValidator
 from django.db import models
 
@@ -114,39 +115,58 @@ class Book(models.Model):
     rights_granted_on = models.DateField(null=True, blank=True)
     public_domain_reason = models.TextField(
         blank=True, help_text="Why the book is free: the author's death year and the source of the text.")
-    is_published = models.BooleanField(default=True)  # drafts are hidden from the public list
+    is_published = models.BooleanField(default=False)  # drafts are hidden from the public list
 
     price = models.SmallIntegerField(default=0, blank=True)
     stock = models.SmallIntegerField(default=0, blank=True)
 
-    # Only these rights values let a book be read online. `unknown` never does.
-    READABLE_RIGHTS = (Rights.PUBLIC_DOMAIN, Rights.PERMISSION, Rights.LICENSED)
+    # Saving any of these is checked against the publishing rule (see publishing_problem).
+    PUBLISHING_FIELDS = frozenset({"is_published", "rights", "public_domain_reason", "rights_proof"})
 
     @property
     def can_be_read(self):
-        """The reading gate: published, and we know we may show it (public domain, permission or licence).
+        """The reading gate: published, and we can show why we may show it (see has_proven_rights).
 
         Every way of reading a book (PDF stream, PDF download, flowing text, reading pings) goes
         through this one rule. It says nothing about whether a file exists; see `can_read` for that.
         """
-        return self.is_published and self.rights in self.READABLE_RIGHTS
+        return self.is_published and self.has_proven_rights
 
     @property
     def has_rights_proof(self):
-        """True when a proof file is attached and is really there."""
-        return bool(self.rights_proof) and self.rights_proof.storage.exists(self.rights_proof.name)
+        """True when a proof file is attached and is really there (or is being uploaded right now)."""
+        if not self.rights_proof:
+            return False
+        if not self.rights_proof._committed:  # chosen in the admin form, not written to disk yet
+            return True
+        return self.rights_proof.storage.exists(self.rights_proof.name)
 
     @property
     def has_proven_rights(self):
-        """Public domain with a written reason, or permission / licence with a proof file.
-
-        Not enforced yet: only `rights_report` uses it, to show which books would pass.
-        """
+        """Public domain with a written reason, or permission / licence with a proof file."""
         if self.rights == self.Rights.PUBLIC_DOMAIN:
             return bool(self.public_domain_reason.strip())
         if self.rights in (self.Rights.PERMISSION, self.Rights.LICENSED):
             return self.has_rights_proof
         return False
+
+    def publishing_problem(self):
+        """Why this book may not be published, in Uzbek for the admin. None when it may."""
+        if self.has_proven_rights:
+            return None
+        if self.rights == self.Rights.PUBLIC_DOMAIN:
+            return ("Kitobni saytga chiqarib boʻlmaydi: «Public domain reason» maydoni boʻsh. Unga muallifning "
+                    "vafot yili va matn manbasini yozing yoki «Is published» belgisini olib tashlang.")
+        if self.rights in (self.Rights.PERMISSION, self.Rights.LICENSED):
+            return ("Kitobni saytga chiqarib boʻlmaydi: isbot fayli yoʻq. «Rights proof» maydoniga ruxsatnoma yoki "
+                    "litsenziya faylini yuklang yoki «Is published» belgisini olib tashlang.")
+        return ("Kitobni saytga chiqarib boʻlmaydi: huquqi nomaʼlum. «Rights» maydonida huquq turini tanlab, "
+                "isbotini kiriting yoki «Is published» belgisini olib tashlang.")
+
+    def clean(self):
+        super().clean()
+        if self.is_published and (problem := self.publishing_problem()):
+            raise ValidationError({"is_published": problem})
 
     @property
     def can_read(self):
@@ -173,19 +193,23 @@ class Book(models.Model):
         return ", ".join(a.name for a in self.people(BookAuthor.Role.AUTHOR))
 
     def save(self, *args, **kwargs):
-        self.search_text = normalize(f"{self.title}\n{self.description}")
         fields = kwargs.get("update_fields")
+        # The same rule as clean(), for code that saves without going through a form.
+        if self.is_published and (fields is None or self.PUBLISHING_FIELDS & set(fields)):
+            if problem := self.publishing_problem():
+                raise ValidationError({"is_published": problem})
+        self.search_text = normalize(f"{self.title}\n{self.description}")
         if fields is not None and ({"title", "description"} & set(fields)) and "search_text" not in fields:
             kwargs["update_fields"] = [*fields, "search_text"]
         return super().save(*args, **kwargs)
 
     def increase_stock(self,quantity):
         self.stock+=quantity
-        self.save()
+        self.save(update_fields=["stock"])
         return f"Increased to {self.stock}"
     def reduce_stock(self,quantity):
         self.stock-=quantity
-        self.save()
+        self.save(update_fields=["stock"])
         return f'Reduced to {self.stock}'
     def __str__(self):
         return f'{self.title}({self.stock})'

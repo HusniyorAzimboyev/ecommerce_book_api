@@ -22,7 +22,7 @@ User = get_user_model()
 MEDIA = tempfile.mkdtemp()
 
 
-@override_settings(MEDIA_ROOT=MEDIA)
+@override_settings(MEDIA_ROOT=MEDIA, PRIVATE_ROOT=MEDIA)
 class AnonymousReadingTests(APITestCase):
     @classmethod
     def tearDownClass(cls):
@@ -70,9 +70,9 @@ class AnonymousReadingTests(APITestCase):
 
     def test_anonymous_user_is_refused_a_book_with_unknown_rights(self):
         book = make_book("Unclear", "unknown")
-        self.assertEqual(self.read(book).status_code, 403)
-        self.assertEqual(self.text(book).status_code, 403)
-        self.assertEqual(self.read(book, HTTP_RANGE="bytes=0-3").status_code, 403)
+        self.assertEqual(self.read(book).status_code, 404)
+        self.assertEqual(self.text(book).status_code, 404)
+        self.assertEqual(self.read(book, HTTP_RANGE="bytes=0-3").status_code, 404)
 
     def test_anonymous_user_is_refused_an_unpublished_book(self):
         book = make_book("Draft", "public_domain", published=False)
@@ -121,7 +121,7 @@ class AnonymousReadingTests(APITestCase):
         self.assertEqual(self.client.get(reverse("book-list")).status_code, 200)
 
 
-@override_settings(MEDIA_ROOT=MEDIA)
+@override_settings(MEDIA_ROOT=MEDIA, PRIVATE_ROOT=MEDIA)
 class AnonymousRateLimitTests(APITestCase):
     """Signed-out requests to the text and PDF endpoints are counted per visitor address."""
 

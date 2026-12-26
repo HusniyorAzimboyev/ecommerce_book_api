@@ -78,6 +78,14 @@ class BookSer(serializers.ModelSerializer):
             seen.add(author.id)
             BookAuthor.objects.create(book=book, author=author, role=BookAuthor.Role.AUTHOR, position=position)
 
+    def validate(self, attrs):
+        # Publishing, rights and proof are set in the admin only. A published book that fails the
+        # rule cannot be saved at all, so say why with a 400 instead of failing inside save().
+        book = self.instance
+        if book and book.is_published and (problem := book.publishing_problem()):
+            raise serializers.ValidationError({"is_published": problem})
+        return attrs
+
     def create(self, validated_data):
         author_ids = validated_data.pop("author_ids", [])
         book = super().create(validated_data)

@@ -6,6 +6,7 @@ from rest_framework import status
 from rest_framework.test import APITestCase
 
 from api.models import Author, Book, BookAuthor, Genre, Order, OrderItem, Review
+from api.tests.helpers import PUBLISHED
 
 User = get_user_model()
 
@@ -23,7 +24,7 @@ class PermissionTests(APITestCase):
         self.genre = Genre.objects.create(name="novel")
         self.author = Author.objects.create(name="A")
         self.book = Book.objects.create(title="B", genre=self.genre,
-                                        price=10, pages=100, stock=10, description="d")
+                                        price=10, pages=100, stock=10, description="d", **PUBLISHED)
         BookAuthor.objects.create(book=self.book, author=self.author)
 
     # --- public catalog ---
@@ -116,7 +117,7 @@ class PermissionTests(APITestCase):
         self.assertFalse(data["has_pdf"])
 
     def test_book_ordering(self):
-        Book.objects.create(title="Cheap", price=1, pages=1, stock=1, description="d")
+        Book.objects.create(title="Cheap", price=1, pages=1, stock=1, description="d", **PUBLISHED)
         data = self.client.get(reverse("book-list") + "?ordering=price").data
         self.assertEqual(data["results"][0]["title"], "Cheap")
 
@@ -142,7 +143,7 @@ class PermissionTests(APITestCase):
 
     def test_review_filter_by_book(self):
         Review.objects.create(user=self.alice, book=self.book, rating=4)
-        other = Book.objects.create(title="C", price=1, pages=1, stock=1, description="d")
+        other = Book.objects.create(title="C", price=1, pages=1, stock=1, description="d", **PUBLISHED)
         Review.objects.create(user=self.alice, book=other, rating=3)
         resp = self.client.get(reverse("review-list") + f"?book={self.book.id}")
         self.assertEqual(len(resp.data), 1)
