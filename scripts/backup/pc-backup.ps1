@@ -37,6 +37,22 @@ function Send-Ping($Suffix, $Message) {
     }
 }
 
+# Just after the computer wakes, the network is often not back yet.
+function Wait-ForServer($HostName, $Seconds) {
+    $deadline = (Get-Date).AddSeconds($Seconds)
+    do {
+        $client = New-Object Net.Sockets.TcpClient
+        try {
+            if ($client.ConnectAsync($HostName, 22).Wait(10000)) { return }
+        } catch {
+            Start-Sleep -Seconds 5
+        } finally {
+            $client.Close()
+        }
+    } while ((Get-Date) -lt $deadline)
+    throw "the server could not be reached for $Seconds seconds"
+}
+
 $destination = Get-Setting 'Destination' $null
 if (-not $destination) { throw "Destination is missing from $Config" }
 $daily = Join-Path $destination 'daily'
@@ -51,17 +67,35 @@ $alertFile = Get-Setting 'AlertFile' (Join-Path ([Environment]::GetFolderPath('D
 
 $name = "bookjourney-$(Get-Date -Format 'yyyy-MM-dd_HHmmss').tar.gpg"
 $partial = Join-Path $destination "$name.partial"
+$staleAlertFile = Get-Setting 'StaleAlertFile' (Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOOKJOURNEY-NO-RECENT-BACKUP.txt')
+
+# A run that is cut off logs nothing else, so say that it began.
+Add-Content -LiteralPath $log -Value "$(Get-Date -Format s) started"
 
 try {
+    # Unfinished copies left by runs that were cut off.
+    Get-ChildItem -LiteralPath $destination -Filter '*.partial' -File |
+        Where-Object { $_.LastWriteTime -lt (Get-Date).AddHours(-2) } | Remove-Item
     $ssh = Get-Setting 'SshCommand' (Join-Path $env:SystemRoot 'System32\OpenSSH\ssh.exe')
     $keyFile = Get-Setting 'KeyFile' ''
-    $arguments = @('-n', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=30', '-o', 'ServerAliveInterval=30')
+    $arguments = @('-n', '-T', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=30', '-o', 'ServerAliveInterval=30')
     if ($keyFile) { $arguments += @('-i', "`"$keyFile`"", '-o', 'IdentitiesOnly=yes') }
-    $arguments += Get-Setting 'Server' $null
+    $server = Get-Setting 'Server' $null
+    $arguments += $server
+
+    $networkWait = [int](Get-Setting 'NetworkWaitSeconds' 300)
+    if ($networkWait -gt 0) { Wait-ForServer ($server -split '@')[-1] $networkWait }
 
     # Start-Process writes the bytes as they are; a PowerShell pipe would damage them.
-    $process = Start-Process -FilePath $ssh -ArgumentList $arguments -NoNewWindow -Wait -PassThru `
+    $process = Start-Process -FilePath $ssh -ArgumentList $arguments -NoNewWindow -PassThru `
         -RedirectStandardOutput $partial -RedirectStandardError $sshMessages
+    $null = $process.Handle  # without this, Windows PowerShell loses the exit code
+    $minutes = [double](Get-Setting 'TimeLimitMinutes' 20)
+    if (-not $process.WaitForExit([int]($minutes * 60000))) {
+        $process.Kill()
+        $process.WaitForExit()
+        throw "gave up after $minutes minutes without a complete answer from the server"
+    }
     if ($process.ExitCode -ne 0) {
         throw "the server or the connection reported an error (exit code $($process.ExitCode)); see $sshMessages"
     }
@@ -122,7 +156,9 @@ try {
     $summary = "ok $name $($report['bytes']) bytes, books=$($report['books']) users=$($report['users'])"
     Add-Content -LiteralPath $log -Value "$(Get-Date -Format s) $summary"
     Write-Output $summary
-    if (Test-Path -LiteralPath $alertFile) { Remove-Item -LiteralPath $alertFile }
+    foreach ($file in $alertFile, $staleAlertFile) {
+        if (Test-Path -LiteralPath $file) { Remove-Item -LiteralPath $file }
+    }
     Send-Ping '' 'Book Journey backup ok'
 } catch {
     $reason = $_.Exception.Message
