@@ -1,0 +1,89 @@
+# Russian messages of the Book Journey API. After editing, compile:
+#   msgfmt --check -o locale/ru/LC_MESSAGES/django.mo locale/ru/LC_MESSAGES/django.po
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+msgid "This link is invalid or has expired."
+msgstr "Ссылка недействительна или устарела."
+
+msgid "An account with this email already exists. Sign in or reset your password."
+msgstr "Аккаунт с таким email уже есть. Войдите или сбросьте пароль."
+
+msgid "Wrong email or password."
+msgstr "Неверный email или пароль."
+
+msgid "Confirm your email first. We can send the link again."
+msgstr "Сначала подтвердите email. Мы можем отправить ссылку ещё раз."
+
+msgid "Your email is already confirmed. Sign in."
+msgstr "Ваш email уже подтверждён. Войдите."
+
+msgid "If that address needs confirming, we've sent a new link."
+msgstr "Если этот адрес нужно подтвердить, мы отправили новую ссылку."
+
+msgid "If an account uses that address, we've sent a reset link."
+msgstr "Если на этот адрес есть аккаунт, мы отправили ссылку для сброса пароля."
+
+msgid "Google sign-in failed. Try again."
+msgstr "Не удалось войти через Google. Попробуйте ещё раз."
+
+msgid "This account is disabled."
+msgstr "Этот аккаунт отключён."
+
+msgid "Telegram sign-in is not available right now."
+msgstr "Вход через Telegram сейчас недоступен."
+
+msgid "This sign-in has expired. Start again."
+msgstr "Время на вход истекло. Начните заново."
+
+msgid "This book isn't available to read yet."
+msgstr "Эту книгу пока нельзя читать."
+
+msgid "PDF file not available"
+msgstr "PDF-файл недоступен"
+
+msgid "PDF file not found"
+msgstr "PDF-файл не найден"
+
+msgid "This book can't be read online."
+msgstr "Эту книгу нельзя читать онлайн."
+
+msgid "This book has no flowing text."
+msgstr "У этой книги нет текстовой версии."
+
+msgid "Text file not found"
+msgstr "Текстовый файл не найден"
+
+msgid "There is no reviews yet("
+msgstr "Отзывов пока нет"
+
+msgid "Add at least one book."
+msgstr "Добавьте хотя бы одну книгу."
+
+#, python-format
+msgid "An order can hold at most %(max)d different books."
+msgstr "Разных книг в одном заказе — не больше %(max)d."
+
+#, python-format
+msgid "Not enough copies in stock: %(titles)s"
+msgstr "Не хватает экземпляров в наличии: %(titles)s"
+
+msgid "Bookmarks must be a list of page numbers."
+msgstr "Закладки должны быть списком номеров страниц."
+
+#, python-format
+msgid "At most %(max)d bookmarks."
+msgstr "Закладок — не больше %(max)d."
+
+msgid "Rating must be between 1 and 5."
+msgstr "Оценка должна быть от 1 до 5."
+
+# Library messages that Django REST framework and SimpleJWT leave in English.
+msgid "Given token not valid for any token type"
+msgstr "Сессия истекла. Войдите снова."
+
+msgid "Token is invalid or expired"
+msgstr "Сессия истекла. Войдите снова."

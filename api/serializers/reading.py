@@ -1,3 +1,4 @@
+from django.utils.translation import gettext_lazy as _
 from rest_framework import serializers
 
 from api.models import Book, LibraryEntry
@@ -32,10 +33,10 @@ class LibraryEntrySer(serializers.ModelSerializer):
 
     def validate_bookmarks(self, value):
         if not isinstance(value, list) or not all(isinstance(p, int) and p >= 1 for p in value):
-            raise serializers.ValidationError("Bookmarks must be a list of page numbers.")
+            raise serializers.ValidationError(_("Bookmarks must be a list of page numbers."))
         pages = sorted(set(value))
         if len(pages) > MAX_BOOKMARKS:
-            raise serializers.ValidationError(f"At most {MAX_BOOKMARKS} bookmarks.")
+            raise serializers.ValidationError(_("At most %(max)d bookmarks.") % {"max": MAX_BOOKMARKS})
         return pages
 
 

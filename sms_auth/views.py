@@ -16,6 +16,7 @@ from django.db import transaction
 from django.utils import timezone
 from django.utils.encoding import force_str
 from django.utils.http import urlsafe_base64_decode
+from django.utils.translation import gettext_lazy as _
 from rest_framework import permissions, status
 from rest_framework.exceptions import ValidationError
 from rest_framework.response import Response
@@ -33,7 +34,7 @@ from .serializers import (
 User = get_user_model()
 log = logging.getLogger(__name__)
 
-BAD_LINK = {"detail": "This link is invalid or has expired."}
+BAD_LINK = {"detail": _("This link is invalid or has expired.")}
 
 
 def issue_tokens(user):
@@ -76,7 +77,7 @@ class RegisterView(AuthView):
 
         user = User.objects.filter(email=data["email"]).first()
         if user and user.email_verified:
-            raise ValidationError({"email": ["An account with this email already exists. Sign in or reset your password."]})
+            raise ValidationError({"email": [_("An account with this email already exists. Sign in or reset your password.")]})
         if user:
             # An earlier sign-up that was never confirmed: start over with the new password.
             user.set_password(data["password"])
@@ -95,10 +96,10 @@ class LoginView(AuthView):
         s.is_valid(raise_exception=True)
         user = User.objects.filter(email=s.validated_data["email"]).first()
         if not user or not user.is_active or not user.check_password(s.validated_data["password"]):
-            return Response({"detail": "Wrong email or password."}, status=status.HTTP_400_BAD_REQUEST)
+            return Response({"detail": _("Wrong email or password.")}, status=status.HTTP_400_BAD_REQUEST)
         if not user.email_verified:
             return Response(
-                {"code": "email_not_verified", "detail": "Confirm your email first. We can send the link again."},
+                {"code": "email_not_verified", "detail": _("Confirm your email first. We can send the link again.")},
                 status=status.HTTP_403_FORBIDDEN,
             )
         return Response(issue_tokens(user))
@@ -113,7 +114,7 @@ class VerifyEmailView(AuthView):
             return Response(BAD_LINK, status=status.HTTP_400_BAD_REQUEST)
         if user.email_verified:
             # The token stops being valid once the address is confirmed, so an old link can't sign anyone in.
-            return Response({"code": "already_verified", "detail": "Your email is already confirmed. Sign in."},
+            return Response({"code": "already_verified", "detail": _("Your email is already confirmed. Sign in.")},
                             status=status.HTTP_400_BAD_REQUEST)
         if not emails.verification_token.check_token(user, s.validated_data["token"]):
             return Response(BAD_LINK, status=status.HTTP_400_BAD_REQUEST)
@@ -130,7 +131,7 @@ class ResendVerificationView(AuthView):
         if user:
             emails.send_verification(user, s.validated_data["lang"])
         # Same answer either way, so this can't be used to find out who has an account.
-        return Response({"detail": "If that address needs confirming, we've sent a new link."})
+        return Response({"detail": _("If that address needs confirming, we've sent a new link.")})
 
 
 class PasswordResetView(AuthView):
@@ -140,7 +141,7 @@ class PasswordResetView(AuthView):
         user = User.objects.filter(email=s.validated_data["email"], is_active=True).first()
         if user:
             emails.send_password_reset(user, s.validated_data["lang"])
-        return Response({"detail": "If an account uses that address, we've sent a reset link."})
+        return Response({"detail": _("If an account uses that address, we've sent a reset link.")})
 
 
 class PasswordResetConfirmView(AuthView):
@@ -169,7 +170,7 @@ class GoogleLoginView(AuthView):
             claims = verify_id_token(s.validated_data["credential"])
         except GoogleTokenError as exc:
             log.info("Rejected Google token: %s", exc)
-            return Response({"detail": "Google sign-in failed. Try again."}, status=status.HTTP_400_BAD_REQUEST)
+            return Response({"detail": _("Google sign-in failed. Try again.")}, status=status.HTTP_400_BAD_REQUEST)
 
         sub, email = claims["sub"], claims["email"].lower()
         with transaction.atomic():
@@ -193,7 +194,7 @@ class GoogleLoginView(AuthView):
                         last_name=(claims.get("family_name") or "")[:30],
                     )
         if not user.is_active:
-            return Response({"detail": "This account is disabled."}, status=status.HTTP_403_FORBIDDEN)
+            return Response({"detail": _("This account is disabled.")}, status=status.HTTP_403_FORBIDDEN)
         return Response(issue_tokens(user))
 
 
@@ -204,7 +205,7 @@ class TelegramStartView(AuthView):
     def post(self, request):
         username = telegram.bot_username() if settings.TELEGRAM_WEBHOOK_SECRET else None
         if not username:
-            return Response({"detail": "Telegram sign-in is not available right now."},
+            return Response({"detail": _("Telegram sign-in is not available right now.")},
                             status=status.HTTP_503_SERVICE_UNAVAILABLE)
         TelegramLogin.objects.filter(created_at__lt=timezone.now() - timedelta(days=1)).delete()
         login = TelegramLogin.objects.create()
@@ -223,7 +224,7 @@ class TelegramPollView(AuthView):
         s = TelegramPollSerializer(data=request.data)
         s.is_valid(raise_exception=True)
         login = TelegramLogin.objects.filter(token=s.validated_data["token"]).select_related("user").first()
-        gone = Response({"detail": "This sign-in has expired. Start again."}, status=status.HTTP_410_GONE)
+        gone = Response({"detail": _("This sign-in has expired. Start again.")}, status=status.HTTP_410_GONE)
         if not login or login.status == TelegramLogin.Status.USED:
             return gone
         if login.status == TelegramLogin.Status.PENDING:
@@ -243,11 +244,26 @@ SITE = "Book Journey"
 REMOVE_KEYBOARD = {"remove_keyboard": True}
 
 
-def _expired(chat_id):
+def _russian(sender):
+    """Is this person's Telegram app in Russian?"""
+    return (sender.get("language_code") or "").lower().startswith("ru")
+
+
+def _say(sender, en, uz, ru):
+    """Russian alone for a Russian Telegram app. Otherwise all three, because the bot
+    can't see which language the website was in."""
+    return ru if _russian(sender) else f"{en}\n\n{uz}\n\n{ru}"
+
+
+def _expired(chat_id, sender):
     telegram.send(
         chat_id,
-        "⌛ This sign-in link has expired. Press <b>Sign in with Telegram</b> on the website again.\n\n"
-        "⌛ Havola eskirgan. Saytda <b>Telegram orqali kirish</b> tugmasini qayta bosing.",
+        _say(
+            sender,
+            "⌛ This sign-in link has expired. Press <b>Sign in with Telegram</b> on the website again.",
+            "⌛ Havola eskirgan. Saytda <b>Telegram orqali kirish</b> tugmasini qayta bosing.",
+            "⌛ Ссылка устарела. Снова нажмите <b>Войти через Telegram</b> на сайте.",
+        ),
         reply_markup=REMOVE_KEYBOARD,
     )
 
@@ -258,10 +274,15 @@ def _confirm(login, user):
     login.save(update_fields=["user", "status"])
 
 
-def _signed_in(chat_id):
+def _signed_in(chat_id, sender):
     telegram.send(
         chat_id,
-        f"✅ You're signed in to {SITE}. Go back to the website.\n\n✅ {SITE} ga kirdingiz. Saytga qayting.",
+        _say(
+            sender,
+            f"✅ You're signed in to {SITE}. Go back to the website.",
+            f"✅ {SITE} ga kirdingiz. Saytga qayting.",
+            f"✅ Вы вошли в {SITE}. Вернитесь на сайт.",
+        ),
         reply_markup=REMOVE_KEYBOARD,
     )
 
@@ -270,15 +291,20 @@ def _on_start(chat_id, sender, payload):
     if not payload:
         telegram.send(
             chat_id,
-            f"👋 This bot signs you in to <b>{SITE}</b>.\nOpen {settings.FRONTEND_URL}/login and press "
-            "<b>Sign in with Telegram</b>.\n\n"
-            f"👋 Bu bot orqali <b>{SITE}</b> saytiga kirasiz. {settings.FRONTEND_URL}/login sahifasida "
-            "<b>Telegram orqali kirish</b> tugmasini bosing.",
+            _say(
+                sender,
+                f"👋 This bot signs you in to <b>{SITE}</b>.\nOpen {settings.FRONTEND_URL}/login and press "
+                "<b>Sign in with Telegram</b>.",
+                f"👋 Bu bot orqali <b>{SITE}</b> saytiga kirasiz. {settings.FRONTEND_URL}/login sahifasida "
+                "<b>Telegram orqali kirish</b> tugmasini bosing.",
+                f"👋 Этот бот помогает войти в <b>{SITE}</b>.\nОткройте {settings.FRONTEND_URL}/login и нажмите "
+                "<b>Войти через Telegram</b>.",
+            ),
         )
         return
     login = TelegramLogin.objects.filter(token=payload, status=TelegramLogin.Status.PENDING).first()
     if not login or login.expired:
-        return _expired(chat_id)
+        return _expired(chat_id, sender)
     login.chat_id = chat_id
     login.save(update_fields=["chat_id"])
 
@@ -287,17 +313,31 @@ def _on_start(chat_id, sender, payload):
         # Known account: ask before signing in, so a forwarded link can't quietly sign a stranger into it.
         telegram.send(
             chat_id,
-            f"Sign in to <b>{SITE}</b>? Only press the button if you just asked to sign in on the website.\n\n"
-            f"<b>{SITE}</b> ga kirasizmi? Faqat saytda o'zingiz kirishni bosgan bo'lsangiz tasdiqlang.",
-            reply_markup={"inline_keyboard": [[{"text": "✅ Sign in / Kirish", "callback_data": f"login:{login.pk}"}]]},
+            _say(
+                sender,
+                f"Sign in to <b>{SITE}</b>? Only press the button if you just asked to sign in on the website.",
+                f"<b>{SITE}</b> ga kirasizmi? Faqat saytda o'zingiz kirishni bosgan bo'lsangiz tasdiqlang.",
+                f"Войти в <b>{SITE}</b>? Нажимайте кнопку, только если вы сами только что начали вход на сайте.",
+            ),
+            reply_markup={"inline_keyboard": [[{
+                "text": "✅ Войти" if _russian(sender) else "✅ Sign in / Kirish",
+                "callback_data": f"login:{login.pk}",
+            }]]},
         )
     else:
         telegram.send(
             chat_id,
-            "To sign in, share your phone number with the button below.\n\n"
-            "Kirish uchun quyidagi tugma orqali telefon raqamingizni yuboring.",
+            _say(
+                sender,
+                "To sign in, share your phone number with the button below.",
+                "Kirish uchun quyidagi tugma orqali telefon raqamingizni yuboring.",
+                "Чтобы войти, отправьте свой номер телефона кнопкой ниже.",
+            ),
             reply_markup={
-                "keyboard": [[{"text": "📱 Share my phone number / Raqamni yuborish", "request_contact": True}]],
+                "keyboard": [[{
+                    "text": "📱 Отправить мой номер" if _russian(sender) else "📱 Share my phone number / Raqamni yuborish",
+                    "request_contact": True,
+                }]],
                 "resize_keyboard": True,
                 "one_time_keyboard": True,
             },
@@ -306,15 +346,19 @@ def _on_start(chat_id, sender, payload):
 
 def _on_contact(chat_id, sender, contact):
     if contact.get("user_id") != sender["id"]:
-        telegram.send(chat_id, "Please share your own number with the button.\n\n"
-                               "Iltimos, tugma orqali o'z raqamingizni yuboring.")
+        telegram.send(chat_id, _say(
+            sender,
+            "Please share your own number with the button.",
+            "Iltimos, tugma orqali o'z raqamingizni yuboring.",
+            "Пожалуйста, отправьте свой собственный номер с помощью кнопки.",
+        ))
         return
     login = (
         TelegramLogin.objects.filter(chat_id=chat_id, status=TelegramLogin.Status.PENDING)
         .order_by("-created_at").first()
     )
     if not login or login.expired:
-        return _expired(chat_id)
+        return _expired(chat_id, sender)
 
     phone = "+" + re.sub(r"\D", "", contact.get("phone_number", ""))
     with transaction.atomic():
@@ -322,8 +366,12 @@ def _on_contact(chat_id, sender, contact):
         if not user:
             user = User.objects.select_for_update().filter(phone_number=phone).first()
             if user and user.telegram_id and user.telegram_id != sender["id"]:
-                telegram.send(chat_id, "This phone number is linked to another Telegram account.\n\n"
-                                       "Bu raqam boshqa Telegram hisobiga bog'langan.", reply_markup=REMOVE_KEYBOARD)
+                telegram.send(chat_id, _say(
+                    sender,
+                    "This phone number is linked to another Telegram account.",
+                    "Bu raqam boshqa Telegram hisobiga bog'langan.",
+                    "Этот номер телефона привязан к другому аккаунту Telegram.",
+                ), reply_markup=REMOVE_KEYBOARD)
                 return
             if user:
                 user.telegram_id = sender["id"]
@@ -336,10 +384,15 @@ def _on_contact(chat_id, sender, contact):
                     last_name=(contact.get("last_name") or sender.get("last_name") or "")[:30],
                 )
     if not user.is_active:
-        telegram.send(chat_id, "This account is disabled.", reply_markup=REMOVE_KEYBOARD)
+        telegram.send(chat_id, _say(
+            sender,
+            "This account is disabled.",
+            "Bu hisob o'chirib qo'yilgan.",
+            "Этот аккаунт отключён.",
+        ), reply_markup=REMOVE_KEYBOARD)
         return
     _confirm(login, user)
-    _signed_in(chat_id)
+    _signed_in(chat_id, sender)
 
 
 def _on_callback(query):
@@ -359,9 +412,9 @@ def _on_callback(query):
     if chat_id and message.get("message_id"):
         telegram.call("editMessageReplyMarkup", chat_id=chat_id, message_id=message["message_id"])
     if ok:
-        _signed_in(chat_id)
+        _signed_in(chat_id, query["from"])
     elif chat_id:
-        _expired(chat_id)
+        _expired(chat_id, query.get("from") or {})
 
 
 class TelegramWebhookView(APIView):

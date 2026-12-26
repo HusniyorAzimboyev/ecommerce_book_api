@@ -40,6 +40,14 @@ TEXT = {
         "reset_body": "Salom{name},\n\nUshbu email uchun parolni tiklash so'raldi. Yangi parol o'rnatish uchun oching:\n{link}\n\n"
                       "Havola {days} kun amal qiladi. Agar bu siz bo'lmasangiz, xatni e'tiborsiz qoldiring.",
     },
+    "ru": {
+        "verify_subject": "Book Journey: подтвердите email",
+        "verify_body": "Здравствуйте{name}!\n\nПодтвердите email, чтобы завершить создание аккаунта Book Journey:\n{link}\n\n"
+                       "Если вы не регистрировались, просто проигнорируйте это письмо.",
+        "reset_subject": "Book Journey: сброс пароля",
+        "reset_body": "Здравствуйте{name}!\n\nДля этого email запросили сброс пароля. Чтобы задать новый, откройте ссылку:\n{link}\n\n"
+                      "Срок действия ссылки: {days} дн. Если это были не вы, проигнорируйте письмо — пароль останется прежним.",
+    },
 }
 
 
@@ -50,7 +58,9 @@ def _link(path, user, token):
 
 def _send(user, lang, kind, link):
     text = TEXT.get(lang, TEXT["en"])
-    name = f" {user.first_name}" if user.first_name else ""
+    # Russian puts a comma between the greeting and the name.
+    comma = "," if lang == "ru" else ""
+    name = f"{comma} {user.first_name}" if user.first_name else ""
     days = max(1, settings.PASSWORD_RESET_TIMEOUT // 86400)
     try:
         send_mail(

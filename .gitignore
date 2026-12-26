@@ -53,6 +53,8 @@ cover/
 
 # Translations
 *.mo
+# the API's Russian messages are committed compiled, so the server needs no gettext
+!locale/**/*.mo
 *.pot
 
 # Django stuff:

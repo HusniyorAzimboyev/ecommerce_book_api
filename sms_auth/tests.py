@@ -126,6 +126,22 @@ class EmailAuthTests(APITestCase):
         user.refresh_from_db()
         self.assertEqual((user.first_name, user.email), ("Ann", "reader@example.com"))
 
+    def test_russian_email_and_messages(self):
+        User.objects.create_user(email="reader@example.com", password="Old-pass-123", first_name="Анна")
+        res = self.client.post(reverse("auth-password-reset"), {"email": "reader@example.com", "lang": "ru"})
+        self.assertEqual(res.status_code, 200, res.data)
+        self.assertEqual(mail.outbox[0].subject, "Book Journey: сброс пароля")
+        self.assertIn("Здравствуйте, Анна!", mail.outbox[0].body)
+
+        data = {"email": "reader@example.com", "password": "nope"}
+        url = reverse("auth-login")
+        self.assertEqual(self.client.post(url, data, HTTP_ACCEPT_LANGUAGE="ru").json()["detail"],
+                         "Неверный email или пароль.")
+        # Only Russian is translated, and it doesn't stick to the next request.
+        for lang in ("uz", "en"):
+            self.assertEqual(self.client.post(url, data, HTTP_ACCEPT_LANGUAGE=lang).json()["detail"],
+                             "Wrong email or password.")
+
     def test_old_sms_and_djoser_endpoints_are_gone(self):
         for url in ("/api/v1/sms_auth/send_sms/", "/api/v1/auth/users/", "/api/v1/auth/jwt/create/"):
             self.assertEqual(self.client.post(url, {}).status_code, 404, url)
@@ -211,6 +227,20 @@ class TelegramAuthTests(APITestCase):
         res = self.poll(data["token"])
         self.assertIn("access", res.data)
         self.assertEqual(self.poll(data["token"]).status_code, 410)
+
+    def test_bot_answers_in_russian_to_a_russian_telegram(self, call):
+        message = self.message(555, text="/start")
+        message["message"]["from"]["language_code"] = "ru"
+        self.update(message)
+        text = self.sent(call)[-1]["text"]
+        self.assertIn("Этот бот помогает войти", text)
+        self.assertNotIn("This bot", text)
+
+    def test_bot_includes_every_language_otherwise(self, call):
+        self.update(self.message(555, text="/start"))
+        text = self.sent(call)[-1]["text"]
+        for part in ("This bot signs you in", "Bu bot orqali", "Этот бот помогает войти"):
+            self.assertIn(part, text)
 
     def test_someone_elses_contact_is_refused(self, call):
         data = self.start()

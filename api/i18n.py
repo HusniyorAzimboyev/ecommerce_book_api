@@ -1,4 +1,5 @@
-"""Pick the response language for catalog names (genre names for now)."""
+"""Pick the response language: catalog names (genre names for now) and error messages."""
+from django.utils import translation
 
 SUPPORTED = ("en", "uz", "ru")
 DEFAULT = "en"
@@ -31,3 +32,19 @@ def request_language(request):
         if code in SUPPORTED:
             return code
     return DEFAULT
+
+
+class ApiMessagesMiddleware:
+    """Answers API errors in Russian when the site is in Russian (translations are in locale/).
+
+    Only for /api/, so the admin stays as it was. Other languages keep the English messages.
+    """
+
+    def __init__(self, get_response):
+        self.get_response = get_response
+
+    def __call__(self, request):
+        if request.path.startswith("/api/") and request_language(request) == "ru":
+            with translation.override("ru"):
+                return self.get_response(request)
+        return self.get_response(request)
