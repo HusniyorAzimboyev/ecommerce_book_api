@@ -1,4 +1,5 @@
 from django.conf import settings
+from django.contrib.auth import get_user_model
 from django.db import models
 from django.db.models import F, Q
 
@@ -41,3 +42,11 @@ class WorkSession(models.Model):
 
     def __str__(self):
         return f"{self.user} - {self.project} ({self.started_at:%Y-%m-%d %H:%M})"
+
+
+class Member(get_user_model()):
+    """An account seen as a team member. Only for the admin page; there is no table of its own."""
+
+    class Meta:
+        proxy = True
+        verbose_name = "team member"

@@ -6,14 +6,41 @@ from django.db.models import DurationField, F, Q, Sum
 from django.utils import timezone
 from rest_framework import generics, status
 from rest_framework.pagination import PageNumberPagination
+from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from api.views.reading import LOCAL_TZ, local_today
+from sms_auth.views import issue_tokens
 
 from .models import Project, WorkSession
 from .permissions import TEAM_GROUP, IsTeamMember
-from .serializers import ProjectSer, StartSer, StopSer, WorkSessionSer, display_name
+from .serializers import LoginSer, ProjectSer, StartSer, StopSer, WorkSessionSer, display_name
+
+
+def team_users():
+    return get_user_model().objects.filter(groups__name=TEAM_GROUP, is_active=True)
+
+
+class LoginView(APIView):
+    """Name and password, for team members only. Passwords are set in the admin."""
+
+    authentication_classes = []
+    permission_classes = [AllowAny]
+    throttle_scope = "auth"  # the same limit as the other sign-in endpoints
+
+    def post(self, request):
+        ser = LoginSer(data=request.data)
+        ser.is_valid(raise_exception=True)
+        name, password = ser.validated_data["name"], ser.validated_data["password"]
+        found = list(team_users().filter(first_name__iexact=name))
+        for user in found:
+            if user.check_password(password):
+                return Response(issue_tokens(user))
+        if not found:
+            # Take as long as a wrong password would, so response times don't list the members.
+            get_user_model()().set_password(password)
+        return Response({"detail": "Wrong name or password."}, status=status.HTTP_401_UNAUTHORIZED)
 
 
 def people_names(ids):
