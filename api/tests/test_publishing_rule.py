@@ -110,6 +110,21 @@ class ServingTests(Base):
         self.assertEqual(response.status_code, 400)
 
 
+class PermissionLabelTests(Base):
+    def flag(self, book):
+        return self.client.get(reverse("book-detail", args=[book.pk])).data["book"]["permission_proven"]
+
+    def test_only_a_book_with_a_proof_file_says_it_has_permission(self):
+        book = self.open_book()
+        self.assertFalse(self.flag(book))  # public domain
+        book.rights = "licensed"
+        book.rights_proof = SimpleUploadedFile("letter.pdf", PDF)
+        book.save()
+        self.assertTrue(self.flag(book))
+        book.rights_proof.storage.delete(book.rights_proof.name)
+        self.assertFalse(self.flag(book))
+
+
 class ApiTests(Base):
     def setUp(self):
         super().setUp()

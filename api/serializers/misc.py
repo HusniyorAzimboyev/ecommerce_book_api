@@ -17,6 +17,7 @@ class BookSer(serializers.ModelSerializer):
     has_pdf = serializers.SerializerMethodField()
     has_text = serializers.SerializerMethodField()
     can_read = serializers.SerializerMethodField()
+    permission_proven = serializers.SerializerMethodField()
     # Compatibility fields for the current frontend, now derived from the relations.
     author = serializers.SerializerMethodField()
     author_name = serializers.SerializerMethodField()
@@ -34,7 +35,7 @@ class BookSer(serializers.ModelSerializer):
         fields = ['id', 'title', 'author', 'author_name', 'authors', 'translators', 'author_ids',
                   'genre', 'genre_name', 'language', 'script', 'publisher', 'published_year',
                   'pages', 'description', 'price', 'stock', 'active_sale', 'cover', 'pdf', 'has_pdf', 'has_text',
-                  'rights', 'can_read']
+                  'rights', 'can_read', 'permission_proven']
         # The PDF file is only handed out through the login-protected download_pdf action.
         # `rights` is shown to readers but only changed in the admin; rights_note and source_url stay staff-only.
         extra_kwargs = {'pdf': {'write_only': True}, 'rights': {'read_only': True}}
@@ -48,6 +49,10 @@ class BookSer(serializers.ModelSerializer):
     def get_can_read(self, obj):
         """True when the reading gate is open and a file exists: what the book page uses for \"Read\" vs \"Coming soon\"."""
         return obj.can_read
+
+    def get_permission_proven(self, obj):
+        """True when permission or licence is claimed and the proof file is there. The file itself is never exposed."""
+        return obj.rights in (Book.Rights.PERMISSION, Book.Rights.LICENSED) and obj.has_rights_proof
 
     def get_author(self, obj):
         """Id of the first author (what the old single-author field held)."""
