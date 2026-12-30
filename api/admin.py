@@ -100,7 +100,7 @@ class OrderAdmin(admin.ModelAdmin):
 
 @admin.register(LibraryEntry)
 class LibraryEntryAdmin(admin.ModelAdmin):
-    list_display = ("user", "book", "shelf", "page", "total_pages", "last_read_at")
+    list_display = ("user", "book", "shelf", "page", "total_pages", "last_read_at", "deleted_at")
     list_filter = ("shelf",)
     search_fields = ("book__title", "user__email", "user__phone_number")
     raw_id_fields = ("user", "book")
