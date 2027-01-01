@@ -24,5 +24,6 @@ urlpatterns = [
     path('v1/admin/replanish_stock/<int:book_id>/<int:amount>/',replanish_stock,name="replanish_stock"),
     path('v1/reading/ping/',ReadingPingView.as_view(),name="reading-ping"),
     path('v1/reading/stats/',ReadingStatsView.as_view(),name="reading-stats"),
+    path('v1/reading/sync/',ReadingSyncView.as_view(),name="reading-sync"),
     path('v1/book/<int:pk>/download_pdf/', ProductViewSet.as_view({'get': 'download_pdf'}), name='book-download-pdf'),
 ]
