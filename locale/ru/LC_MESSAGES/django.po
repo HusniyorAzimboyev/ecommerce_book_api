@@ -103,3 +103,15 @@ msgstr "Ответы слишком длинные. Сократите их и �
 #: aiagent/views.py
 msgid "Too many requests for AI picks. Please try again later."
 msgstr "Слишком много запросов подборки от ИИ. Попробуйте позже."
+
+msgid "Percent must be a number from 0 to 100."
+msgstr "Процент должен быть числом от 0 до 100."
+
+msgid "The end must not come before the start."
+msgstr "Конец не может быть раньше начала."
+
+msgid "This item belongs to another book."
+msgstr "Эта запись относится к другой книге."
+
+msgid "This book has too many saved items."
+msgstr "Для этой книги сохранено слишком много записей."
