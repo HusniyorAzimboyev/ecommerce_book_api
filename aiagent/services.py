@@ -6,8 +6,8 @@ from django.conf import settings
 log = logging.getLogger(__name__)
 
 HOST = "chatgpt-42.p.rapidapi.com"
-# Below gunicorn's own timeout, so a slow provider becomes an answer rather than a killed worker.
-TIMEOUT_SECONDS = 60
+# (connect, read) seconds. A worker is busy for the whole wait, so don't wait long.
+TIMEOUT_SECONDS = (5, 25)
 
 
 LANGUAGES = {"en": "English", "uz": "Uzbek (Latin script)", "ru": "Russian"}

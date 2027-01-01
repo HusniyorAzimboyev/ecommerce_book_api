@@ -96,6 +96,14 @@ msgstr "Подборки от ИИ сейчас недоступны."
 msgid "The AI could not answer. Please try again."
 msgstr "ИИ не смог ответить. Попробуйте ещё раз."
 
+#: aiagent/views.py
+msgid "Your answers are too long. Please shorten them and try again."
+msgstr "Ответы слишком длинные. Сократите их и попробуйте ещё раз."
+
+#: aiagent/views.py
+msgid "Too many requests for AI picks. Please try again later."
+msgstr "Слишком много запросов подборки от ИИ. Попробуйте позже."
+
 msgid "Percent must be a number from 0 to 100."
 msgstr "Процент должен быть числом от 0 до 100."
 
