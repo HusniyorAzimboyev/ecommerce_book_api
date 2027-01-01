@@ -87,11 +87,9 @@ AUTH_USER_MODEL = 'sms_auth.CustomUser'
 REST_FRAMEWORK = {
     "DFAULT_PAGINATION_CLASS":"rest_framework.pagination.PageNumberPagination",
     "DEFAULT_PAGE_SIZE":10,
+    # Tokens only. Passwords are sent to the sign-in endpoint and nowhere else.
     'DEFAULT_AUTHENTICATION_CLASSES': [
-        # JWT first: the first class decides the WWW-Authenticate header on a 401.
-        # With Basic first, an expired token made browsers pop up a login dialog.
         'rest_framework_simplejwt.authentication.JWTAuthentication',
-        'rest_framework.authentication.BasicAuthentication',
     ],
     # Only views that set throttle_scope are limited (the sign-in endpoints). The book text and
     # PDF stream have their own throttle for signed-out visitors (api.throttles.AnonReaderThrottle).
@@ -106,6 +104,11 @@ REST_FRAMEWORK = {
     # X-Forwarded-For. Counting from the right means a visitor can't dodge a limit by sending
     # a fake X-Forwarded-For of their own. 0 (no proxy) in development.
     'NUM_PROXIES': int(os.environ.get('NUM_PROXIES', '1' if IS_PRODUCTION else '0')),
+}
+
+# The API docs (/) offer the same sign-in the API accepts.
+SWAGGER_SETTINGS = {
+    'SECURITY_DEFINITIONS': {'Bearer': {'type': 'apiKey', 'name': 'Authorization', 'in': 'header'}},
 }
 
 # Keep storefront sessions alive with refresh tokens (POST /api/v1/auth/jwt/refresh/).
