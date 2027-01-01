@@ -3,7 +3,6 @@ from api.views import *
 from rest_framework.routers import DefaultRouter
 from .services import replanish_stock
 from . import signals
-from billing.views import CreateChargeView
 from api.views.product import ProductViewSet
 
 
@@ -26,6 +25,5 @@ urlpatterns = [
     path('v1/reading/ping/',ReadingPingView.as_view(),name="reading-ping"),
     path('v1/reading/stats/',ReadingStatsView.as_view(),name="reading-stats"),
     path('v1/reading/sync/',ReadingSyncView.as_view(),name="reading-sync"),
-    path('v1/billing/',CreateChargeView.as_view(),name="pay"),
     path('v1/book/<int:pk>/download_pdf/', ProductViewSet.as_view({'get': 'download_pdf'}), name='book-download-pdf'),
 ]
