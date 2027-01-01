@@ -174,3 +174,10 @@ cython_debug/
 
 # Proof-of-rights files
 /private/
+
+# Database exports: keep them out of the repository
+/data
+/dump*.json
+/dump*.yaml
+*.dump
+*.sql.gz
