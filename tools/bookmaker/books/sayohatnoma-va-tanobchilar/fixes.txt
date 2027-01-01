@@ -1,0 +1,4 @@
+# Sayohatnoma va Tanobchilar: approved fixes, applied 2027-01-01.
+najrjor => najjor
+xai => xar
+# textcheck also flagged iki-uch, achchig‘-turush, og‘iz-burun, o‘choq-mo‘rilar: these are correct, keep.

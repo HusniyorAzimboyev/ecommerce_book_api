@@ -1,0 +1,32 @@
+# Rights record. DRAFT of 2026-12-30: not yet checked by a person.
+slug = "sayohatnoma-va-tanobchilar"
+title = "Sayohatnoma va Tanobchilar"
+subtitle = ""
+language = "uz"
+script = "latin"
+genre = "poetry"
+publisher = ""
+description = """
+Muqimiyning ikki mashhur sheʼriy asari. «Sayohatnoma»da shoir Qoʻqondan Shohimardonga, Fargʻonaga va Isfaraga qilgan safarlarida koʻrgan qishloqlari, ularning odamlari va mingboshilari haqida hazil va achchiq kinoya bilan hikoya qiladi. «Tanobchilar» hajviyasida esa yer oʻlchovchi amaldorlarning dehqonga qilgan zulmi fosh etiladi.
+"""
+
+[[people]]
+name = "Muqimiy"
+role = "author"
+born = 1850
+died = 1903
+
+[rights]
+status = "public_domain"
+edition = "Wikisource.org saytidagi lotin yozuvidagi matn (asl nashr nomi sahifalarda koʻrsatilmagan)"
+source_url = "https://wikisource.org/wiki/Sayohatnoma"
+verified_by = "NOT YET CHECKED BY A PERSON (drafted by Claude, 2026-12-30)"
+verified_on = "2026-12-30"
+credit = "Matn: Wikisource (wikisource.org) saytidan, Creative Commons Attribution-ShareAlike (CC BY-SA) litsenziyasi ostida. Bu nashr ham shu litsenziya asosida tarqatiladi."
+note = "Internal: two Wikisource pages, https://wikisource.org/wiki/Sayohatnoma (revision 995167) and https://wikisource.org/wiki/Tanobchilar (revision 948205), both tagged PD-old. Author's death date 25 May 1903 checked in two sources on 2026-12-30: https://uz.wikipedia.org/wiki/Muqimiy and https://ziyouz.uz/ozbek-ziyolilari/muqimi-1850-1903/. No print edition is named on either page and the text has not been compared with one. Wikisource gives Sayohatnoma in three titled parts. First printing of these two works not confirmed. The first collection of the author's works appeared in Tashkent in 1907, after his death; lithograph collections followed in 1910 and 1912 (web search, not checked against a catalogue)."
+
+[layout]
+page = "120x190"
+font_size = 11.5
+justify = false
+normalize_apostrophes = true
