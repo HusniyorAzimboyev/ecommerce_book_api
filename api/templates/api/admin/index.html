@@ -1,0 +1,26 @@
+{% extends "admin/index.html" %}
+{% load overview %}
+
+{% block extrastyle %}{{ block.super }}
+<style>
+  .overview h2 { margin: 16px 0 8px; font-size: 1rem; font-weight: 600; }
+  .overview ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+                 gap: 8px; margin: 0; padding: 0; }
+  .overview li { list-style: none; margin: 0; padding: 0; display: flex; }
+  .overview .number { flex: 1; display: flex; flex-direction: column; padding: 10px 12px;
+                      border: 1px solid var(--hairline-color); border-radius: 6px; }
+  .overview a.number:hover, .overview a.number:focus { border-color: var(--link-fg); }
+  .overview strong { font-size: 1.5rem; font-weight: 600; line-height: 1.3; color: var(--body-fg); }
+  .overview a.number strong { color: var(--link-fg); }
+  .overview span { color: var(--body-quiet-color); }
+  .overview p { margin: 8px 0 0; color: var(--body-quiet-color); }
+  .overview { margin-bottom: 24px; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div id="content-main">
+  {% admin_overview %}
+  {% include "admin/app_list.html" with app_list=app_list show_changelinks=True %}
+</div>
+{% endblock %}
