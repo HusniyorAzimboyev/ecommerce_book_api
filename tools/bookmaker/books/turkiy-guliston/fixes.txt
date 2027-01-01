@@ -1,0 +1,118 @@
+# Turkiy Guliston: approved fixes, applied 2027-01-01.
+
+# --- 1. Headings
+line: # Sa’yva g’ayrat => # Sa’y va g’ayrat
+line: # Bir ikki so’ z => # Bir ikki so’z
+
+# --- 2. Stray space inside a word
+Qur ’oni => Qur’oni
+shar ’an => shar’an
+af ’olini => af’olini
+o’ ssa => o’ssa
+go’ shasida => go’shasida
+ta’ sir => ta’sir
+if fatidan => iffatidan
+if fatli => iffatli
+if fati => iffati
+if fatsiz => iffatsiz
+urub- tortub => urub-tortub
+
+# --- 3. Line-break hyphen left inside a word
+hukumatlar-ning => hukumatlarning
+ishla-tiladurgan => ishlatiladurgan
+unutmas-likni => unutmaslikni
+mada-niyatdan => madaniyatdan
+pushay-monlik => pushaymonlik
+odamgar-chilikning => odamgarchilikning
+g’ayrat-parvaronamizni => g’ayratparvaronamizni
+musam-modur => musammodur
+nuq-sonlarini => nuqsonlarini
+tushunmay-durgan => tushunmaydurgan
+
+# --- 4. Missing space
+ko’rur.Ammo => ko’rur. Ammo
+turadur.Ammo => turadur. Ammo
+o’sdurmakdur.Tarbiya => o’sdurmakdur. Tarbiya
+qobildur.Agar => qobildur. Agar
+demakdir.Aql => demakdir. Aql
+iladur.Agar => iladur. Agar
+ko’zlikdur.Agar => ko’zlikdur. Agar
+g’azabidur.Allohning => g’azabidur. Allohning
+bildirur.Alhosil => bildirur. Alhosil
+bilur.Chunki => bilur. Chunki
+soturlar.Ammo => soturlar. Ammo
+tirtishurlar.Agar => tirtishurlar. Agar
+muqobilidur.Adolat => muqobilidur. Adolat
+qilur.Aqlni => qilur. Aqlni
+bo’lur.Alhosil => bo’lur. Alhosil
+bo’lurlar.Yana => bo’lurlar. Yana
+yo’qdur.Yana => yo’qdur. Yana
+aytilur.A’zo => aytilur. A’zo
+qanoat,shijoat => qanoat, shijoat
+viqor,xavf => viqor, xavf
+kishiAlloh => kishi Alloh
+HazratiAli => Hazrati Ali
+buzug’ishlardan => buzug’ ishlardan
+
+# --- 5. Space before punctuation
+vazifasidur . => vazifasidur.
+der . => der.
+desak , => desak,
+xayr , => xayr,
+iboratdur . => iboratdur.
+lozimdur . => lozimdur.
+qilmishdur . => qilmishdur.
+deyilmish . => deyilmish.
+haqqoniyatdur . => haqqoniyatdur.
+ibratdur . => ibratdur.
+aytilur . => aytilur.
+adbiyotidur . => adabiyotidur.
+yo’qolsun , => yo’qolsun,
+emasdur . => emasdur.
+emasdur , => emasdur,
+hozirlaganlar . => hozirlaganlar.
+qilur . => qilur.
+berurlar . => berurlar.
+bo’ladur . => bo’ladur.
+bo’lur . => bo’lur.
+odamdur» , => odamdur»,
+sifatdur . => sifatdur.
+og’irdur , => og’irdur,
+
+# --- 6. Wrong or missing letter
+kadi => kabi
+muhataram => muhtaram
+p®ymol => poymol
+af»i => af’i
+he’mat => ne’mat
+alayhu => alayhi
+manmahlik => manmanlik
+boladurgan => bo’ladurgan
+bolsa => bo’lsa
+orniga => o’rniga
+otkarmak => o’tkarmak
+otkay => o’tkay
+oqilganda => o’qilganda
+ozimga => o’zimga
+ushun => uchun
+soylagan => so’ylagan
+boyinsunuv => bo’yinsunuv
+gayratlikdan => g’ayratlikdan
+qilmokimiz => qilmoqimiz
+
+# --- 7. Footnote numbers with no footnote
+yopishdilar1 => yopishdilar
+hamon2 => hamon
+
+# --- 8. Switched OFF: check against the 1917 handwritten pages first
+# biz m e’tibor => ?          (Viqor, verse)
+# zoldivor => ?               (Fikr tarbiyasi, a proverb)
+# oyilmaydurgan => ayrilmaydurgan
+# birig => biriga
+# ayilma => ayrilma           (Hifzi lison, verse)
+# ayno => mino                (Haqorat, the Persian couplet)
+# Hamachdek => ?              (Xasosat, verse)
+# kavokini => ?               (Namimat)
+# ubudiyatiya => ?            (Shahvat)
+# oshiymiz => oshaymiz        (Iqtisod)
+# tab’ina-da => tab’inda      (Bir ikki so’z)

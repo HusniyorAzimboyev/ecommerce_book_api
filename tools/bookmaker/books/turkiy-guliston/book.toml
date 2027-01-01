@@ -1,0 +1,33 @@
+# Rights record. DRAFT of 2026-12-30: not yet checked by a person.
+slug = "turkiy-guliston"
+title = "Turkiy Guliston yoxud axloq"
+subtitle = ""
+language = "uz"
+script = "latin"
+genre = "philosophy"
+year = 1917
+publisher = ""
+description = """
+Abdulla Avloniyning axloq va tarbiya haqidagi mashhur kitobi. Unda axloq va xulq nima ekani, badan, fikr va axloq tarbiyasi, fatonat, sabr, ilm, vatanni suymak kabi yaxshi xulqlar hamda gʻazab, hasad, yolgʻon, taʼma kabi yomon xulqlar sodda misollar va sheʼrlar bilan tushuntiriladi. Matn asarning 1917-yilgi ikkinchi nashri asosida toʻliq berilgan.
+"""
+
+[[people]]
+name = "Abdulla Avloniy"
+role = "author"
+born = 1878
+died = 1934
+
+[rights]
+status = "public_domain"
+edition = "2-nashr, Toshkent, 1917 (1336 h.). Lotin yozuvidagi matn: islom.uz kutubxonasining 2008-yilgi nashri (nashrga tayyorlovchi: Latif Xalilov)"
+source_url = "https://archive.org/details/TurkiyGulistonYoxudAxloq-AbdullaAvloniy"
+verified_by = "NOT YET CHECKED BY A PERSON (drafted by Claude, 2026-12-30)"
+verified_on = "2026-12-30"
+credit = "Matn: Abdulla Avloniy, «Turkiy Guliston yoxud axloq», 2-nashr (1917). Lotin yozuviga islom.uz kutubxonasining 2008-yilgi nashri asosida."
+note = "Internal: author's death year 1934 checked in two sources on 2026-12-30: https://en.wikipedia.org/wiki/Abdulla_Avloniy (25 August) and https://ziyouz.uz/ozbek-nasri/abdulla-avloniy/ (24 August). Text taken from the text layer of the scan turkiy_guliston.pdf on archive.org; the uploader marks it Public Domain Mark 1.0, which is the uploader's claim. Only the author's own text is used: the dedication, all 65 sections and the closing word. Left out: the modern foreword and preface, the selections from the author's other books, the glossary, the contents list, the printer's imprint and the scribe's signature. The chapter title 'Muallifdan' for the dedication was added by us. The Latin transliteration is the 2008 editor's. First published 1913 in Tashkent (lithograph), second edition 1917, both in the author's lifetime (year of the first edition as stated in the 2008 reprint preface). The same scan holds a facsimile of the 1917 handwritten edition for proofreading."
+
+[layout]
+page = "120x190"
+font_size = 11.5
+justify = false
+normalize_apostrophes = true
