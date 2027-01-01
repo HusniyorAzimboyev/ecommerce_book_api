@@ -101,6 +101,9 @@ REST_FRAMEWORK = {
         'auth_poll': '90/min',
         # Per visitor address. The PDF reader asks for the file in 256 KB pieces, so this is generous.
         'anon_read': os.environ.get('ANON_READ_RATE', '120/min'),
+        # AI book picks call a paid provider and hold a worker while they wait: per visitor.
+        'ai_minute': os.environ.get('AI_RATE_MINUTE', '3/min'),
+        'ai_day': os.environ.get('AI_RATE_DAY', '20/day'),
     },
     # nginx is the only proxy in front of the app, and it appends the real client address to
     # X-Forwarded-For. Counting from the right means a visitor can't dodge a limit by sending
@@ -139,6 +142,20 @@ FRONTEND_URL = os.environ.get("FRONTEND_URL", "https://book.azimboyev.uz" if IS_
 GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
 
 CELERY_BROKER_URL = os.environ.get("CELERY_BROKER_URL") # Redis
+
+# "ai_limits" counts the AI requests. With Redis (docker compose sets it) all gunicorn workers
+# share the count; without it each worker counts on its own. The other limits stay per worker.
+CACHES = {
+    "default": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache"},
+    "ai_limits": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache", "LOCATION": "ai-limits"},
+}
+if (CELERY_BROKER_URL or "").startswith(("redis://", "rediss://")):
+    CACHES["ai_limits"] = {
+        "BACKEND": "django.core.cache.backends.redis.RedisCache",
+        "LOCATION": CELERY_BROKER_URL,
+        "KEY_PREFIX": "book-api",
+        "OPTIONS": {"socket_connect_timeout": 1, "socket_timeout": 1},
+    }
 
 STRIPE_PUBLISHABLE_KEY = os.environ.get("STRIPE_PUBLISHABLE_KEY")
 STRIPE_SECRET_KEY = os.environ.get("STRIPE_SECRET_KEY")

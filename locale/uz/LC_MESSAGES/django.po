@@ -1,0 +1,23 @@
+# Uzbek messages of the Book Journey API (so far only the AI book picks). After editing, compile:
+#   msgfmt --check -o locale/uz/LC_MESSAGES/django.mo locale/uz/LC_MESSAGES/django.po
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: uz\n"
+
+#: aiagent/views.py
+msgid "Your answers are too long. Please shorten them and try again."
+msgstr "Javoblaringiz juda uzun. Qisqartirib, qayta urinib ko‘ring."
+
+#: aiagent/views.py
+msgid "Too many requests for AI picks. Please try again later."
+msgstr "Sun’iy intellekt tavsiyalari uchun so‘rovlar juda ko‘p. Keyinroq urinib ko‘ring."
+
+#: aiagent/views.py
+msgid "AI recommendations are not available right now."
+msgstr "Sun’iy intellekt tavsiyalari hozircha mavjud emas."
+
+#: aiagent/views.py
+msgid "The AI could not answer. Please try again."
+msgstr "Sun’iy intellekt javob bera olmadi. Qayta urinib ko‘ring."
