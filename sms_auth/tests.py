@@ -80,6 +80,26 @@ class EmailAuthTests(APITestCase):
         self.assertEqual(User.objects.count(), 1)
         self.assertTrue(User.objects.get().check_password("Second-pass-456"))
 
+    def test_new_signup_cancels_the_earlier_link(self):
+        self.register(password="First-pass-123")
+        first = link_params(mail.outbox[0].body)
+        self.register(password="Second-pass-456")
+        second = link_params(mail.outbox[1].body)
+
+        res = self.client.post(reverse("auth-verify-email"), first)
+        self.assertEqual(res.status_code, 400)
+        self.assertNotIn("access", res.data)
+        self.assertFalse(User.objects.get().email_verified)
+
+        res = self.client.post(reverse("auth-verify-email"), second)
+        self.assertEqual(res.status_code, 200, res.data)
+
+    def test_resent_link_still_confirms(self):
+        self.register()
+        self.client.post(reverse("auth-resend-verification"), {"email": "reader@example.com"})
+        res = self.client.post(reverse("auth-verify-email"), link_params(mail.outbox[1].body))
+        self.assertEqual(res.status_code, 200, res.data)
+
     def test_bad_verification_link(self):
         self.register()
         params = link_params(mail.outbox[0].body)

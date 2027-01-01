@@ -12,12 +12,13 @@ log = logging.getLogger(__name__)
 
 
 class EmailVerificationTokenGenerator(PasswordResetTokenGenerator):
-    """Valid until the address is verified or changed. Unlike the reset token it ignores the password."""
+    """Valid until the address is verified or changed, or the password is (a newer sign-up sets one)."""
 
     key_salt = "sms_auth.EmailVerificationTokenGenerator"
 
     def _make_hash_value(self, user, timestamp):
-        return f"{user.pk}{user.email}{user.email_verified}{timestamp}"
+        # user.password is the salted hash: it changes every time a password is set.
+        return f"{user.pk}{user.password}{user.email}{user.email_verified}{timestamp}"
 
 
 verification_token = EmailVerificationTokenGenerator()
